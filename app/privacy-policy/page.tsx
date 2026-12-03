@@ -48,8 +48,9 @@ export default function PrivacyPolicyPage() {
 
         <h2>Cookies</h2>
         <p>
-          This site does not run advertising trackers. If analytics is switched on, it records page visits in
-          aggregate and does not identify you.
+          This site uses Google Tag Manager to load the measurement tags configured by the shop. Those tags may
+          collect basic page, browser and device information to understand how the site is used. The shop does not
+          sell contact details from repair requests or orders to advertisers.
         </p>
 
         <h2>Questions</h2>
