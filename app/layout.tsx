@@ -11,6 +11,7 @@ import { repairServices } from '@/data/repairs';
 import { blogTopics } from '@/data/blogs';
 import type { SearchItem } from '@/data/search-index';
 import { canonicalUrl } from '@/lib/seo';
+import { SpeedInsights } from '@vercel/speed-insights/next';
 
 /**
  * Only these short strings are sent to the client. The full product and blog
@@ -139,6 +140,7 @@ gtag('config', 'G-GS3WL9VVFJ');`}
         </main>
         <Footer />
         <FloatingWhatsApp />
+        <SpeedInsights />
       </body>
     </html>
   );
