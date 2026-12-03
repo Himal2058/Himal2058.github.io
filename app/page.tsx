@@ -498,10 +498,6 @@ export default function Home() {
             relative_time_description: '4 months ago',
           },
         ]}
-        aggregate_rating={4.8}
-        aggregate_rating_count={47}
-        place_id="ChIJ_SomePlaceId"
-        business_name="Himal Product & Services"
       />
 
       {/* Reviews */}
@@ -545,6 +541,62 @@ export default function Home() {
               </a>
               .
             </p>
+          </div>
+        </div>
+      </section>
+
+      {/* Google Business Profile Photos */}
+      <section className="section border-y border-line bg-surface">
+        <div className="container-page py-12 md:py-16">
+          <div className="flex flex-col gap-8 lg:flex-row lg:items-start lg:gap-10">
+            <div className="max-w-2xl">
+              <p className="eyebrow">Our Workshop on Google</p>
+              <h2 className="display-2 mt-1">See Our Workshop on Google Business Profile</h2>
+              <p className="mt-2 text-sm leading-6 text-ink-soft">
+                View our workshop photos, repair bench, and customer photos on Google Business Profile.
+                Help us by leaving a photo review after your repair!
+              </p>
+              <a
+                href={siteConfig.social.googleBusinessProfile}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-4 inline-flex min-h-10 items-center gap-2 rounded-card border border-line bg-white px-4 py-2 text-sm text-brand-700 font-medium hover:bg-brand-50 transition-colors"
+              >
+                <MapPin className="size-4" aria-hidden="true" />
+                <span>View Photos on Google Business Profile</span>
+                <ArrowRight className="size-4 text-brand-700" aria-hidden="true" />
+              </a>
+            </div>
+
+            {/* Local workshop images */}
+            <div className="flex-1">
+              <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                {[
+                  { image: '/images/electronics-board-diagnostics.jpg', alt: 'Repair bench at Himal Product and Services' },
+                  { image: '/repair-studio.webp', alt: 'Workshop interior at Himal Product and Services' },
+                  { image: '/images/repair 2.jpg', alt: 'Phone repair bench in Sundarharaincha' },
+                  { image: '/images/repair 3.jpg', alt: 'Technician working on mobile repair' },
+                  { image: '/images/repair 4.jpg', alt: 'Mobile repair workshop tools' },
+                  { image: '/images/repair 5.jpg', alt: 'Repair tools and equipment' },
+                  { image: '/images/repair 6.jpg', alt: 'Workshop counter at Himal Electronics' },
+                  { image: '/images/samsung-galaxy-a15.jpg', alt: 'Samsung phone repair at Himal Electronics' },
+                ].map((item, idx) => (
+                  <article key={idx} className="group overflow-hidden rounded-card border border-line bg-white hover:shadow-md transition-shadow duration-300">
+                    <div className="relative aspect-square overflow-hidden bg-canvas">
+                      <Image
+                        src={item.image}
+                        alt={item.alt}
+                        fill
+                        sizes="(min-width: 1024px) 25vw, (min-width: 640px) 33vw, 50vw"
+                        className="object-cover transition-transform duration-500 group-hover:scale-105"
+                      />
+                      <div className="absolute inset-0 bg-black/20 group-hover:bg-black/0 transition-opacity duration-300" />
+                    </div>
+                    <h3 className="mt-2 text-sm font-semibold text-ink truncate">{item.alt}</h3>
+                  </article>
+                ))}
+              </div>
+            </div>
           </div>
         </div>
       </section>

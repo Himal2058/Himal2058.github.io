@@ -33,9 +33,17 @@ export default function ContactPage() {
     url: `${siteConfig.siteUrl}/contact`,
     mainEntity: {
       '@type': 'LocalBusiness',
+      '@id': `${siteConfig.siteUrl}/#localbusiness`,
       name: siteConfig.name,
+      url: siteConfig.siteUrl,
+      image: `${siteConfig.siteUrl}/logo.jpg`,
       telephone: siteConfig.phone,
       email: siteConfig.email,
+      hasMap: siteConfig.social.googleBusinessProfile,
+      sameAs: [
+        siteConfig.social.googleBusinessProfile,
+        siteConfig.social.facebook
+      ],
       address: {
         '@type': 'PostalAddress',
         streetAddress: siteConfig.address.street,

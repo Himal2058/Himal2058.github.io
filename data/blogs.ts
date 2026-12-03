@@ -3016,7 +3016,7 @@ Before purchasing a used Samsung phone in Nepal, always verify the warranty stat
     isPillar: false,
     readTime: "4 min read",
     publishedDate: "2026-11-26",
-    image: "/images/apple-iphone-15.jpg",
+    image: "/images/iphone-15.jpg",
     excerpt: "Verify iPhone warranty status in Nepal. Check if your iPhone is still under warranty using serial number on Apple's official website.",
     content: `
 Apple iPhones sold in Nepal come with a limited warranty that covers manufacturing defects for one year from the purchase date. Before buying a used iPhone or claiming service, you should verify the warranty status online.

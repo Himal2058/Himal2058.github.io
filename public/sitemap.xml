@@ -67,7 +67,25 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://himalelectronics.vercel.app/feedback</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://himalelectronics.vercel.app/mobile-repair</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://himalelectronics.vercel.app/electronics-repair</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://himalelectronics.vercel.app/electronic-device-repair-itahari</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -115,124 +133,130 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://himalelectronics.vercel.appundefined</loc>
+    <loc>https://himalelectronics.vercel.app/repair-price</loc>
     <lastmod>2026-12-03</lastmod>
-    <changefreq>undefined</changefreq>
-    <priority>undefined</priority>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://himalelectronics.vercel.appundefined</loc>
+    <loc>https://himalelectronics.vercel.app/mobile-phones/android</loc>
     <lastmod>2026-12-03</lastmod>
-    <changefreq>undefined</changefreq>
-    <priority>undefined</priority>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://himalelectronics.vercel.appundefined</loc>
+    <loc>https://himalelectronics.vercel.app/mobile-phones/iphone</loc>
     <lastmod>2026-12-03</lastmod>
-    <changefreq>undefined</changefreq>
-    <priority>undefined</priority>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://himalelectronics.vercel.appundefined</loc>
+    <loc>https://himalelectronics.vercel.app/mobile-repair/android-repair</loc>
     <lastmod>2026-12-03</lastmod>
-    <changefreq>undefined</changefreq>
-    <priority>undefined</priority>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://himalelectronics.vercel.appundefined</loc>
+    <loc>https://himalelectronics.vercel.app/mobile-repair/battery-replacement</loc>
     <lastmod>2026-12-03</lastmod>
-    <changefreq>undefined</changefreq>
-    <priority>undefined</priority>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://himalelectronics.vercel.appundefined</loc>
+    <loc>https://himalelectronics.vercel.app/mobile-repair/charging-port-repair</loc>
     <lastmod>2026-12-03</lastmod>
-    <changefreq>undefined</changefreq>
-    <priority>undefined</priority>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://himalelectronics.vercel.appundefined</loc>
+    <loc>https://himalelectronics.vercel.app/mobile-repair/iphone-repair</loc>
     <lastmod>2026-12-03</lastmod>
-    <changefreq>undefined</changefreq>
-    <priority>undefined</priority>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://himalelectronics.vercel.appundefined</loc>
+    <loc>https://himalelectronics.vercel.app/mobile-repair/screen-replacement</loc>
     <lastmod>2026-12-03</lastmod>
-    <changefreq>undefined</changefreq>
-    <priority>undefined</priority>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://himalelectronics.vercel.appundefined</loc>
+    <loc>https://himalelectronics.vercel.app/mobile-repair/software-repair</loc>
     <lastmod>2026-12-03</lastmod>
-    <changefreq>undefined</changefreq>
-    <priority>undefined</priority>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://himalelectronics.vercel.appundefined</loc>
+    <loc>https://himalelectronics.vercel.app/mobile-repair/water-damage</loc>
     <lastmod>2026-12-03</lastmod>
-    <changefreq>undefined</changefreq>
-    <priority>undefined</priority>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://himalelectronics.vercel.appundefined</loc>
+    <loc>https://himalelectronics.vercel.app/gadgets-accessories/bluetooth-speakers</loc>
     <lastmod>2026-12-03</lastmod>
-    <changefreq>undefined</changefreq>
-    <priority>undefined</priority>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://himalelectronics.vercel.appundefined</loc>
+    <loc>https://himalelectronics.vercel.app/gadgets-accessories/chargers-cables</loc>
     <lastmod>2026-12-03</lastmod>
-    <changefreq>undefined</changefreq>
-    <priority>undefined</priority>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://himalelectronics.vercel.appundefined</loc>
+    <loc>https://himalelectronics.vercel.app/gadgets-accessories/earbuds-headphones</loc>
     <lastmod>2026-12-03</lastmod>
-    <changefreq>undefined</changefreq>
-    <priority>undefined</priority>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://himalelectronics.vercel.appundefined</loc>
+    <loc>https://himalelectronics.vercel.app/gadgets-accessories/smartwatches</loc>
     <lastmod>2026-12-03</lastmod>
-    <changefreq>undefined</changefreq>
-    <priority>undefined</priority>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://himalelectronics.vercel.appundefined</loc>
+    <loc>https://himalelectronics.vercel.app/smart-home/smart-bulbs</loc>
     <lastmod>2026-12-03</lastmod>
-    <changefreq>undefined</changefreq>
-    <priority>undefined</priority>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://himalelectronics.vercel.appundefined</loc>
+    <loc>https://himalelectronics.vercel.app/smart-home/smart-plugs-switches</loc>
     <lastmod>2026-12-03</lastmod>
-    <changefreq>undefined</changefreq>
-    <priority>undefined</priority>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://himalelectronics.vercel.appundefined</loc>
+    <loc>https://himalelectronics.vercel.app/smart-home/smart-security</loc>
     <lastmod>2026-12-03</lastmod>
-    <changefreq>undefined</changefreq>
-    <priority>undefined</priority>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://himalelectronics.vercel.appundefined</loc>
+    <loc>https://himalelectronics.vercel.app/service-areas/itahari</loc>
     <lastmod>2026-12-03</lastmod>
-    <changefreq>undefined</changefreq>
-    <priority>undefined</priority>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://himalelectronics.vercel.appundefined</loc>
+    <loc>https://himalelectronics.vercel.app/service-areas/sundarharaincha-morang</loc>
     <lastmod>2026-12-03</lastmod>
-    <changefreq>undefined</changefreq>
-    <priority>undefined</priority>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://himalelectronics.vercel.appundefined</loc>
+    <loc>https://himalelectronics.vercel.app/service-areas/dharan</loc>
     <lastmod>2026-12-03</lastmod>
-    <changefreq>undefined</changefreq>
-    <priority>undefined</priority>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://himalelectronics.vercel.app/service-areas/biratnagar</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://himalelectronics.vercel.app/products/redmi-note-13-8gb-256gb</loc>
@@ -321,319 +345,325 @@
   <url>
     <loc>https://himalelectronics.vercel.app/blog/phone-stops-charging-reasons-fixes</loc>
     <lastmod>2026-12-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://himalelectronics.vercel.app/blog/phone-screen-damage-repair-guide</loc>
     <lastmod>2026-12-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://himalelectronics.vercel.app/blog/phone-battery-drains-quickly-causes-fixes</loc>
     <lastmod>2026-12-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://himalelectronics.vercel.app/blog/phone-overheating-causes-solutions</loc>
     <lastmod>2026-12-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://himalelectronics.vercel.app/blog/what-to-check-before-giving-phone-for-repair</loc>
     <lastmod>2026-12-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://himalelectronics.vercel.app/blog/protect-data-before-phone-repair</loc>
     <lastmod>2026-12-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://himalelectronics.vercel.app/blog/mobile-repair-cost-factors-nepal</loc>
     <lastmod>2026-12-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://himalelectronics.vercel.app/blog/signs-phone-charging-port-damaged</loc>
     <lastmod>2026-12-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://himalelectronics.vercel.app/blog/phone-speaker-problems-causes-solutions</loc>
     <lastmod>2026-12-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://himalelectronics.vercel.app/blog/repair-vs-replace-smartphone-guide</loc>
     <lastmod>2026-12-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://himalelectronics.vercel.app/blog/smartphone-ram-storage-guide</loc>
     <lastmod>2026-12-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://himalelectronics.vercel.app/blog/choose-smartphone-everyday-use-nepal</loc>
     <lastmod>2026-12-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://himalelectronics.vercel.app/blog/what-to-consider-budget-smartphone-nepal</loc>
     <lastmod>2026-12-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://himalelectronics.vercel.app/blog/smartphone-buying-guide-students-nepal</loc>
     <lastmod>2026-12-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://himalelectronics.vercel.app/blog/important-specifications-compare-buying-phone</loc>
     <lastmod>2026-12-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://himalelectronics.vercel.app/blog/new-vs-used-phone-buyers-checklist-nepal</loc>
     <lastmod>2026-12-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://himalelectronics.vercel.app/blog/smartphone-battery-capacity-mah-explained</loc>
     <lastmod>2026-12-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://himalelectronics.vercel.app/blog/compare-smartphone-cameras-beyond-megapixels</loc>
     <lastmod>2026-12-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://himalelectronics.vercel.app/blog/questions-to-ask-before-buying-smartphone-nepal</loc>
     <lastmod>2026-12-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://himalelectronics.vercel.app/blog/check-phone-warranty-mdms-authenticity-nepal</loc>
     <lastmod>2026-12-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://himalelectronics.vercel.app/blog/usbc-cable-types-fast-charging-compatibility</loc>
     <lastmod>2026-12-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://himalelectronics.vercel.app/blog/how-to-choose-earbuds-everyday-use</loc>
     <lastmod>2026-12-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://himalelectronics.vercel.app/blog/wired-vs-wireless-earphones-considerations</loc>
     <lastmod>2026-12-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://himalelectronics.vercel.app/blog/how-to-choose-bluetooth-speaker-nepal</loc>
     <lastmod>2026-12-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://himalelectronics.vercel.app/blog/how-to-select-right-charging-adapter</loc>
     <lastmod>2026-12-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://himalelectronics.vercel.app/blog/choose-phone-case-that-protects-device</loc>
     <lastmod>2026-12-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://himalelectronics.vercel.app/blog/reasons-phone-accessories-fail-prematurely</loc>
     <lastmod>2026-12-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://himalelectronics.vercel.app/blog/check-accessory-compatibility-before-buying</loc>
     <lastmod>2026-12-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://himalelectronics.vercel.app/blog/what-to-consider-buying-screen-protector</loc>
     <lastmod>2026-12-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://himalelectronics.vercel.app/blog/essential-smartphone-accessories-everyday-use</loc>
     <lastmod>2026-12-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://himalelectronics.vercel.app/blog/smart-home-guide-beginners-nepal</loc>
     <lastmod>2026-12-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://himalelectronics.vercel.app/blog/smart-bulbs-vs-regular-led-bulbs</loc>
     <lastmod>2026-12-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://himalelectronics.vercel.app/blog/what-to-check-before-buying-smart-plug</loc>
     <lastmod>2026-12-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://himalelectronics.vercel.app/blog/wifi-requirements-smart-home-devices</loc>
     <lastmod>2026-12-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://himalelectronics.vercel.app/blog/smart-home-compatibility-ecosystems-nepal</loc>
     <lastmod>2026-12-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://himalelectronics.vercel.app/blog/smart-switches-vs-smart-bulbs-comparison</loc>
     <lastmod>2026-12-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://himalelectronics.vercel.app/blog/plan-basic-smart-home-setup-budget</loc>
     <lastmod>2026-12-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://himalelectronics.vercel.app/blog/smart-cameras-features-compare-before-buying</loc>
     <lastmod>2026-12-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://himalelectronics.vercel.app/blog/smart-home-connectivity-problems-troubleshooting</loc>
     <lastmod>2026-12-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://himalelectronics.vercel.app/blog/how-smart-devices-reduce-electricity-bills-nepal</loc>
     <lastmod>2026-12-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://himalelectronics.vercel.app/blog/how-to-choose-power-bank-nepal</loc>
     <lastmod>2026-12-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://himalelectronics.vercel.app/blog/power-bank-capacity-mah-real-world-use</loc>
     <lastmod>2026-12-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://himalelectronics.vercel.app/blog/usbc-power-banks-what-buyers-should-check</loc>
     <lastmod>2026-12-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://himalelectronics.vercel.app/blog/fast-charging-protocols-power-bank-buyers</loc>
     <lastmod>2026-12-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://himalelectronics.vercel.app/blog/how-to-compare-power-bank-output-ratings</loc>
     <lastmod>2026-12-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://himalelectronics.vercel.app/blog/power-bank-compatibility-with-different-phones</loc>
     <lastmod>2026-12-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://himalelectronics.vercel.app/blog/power-bank-vs-wall-charger-battery-health</loc>
     <lastmod>2026-12-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://himalelectronics.vercel.app/blog/important-safety-considerations-using-power-bank</loc>
     <lastmod>2026-12-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://himalelectronics.vercel.app/blog/what-to-check-buying-high-capacity-power-bank</loc>
     <lastmod>2026-12-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://himalelectronics.vercel.app/blog/how-to-maintain-store-power-bank-safely</loc>
     <lastmod>2026-12-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://himalelectronics.vercel.app/blog/electronic-device-repair-itahari-visit-guide</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://himalelectronics.vercel.app/blog/imei-check-nepal-verify-phone</loc>
     <lastmod>2026-12-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://himalelectronics.vercel.app/blog/samsung-warranty-check-nepal</loc>
     <lastmod>2026-12-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://himalelectronics.vercel.app/blog/iphone-warranty-check-nepal</loc>
     <lastmod>2026-12-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
 </urlset>

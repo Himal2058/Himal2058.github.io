@@ -1,7 +1,7 @@
 'use client';
 
 import React from 'react';
-import { Star, ArrowRight, MapPin } from 'lucide-react';
+import { Star, ArrowRight } from 'lucide-react';
 
 interface GoogleReview {
   author_name: string;
@@ -140,23 +140,18 @@ export function GoogleReviews({
         {/* Rating summary */}
         <div className="flex flex-col gap-8 lg:flex-row lg:items-start lg:gap-10">
           <div className="max-w-2xl">
-            <p className="eyebrow">Customer reviews on Google</p>
-            <h2 className="display-2 mt-2 flex items-center gap-3">
+            <p className="eyebrow">Customer feedback</p>
+            <h2 className="display-2 mt-2">What customers say after a repair or purchase</h2>
+            <div className="mt-3 flex flex-wrap items-center gap-3">
               <StarRating rating={rating} />
-              <span className="text-ink">
-                {aggregate_rating?.toFixed(1) ?? rating.toFixed(1)}
-                <span className="ml-1 text-xs font-medium text-muted">
-                  ({count} Google review{count !== 1 ? 's' : ''})
-                </span>
+              <span className="text-sm font-medium text-muted">
+                {count} review{count !== 1 ? 's' : ''}
               </span>
-            </h2>
-            {aggregate_rating_count && aggregate_rating_count > 0 && (
-              <p className="mt-3 text-sm leading-6 text-ink-soft">
-                Based on {aggregate_rating_count} Google review{
-                  aggregate_rating_count !== 1 ? 's' : ''
-                } from customers across Sunsari and Morang.
-              </p>
-            )}
+            </div>
+            <p className="mt-3 text-sm leading-6 text-ink-soft">
+              These are the kind of comments we hear at the counter. You can read every
+              review, and leave your own, on our Google Business Profile.
+            </p>
             {googleBusinessProfileUrl && (
               <a
                 href={googleBusinessProfileUrl}

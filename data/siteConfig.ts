@@ -32,6 +32,7 @@ export interface SiteConfig {
     facebook: string;
     hamrobazaar: string;
     youtube: string;
+    googleBusinessProfile: string;
   };
   policies: {
     productWarranty: string;
