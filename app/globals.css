@@ -463,6 +463,40 @@ svg {
   }
 }
 
+/* Phones: keep the hero flat and fast — no 3D tilt, no gloss sweep. */
+@media (max-width: 767px) {
+  .premium-hero::after {
+    display: none;
+  }
+
+  .hero-media,
+  .hero-media:hover {
+    transform: none;
+    box-shadow: 0 18px 40px -28px rgba(23, 37, 84, 0.4);
+  }
+
+  .hero-media:hover .hero-photo {
+    transform: none;
+  }
+
+  .hero-image-caption {
+    right: 0.75rem;
+    bottom: 0.75rem;
+    left: 0.75rem;
+  }
+}
+
+/* Narrow phones: separators dangle when the proof row wraps. */
+@media (max-width: 639px) {
+  .hero-proof-separator {
+    display: none;
+  }
+
+  .hero-proof-row {
+    gap: 0.5rem 1rem;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;

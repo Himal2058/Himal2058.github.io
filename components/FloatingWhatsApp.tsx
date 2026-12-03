@@ -41,7 +41,7 @@ export function FloatingWhatsApp() {
   }
 
   return (
-    <div className="fixed bottom-[max(1.25rem,env(safe-area-inset-bottom))] right-4 z-50 sm:right-6">
+    <div className="fixed bottom-[max(1.25rem,env(safe-area-inset-bottom))] left-4 right-4 z-50 sm:left-auto sm:right-6">
       {open && (
         <section aria-label="Customer help" className="mb-3 w-[min(22rem,calc(100vw-2rem))] overflow-hidden rounded-2xl border border-line bg-white shadow-[0_24px_80px_-24px_rgba(16,24,40,0.45)]">
           <div className="flex items-start justify-between gap-3 bg-brand-950 p-4 text-white">
@@ -89,11 +89,11 @@ export function FloatingWhatsApp() {
         </button>
         <a href={getWhatsAppLink('Hello Himal Product & Services, I need customer help.')} target="_blank" rel="noopener noreferrer" aria-label={`Chat directly on WhatsApp at ${siteConfig.phone}`} className="flex min-h-12 items-center gap-2 rounded-full bg-whatsapp px-4 text-sm font-semibold text-white shadow-[var(--shadow-pop)] transition hover:-translate-y-0.5 hover:brightness-110 focus-visible:outline-offset-4">
           <MessageCircle className="size-5" aria-hidden="true" />
-          <span>WhatsApp</span>
+          <span className="hidden min-[400px]:inline">WhatsApp</span>
         </a>
         <a href="https://m.me/61559803791585" target="_blank" rel="noopener noreferrer" aria-label="Message Himal Products and Services on Facebook" className="flex min-h-12 items-center gap-2 rounded-full bg-[#0866ff] px-4 text-sm font-semibold text-white shadow-[var(--shadow-pop)] transition hover:-translate-y-0.5 hover:brightness-110 focus-visible:outline-offset-4">
           <MessageCircle className="size-5" aria-hidden="true" />
-          <span>Facebook</span>
+          <span className="hidden min-[400px]:inline">Facebook</span>
         </a>
       </div>
     </div>

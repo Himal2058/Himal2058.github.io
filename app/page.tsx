@@ -25,42 +25,10 @@ import { FAQAccordion } from '@/components/FAQAccordion';
 import { CtaBand } from '@/components/CtaBand';
 import { RepairQuickStart } from '@/components/RepairQuickStart';
 import { GoogleReviews } from '@/components/GoogleReviews';
-import { getGoogleBusinessData, type GoogleBusinessReview } from '@/lib/google-business-profile';
+import { getGoogleBusinessData } from '@/lib/google-business-profile';
+import { manualGoogleReviews } from '@/data/google-reviews';
 
 export const revalidate = 86400;
-
-const fallbackReviews: GoogleBusinessReview[] = [
-  {
-    author_name: 'Ramesh Karki',
-    rating: 5,
-    text: 'Excellent screen replacement service. My Samsung screen was replaced in 45 minutes and works perfectly. Fair price with warranty.',
-    relative_time_description: '2 weeks ago',
-  },
-  {
-    author_name: 'Sita Gurung',
-    rating: 5,
-    text: 'Battery replacement for my Redmi was quick and affordable. They tested everything before I paid. Highly recommend.',
-    relative_time_description: '1 month ago',
-  },
-  {
-    author_name: 'Prakash Rai',
-    rating: 5,
-    text: 'Great service for iPhone screen repair. They transferred True Tone data and Face ID still works. Professional bench.',
-    relative_time_description: '2 months ago',
-  },
-  {
-    author_name: 'Anita Limbu',
-    rating: 4,
-    text: 'Good experience overall. They explained the charging port issue clearly and cleaned the lint for free. Fair pricing.',
-    relative_time_description: '3 months ago',
-  },
-  {
-    author_name: 'Bikram Thapa',
-    rating: 5,
-    text: 'Water damage repair for my phone. They cleaned the board ultrasonically and it works again. Honest pricing, no hidden charges.',
-    relative_time_description: '4 months ago',
-  },
-];
 
 const localWorkshopPhotos = [
   { image: '/images/electronics-board-diagnostics.jpg', alt: 'Repair bench at Himal Product and Services' },
@@ -174,7 +142,7 @@ const commonFaults = [
 
 export default async function Home() {
   const googleBusiness = await getGoogleBusinessData();
-  const reviews = googleBusiness?.reviews.length ? googleBusiness.reviews : fallbackReviews;
+  const reviews = googleBusiness?.reviews.length ? googleBusiness.reviews : manualGoogleReviews;
   const googlePhotos = googleBusiness?.photos ?? [];
   const featuredProducts = products.slice(0, 4);
 
@@ -273,7 +241,7 @@ export default async function Home() {
       </section>
 
       <section className="border-y border-line bg-ink text-white">
-        <div className="container-page grid gap-4 py-5 sm:grid-cols-4">
+        <div className="container-page grid grid-cols-2 gap-4 py-5 sm:grid-cols-4">
           <div><p className="text-2xl font-semibold">Before repair</p><p className="mt-1 text-xs text-white/60">Estimate explained first</p></div>
           <div><p className="text-xl font-semibold">{siteConfig.openingHours.hours}</p><p className="mt-1 text-xs text-white/60">{siteConfig.openingHours.days}</p></div>
           <div><p className="text-2xl font-semibold">Sundarharaincha</p><p className="mt-1 text-xs text-white/60">Workshop in Morang · serving Itahari area</p></div>
@@ -601,7 +569,7 @@ export default async function Home() {
             <div className="flex-1">
               {googlePhotos.length > 0 ? (
                 <>
-                  <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                  <div className="grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-3">
                     {googlePhotos.slice(0, 9).map((photo, idx) => (
                       <figure key={photo.url} className="overflow-hidden rounded-card border border-line bg-white">
                         <div className="relative aspect-square overflow-hidden bg-canvas">
@@ -643,7 +611,7 @@ export default async function Home() {
                   </p>
                 </>
               ) : (
-                <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                <div className="grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-3">
                   {localWorkshopPhotos.map((item) => (
                     <article key={item.image} className="group overflow-hidden rounded-card border border-line bg-white hover:shadow-md transition-shadow duration-300">
                       <div className="relative aspect-square overflow-hidden bg-canvas">
@@ -656,7 +624,7 @@ export default async function Home() {
                         />
                         <div className="absolute inset-0 bg-black/20 group-hover:bg-black/0 transition-opacity duration-300" />
                       </div>
-                      <h3 className="mt-2 text-sm font-semibold text-ink truncate">{item.alt}</h3>
+                      <h3 className="px-3 py-2 text-xs font-medium text-muted truncate">{item.alt}</h3>
                     </article>
                   ))}
                 </div>

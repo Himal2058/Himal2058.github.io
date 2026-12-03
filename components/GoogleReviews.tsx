@@ -1,7 +1,5 @@
-'use client';
-
 import React from 'react';
-import { Star, ArrowRight } from 'lucide-react';
+import { ArrowRight, Star } from 'lucide-react';
 
 interface GoogleReview {
   author_name: string;
@@ -20,58 +18,69 @@ interface GoogleReviewsProps {
   business_name?: string;
 }
 
-const STAR_WIDTH = 16;
-const STAR_HEIGHT = 16;
-
-function StarIcon({ className }: { className?: string }) {
+function GoogleMark({ className }: { className?: string }) {
   return (
-    <svg
-      xmlns="http://www.w3.org/2000/svg"
-      viewBox="0 0 24 24"
-      fill="none"
-      stroke="currentColor"
-      stroke-width="2"
-      stroke-linecap="round"
-      stroke-linejoin="round"
-      className={className}
-    >
-      <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+    <svg viewBox="0 0 24 24" className={className} aria-hidden="true" focusable="false">
+      <path
+        fill="#4285F4"
+        d="M23.49 12.27c0-.79-.07-1.54-.2-2.27H12v4.51h6.44a5.5 5.5 0 0 1-2.39 3.6v3h3.86c2.26-2.08 3.58-5.15 3.58-8.84z"
+      />
+      <path
+        fill="#34A853"
+        d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.86-3c-1.08.72-2.45 1.16-4.07 1.16-3.13 0-5.78-2.11-6.73-4.96H1.29v3.09A11.99 11.99 0 0 0 12 24z"
+      />
+      <path
+        fill="#FBBC05"
+        d="M5.27 14.29a7.2 7.2 0 0 1 0-4.58V6.62H1.29a12 12 0 0 0 0 10.76l3.98-3.09z"
+      />
+      <path
+        fill="#EA4335"
+        d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.26 2.69 1.29 6.62l3.98 3.09C6.22 6.86 8.87 4.75 12 4.75z"
+      />
     </svg>
   );
 }
 
-function StarRating({ rating, className }: { rating: number; className?: string }) {
-  const fullStars = Math.floor(rating);
-  const halfStar = rating % 1 >= 0.5;
-  const emptyStars = 5 - Math.ceil(rating);
+/**
+ * Five stars with a fractional gold overlay. No SVG masks, no duplicate ids,
+ * and it scales cleanly from 320px to desktop.
+ */
+function Stars({
+  rating,
+  size = 'md',
+  className,
+}: {
+  rating: number;
+  size?: 'sm' | 'md';
+  className?: string;
+}) {
+  const safeRating = Number.isFinite(rating) ? Math.max(0, Math.min(5, rating)) : 0;
+  const percent = (safeRating / 5) * 100;
+  const starClass = size === 'sm' ? 'size-3.5 shrink-0' : 'size-5 shrink-0';
 
   return (
-    <div className={`flex items-center gap-0.5 ${className ?? ''}`}>
-      {Array.from({ length: fullStars }).map((_, i) => (
-        <StarIcon key={i} className="size-4 fill-yellow-400 text-yellow-400" />
-      ))}
-      {halfStar && (
-        <svg
-          xmlns="http://www.w3.org/2000/svg"
-          viewBox="0 0 24 24"
-          fill="none"
-          stroke="currentColor"
-          stroke-width="2"
-          stroke-linecap="round"
-          stroke-linejoin="round"
-          className="size-4 fill-yellow-400 text-yellow-400"
-        >
-          <mask id="half-star-mask" x="0" width={STAR_WIDTH / 2} height={STAR_HEIGHT}>
-            <rect x="0" width={STAR_WIDTH} height={STAR_HEIGHT} fill="white" />
-          </mask>
-          <rect x="0" width={STAR_WIDTH} height={STAR_HEIGHT} fill="currentColor" mask="url(#half-star-mask)" />
-        </svg>
-      )}
-      {Array.from({ length: emptyStars }).map((_, i) => (
-        <StarIcon key={i} className="size-4 fill-gray-300 text-gray-300" />
-      ))}
-      <span className="ml-1 text-xs font-semibold text-ink">{rating.toFixed(1)}</span>
-    </div>
+    <span
+      className={`relative inline-flex shrink-0 align-middle ${className ?? ''}`}
+      role="img"
+      aria-label={`${safeRating.toFixed(1)} out of 5 stars`}
+    >
+      <span className="flex gap-0.5 text-line-strong" aria-hidden="true">
+        {[0, 1, 2, 3, 4].map((index) => (
+          <Star key={index} className={`${starClass} fill-current`} strokeWidth={0} />
+        ))}
+      </span>
+      <span
+        className="absolute inset-y-0 left-0 overflow-hidden"
+        style={{ width: `${percent}%` }}
+        aria-hidden="true"
+      >
+        <span className="flex w-max gap-0.5 text-yellow-400">
+          {[0, 1, 2, 3, 4].map((index) => (
+            <Star key={index} className={`${starClass} fill-current`} strokeWidth={0} />
+          ))}
+        </span>
+      </span>
+    </span>
   );
 }
 
@@ -82,14 +91,15 @@ export function GoogleReviews({
   googleBusinessProfileUrl,
   business_name,
 }: GoogleReviewsProps) {
-  const rating = aggregate_rating ?? (reviews.length > 0
-    ? reviews.reduce((sum, r) => sum + r.rating, 0) / reviews.length
-    : 0);
+  const computedAverage =
+    reviews.length > 0 ? reviews.reduce((sum, review) => sum + review.rating, 0) / reviews.length : 0;
+  const rating = aggregate_rating ?? computedAverage;
   const count = aggregate_rating_count ?? reviews.length;
+  const hasRating = rating > 0 && count > 0;
 
   return (
-    <section className="section border-y border-line bg-surface">
-      {/* AggregateRating structured data for Google crawler */}
+    <section className="section border-y border-line bg-surface" aria-labelledby="google-reviews-heading">
+      {/* Only emitted when real Google data is supplied, so no invented ratings. */}
       {aggregate_rating && aggregate_rating_count && business_name && googleBusinessProfileUrl && (
         <script
           type="application/ld+json"
@@ -97,7 +107,7 @@ export function GoogleReviews({
             __html: JSON.stringify({
               '@context': 'https://schema.org',
               '@type': 'LocalBusiness',
-              '@id': `https://himalelectronics.vercel.app#localbusiness`,
+              '@id': 'https://himalelectronics.vercel.app#localbusiness',
               name: business_name,
               image: 'https://himalelectronics.vercel.app/logo.jpg',
               url: 'https://himalelectronics.vercel.app',
@@ -119,10 +129,7 @@ export function GoogleReviews({
               sameAs: [googleBusinessProfileUrl],
               review: reviews.map((review) => ({
                 '@type': 'Review',
-                author: {
-                  '@type': 'Person',
-                  name: review.author_name,
-                },
+                author: { '@type': 'Person', name: review.author_name },
                 reviewRating: {
                   '@type': 'Rating',
                   ratingValue: review.rating,
@@ -138,77 +145,124 @@ export function GoogleReviews({
       )}
 
       <div className="container-page py-12 md:py-16">
-        {/* Rating summary */}
-        <div className="flex flex-col gap-8 lg:flex-row lg:items-start lg:gap-10">
+        <div className="flex flex-col gap-5 lg:flex-row lg:items-end lg:justify-between lg:gap-8">
           <div className="max-w-2xl">
-            <p className="eyebrow">Customer feedback</p>
-            <h2 className="display-2 mt-2">What customers say after a repair or purchase</h2>
-            <div className="mt-3 flex flex-wrap items-center gap-3">
-              <StarRating rating={rating} />
-              <span className="text-sm font-medium text-muted">
-                {count} review{count !== 1 ? 's' : ''}
-              </span>
-            </div>
-            <p className="mt-3 text-sm leading-6 text-ink-soft">
-              These are the kind of comments we hear at the counter. You can read every
-              review, and leave your own, on our Google Business Profile.
+            <p className="eyebrow inline-flex items-center gap-2">
+              <GoogleMark className="size-4" />
+              Google reviews
             </p>
-            {googleBusinessProfileUrl && (
-              <a
-                href={googleBusinessProfileUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="mt-4 inline-flex min-h-10 items-center gap-2 rounded-card border border-line bg-white px-4 py-2 text-sm text-brand-700 font-medium hover:bg-brand-50 transition-colors"
-              >
-                <span>See all reviews on Google</span>
-                <ArrowRight className="size-4 text-brand-700" aria-hidden="true" />
-              </a>
+            <h2 id="google-reviews-heading" className="display-2 mt-2">
+              What customers say after a repair or purchase
+            </h2>
+
+            {hasRating ? (
+              <div className="mt-3 flex flex-wrap items-center gap-x-3 gap-y-2">
+                <span className="text-3xl font-semibold leading-none text-ink">
+                  {rating.toFixed(1)}
+                </span>
+                <Stars rating={rating} />
+                <span className="text-sm text-muted">
+                  {count} review{count === 1 ? '' : 's'}
+                </span>
+              </div>
+            ) : (
+              <p className="mt-3 max-w-xl text-sm leading-6 text-muted">
+                Every review is public on our Google Business Profile. Read them there, or leave
+                your own after a repair or purchase.
+              </p>
             )}
           </div>
 
-          {/* Review cards */}
-          {reviews.length > 0 && (
-            <div className="flex-1 max-w-3xl">
-              <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-                {reviews.map((review, idx) => (
-                  <article key={idx || review.author_name} className="rounded-card border border-line bg-white p-5">
-                    <div className="flex items-start gap-3">
-                      <div className="shrink-0">
-                        {review.author_photo ? (
-                          <img
-                            src={review.author_photo}
-                            alt={review.author_name}
-                            width={40}
-                            height={40}
-                            className={`size-10 rounded-full object-cover border border-line ${idx === 0 ? 'priority' : ''}`}
-                          />
-                        ) : (
-                          <div className="size-10 rounded-full bg-brand-100 flex items-center justify-center">
-                            <StarIcon className="size-5 text-brand-700" aria-hidden="true" />
-                          </div>
-                        )}
-                      </div>
-                      <div className="flex-1 min-w-0">
-                        <div className="flex items-baseline gap-2">
-                          <span className="text-sm font-semibold text-ink truncate">
-                            {review.author_name}
-                          </span>
-                          <StarRating rating={review.rating} className="ml-1" />
-                        </div>
-                        <p className="mt-1.5 text-sm leading-6 text-ink-soft">
-                          {review.text}
-                        </p>
-                        <p className="mt-2 text-xs text-muted">
-                          {review.relative_time_description}
-                        </p>
-                      </div>
-                    </div>
-                  </article>
-                ))}
-              </div>
-            </div>
+          {googleBusinessProfileUrl && (
+            <a
+              href={googleBusinessProfileUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn-outline self-start lg:self-auto"
+            >
+              <GoogleMark className="size-4" />
+              <span>Read reviews on Google</span>
+              <ArrowRight className="size-4" aria-hidden="true" />
+            </a>
           )}
         </div>
+
+        {reviews.length > 0 ? (
+          <div className="mt-8 grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
+            {reviews.map((review, index) => (
+              <article
+                key={`${review.author_name}-${index}`}
+                className="flex h-full flex-col rounded-card border border-line bg-white p-5"
+              >
+                <div className="flex items-start gap-3">
+                  {review.author_photo ? (
+                    <img
+                      src={review.author_photo}
+                      alt=""
+                      width={40}
+                      height={40}
+                      loading="lazy"
+                      referrerPolicy="no-referrer"
+                      className="size-10 shrink-0 rounded-full border border-line object-cover"
+                    />
+                  ) : (
+                    <span
+                      aria-hidden="true"
+                      className="grid size-10 shrink-0 place-items-center rounded-full bg-brand-50 text-sm font-semibold text-brand-700"
+                    >
+                      {review.author_name.trim().charAt(0).toUpperCase() || 'G'}
+                    </span>
+                  )}
+
+                  <div className="min-w-0 flex-1">
+                    <p className="truncate text-sm font-semibold text-ink">{review.author_name}</p>
+                    <div className="mt-1 flex flex-wrap items-center gap-x-2 gap-y-1">
+                      <Stars rating={review.rating} size="sm" />
+                      {review.relative_time_description && (
+                        <span className="text-xs text-muted">
+                          {review.relative_time_description}
+                        </span>
+                      )}
+                    </div>
+                  </div>
+
+                  <GoogleMark className="mt-0.5 size-4 shrink-0" />
+                </div>
+
+                <p className="mt-3 whitespace-pre-line break-words text-sm leading-6 text-ink-soft">
+                  {review.text}
+                </p>
+              </article>
+            ))}
+          </div>
+        ) : (
+          <div className="mt-8 rounded-card border border-line bg-white p-5 sm:p-6">
+            <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+              <div className="flex items-start gap-3">
+                <span className="grid size-10 shrink-0 place-items-center rounded-full border border-line bg-white">
+                  <GoogleMark className="size-5" />
+                </span>
+                <div>
+                  <p className="text-sm font-semibold text-ink">Our reviews live on Google</p>
+                  <p className="mt-1 text-sm leading-6 text-muted">
+                    Read what customers say, or leave your own review after a repair or purchase.
+                  </p>
+                </div>
+              </div>
+              {googleBusinessProfileUrl && (
+                <a
+                  href={googleBusinessProfileUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn-primary shrink-0"
+                >
+                  <span>Open Google reviews</span>
+                  <ArrowRight className="size-4" aria-hidden="true" />
+                </a>
+              )}
+            </div>
+          </div>
+        )}
       </div>
     </section>
   );

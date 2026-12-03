@@ -1,25 +1,31 @@
 /**
- * Google Business Profile API (free) — reads the reviews and photos of the
- * location this site represents.
+ * Google reviews + photos for the location this site represents.
  *
- * Setup (all free, no billing account needed):
- *   1. Google Cloud project with the Business Profile APIs enabled.
- *   2. "Application for Basic API Access" approved for that project.
- *   3. OAuth client + refresh token (see /api/google/auth).
+ * Two sources, in order of preference:
  *
- * Required env vars:
- *   GOOGLE_CLIENT_ID
- *   GOOGLE_CLIENT_SECRET
- *   GOOGLE_REFRESH_TOKEN
+ * 1. Places API (New) — recommended. No approval process; needs a billing
+ *    account (card) but has a monthly free allowance (1,000 Place Details
+ *    Enterprise+Atmosphere calls and 1,000 photo requests). One daily refresh
+ *    uses ~30 calls, so it stays free.
  *
- * Optional (auto-discovered when omitted):
- *   GOOGLE_BP_ACCOUNT_ID   e.g. 1234567890
- *   GOOGLE_BP_LOCATION_ID  e.g. 9876543210
+ *      GOOGLE_PLACES_API_KEY
+ *      GOOGLE_PLACE_ID          (optional; defaults to this shop's place ID)
  *
- * Every function fails soft: if the API is not configured or the request
+ * 2. Business Profile API — free with no card, but Google must approve access
+ *    for the Cloud project (often rejected for single shops).
+ *
+ *      GOOGLE_CLIENT_ID
+ *      GOOGLE_CLIENT_SECRET
+ *      GOOGLE_REFRESH_TOKEN
+ *      GOOGLE_BP_ACCOUNT_ID     (optional, auto-discovered)
+ *      GOOGLE_BP_LOCATION_ID    (optional, auto-discovered)
+ *
+ * Every function fails soft: if neither source is configured or a request
  * fails, we return null and the site keeps its static fallback content.
  */
 
+const PLACES_BASE = 'https://places.googleapis.com/v1';
+const DEFAULT_PLACE_ID = 'ChIJm1mCvjNt7zkRX4tm--7CerY';
 const REVIEWS_BASE = 'https://mybusiness.googleapis.com/v4';
 const ACCOUNTS_BASE = 'https://mybusinessaccountmanagement.googleapis.com/v1';
 const LOCATIONS_BASE = 'https://mybusinessbusinessinformation.googleapis.com/v1';
@@ -62,8 +68,16 @@ function getCredentials(): Credentials | null {
   return { clientId, clientSecret, refreshToken };
 }
 
+function getPlacesKey(): string | null {
+  return process.env.GOOGLE_PLACES_API_KEY || null;
+}
+
+export function isPlacesConfigured(): boolean {
+  return getPlacesKey() !== null;
+}
+
 export function isGoogleBusinessConfigured(): boolean {
-  return getCredentials() !== null;
+  return getPlacesKey() !== null || getCredentials() !== null;
 }
 
 async function getAccessToken(credentials: Credentials): Promise<string | null> {
@@ -295,12 +309,89 @@ async function fetchPhotos(
   }
 }
 
+async function fetchFromPlaces(): Promise<GoogleBusinessData | null> {
+  const key = getPlacesKey();
+  if (!key) return null;
+
+  const placeId = process.env.GOOGLE_PLACE_ID || DEFAULT_PLACE_ID;
+
+  try {
+    const response = await fetch(
+      `${PLACES_BASE}/places/${encodeURIComponent(placeId)}`,
+      {
+        headers: {
+          'X-Goog-Api-Key': key,
+          'X-Goog-FieldMask': 'id,displayName,rating,userRatingCount,reviews,photos',
+        },
+        next: { revalidate: 86400 },
+      }
+    );
+
+    if (!response.ok) {
+      console.error('Places API lookup failed:', response.status);
+      return null;
+    }
+
+    const data = (await response.json()) as {
+      rating?: number;
+      userRatingCount?: number;
+      reviews?: Array<{
+        rating?: number;
+        relativePublishTimeDescription?: string;
+        text?: { text?: string };
+        publishTime?: string;
+        authorAttribution?: { displayName?: string; photoUri?: string; uri?: string };
+      }>;
+      photos?: Array<{
+        name?: string;
+        authorAttributions?: Array<{ displayName?: string; uri?: string }>;
+      }>;
+    };
+
+    const reviews: GoogleBusinessReview[] = (data.reviews ?? [])
+      .filter((review) => review.text?.text?.trim())
+      .map((review) => ({
+        author_name: review.authorAttribution?.displayName?.trim() || 'Google user',
+        author_photo: review.authorAttribution?.photoUri,
+        rating: review.rating ?? 0,
+        text: (review.text?.text ?? '').trim(),
+        relative_time_description: review.relativePublishTimeDescription ?? '',
+        date: review.publishTime?.split('T')[0],
+      }));
+
+    const photos: GoogleBusinessPhoto[] = (data.photos ?? [])
+      .filter((photo) => photo.name)
+      .slice(0, 10)
+      .map((photo) => ({
+        // Proxy through our own route so the API key stays server-side.
+        url: `/api/google/photo?name=${encodeURIComponent(photo.name as string)}`,
+        attribution: photo.authorAttributions?.[0]?.displayName,
+        attributionUrl: photo.authorAttributions?.[0]?.uri,
+      }));
+
+    return {
+      averageRating: data.rating ?? 0,
+      totalReviewCount: data.userRatingCount ?? 0,
+      reviews,
+      photos,
+    };
+  } catch (error) {
+    console.error('Places API error:', error);
+    return null;
+  }
+}
+
 /**
- * Returns the location's live reviews and photos, or null when the API is not
- * configured / not approved yet. The underlying fetches use Next's data cache
- * with `revalidate: 86400`, and the homepage is ISR, so this refreshes daily.
+ * Returns the location's live reviews and photos, or null when neither source
+ * is configured / approved. Prefers Places API when its key is present.
+ * The underlying fetches use Next's data cache with `revalidate: 86400`, and
+ * the homepage is ISR, so this refreshes daily.
  */
 export async function getGoogleBusinessData(): Promise<GoogleBusinessData | null> {
+  if (getPlacesKey()) {
+    return fetchFromPlaces();
+  }
+
   const credentials = getCredentials();
   if (!credentials) return null;
 

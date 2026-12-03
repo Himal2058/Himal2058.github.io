@@ -104,13 +104,19 @@ export function Footer() {
           <p className="text-muted">
             {areas.map((area, index) => (
               <React.Fragment key={area.href}>
-                {index > 0 && <span className="px-1.5">·</span>}
+                {index > 0 && (
+                  <>
+                    {' '}
+                    <span className="px-1.5">·</span>{' '}
+                  </>
+                )}
                 <Link href={area.href} className="hover:text-ink hover:underline hover:underline-offset-2">
                   {area.label}
                 </Link>
               </React.Fragment>
             ))}
-            <span className="px-1.5">·</span>
+            {' '}
+            <span className="px-1.5">·</span>{' '}
             <Link href="/service-areas" className="hover:text-ink hover:underline hover:underline-offset-2">
               All areas
             </Link>

@@ -24,49 +24,49 @@ import {
   LifeBuoy
 } from 'lucide-react';
 import { siteConfig, getWhatsAppLink, siteAsset } from '@/data/siteConfig';
-import { products } from '@/data/products';
-import { repairServices } from '@/data/repairs';
-import { blogTopics } from '@/data/blogs';
+import type { SearchItem } from '@/data/search-index';
 
 const primaryNav = [
-  { href: '/electronics-repair', label: 'Electronics repair', icon: Wrench },
-  { href: '/products', label: 'Products', icon: ShoppingBag },
-  { href: '/mobile-phones', label: 'Smartphones', icon: Smartphone },
-  { href: '/gadgets-accessories', label: 'Accessories', icon: Headphones },
-  { href: '/smart-home', label: 'Smart home', icon: Lightbulb },
-  { href: '/power-banks', label: 'Power banks', icon: BatteryCharging },
-  { href: '/customer-service', label: 'Help Center', icon: LifeBuoy }
+  { href: '/electronics-repair', label: 'Electronics repair', icon: Wrench, hideOnLg: false },
+  { href: '/products', label: 'Products', icon: ShoppingBag, hideOnLg: false },
+  { href: '/mobile-phones', label: 'Smartphones', icon: Smartphone, hideOnLg: false },
+  { href: '/gadgets-accessories', label: 'Accessories', icon: Headphones, hideOnLg: false },
+  { href: '/smart-home', label: 'Smart home', icon: Lightbulb, hideOnLg: true },
+  { href: '/power-banks', label: 'Power banks', icon: BatteryCharging, hideOnLg: true },
+  { href: '/customer-service', label: 'Help Center', icon: LifeBuoy, hideOnLg: true }
 ];
 
-export function Header() {
+export function Header({ searchIndex }: { searchIndex: SearchItem[] }) {
   const [mobileOpen, setMobileOpen] = useState(false);
   const [repairsOpen, setRepairsOpen] = useState(false);
+  const [moreOpen, setMoreOpen] = useState(false);
   const [searchQuery, setSearchQuery] = useState('');
   const [searchOpen, setSearchOpen] = useState(false);
 
   const repairsRef = useRef<HTMLDivElement>(null);
   const repairsButtonRef = useRef<HTMLButtonElement>(null);
+  const moreRef = useRef<HTMLDivElement>(null);
+  const moreButtonRef = useRef<HTMLButtonElement>(null);
   const searchRef = useRef<HTMLDivElement>(null);
   const mobilePanelRef = useRef<HTMLDivElement>(null);
   const mobileCloseRef = useRef<HTMLButtonElement>(null);
 
   const query = searchQuery.trim().toLowerCase();
-  const filteredProducts = query
-    ? products.filter(p => p.name.toLowerCase().includes(query) || p.brand.toLowerCase().includes(query)).slice(0, 3)
+  const matches = query
+    ? searchIndex.filter(item => item.keywords.includes(query))
     : [];
-  const filteredRepairs = query
-    ? repairServices.filter(r => r.title.toLowerCase().includes(query)).slice(0, 3)
-    : [];
-  const filteredBlogs = query
-    ? blogTopics.filter(b => b.title.toLowerCase().includes(query)).slice(0, 2)
-    : [];
-  const hasSearchResults = filteredProducts.length + filteredRepairs.length + filteredBlogs.length > 0;
+  const filteredProducts = matches.filter(item => item.type === 'product').slice(0, 3);
+  const filteredRepairs = matches.filter(item => item.type === 'repair').slice(0, 3);
+  const filteredBlogs = matches.filter(item => item.type === 'blog').slice(0, 2);
+  const hasSearchResults = matches.length > 0;
+  const repairItems = searchIndex.filter(item => item.type === 'repair');
 
   /* Close the repairs menu and search on outside click or Escape. */
   useEffect(() => {
     function onPointerDown(event: MouseEvent) {
       const target = event.target as Node;
       if (repairsRef.current && !repairsRef.current.contains(target)) setRepairsOpen(false);
+      if (moreRef.current && !moreRef.current.contains(target)) setMoreOpen(false);
       if (searchRef.current && !searchRef.current.contains(target)) setSearchOpen(false);
     }
     function onKeyDown(event: KeyboardEvent) {
@@ -74,6 +74,10 @@ export function Header() {
       if (repairsOpen) {
         setRepairsOpen(false);
         repairsButtonRef.current?.focus();
+      }
+      if (moreOpen) {
+        setMoreOpen(false);
+        moreButtonRef.current?.focus();
       }
       setSearchOpen(false);
     }
@@ -83,7 +87,7 @@ export function Header() {
       document.removeEventListener('mousedown', onPointerDown);
       document.removeEventListener('keydown', onKeyDown);
     };
-  }, [repairsOpen]);
+  }, [repairsOpen, moreOpen]);
 
   /* Mobile drawer: lock scroll, move focus, trap tab, close on Escape. */
   useEffect(() => {
@@ -247,35 +251,35 @@ export function Header() {
                 ) : (
                   <div className="space-y-1">
                     <SearchGroup label="Repairs">
-                      {filteredRepairs.map(repair => (
+                      {filteredRepairs.map(item => (
                         <SearchResult
-                          key={repair.id}
-                          href={`/mobile-repair/${repair.slug}`}
+                          key={item.href}
+                          href={item.href}
                           onSelect={() => setSearchOpen(false)}
-                          title={repair.title}
-                          meta={repair.turnaroundTime}
+                          title={item.title}
+                          meta={item.meta}
                         />
                       ))}
                     </SearchGroup>
                     <SearchGroup label="Products">
-                      {filteredProducts.map(product => (
+                      {filteredProducts.map(item => (
                         <SearchResult
-                          key={product.id}
-                          href={`/products/${product.slug}`}
+                          key={item.href}
+                          href={item.href}
                           onSelect={() => setSearchOpen(false)}
-                          title={product.name}
-                          meta={`रू ${product.price.toLocaleString('en-IN')}`}
+                          title={item.title}
+                          meta={item.meta}
                         />
                       ))}
                     </SearchGroup>
                     <SearchGroup label="Guides">
-                      {filteredBlogs.map(blog => (
+                      {filteredBlogs.map(item => (
                         <SearchResult
-                          key={blog.id}
-                          href={`/blog/${blog.slug}`}
+                          key={item.href}
+                          href={item.href}
                           onSelect={() => setSearchOpen(false)}
-                          title={blog.title}
-                          meta={blog.readTime}
+                          title={item.title}
+                          meta={item.meta}
                         />
                       ))}
                     </SearchGroup>
@@ -287,7 +291,7 @@ export function Header() {
 
           {/* Desktop actions */}
           <div className="hidden items-center gap-3 lg:flex">
-            <a href={`tel:${siteConfig.phoneRaw}`} className="flex flex-col text-right">
+            <a href={`tel:${siteConfig.phoneRaw}`} className="hidden flex-col text-right xl:flex">
               <span className="text-xs text-muted">Call us</span>
               <span className="text-sm font-medium text-ink hover:text-brand-700">{siteConfig.phone}</span>
             </a>
@@ -300,7 +304,7 @@ export function Header() {
               className="btn-primary"
             >
               <MessageSquare className="size-4" aria-hidden="true" />
-                <span>Ask about a repair</span>
+              <span className="whitespace-nowrap">Ask about a repair</span>
             </a>
           </div>
 
@@ -356,16 +360,16 @@ export function Header() {
                       <div className="p-4">
                         <p className="px-2 pb-2 text-xs text-muted">Phone repairs in Itahari</p>
                         <ul>
-                          {repairServices.map(service => (
-                            <li key={service.id}>
+                          {repairItems.map(item => (
+                            <li key={item.href}>
                               <Link
-                                href={`/mobile-repair/${service.slug}`}
+                                href={item.href}
                                 onClick={() => setRepairsOpen(false)}
                                 className="flex items-center justify-between gap-3 rounded px-2 py-2 text-sm text-ink-soft hover:bg-canvas hover:text-ink"
                               >
-                                <span>{service.title}</span>
+                                <span>{item.title}</span>
                                 <span className="shrink-0 text-xs text-muted">
-                                  {service.turnaroundTime}
+                                  {item.meta}
                                 </span>
                               </Link>
                             </li>
@@ -408,12 +412,54 @@ export function Header() {
                 <Link
                   key={item.href}
                   href={item.href}
-                  className="inline-flex h-12 items-center gap-1.5 border-b-2 border-transparent px-3 text-sm font-medium text-ink-soft hover:text-ink"
+                  className={`${item.hideOnLg ? 'hidden xl:inline-flex' : 'inline-flex'} h-12 items-center gap-1.5 border-b-2 border-transparent px-3 text-sm font-medium text-ink-soft hover:text-ink`}
                 >
                   <item.icon className="size-4 text-muted" aria-hidden="true" />
                   <span>{item.label}</span>
                 </Link>
               ))}
+
+              {/* On 1024-1279px the full nav would overflow, so the last three
+                  links move into this menu instead of disappearing. */}
+              <div ref={moreRef} className="relative hidden lg:block xl:hidden">
+                <button
+                  ref={moreButtonRef}
+                  type="button"
+                  onClick={() => setMoreOpen(open => !open)}
+                  aria-expanded={moreOpen}
+                  aria-controls="more-menu"
+                  className={`inline-flex h-12 items-center gap-1 border-b-2 px-3 text-sm font-medium ${
+                    moreOpen
+                      ? 'border-ink text-ink'
+                      : 'border-transparent text-ink-soft hover:text-ink'
+                  }`}
+                >
+                  <span>More</span>
+                  <ChevronDown
+                    className={`size-3.5 transition-transform ${moreOpen ? 'rotate-180' : ''}`}
+                    aria-hidden="true"
+                  />
+                </button>
+
+                {moreOpen && (
+                  <div
+                    id="more-menu"
+                    className="absolute left-0 top-full z-50 w-56 overflow-hidden rounded-b-card border border-t-0 border-line bg-white py-1"
+                  >
+                    {primaryNav.filter(item => item.hideOnLg).map(item => (
+                      <Link
+                        key={item.href}
+                        href={item.href}
+                        onClick={() => setMoreOpen(false)}
+                        className="flex min-h-11 items-center gap-2 px-4 text-sm text-ink-soft hover:bg-canvas hover:text-ink"
+                      >
+                        <item.icon className="size-4 text-muted" aria-hidden="true" />
+                        <span>{item.label}</span>
+                      </Link>
+                    ))}
+                  </div>
+                )}
+              </div>
             </div>
 
             <div className="flex items-center gap-4 text-sm text-ink-soft">
@@ -481,31 +527,31 @@ export function Header() {
                 <div className="rounded-card border border-line bg-white p-2">
                   {hasSearchResults ? (
                     <div className="space-y-1">
-                      {filteredRepairs.map(repair => (
+                      {filteredRepairs.map(item => (
                         <SearchResult
-                          key={repair.id}
-                          href={`/mobile-repair/${repair.slug}`}
+                          key={item.href}
+                          href={item.href}
                           onSelect={closeMobile}
-                          title={repair.title}
-                          meta={repair.turnaroundTime}
+                          title={item.title}
+                          meta={item.meta}
                         />
                       ))}
-                      {filteredProducts.map(product => (
+                      {filteredProducts.map(item => (
                         <SearchResult
-                          key={product.id}
-                          href={`/products/${product.slug}`}
+                          key={item.href}
+                          href={item.href}
                           onSelect={closeMobile}
-                          title={product.name}
-                          meta={`रू ${product.price.toLocaleString('en-IN')}`}
+                          title={item.title}
+                          meta={item.meta}
                         />
                       ))}
-                      {filteredBlogs.map(blog => (
+                      {filteredBlogs.map(item => (
                         <SearchResult
-                          key={blog.id}
-                          href={`/blog/${blog.slug}`}
+                          key={item.href}
+                          href={item.href}
                           onSelect={closeMobile}
-                          title={blog.title}
-                          meta={blog.readTime}
+                          title={item.title}
+                          meta={item.meta}
                         />
                       ))}
                     </div>
@@ -530,15 +576,15 @@ export function Header() {
                 </Link>
                 <Link href="/mobile-repair" onClick={closeMobile} className="mt-2 block text-sm text-brand-700">Phone repair details and price estimate</Link>
                 <ul className="mt-1 divide-y divide-line">
-                  {repairServices.slice(0, 4).map(service => (
-                    <li key={service.id}>
+                  {repairItems.slice(0, 4).map(item => (
+                    <li key={item.href}>
                       <Link
-                        href={`/mobile-repair/${service.slug}`}
+                        href={item.href}
                         onClick={closeMobile}
                         className="flex min-h-11 items-center justify-between gap-3 py-2 text-sm text-ink-soft"
                       >
-                        <span>{service.title}</span>
-                        <span className="shrink-0 text-xs text-muted">{service.turnaroundTime}</span>
+                        <span>{item.title}</span>
+                        <span className="shrink-0 text-xs text-muted">{item.meta}</span>
                       </Link>
                     </li>
                   ))}
