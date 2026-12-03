@@ -1,7 +1,7 @@
 module.exports = {
   siteUrl: 'https://himalelectronics.vercel.app',
   generateRobotsTxt: true,
-  generateIndexSitemap: true,
+  generateIndexSitemap: false,
   sitemapSize: 5000,
   changefreq: 'weekly',
   priority: 0.7,
@@ -19,7 +19,7 @@ module.exports = {
       {
         userAgent: '*',
         allow: '/',
-        disallow: ['/wa.me/', '/maps/', '/google.com/'],
+        disallow: ['/wa.me/', '/maps/', '/google.com/', '/api/', '/_next/', '/admin/', '/checkout/'],
       },
     ],
     additionalSitemaps: [
@@ -27,7 +27,6 @@ module.exports = {
     ],
   },
   transform: (config, url) => {
-    // Set different priorities and changefreq based on page type
     if (url.pathname === '/') {
       return {
         ...url,
@@ -68,7 +67,7 @@ module.exports = {
         lastmod: new Date().toISOString(),
       };
     }
-    if (url.pathname.match(/^(|\/about-us|\/contact|\/warranty|\/repair-policy|\/delivery-pickup|\/terms-and-condition|\/privacy-policy|\/offers|\/store-location|\/customer-service|\/mobile-repair|\/mobile-phones|\/gadgets-accessories|\/smart-home|\/power-banks|\/products|\/service-areas|\/blog)$/)) {
+    if (url.pathname.match(/^(|\/about-us|\/contact|\/warranty|\/repair-policy|\/delivery-pickup|\/terms-and-conditions|\/privacy-policy|\/offers|\/store-location|\/customer-service|\/mobile-repair|\/mobile-phones|\/gadgets-accessories|\/smart-home|\/power-banks|\/products|\/service-areas|\/blog)$/)) {
       return {
         ...url,
         changefreq: 'weekly',
