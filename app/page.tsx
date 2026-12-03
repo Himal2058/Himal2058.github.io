@@ -464,6 +464,8 @@ export default function Home() {
 
       {/* Google Reviews */}
       <GoogleReviews
+        googleBusinessProfileUrl={siteConfig.social.googleBusinessProfile}
+        business_name="Himal Product & Services"
         reviews={[
           {
             author_name: 'Ramesh Karki',

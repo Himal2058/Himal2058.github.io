@@ -1,7 +1,7 @@
 'use client';
 
 import React from 'react';
-import { Star, ArrowRight } from 'lucide-react';
+import { Star, ArrowRight, MapPin } from 'lucide-react';
 
 interface GoogleReview {
   author_name: string;
@@ -15,7 +15,7 @@ interface GoogleReviewsProps {
   reviews: GoogleReview[];
   aggregate_rating?: number;
   aggregate_rating_count?: number;
-  place_id?: string;
+  googleBusinessProfileUrl?: string;
   business_name?: string;
 }
 
@@ -78,7 +78,7 @@ export function GoogleReviews({
   reviews,
   aggregate_rating,
   aggregate_rating_count,
-  place_id,
+  googleBusinessProfileUrl,
   business_name,
 }: GoogleReviewsProps) {
   const rating = aggregate_rating ?? (reviews.length > 0
@@ -89,7 +89,7 @@ export function GoogleReviews({
   return (
     <section className="section border-y border-line bg-surface">
       {/* AggregateRating structured data for Google crawler */}
-      {aggregate_rating && aggregate_rating_count && place_id && business_name && (
+      {aggregate_rating && aggregate_rating_count && business_name && googleBusinessProfileUrl && (
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
@@ -115,17 +115,30 @@ export function GoogleReviews({
                 bestRating: '5',
                 worstRating: '1',
               },
-              sameAs: [
-                `https://www.google.com/maps/search/?api=1&query=${business_name.replace(/ /g, '+')}`,
-              ],
+              sameAs: [googleBusinessProfileUrl],
+              review: reviews.map((review) => ({
+                '@type': 'Review',
+                author: {
+                  '@type': 'Person',
+                  name: review.author_name,
+                },
+                reviewRating: {
+                  '@type': 'Rating',
+                  ratingValue: review.rating,
+                  bestRating: '5',
+                  worstRating: '1',
+                },
+                reviewBody: review.text,
+                datePublished: new Date().toISOString().split('T')[0],
+              })),
             }),
           }}
         />
       )}
 
       <div className="container-page py-12 md:py-16">
+        {/* Rating summary */}
         <div className="flex flex-col gap-8 lg:flex-row lg:items-start lg:gap-10">
-          {/* Rating summary */}
           <div className="max-w-2xl">
             <p className="eyebrow">Customer reviews on Google</p>
             <h2 className="display-2 mt-2 flex items-center gap-3">
@@ -144,9 +157,9 @@ export function GoogleReviews({
                 } from customers across Sunsari and Morang.
               </p>
             )}
-            {place_id && (
+            {googleBusinessProfileUrl && (
               <a
-                href={`https://www.google.com/maps/search/?api=1&query=Google+Reviews:${place_id}`}
+                href={googleBusinessProfileUrl}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="mt-4 inline-flex min-h-10 items-center gap-2 rounded-card border border-line bg-white px-4 py-2 text-sm text-brand-700 font-medium hover:bg-brand-50 transition-colors"
