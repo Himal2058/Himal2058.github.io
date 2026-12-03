@@ -38,11 +38,16 @@ export async function generateMetadata({ params }: Props) {
   return {
     title: product.seoTitle,
     description: product.seoDescription,
+    alternates: {
+      canonical: `https://himalelectronics.vercel.app/products/${product.slug}`,
+    },
     openGraph: {
       title: product.seoTitle,
       description: product.seoDescription,
-      images: [{ url: product.image }]
-    }
+      images: [{ url: product.image }],
+      publishedTime: new Date().toISOString(),
+      modifiedTime: new Date().toISOString(),
+    },
   };
 }
 

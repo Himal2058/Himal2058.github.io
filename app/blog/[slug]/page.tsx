@@ -11,6 +11,7 @@ import {
   PenLine
 } from 'lucide-react';
 import { blogTopics, getBlogBySlug } from '@/data/blogs';
+import { siteConfig } from '@/data/siteConfig';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { FAQAccordion } from '@/components/FAQAccordion';
 import { GuideCard } from '@/components/GuideCard';
@@ -48,11 +49,17 @@ export async function generateMetadata({ params }: Props) {
   return {
     title: post.title,
     description: post.excerpt,
+    alternates: {
+      canonical: `https://himalelectronics.vercel.app/blog/${post.slug}`,
+    },
     openGraph: {
       title: post.title,
       description: post.excerpt,
-      images: [{ url: post.image }]
-    }
+      images: [{ url: post.image }],
+      publishedTime: post.publishedDate,
+      modifiedTime: post.publishedDate,
+      authors: [`${siteConfig.name}`],
+    },
   };
 }
 
