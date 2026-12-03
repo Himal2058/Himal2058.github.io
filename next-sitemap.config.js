@@ -27,6 +27,9 @@ module.exports = {
     ],
   },
   transform: (config, url) => {
+    if (!url || !url.pathname) {
+      return url;
+    }
     if (url.pathname === '/') {
       return {
         ...url,
