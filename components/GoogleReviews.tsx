@@ -9,6 +9,7 @@ interface GoogleReview {
   rating: number;
   relative_time_description: string;
   text: string;
+  date?: string;
 }
 
 interface GoogleReviewsProps {
@@ -129,7 +130,7 @@ export function GoogleReviews({
                   worstRating: '1',
                 },
                 reviewBody: review.text,
-                datePublished: new Date().toISOString().split('T')[0],
+                datePublished: review.date ?? new Date().toISOString().split('T')[0],
               })),
             }),
           }}

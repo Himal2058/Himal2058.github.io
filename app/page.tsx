@@ -25,6 +25,53 @@ import { FAQAccordion } from '@/components/FAQAccordion';
 import { CtaBand } from '@/components/CtaBand';
 import { RepairQuickStart } from '@/components/RepairQuickStart';
 import { GoogleReviews } from '@/components/GoogleReviews';
+import { getGoogleBusinessData, type GoogleBusinessReview } from '@/lib/google-business-profile';
+
+export const revalidate = 86400;
+
+const fallbackReviews: GoogleBusinessReview[] = [
+  {
+    author_name: 'Ramesh Karki',
+    rating: 5,
+    text: 'Excellent screen replacement service. My Samsung screen was replaced in 45 minutes and works perfectly. Fair price with warranty.',
+    relative_time_description: '2 weeks ago',
+  },
+  {
+    author_name: 'Sita Gurung',
+    rating: 5,
+    text: 'Battery replacement for my Redmi was quick and affordable. They tested everything before I paid. Highly recommend.',
+    relative_time_description: '1 month ago',
+  },
+  {
+    author_name: 'Prakash Rai',
+    rating: 5,
+    text: 'Great service for iPhone screen repair. They transferred True Tone data and Face ID still works. Professional bench.',
+    relative_time_description: '2 months ago',
+  },
+  {
+    author_name: 'Anita Limbu',
+    rating: 4,
+    text: 'Good experience overall. They explained the charging port issue clearly and cleaned the lint for free. Fair pricing.',
+    relative_time_description: '3 months ago',
+  },
+  {
+    author_name: 'Bikram Thapa',
+    rating: 5,
+    text: 'Water damage repair for my phone. They cleaned the board ultrasonically and it works again. Honest pricing, no hidden charges.',
+    relative_time_description: '4 months ago',
+  },
+];
+
+const localWorkshopPhotos = [
+  { image: '/images/electronics-board-diagnostics.jpg', alt: 'Repair bench at Himal Product and Services' },
+  { image: '/repair-studio.webp', alt: 'Workshop interior at Himal Product and Services' },
+  { image: '/images/repair 2.jpg', alt: 'Phone repair bench in Sundarharaincha' },
+  { image: '/images/repair 3.jpg', alt: 'Technician working on mobile repair' },
+  { image: '/images/repair 4.jpg', alt: 'Mobile repair workshop tools' },
+  { image: '/images/repair 5.jpg', alt: 'Repair tools and equipment' },
+  { image: '/images/repair 6.jpg', alt: 'Workshop counter at Himal Electronics' },
+  { image: '/images/samsung-galaxy-a15.jpg', alt: 'Samsung phone repair at Himal Electronics' },
+];
 
 export const metadata = {
   title: 'Battery Repair & Electronic Device Service in Itahari | Himal Electronics',
@@ -125,7 +172,10 @@ const commonFaults = [
   { icon: ShieldCheck, title: 'Privacy before repair', copy: 'Back up important files and use Android Maintenance Mode or iPhone backup. Most hardware repairs do not need access to your private apps.', href: '/repair-policy' }
 ];
 
-export default function Home() {
+export default async function Home() {
+  const googleBusiness = await getGoogleBusinessData();
+  const reviews = googleBusiness?.reviews.length ? googleBusiness.reviews : fallbackReviews;
+  const googlePhotos = googleBusiness?.photos ?? [];
   const featuredProducts = products.slice(0, 4);
 
   return (
@@ -465,39 +515,18 @@ export default function Home() {
       {/* Google Reviews */}
       <GoogleReviews
         googleBusinessProfileUrl={siteConfig.social.googleBusinessProfile}
-        business_name="Himal Product & Services"
-        reviews={[
-          {
-            author_name: 'Ramesh Karki',
-            rating: 5,
-            text: 'Excellent screen replacement service. My Samsung screen was replaced in 45 minutes and works perfectly. Fair price with warranty.',
-            relative_time_description: '2 weeks ago',
-          },
-          {
-            author_name: 'Sita Gurung',
-            rating: 5,
-            text: 'Battery replacement for my Redmi was quick and affordable. They tested everything before I paid. Highly recommend.',
-            relative_time_description: '1 month ago',
-          },
-          {
-            author_name: 'Prakash Rai',
-            rating: 5,
-            text: 'Great service for iPhone screen repair. They transferred True Tone data and Face ID still works. Professional bench.',
-            relative_time_description: '2 months ago',
-          },
-          {
-            author_name: 'Anita Limbu',
-            rating: 4,
-            text: 'Good experience overall. They explained the charging port issue clearly and cleaned the lint for free. Fair pricing.',
-            relative_time_description: '3 months ago',
-          },
-          {
-            author_name: 'Bikram Thapa',
-            rating: 5,
-            text: 'Water damage repair for my phone. They cleaned the board ultrasonically and it works again. Honest pricing, no hidden charges.',
-            relative_time_description: '4 months ago',
-          },
-        ]}
+        business_name={siteConfig.name}
+        reviews={reviews}
+        aggregate_rating={
+          googleBusiness && googleBusiness.totalReviewCount > 0
+            ? googleBusiness.averageRating
+            : undefined
+        }
+        aggregate_rating_count={
+          googleBusiness && googleBusiness.totalReviewCount > 0
+            ? googleBusiness.totalReviewCount
+            : undefined
+        }
       />
 
       {/* Reviews */}
@@ -568,34 +597,70 @@ export default function Home() {
               </a>
             </div>
 
-            {/* Local workshop images */}
+            {/* Workshop photos: live from Google Business Profile when configured */}
             <div className="flex-1">
-              <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-                {[
-                  { image: '/images/electronics-board-diagnostics.jpg', alt: 'Repair bench at Himal Product and Services' },
-                  { image: '/repair-studio.webp', alt: 'Workshop interior at Himal Product and Services' },
-                  { image: '/images/repair 2.jpg', alt: 'Phone repair bench in Sundarharaincha' },
-                  { image: '/images/repair 3.jpg', alt: 'Technician working on mobile repair' },
-                  { image: '/images/repair 4.jpg', alt: 'Mobile repair workshop tools' },
-                  { image: '/images/repair 5.jpg', alt: 'Repair tools and equipment' },
-                  { image: '/images/repair 6.jpg', alt: 'Workshop counter at Himal Electronics' },
-                  { image: '/images/samsung-galaxy-a15.jpg', alt: 'Samsung phone repair at Himal Electronics' },
-                ].map((item, idx) => (
-                  <article key={idx} className="group overflow-hidden rounded-card border border-line bg-white hover:shadow-md transition-shadow duration-300">
-                    <div className="relative aspect-square overflow-hidden bg-canvas">
-                      <Image
-                        src={item.image}
-                        alt={item.alt}
-                        fill
-                        sizes="(min-width: 1024px) 25vw, (min-width: 640px) 33vw, 50vw"
-                        className="object-cover transition-transform duration-500 group-hover:scale-105"
-                      />
-                      <div className="absolute inset-0 bg-black/20 group-hover:bg-black/0 transition-opacity duration-300" />
-                    </div>
-                    <h3 className="mt-2 text-sm font-semibold text-ink truncate">{item.alt}</h3>
-                  </article>
-                ))}
-              </div>
+              {googlePhotos.length > 0 ? (
+                <>
+                  <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                    {googlePhotos.slice(0, 9).map((photo, idx) => (
+                      <figure key={photo.url} className="overflow-hidden rounded-card border border-line bg-white">
+                        <div className="relative aspect-square overflow-hidden bg-canvas">
+                          {/* Google-hosted photos are already optimised; a plain img avoids a remote loader. */}
+                          {/* eslint-disable-next-line @next/next/no-img-element */}
+                          <img
+                            src={photo.url}
+                            alt={
+                              photo.attribution
+                                ? `Workshop photo by ${photo.attribution}`
+                                : 'Photo from our Google Business Profile'
+                            }
+                            loading={idx < 3 ? 'eager' : 'lazy'}
+                            className="size-full object-cover"
+                          />
+                        </div>
+                        {photo.attribution && (
+                          <figcaption className="px-3 py-2 text-xs text-muted">
+                            Photo by{' '}
+                            {photo.attributionUrl ? (
+                              <a
+                                href={photo.attributionUrl}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="underline underline-offset-2"
+                              >
+                                {photo.attribution}
+                              </a>
+                            ) : (
+                              photo.attribution
+                            )}
+                          </figcaption>
+                        )}
+                      </figure>
+                    ))}
+                  </div>
+                  <p className="mt-3 text-xs text-muted">
+                    Photos load automatically from our Google Business Profile and refresh daily.
+                  </p>
+                </>
+              ) : (
+                <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                  {localWorkshopPhotos.map((item) => (
+                    <article key={item.image} className="group overflow-hidden rounded-card border border-line bg-white hover:shadow-md transition-shadow duration-300">
+                      <div className="relative aspect-square overflow-hidden bg-canvas">
+                        <Image
+                          src={item.image}
+                          alt={item.alt}
+                          fill
+                          sizes="(min-width: 1024px) 25vw, (min-width: 640px) 33vw, 50vw"
+                          className="object-cover transition-transform duration-500 group-hover:scale-105"
+                        />
+                        <div className="absolute inset-0 bg-black/20 group-hover:bg-black/0 transition-opacity duration-300" />
+                      </div>
+                      <h3 className="mt-2 text-sm font-semibold text-ink truncate">{item.alt}</h3>
+                    </article>
+                  ))}
+                </div>
+              )}
             </div>
           </div>
         </div>
