@@ -5,11 +5,13 @@ import { siteConfig, getWhatsAppLink } from '@/data/siteConfig';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { ContactForm } from '@/components/ContactForm';
 import { JsonLd } from '@/components/JsonLd';
+import { canonicalMetadata } from '@/lib/seo';
 
 export const metadata = {
   title: 'Contact Us',
   description:
-    'Call the shop, send a WhatsApp message or use the contact form for repairs, products and delivery questions in Itahari and Morang.'
+    'Call the shop, send a WhatsApp message or use the contact form for repairs, products and delivery questions in Itahari and Morang.',
+  ...canonicalMetadata('/contact')
 };
 
 const quickPaths = [

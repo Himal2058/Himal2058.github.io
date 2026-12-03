@@ -4,10 +4,12 @@ import { ArrowRight, BatteryCharging, Headphones, Lightbulb, MapPin, MessageSqua
 import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { CtaBand } from '@/components/CtaBand';
 import { siteConfig, getWhatsAppLink } from '@/data/siteConfig';
+import { canonicalMetadata } from '@/lib/seo';
 
 export const metadata = {
   title: 'Electronics Repair in Eastern Nepal | Himal Product and Services',
-  description: 'Ask about repairs for phones, speakers, toys, gadgets, TVs, laptops and household electronics. Workshop in Sundarharaincha, Morang; contact us to confirm service and courier options.'
+  description: 'Ask about repairs for phones, speakers, toys, gadgets, TVs, laptops and household electronics. Workshop in Sundarharaincha, Morang; contact us to confirm service and courier options.',
+  ...canonicalMetadata('/electronics-repair')
 };
 
 const groups = [

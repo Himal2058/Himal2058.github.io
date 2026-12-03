@@ -4,7 +4,16 @@ import { SubcategoryView } from '@/components/SubcategoryView';
 
 export const metadata = {
   title: 'Smart Wi-Fi RGB Bulbs in Nepal (Itahari) | Tuya, Google Home',
-  description: 'Shop 9W Smart RGB Wi-Fi bulbs in Itahari, Sunsari. 16 million colors, scheduled wake-up timers, and Google Assistant voice control without a hub.'
+  description: 'Shop 9W Smart RGB Wi-Fi bulbs in Itahari, Sunsari. 16 million colors, scheduled wake-up timers, and Google Assistant voice control without a hub.',
+  alternates: {
+    canonical: 'https://himalelectronics.vercel.app/smart-home/smart-bulbs'
+  },
+  openGraph: {
+    title: 'Smart Wi-Fi RGB Bulbs in Nepal (Itahari) | Tuya, Google Home',
+    description: '9W smart RGB Wi-Fi bulbs in Itahari with no hub required and voice control.',
+    url: 'https://himalelectronics.vercel.app/smart-home/smart-bulbs',
+    type: 'website'
+  }
 };
 
 export default function SmartBulbsPage() {
@@ -12,8 +21,6 @@ export default function SmartBulbsPage() {
 
   return (
     <>
-      <h1>Smart bulbs</h1>
-
       <SubcategoryView
         title="Smart Wi-Fi Bulbs"
         h1="Smart Wi-Fi LED Bulbs & Lighting in Itahari, Nepal"

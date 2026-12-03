@@ -1,11 +1,13 @@
 import React from 'react';
 import { LegalPage } from '@/components/LegalPage';
 import { siteConfig } from '@/data/siteConfig';
+import { canonicalMetadata } from '@/lib/seo';
 
 export const metadata = {
   title: 'Warranty and Returns',
   description:
-    'Warranty terms on phones, chargers, power banks, earbuds and smart home devices bought at the shop, and how a claim is handled.'
+    'Warranty terms on phones, chargers, power banks, earbuds and smart home devices bought at the shop, and how a claim is handled.',
+  ...canonicalMetadata('/warranty')
 };
 
 export default function WarrantyPage() {

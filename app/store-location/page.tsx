@@ -9,7 +9,8 @@ import { JsonLd } from '@/components/JsonLd';
 export const metadata = {
   title: 'Store Location | Sundarharaincha, Morang',
   description:
-    'Find the shop at Sundarharaincha-4, Morang, ten minutes east of Itahari Chowk on the highway. Directions, hours and parking.'
+    'Find the shop at Sundarharaincha-4, Morang, ten minutes east of Itahari Chowk on the highway. Directions, hours and parking.',
+  alternates: { canonical: 'https://himalelectronics.vercel.app/store-location' }
 };
 
 const directions = [

@@ -9,7 +9,8 @@ import { CtaBand } from '@/components/CtaBand';
 export const metadata = {
   title: 'Products in Stock',
   description:
-    'Everything on the shelf at Himal Product and Services in Itahari: smartphones, earbuds, chargers, smart home devices and power banks.'
+    'Everything on the shelf at Himal Product and Services in Itahari: smartphones, earbuds, chargers, smart home devices and power banks.',
+  alternates: { canonical: 'https://himalelectronics.vercel.app/products' }
 };
 
 const productCollections = [

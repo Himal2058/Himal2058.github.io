@@ -4,11 +4,13 @@ import { MapPin, ArrowRight } from 'lucide-react';
 import { siteConfig } from '@/data/siteConfig';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { CtaBand } from '@/components/CtaBand';
+import { canonicalMetadata } from '@/lib/seo';
 
 export const metadata = {
   title: 'About Us | Himal Product and Services, Itahari',
   description:
-    'A repair workshop and electronics shop in Sundarharaincha, Morang. Open since 2022, serving Itahari, Dharan and Biratnagar.'
+    'A repair workshop and electronics shop in Sundarharaincha, Morang. Open since 2022, serving Itahari, Dharan and Biratnagar.',
+  ...canonicalMetadata('/about-us')
 };
 
 const credentials = [

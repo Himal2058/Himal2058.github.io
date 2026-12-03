@@ -6,7 +6,8 @@ import { siteConfig } from '@/data/siteConfig';
 
 export const metadata = {
   title: 'Customer Service and Help Center',
-  description: 'Get help with an order, delivery, product, payment, warranty, or phone repair from Himal Product and Services.'
+  description: 'Get help with an order, delivery, product, payment, warranty, or phone repair from Himal Product and Services.',
+  alternates: { canonical: 'https://himalelectronics.vercel.app/customer-service' }
 };
 
 const helpTopics = [

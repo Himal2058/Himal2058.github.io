@@ -1,10 +1,12 @@
 import React from 'react';
 import { LegalPage } from '@/components/LegalPage';
+import { canonicalMetadata } from '@/lib/seo';
 
 export const metadata = {
   title: 'Repair Policy',
   description:
-    'What happens when you leave a phone with us: the free check, how we treat your data, and what the warranty covers.'
+    'What happens when you leave a phone with us: the free check, how we treat your data, and what the warranty covers.',
+  ...canonicalMetadata('/repair-policy')
 };
 
 export default function RepairPolicyPage() {

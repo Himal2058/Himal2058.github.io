@@ -1,8 +1,9 @@
 import React from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
-import { ArrowLeft, CheckCircle2, Truck } from 'lucide-react';
+import { ArrowLeft, CheckCircle2, Truck, ArrowRight } from 'lucide-react';
 import { Product } from '@/data/products';
+import { subcategoryContent } from '@/data/subcategoryContent';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { ProductCard } from '@/components/ProductCard';
 import { FAQAccordion, FAQItem } from '@/components/FAQAccordion';
@@ -32,6 +33,18 @@ export function SubcategoryView({
   faqs,
   heroImage
 }: SubcategoryViewProps) {
+  const content = subcategoryContent[currentUrl];
+
+  // Page-level FAQs come first, then the longer set stored with the category
+  // copy. Duplicate questions are dropped so the accordion and its schema stay
+  // clean.
+  const allFaqs: FAQItem[] = [];
+  for (const faq of [...(faqs ?? []), ...(content?.faqs ?? [])]) {
+    if (!allFaqs.some(existing => existing.question === faq.question)) {
+      allFaqs.push(faq);
+    }
+  }
+
   return (
     <div className="pb-12 md:pb-16">
       <div className="container-page pt-6">
@@ -90,13 +103,63 @@ export function SubcategoryView({
         )}
       </section>
 
+      {/* Category explainer */}
+      {content && content.intro.length > 0 && (
+        <section className="container-page pt-10">
+          <h2 className="heading-3">What to know about {title.toLowerCase()}</h2>
+          <div className="mt-3 max-w-3xl space-y-3 text-sm leading-6 text-ink-soft">
+            {content.intro.map(paragraph => (
+              <p key={paragraph.slice(0, 40)}>{paragraph}</p>
+            ))}
+          </div>
+        </section>
+      )}
+
+      {/* How to choose */}
+      {content && content.howToChoose.length > 0 && (
+        <section className="container-page pt-10">
+          <h2 className="heading-3">How to choose</h2>
+          <div className="mt-3 grid gap-4 sm:grid-cols-3">
+            {content.howToChoose.map(item => (
+              <div key={item.title} className="rounded-card border border-line bg-surface p-4">
+                <h3 className="text-sm font-semibold text-ink">{item.title}</h3>
+                <p className="mt-1.5 text-sm leading-6 text-muted">{item.text}</p>
+              </div>
+            ))}
+          </div>
+        </section>
+      )}
+
       {/* FAQs */}
-      {faqs && faqs.length > 0 && (
+      {allFaqs.length > 0 && (
         <section className="container-page pt-10">
           <h2 className="heading-3">Questions</h2>
           <div className="mt-3 max-w-3xl">
-            <FAQAccordion faqs={faqs} />
+            <FAQAccordion faqs={allFaqs} />
           </div>
+        </section>
+      )}
+
+      {/* Related links */}
+      {content && content.related.length > 0 && (
+        <section className="container-page pt-10">
+          <h2 className="heading-3">Related pages</h2>
+          <ul className="mt-3 grid gap-3 sm:grid-cols-3">
+            {content.related.map(link => (
+              <li key={link.href}>
+                <Link
+                  href={link.href}
+                  className="group flex h-full flex-col rounded-card border border-line bg-surface p-4 transition hover:border-brand-300 hover:bg-brand-50/40"
+                >
+                  <span className="inline-flex items-center gap-1 text-sm font-semibold text-ink group-hover:text-brand-700">
+                    {link.label}
+                    <ArrowRight className="size-3.5" aria-hidden="true" />
+                  </span>
+                  <span className="mt-1 text-sm leading-6 text-muted">{link.description}</span>
+                </Link>
+              </li>
+            ))}
+          </ul>
         </section>
       )}
 

@@ -14,8 +14,7 @@ import {
   ShieldCheck,
   Droplets,
   Cpu,
-  Volume2,
-  Star
+  Volume2
 } from 'lucide-react';
 import { siteConfig, getWhatsAppLink, siteAsset } from '@/data/siteConfig';
 import { products } from '@/data/products';
@@ -27,6 +26,7 @@ import { RepairQuickStart } from '@/components/RepairQuickStart';
 import { GoogleReviews } from '@/components/GoogleReviews';
 import { getGoogleBusinessData } from '@/lib/google-business-profile';
 import { manualGoogleReviews } from '@/data/google-reviews';
+import { canonicalMetadata } from '@/lib/seo';
 
 export const revalidate = 86400;
 
@@ -44,7 +44,8 @@ const localWorkshopPhotos = [
 export const metadata = {
   title: 'Battery Repair & Electronic Device Service in Itahari | Himal Electronics',
   description:
-    'Battery repair and electronic device service in Sundarharaincha, Morang. Fast battery replacement, phone repair, gadget service with MDMS registered devices and warranty.'
+    'Battery repair and electronic device service in Sundarharaincha, Morang. Fast battery replacement, phone repair, gadget service with MDMS registered devices and warranty.',
+  ...canonicalMetadata('/')
 };
 
 const repairCategories = [

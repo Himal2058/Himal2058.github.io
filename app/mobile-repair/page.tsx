@@ -19,7 +19,8 @@ import { JsonLd, getServiceSchema } from '@/components/JsonLd';
 export const metadata = {
   title: 'Phone Repair in Itahari & Morang | Himal Electronics',
   description:
-    'Phone repair in Sundarharaincha, Morang near Itahari. Screen, battery, charging and water-damage diagnostics. Ask first about courier-in from elsewhere in Nepal.'
+    'Phone repair in Sundarharaincha, Morang near Itahari. Screen, battery, charging and water-damage diagnostics. Ask first about courier-in from elsewhere in Nepal.',
+  alternates: { canonical: 'https://himalelectronics.vercel.app/mobile-repair' }
 };
 
 const process = [

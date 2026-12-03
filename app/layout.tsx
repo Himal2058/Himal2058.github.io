@@ -9,6 +9,7 @@ import { products } from '@/data/products';
 import { repairServices } from '@/data/repairs';
 import { blogTopics } from '@/data/blogs';
 import type { SearchItem } from '@/data/search-index';
+import { canonicalUrl } from '@/lib/seo';
 
 /**
  * Only these short strings are sent to the client. The full product and blog
@@ -45,7 +46,7 @@ export const metadata: Metadata = {
     template: `%s | ${siteConfig.name}`
   },
   description: 'Electronics shop and mobile repair workshop in Itahari, Sunsari. Screen and battery repairs, smartphones, accessories, smart home devices and power banks.',
-  alternates: { canonical: siteConfig.siteUrl },
+  alternates: { canonical: canonicalUrl('/') },
   keywords: [
     'mobile repair Itahari',
     'electronics shop Itahari',

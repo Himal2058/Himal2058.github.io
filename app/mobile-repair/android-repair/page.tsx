@@ -5,7 +5,8 @@ import { notFound } from 'next/navigation';
 
 export const metadata = {
   title: 'Android Smartphone Repair in Itahari | Samsung, Xiaomi, Realme',
-  description: 'Full-service Android phone repairs in Itahari, Sunsari. Genuine and OEM parts for Samsung Galaxy, Redmi, Realme, Vivo, and OnePlus with warranty.'
+  description: 'Full-service Android phone repairs in Itahari, Sunsari. Genuine and OEM parts for Samsung Galaxy, Redmi, Realme, Vivo, and OnePlus with warranty.',
+  alternates: { canonical: 'https://himalelectronics.vercel.app/mobile-repair/android-repair' }
 };
 
 export default function AndroidRepairPage() {

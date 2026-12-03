@@ -6,11 +6,13 @@ import { RepairEstimator } from '@/components/RepairEstimator';
 import { FAQAccordion } from '@/components/FAQAccordion';
 import { CtaBand } from '@/components/CtaBand';
 import { JsonLd, getServiceSchema } from '@/components/JsonLd';
+import { canonicalMetadata } from '@/lib/seo';
 
 export const metadata = {
   title: 'Repair Prices | Phone Screen, Battery and Port Repair',
   description:
-    'Repair price ranges for phone screens, batteries, charging ports and water damage in Itahari. Free check, price agreed before work starts.'
+    'Repair price ranges for phone screens, batteries, charging ports and water damage in Itahari. Free check, price agreed before work starts.',
+  ...canonicalMetadata('/repair-price')
 };
 
 const benchmarks = [

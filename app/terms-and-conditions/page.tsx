@@ -1,11 +1,13 @@
 import React from 'react';
 import { LegalPage } from '@/components/LegalPage';
 import { siteConfig } from '@/data/siteConfig';
+import { canonicalMetadata } from '@/lib/seo';
 
 export const metadata = {
   title: 'Terms and Conditions',
   description:
-    'Terms for sales, repairs and delivery at Himal Product and Services in Sundarharaincha, Morang.'
+    'Terms for sales, repairs and delivery at Himal Product and Services in Sundarharaincha, Morang.',
+  ...canonicalMetadata('/terms-and-conditions')
 };
 
 export default function TermsAndConditionsPage() {

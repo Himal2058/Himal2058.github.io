@@ -1,9 +1,11 @@
 import { LegalPage } from '@/components/LegalPage';
 import { siteConfig } from '@/data/siteConfig';
+import { canonicalMetadata } from '@/lib/seo';
 
 export const metadata = {
   title: 'Delivery and Pickup',
-  description: 'Check product delivery and repair courier arrangements from Himal Product and Services in Sundarharaincha, Morang.'
+  description: 'Check product delivery and repair courier arrangements from Himal Product and Services in Sundarharaincha, Morang.',
+  ...canonicalMetadata('/delivery-pickup')
 };
 
 export default function DeliveryPickupPage() {

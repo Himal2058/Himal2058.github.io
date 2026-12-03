@@ -4,7 +4,16 @@ import { SubcategoryView } from '@/components/SubcategoryView';
 
 export const metadata = {
   title: 'Wireless Earbuds Price in Nepal (Itahari) | ANC & Clear Calling',
-  description: 'Buy Active Noise Cancelling (ANC) true wireless earbuds in Itahari, Sunsari. 36-hour battery life, low-latency gaming mode, and 6-month warranty.'
+  description: 'Buy Active Noise Cancelling (ANC) true wireless earbuds in Itahari, Sunsari. 36-hour battery life, low-latency gaming mode, and 6-month warranty.',
+  alternates: {
+    canonical: 'https://himalelectronics.vercel.app/gadgets-accessories/earbuds-headphones'
+  },
+  openGraph: {
+    title: 'Wireless Earbuds Price in Nepal (Itahari) | ANC & Clear Calling',
+    description: 'ANC true wireless earbuds in Itahari with clear calls and up to 36 hours of playtime.',
+    url: 'https://himalelectronics.vercel.app/gadgets-accessories/earbuds-headphones',
+    type: 'website'
+  }
 };
 
 export default function EarbudsHeadphonesPage() {
@@ -12,8 +21,6 @@ export default function EarbudsHeadphonesPage() {
 
   return (
     <>
-      <h1>Earbuds headphones</h1>
-
       <SubcategoryView
         title="Earbuds & Headphones"
         h1="Wireless TWS Earbuds & Audio in Itahari, Nepal"

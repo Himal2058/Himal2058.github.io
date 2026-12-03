@@ -4,11 +4,13 @@ import { ArrowRight } from 'lucide-react';
 import { serviceLocations } from '@/data/locations';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { CtaBand } from '@/components/CtaBand';
+import { canonicalMetadata } from '@/lib/seo';
 
 export const metadata = {
   title: 'Service Areas | Itahari, Dharan, Biratnagar',
   description:
-    'Repair and delivery coverage in Itahari, Sundarharaincha, Dharan and Biratnagar.'
+    'Repair and delivery coverage in Itahari, Sundarharaincha, Dharan and Biratnagar.',
+  ...canonicalMetadata('/service-areas')
 };
 
 export default function ServiceAreasPage() {

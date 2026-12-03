@@ -4,7 +4,16 @@ import { SubcategoryView } from '@/components/SubcategoryView';
 
 export const metadata = {
   title: 'Calling Smartwatch Price in Nepal (Itahari) | AMOLED Display',
-  description: 'Shop Bluetooth calling smartwatches in Itahari, Sunsari. Always-On AMOLED displays, 24/7 health tracking, and 1-year warranty at Himal Product and Services.'
+  description: 'Shop Bluetooth calling smartwatches in Itahari, Sunsari. Always-On AMOLED displays, 24/7 health tracking, and 1-year warranty at Himal Product and Services.',
+  alternates: {
+    canonical: 'https://himalelectronics.vercel.app/gadgets-accessories/smartwatches'
+  },
+  openGraph: {
+    title: 'Calling Smartwatch Price in Nepal (Itahari) | AMOLED Display',
+    description: 'Bluetooth calling smartwatches with AMOLED displays and health tracking in Itahari.',
+    url: 'https://himalelectronics.vercel.app/gadgets-accessories/smartwatches',
+    type: 'website'
+  }
 };
 
 export default function SmartwatchesPage() {
@@ -12,8 +21,6 @@ export default function SmartwatchesPage() {
 
   return (
     <>
-      <h1>Smartwatches</h1>
-
       <SubcategoryView
         title="Calling Smartwatches"
         h1="Bluetooth Calling Smartwatches in Itahari, Nepal"

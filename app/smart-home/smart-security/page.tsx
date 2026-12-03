@@ -4,7 +4,16 @@ import { SubcategoryView } from '@/components/SubcategoryView';
 
 export const metadata = {
   title: '360° 2K Smart Security Wi-Fi Cameras in Itahari Nepal',
-  description: 'Buy pan-tilt 2K smart CCTV cameras in Itahari. Human motion detection, night vision, two-way intercom, and local SD card recording with 1-year warranty.'
+  description: 'Buy pan-tilt 2K smart CCTV cameras in Itahari. Human motion detection, night vision, two-way intercom, and local SD card recording with 1-year warranty.',
+  alternates: {
+    canonical: 'https://himalelectronics.vercel.app/smart-home/smart-security'
+  },
+  openGraph: {
+    title: '360° 2K Smart Security Wi-Fi Cameras in Itahari Nepal',
+    description: 'Pan-tilt 2K smart cameras in Itahari with human detection, night vision and local recording.',
+    url: 'https://himalelectronics.vercel.app/smart-home/smart-security',
+    type: 'website'
+  }
 };
 
 export default function SmartSecurityPage() {
@@ -12,8 +21,6 @@ export default function SmartSecurityPage() {
 
   return (
     <>
-      <h1>Smart security</h1>
-
       <SubcategoryView
         title="360° 2K Smart Cameras"
         h1="360° 2K Smart Security Wi-Fi Cameras in Itahari Nepal"

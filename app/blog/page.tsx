@@ -6,14 +6,13 @@ import { CtaBand } from '@/components/CtaBand';
 export const metadata = {
   title: 'Electronics Repair and Buying Guides | Himal Electronics',
   description:
-    'Find practical answers about phone and electronics repair, product care, accessories and smart-home setup from Himal Product and Services in Morang, Nepal.'
+    'Find practical answers about phone and electronics repair, product care, accessories and smart-home setup from Himal Product and Services in Morang, Nepal.',
+  alternates: { canonical: 'https://himalelectronics.vercel.app/blog' }
 };
 
 export default function BlogHubPage() {
   return (
     <>
-      <h1>Blog</h1>
-
       <div className="pb-12 md:pb-16">
         <div className="container-page pt-6">
           <Breadcrumbs items={[{ name: 'Guides', url: '/blog' }]} />

@@ -3,11 +3,13 @@ import { ArrowRight, MessageSquare, ShieldCheck } from 'lucide-react';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { FeedbackForm } from '@/components/FeedbackForm';
 import { siteConfig } from '@/data/siteConfig';
+import { canonicalMetadata } from '@/lib/seo';
 
 export const metadata = {
   title: 'Customer Feedback and Service Reviews | Himal Product and Services',
   description: 'Rate your repair, purchase, delivery or support experience with Himal Product and Services in Morang, Nepal.',
-  robots: { index: false, follow: true }
+  robots: { index: false, follow: true },
+  ...canonicalMetadata('/feedback')
 };
 
 export default function FeedbackPage() {

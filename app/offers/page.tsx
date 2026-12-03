@@ -4,11 +4,13 @@ import { ArrowRight, MessageSquare } from 'lucide-react';
 import { getWhatsAppLink } from '@/data/siteConfig';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { CtaBand } from '@/components/CtaBand';
+import { canonicalMetadata } from '@/lib/seo';
 
 export const metadata = {
   title: 'Offers',
   description:
-    'Current bundles on screen repairs, chargers and power banks at the Itahari shop. Prices include VAT and warranty.'
+    'Current bundles on screen repairs, chargers and power banks at the Itahari shop. Prices include VAT and warranty.',
+  ...canonicalMetadata('/offers')
 };
 
 const offers = [

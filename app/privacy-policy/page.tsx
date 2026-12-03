@@ -1,11 +1,13 @@
 import React from 'react';
 import { LegalPage } from '@/components/LegalPage';
 import { siteConfig } from '@/data/siteConfig';
+import { canonicalMetadata } from '@/lib/seo';
 
 export const metadata = {
   title: 'Privacy Policy',
   description:
-    'What information the shop collects from this website and from repair work, and how it is used.'
+    'What information the shop collects from this website and from repair work, and how it is used.',
+  ...canonicalMetadata('/privacy-policy')
 };
 
 export default function PrivacyPolicyPage() {

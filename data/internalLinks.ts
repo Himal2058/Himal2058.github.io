@@ -205,4 +205,25 @@ export const contextualInternalLinks: Record<string, ContextualInternalLink> = {
     after: " and check the product’s capacity and warranty details.",
     href: "/power-banks",
   },
+  "phone-overheating-causes-solutions": {
+    heading: "When heat points to a battery fault",
+    before: "If the phone still becomes too hot to hold after the software and case checks above, or the battery percentage drops sharply, the cell needs a bench inspection rather than another setting change. See ",
+    anchor: "Phone Battery Replacement in Itahari & Sunsari",
+    after: " for the symptoms the workshop checks and how a battery is assessed.",
+    href: "/mobile-repair/battery-replacement",
+  },
+  "choose-phone-case-that-protects-device": {
+    heading: "If the screen is already damaged",
+    before: "A good case reduces the risk of a cracked display, but it cannot repair one. When touch response is patchy or the glass has taken a corner hit, the ",
+    anchor: "Mobile Screen Replacement Services in Itahari, Nepal",
+    after: " page explains how a display is inspected and what repair options are available.",
+    href: "/mobile-repair/screen-replacement",
+  },
+  "smart-home-connectivity-problems-troubleshooting": {
+    heading: "Compare devices that connect reliably",
+    before: "After checking the router band, signal strength and device resets, it helps to know which products use the same 2.4GHz setup and app. Browse ",
+    anchor: "Smart Home Devices & Home Automation in Nepal",
+    after: " to compare the lighting, plug and camera categories available from the store.",
+    href: "/smart-home",
+  },
 };
