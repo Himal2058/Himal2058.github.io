@@ -105,6 +105,32 @@ export default function OffersPage() {
         </ol>
       </section>
 
+      {/* Terms */}
+      <section className="container-page pt-10">
+        <h2 className="heading-3">The small print</h2>
+        <div className="mt-3 max-w-3xl space-y-3 text-sm leading-6 text-muted">
+          <p>
+            Offers apply while stock lasts and cannot be combined with another discount unless the
+            listing says so. The price you are quoted at the counter is the final price in Nepali
+            rupees, and it includes VAT where the item is taxable.
+          </p>
+          <p>
+            A screen replacement offer covers the protector fitted at the time of repair. It does not
+            extend the repair warranty or cover later accidental damage, which is assessed like any
+            other breakage.
+          </p>
+          <p>
+            The student price is checked against a current college ID at the counter in
+            Sundarharaincha, so it is not available on courier orders. If you are sending someone else
+            to collect, send the ID photo in the WhatsApp thread first.
+          </p>
+          <p>
+            We do not publish a countdown or a fake "today only" timer. If an offer has ended, the page
+            is updated rather than left up to create pressure.
+          </p>
+        </div>
+      </section>
+
       {/* Related links */}
       <section className="container-page pt-10">
         <div className="divide-y divide-line border-y border-line">
