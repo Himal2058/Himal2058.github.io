@@ -156,6 +156,7 @@ export function Header({ searchIndex }: { searchIndex: SearchItem[] }) {
               href={getWhatsAppLink('Hello Himal Product & Services, I would like to ask about your services.')}
               target="_blank"
               rel="noopener noreferrer"
+              aria-label="Message the shop on WhatsApp from the header"
               className="hidden items-center gap-1.5 hover:text-ink sm:inline-flex"
             >
               <MessageSquare className="size-3.5" aria-hidden="true" />
@@ -208,6 +209,8 @@ export function Header({ searchIndex }: { searchIndex: SearchItem[] }) {
                 onFocus={() => setSearchOpen(true)}
                 placeholder="Search phones, repairs, accessories"
                 autoComplete="off"
+                role="combobox"
+                aria-autocomplete="list"
                 aria-expanded={searchOpen && query.length > 1}
                 aria-controls="site-search-results"
                 className="h-10 w-full rounded border border-line bg-canvas pl-10 pr-10 text-sm text-ink placeholder:text-muted focus:border-line-strong focus:bg-white focus:outline-none"
