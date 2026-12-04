@@ -9,9 +9,9 @@ import { JsonLd, getServiceSchema } from '@/components/JsonLd';
 import { canonicalMetadata } from '@/lib/seo';
 
 export const metadata = {
-  title: 'Repair Prices | Phone Screen, Battery and Port Repair',
+  title: 'Repair Prices Nepal: Screen, Battery and Display Change Cost',
   description:
-    'Repair price ranges for phone screens, batteries, charging ports and water damage in Itahari. Free check, price agreed before work starts.',
+    'Phone repair price ranges in Itahari and Nepal: screen and display change, battery, charging port and water damage. Free check, price agreed before work starts.',
   ...canonicalMetadata('/repair-price'),
 };
 
@@ -85,6 +85,11 @@ export default function RepairPricePage() {
       question: 'Is labour included in these prices?',
       answer:
         'Yes. The range covers the part, the labour and the warranty. The only thing that changes it is your exact model and the grade of part you pick.'
+    },
+    {
+      question: 'How much does a display change cost in Nepal?',
+      answer:
+        'At our workshop, a screen or display change ranges from about रू 1,800 to रू 14,500. The price depends on the phone model, whether only the glass or the full panel is replaced, and whether you choose an original or aftermarket part.'
     }
   ];
 
@@ -178,6 +183,77 @@ export default function RepairPricePage() {
             These are ranges, not quotes. A cracked screen on a five-year-old phone and on a new flagship
             are very different jobs.
           </span>
+        </p>
+      </section>
+
+      {/* Display change pricing */}
+      <section className="container-page pt-10">
+        <h2 className="heading-3">Display change price in Nepal</h2>
+        <p className="mt-2 max-w-3xl text-sm leading-6 text-muted">
+          A display change is usually the most expensive phone repair, and the quote depends on which
+          layer broke. If only the outer glass is cracked and the picture and touch still work, some
+          models can take new glass. If the panel is damaged, the full assembly has to be replaced.
+        </p>
+
+        <div className="mt-4 overflow-x-auto rounded-card border border-line bg-surface">
+          <table className="w-full min-w-[34rem] text-left text-sm">
+            <caption className="sr-only">Display repair options and relative cost</caption>
+            <thead>
+              <tr className="border-b border-line bg-canvas">
+                <th scope="col" className="px-4 py-2.5 text-xs font-medium text-muted">
+                  Display repair
+                </th>
+                <th scope="col" className="px-4 py-2.5 text-xs font-medium text-muted">
+                  When it applies
+                </th>
+                <th scope="col" className="px-4 py-2.5 text-xs font-medium text-muted">
+                  Cost position
+                </th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-line">
+              {[
+                {
+                  repair: 'Glass-only replacement',
+                  when: 'Outer glass is cracked, picture and touch still work, and the model supports separating the layers',
+                  cost: 'Lowest'
+                },
+                {
+                  repair: 'Aftermarket LCD assembly',
+                  when: 'Panel is damaged on a phone that uses an LCD, usually budget or mid-range',
+                  cost: 'Middle'
+                },
+                {
+                  repair: 'Aftermarket OLED assembly',
+                  when: 'Panel is damaged on an AMOLED phone without the in-screen fingerprint requirement',
+                  cost: 'Middle to high'
+                },
+                {
+                  repair: 'Original service-centre panel',
+                  when: 'You want factory colour, refresh rate and the in-screen fingerprint sensor',
+                  cost: 'Highest'
+                }
+              ].map(row => (
+                <tr key={row.repair}>
+                  <th scope="row" className="px-4 py-3 text-sm font-medium text-ink">
+                    {row.repair}
+                  </th>
+                  <td className="px-4 py-3 text-muted">{row.when}</td>
+                  <td className="whitespace-nowrap px-4 py-3 text-ink">{row.cost}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+
+        <p className="mt-3 text-sm leading-6 text-muted">
+          The full screen replacement range is shown in the price list above. The exact figure is
+          confirmed for your model before a part is ordered, and the written warranty is explained at
+          the same time. Read the{' '}
+          <Link href="/blog/phone-screen-damage-repair-guide" className="text-brand-700 hover:underline hover:underline-offset-2">
+            cracked screen guide
+          </Link>{' '}
+          to tell glass damage from a dead panel.
         </p>
       </section>
 

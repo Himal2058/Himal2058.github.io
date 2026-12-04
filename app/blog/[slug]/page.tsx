@@ -16,7 +16,7 @@ import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { FAQAccordion } from '@/components/FAQAccordion';
 import { GuideCard } from '@/components/GuideCard';
 import { CtaBand } from '@/components/CtaBand';
-import { JsonLd, getArticleSchema } from '@/components/JsonLd';
+import { JsonLd, getArticleSchema, getFAQSchema } from '@/components/JsonLd';
 import { contextualInternalLinks } from '@/data/internalLinks';
 import { renderMarkdownLite } from '@/lib/markdown';
 
@@ -47,17 +47,17 @@ export async function generateMetadata({ params }: Props) {
   }
 
   return {
-    title: post.title,
-    description: post.excerpt,
+    title: post.seoTitle ?? post.title,
+    description: post.seoDescription ?? post.excerpt,
     alternates: {
       canonical: `https://himalelectronics.vercel.app/blog/${post.slug}`,
     },
     openGraph: {
-      title: post.title,
-      description: post.excerpt,
+      title: post.seoTitle ?? post.title,
+      description: post.seoDescription ?? post.excerpt,
       images: [{ url: post.image }],
       publishedTime: post.publishedDate,
-      modifiedTime: post.publishedDate,
+      modifiedTime: post.updatedDate ?? post.publishedDate,
       authors: [`${siteConfig.name}`],
     },
   };
@@ -94,13 +94,15 @@ export default async function BlogPostPage({ params }: Props) {
     <div className="pb-12 md:pb-16">
       <JsonLd
         data={getArticleSchema({
-          title: post.title,
-          description: post.excerpt,
+          title: post.seoTitle ?? post.title,
+          description: post.seoDescription ?? post.excerpt,
           slug: post.slug,
           publishedDate: post.publishedDate,
+          updatedDate: post.updatedDate,
           image: post.image
         })}
       />
+      {post.faqs && post.faqs.length > 0 && <JsonLd data={getFAQSchema(post.faqs)} />}
 
       <div className="container-page pt-6">
         <Breadcrumbs
@@ -130,7 +132,9 @@ export default async function BlogPostPage({ params }: Props) {
             </span>
             <span className="inline-flex items-center gap-1.5">
               <Calendar className="size-3.5" aria-hidden="true" />
-              {post.publishedDate}
+              {post.updatedDate && post.updatedDate !== post.publishedDate
+                ? `Updated ${post.updatedDate}`
+                : post.publishedDate}
             </span>
             <span className="inline-flex items-center gap-1.5">
               <Clock className="size-3.5" aria-hidden="true" />

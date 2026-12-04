@@ -7,9 +7,9 @@ import { CtaBand } from '@/components/CtaBand';
 import { canonicalMetadata } from '@/lib/seo';
 
 export const metadata = {
-  title: 'About Us | Himal Product and Services, Itahari',
+  title: 'About Himal Product & Services | Repair Shop in Itahari, Morang',
   description:
-    'A repair workshop and electronics shop in Sundarharaincha, Morang. Open since 2022, serving Itahari, Dharan and Biratnagar.',
+    'An independent repair workshop and electronics shop in Sundarharaincha-4, Morang. Open since 2022, serving Itahari, Dharan and Biratnagar with MDMS-registered phones, VAT bills and repairs priced before work starts.',
   ...canonicalMetadata('/about-us'),
 };
 

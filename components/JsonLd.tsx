@@ -139,6 +139,7 @@ export function getArticleSchema(article: {
   description: string;
   slug: string;
   publishedDate: string;
+  updatedDate?: string;
   image: string;
 }) {
   return {
@@ -148,7 +149,7 @@ export function getArticleSchema(article: {
     "description": article.description,
     "image": article.image,
     "datePublished": article.publishedDate,
-    "dateModified": article.publishedDate,
+    "dateModified": article.updatedDate ?? article.publishedDate,
     "mainEntityOfPage": `${siteConfig.siteUrl}/blog/${article.slug}`,
     "author": {
       "@type": "Organization",

@@ -15,6 +15,9 @@ export interface BlogPost {
   isPillar: boolean;
   readTime: string;
   publishedDate: string;
+  updatedDate?: string;
+  seoTitle?: string;
+  seoDescription?: string;
   image: string;
   excerpt: string;
   content?: string;
@@ -85,29 +88,33 @@ We test the phone on a USB power meter to see the actual voltage and current. A 
   },
   {
     id: "repair-topic-2",
-    title: "Cracked Phone Screen: Glass or Full Display Replacement",
-    h1: "Cracked phone screen: what needs replacing",
+    title: "Cracked Phone Screen Repair Nepal: Glass vs Display Cost",
+    h1: "Cracked phone screen: glass or full display replacement?",
     slug: "phone-screen-damage-repair-guide",
     cluster: "mobile-repair",
-    primaryQuery: "phone screen repair guide Nepal",
-    secondaryQueries: ["cracked screen vs damaged display", "screen replacement cost Itahari", "OLED vs LCD screen fix"],
+    primaryQuery: "cracked phone screen repair Nepal",
+    secondaryQueries: ["cracked display", "display change price in Nepal", "screen replacement cost Itahari", "OLED vs LCD screen fix"],
     intent: "Commercial Investigation",
     targetAudience: "Phone owners who have dropped their device and need to know whether only the glass or the entire panel is damaged.",
-    problemSolved: "Clarifies the difference between glass-only repair and full digitizer panel replacement to prevent overpaying.",
+    problemSolved: "Clarifies the difference between glass-only repair and full digitizer panel replacement, and explains what a display change costs in Nepal.",
     parentClusterUrl: "/mobile-repair",
     relatedClusterSlugs: ["screen-replacement", "android-repair", "iphone-repair"],
     outline: [
       "What a phone screen is made of",
       "Telling a glass crack from a dead panel",
+      "What a display change costs in Nepal",
       "Why a cracked screen should not wait",
       "Original and aftermarket panels",
       "How long a replacement takes"
     ],
     isPillar: true,
-    readTime: "7 min read",
+    readTime: "8 min read",
     publishedDate: "2026-03-12",
+    updatedDate: "2026-12-04",
+    seoTitle: "Cracked Phone Screen Repair Nepal: Glass vs Display Cost (2026)",
+    seoDescription: "Cracked display or dead touch? Learn how to tell glass damage from a broken panel, what a display change costs in Nepal, and when a repair is worth it.",
     image: "/images/screen-replacement.jfif",
-    excerpt: "A cracked screen is not always a full replacement. Here is how to tell whether it is the glass or the panel, and what each repair costs in Itahari.",
+    excerpt: "A cracked screen is not always a full replacement. Here is how to tell whether it is the glass or the panel, what a display change costs in Nepal, and when repairing is worth it.",
     content: `
 A cracked screen is the most common repair we do. What matters for the price is not how big the crack looks, but which layer broke.
 
@@ -134,6 +141,23 @@ Dead panel damage looks like this:
 
 If the picture and touch are still fine, some models can take new glass only, which is cheaper. If the panel is damaged, the whole assembly has to be replaced.
 
+### How much does a display change cost in Nepal?
+
+A display change is one of the more expensive phone repairs, so it helps to know what you are paying for before you agree. The table below shows the options in order of cost.
+
+| Repair option | When it applies | Cost position |
+| --- | --- | --- |
+| Glass-only replacement | Outer glass is cracked, the picture and touch still work, and the model supports separating the layers | Lowest |
+| Aftermarket LCD assembly | The panel is damaged and the phone uses an LCD, usually a budget or mid-range model | Middle |
+| Aftermarket OLED assembly | The panel is damaged and the phone needs an AMOLED part | Middle to high |
+| Original service-centre panel | You want factory colour, refresh rate and the in-screen fingerprint sensor | Highest |
+
+At our workshop, screen replacement ranges from about रू 1,800 to रू 14,500 depending on the model and the panel you choose. A five-year-old budget phone and a new flagship are very different jobs, so the range is wide by design. The exact price is confirmed before any part is ordered. See the [repair price list](/repair-price) for the current ranges and the [screen replacement service](/mobile-repair/screen-replacement) for what the job includes.
+
+### Is a cracked screen repair worth it?
+
+Compare the quote with the phone's current value. If the repair costs more than half of what a similar used phone sells for, replacement usually makes more sense. A new display on a phone with a worn battery and no software updates buys you months, not years. On a phone you plan to keep for another two years, an original or good aftermarket panel is usually worth it.
+
 ### Why a cracked screen should not wait
 
 Taped-over glass keeps working for a while, but the crack lets dust and moisture into the phone. In the monsoon here that is a real problem, because sweat and humidity reach the board. Small glass splinters also come off onto your fingers, and an OLED panel that is exposed to air can darken within days.
@@ -151,8 +175,20 @@ A screen for most common models takes 45 to 90 minutes if the part is in stock.
     `,
     faqs: [
       {
+        question: "How much does a display change cost in Nepal?",
+        answer: "At our workshop, screen replacement ranges from about रू 1,800 to रू 14,500. The price depends on the model, whether the glass or the whole panel is replaced, and whether you choose an original or aftermarket part."
+      },
+      {
         question: "Does the fingerprint sensor work after a screen replacement?",
         answer: "On original and good aftermarket AMOLED panels, yes. We test it before you collect the phone. Cheap LCD panels for an AMOLED phone usually lose the in-screen sensor."
+      },
+      {
+        question: "Can I keep using a phone with a cracked screen?",
+        answer: "For a short time, yes, if the picture and touch still work. Cover sharp edges with tape and avoid moisture. A crack lets dust and water reach the board, so repair it before the damage spreads."
+      },
+      {
+        question: "Is it cheaper to replace just the glass?",
+        answer: "Sometimes. If only the outer glass is cracked and the panel and touch layer are intact, some models can take new glass only. We check the panel on the bench before quoting."
       }
     ]
   },
@@ -424,7 +460,9 @@ A cheap repair with no warranty often costs more long-term when the part fails a
   },
   {
     id: "repair-topic-8",
-    title: "Signs That Your Phone Charging Port Needs Professional Inspection",
+    title: "Charging Port Damaged? 5 Signs You Need a Repair",
+    seoTitle: "Charging Port Damaged? 5 Signs You Need a Repair",
+    seoDescription: "Loose cable, slow charging or a port that only works at an angle? Here are five signs the charging port needs inspection, and what the repair involves.",
     h1: "Is Your Phone Charging Port Damaged? 5 Clear Warning Signs",
     slug: "signs-phone-charging-port-damaged",
     cluster: "mobile-repair",
@@ -445,6 +483,7 @@ A cheap repair with no warranty often costs more long-term when the part fails a
     isPillar: false,
     readTime: "4 min read",
     publishedDate: "2026-02-25",
+    updatedDate: "2026-12-04",
     image: "/images/oscilloscope-board-testing.jpg",
     excerpt: "Don't let a faulty charging port ruin your motherboard. Learn the 5 unmistakable signs that your charging flex needs bench inspection.",
     content: `
@@ -650,7 +689,9 @@ The type of storage matters too. UFS 3.1 is noticeably faster than UFS 2.2, and 
   },
   {
     id: "phone-topic-2",
-    title: "How to Choose a Smartphone for Everyday Use in Nepal",
+    title: "How to Choose a Smartphone in Nepal: 2026 Buying Guide",
+    seoTitle: "How to Choose a Smartphone in Nepal (2026 Buyer's Guide)",
+    seoDescription: "A practical guide to choosing a phone in Nepal: which specs matter, how much to spend, and the checks to make before you pay at the counter.",
     h1: "Everyday Smartphone Buying Guide: Best Balance of Specs & Price",
     slug: "choose-smartphone-everyday-use-nepal",
     cluster: "mobile-phones",
@@ -670,6 +711,7 @@ The type of storage matters too. UFS 3.1 is noticeably faster than UFS 2.2, and 
     isPillar: false,
     readTime: "5 min read",
     publishedDate: "2026-03-09",
+    updatedDate: "2026-12-04",
     image: "/images/phone-lineup.jpg",
     excerpt: "Discover the 4 core hardware features that truly define a great daily smartphone in Nepal, rather than falling for marketing gimmicks.",
     content: `
@@ -800,7 +842,9 @@ Under रू 20,000 you get a reliable student phone. Over रू 30,000 you are
   },
   {
     id: "phone-topic-5",
-    title: "Important Specifications to Compare Before Buying a Phone",
+    title: "Phone Specs Explained: What Actually Matters Before You Buy",
+    seoTitle: "Phone Specs Explained: What Actually Matters (2026)",
+    seoDescription: "Processor, display, camera, battery and sensors: which phone specifications change your daily experience, and which ones are mostly marketing.",
     h1: "Phone Spec Sheet Decoded: Processors, Sensors, and Displays",
     slug: "important-specifications-compare-buying-phone",
     cluster: "mobile-phones",
@@ -820,6 +864,7 @@ Under रू 20,000 you get a reliable student phone. Over रू 30,000 you are
     isPillar: false,
     readTime: "6 min read",
     publishedDate: "2026-02-27",
+    updatedDate: "2026-12-04",
     image: "/images/phone-lineup.jpg",
     excerpt: "Learn how to read past marketing jargon and spot the real hardware differences between competing smartphone models.",
     content: `
@@ -850,7 +895,9 @@ Stereo speakers are nice for videos and calls on speakerphone. A single bottom-f
   },
   {
     id: "phone-topic-6",
-    title: "New Phone vs Used Phone: What Buyers in Nepal Should Check",
+    title: "Used Phone Checklist Nepal: 12 Checks Before You Pay",
+    seoTitle: "Used Phone Checklist Nepal: 12 Checks Before You Pay",
+    seoDescription: "Buying a second-hand phone in Nepal? Check the IMEI and MDMS status, battery health, screen, accounts and bill before you hand over cash.",
     h1: "Brand New or Second-Hand? Pre-Owned Smartphone Buying Checklist",
     slug: "new-vs-used-phone-buyers-checklist-nepal",
     cluster: "mobile-phones",
@@ -870,6 +917,7 @@ Stereo speakers are nice for videos and calls on speakerphone. A single bottom-f
     isPillar: false,
     readTime: "5 min read",
     publishedDate: "2026-02-24",
+    updatedDate: "2026-12-04",
     image: "/images/phone-lineup.jpg",
     excerpt: "Crucial checks for anyone buying a pre-owned smartphone in Nepal, including MDMS verification and hidden hardware diagnostics.",
     content: `
@@ -900,54 +948,146 @@ Make a call, connect to Wi-Fi, test the camera, charge the phone, and check the 
   },
   {
     id: "phone-topic-7",
-    title: "Smartphone Battery Capacity Explained for Buyers: mAh vs Real Life",
-    h1: "Phone Battery mAh Explained: Why Bigger Doesn't Always Mean Longer",
+    title: "Average Smartphone Battery Capacity: How Much mAh Do You Need?",
+    h1: "Average smartphone battery capacity: how much mAh do you actually need?",
     slug: "smartphone-battery-capacity-mah-explained",
     cluster: "mobile-phones",
-    primaryQuery: "phone battery capacity mAh explained",
-    secondaryQueries: ["does 5000mAh last all day", "battery optimization Android", "screen on time vs standby time"],
+    primaryQuery: "average smartphone battery capacity",
+    secondaryQueries: ["capacity of phone battery", "how much mAh do I need", "5000mAh battery life", "phone battery capacity by tier"],
     intent: "Informational",
-    targetAudience: "Consumers evaluating 4500mAh vs 5000mAh vs 6000mAh battery ratings.",
-    problemSolved: "Shows how processor efficiency (6nm vs 4nm) and screen type influence actual hours of use.",
+    targetAudience: "Buyers comparing 4,500mAh, 5,000mAh and 6,000mAh phones in Nepal, and owners wondering whether their battery is still healthy.",
+    problemSolved: "Gives average battery capacities by phone tier, explains why mAh is not the whole story, and shows how to estimate real screen-on time.",
     parentClusterUrl: "/mobile-phones",
     relatedClusterSlugs: ["power-banks"],
     outline: [
-      "What mAh actually measures",
-      "Why a 4500mAh flagship can outlast a poorly optimized 5000mAh phone",
-      "The battery cost of 120Hz displays and 5G network searching",
-      "Fast charging trade-offs and battery longevity"
+      "The average battery capacity in 2026",
+      "Capacity by phone tier",
+      "Why mAh is not the same as screen time",
+      "How to estimate your own endurance",
+      "When a small battery is the better buy",
+      "How to check battery health"
     ],
-    isPillar: false,
-    readTime: "4 min read",
+    isPillar: true,
+    readTime: "8 min read",
     publishedDate: "2026-02-18",
+    updatedDate: "2026-12-04",
+    seoTitle: "Average Smartphone Battery Capacity: How Much mAh Do You Need?",
+    seoDescription: "Most phones now ship with about 5,000mAh, but mAh alone does not decide screen time. See average battery capacity by phone tier, real-world hours and how to check your battery health.",
     image: "/images/phone-lineup.jpg",
-    excerpt: "Why does a 5000mAh phone sometimes run out of juice by evening? Discover the real factors that control smartphone endurance.",
+    excerpt: "Most new phones ship with around 5,000mAh, yet a 4,500mAh flagship can outlast a 5,500mAh budget model. Here is what the number means and how much capacity you actually need.",
     content: `
-Battery size (mAh) is only half the story. How long a phone actually lasts depends on efficiency.
+The average smartphone sold in 2026 has a battery between 4,800mAh and 5,200mAh. Budget and mid-range phones often go higher, at 5,000mAh to 6,000mAh, while thin flagships stay around 4,000mAh to 5,000mAh. A bigger number helps, but the processor, screen and software decide how long those milliamp-hours actually last.
 
-### Bigger is not always better
+### What is the average smartphone battery capacity in 2026?
 
-A 5000mAh phone with an inefficient processor and bright screen can die faster than a 4500mAh phone with an efficient chip. Processor size (4nm vs 6nm vs 8nm) matters more than the mAh number.
+Most phones cluster around 5,000mAh because that is the capacity that fits a 6.5-inch to 6.7-inch body without making it too heavy. The table below shows the usual range for each type of phone, along with the screen-on time most people get from it.
 
-### What drains battery fastest
+| Phone type | Typical capacity | Typical screen-on time |
+| --- | --- | --- |
+| Compact flagship | 3,800–4,500mAh | 4–6 hours |
+| Thin flagship | 4,000–5,000mAh | 5–7 hours |
+| Mid-range | 5,000–5,500mAh | 6–8 hours |
+| Budget phone | 5,000–6,000mAh | 6–9 hours |
+| Rugged or battery-focused | 6,000–7,000mAh | 8–12 hours |
 
-- 120Hz screens use more power than 60Hz screens
-- 5G searching in weak-signal areas drains quickly
-- Gaming and video streaming are the biggest drains
-- Weak mobile signal forces the radio to work harder
+These are general ranges, not guarantees. A phone with a 5,000mAh battery can land anywhere from five to nine hours of screen time depending on the chip, the display and how you use it. Treat the capacity as the size of the fuel tank, not the fuel economy.
 
-### Fast charging trade-offs
+### What does mAh actually measure?
 
-Fast charging generates heat, and heat wears out batteries over time. If you charge overnight, use a slower charger or enable optimized charging to preserve long-term battery health.
+mAh stands for milliampere-hour. It measures how much electrical charge a battery can hold. A 5,000mAh battery can, in theory, deliver 5,000 milliamps for one hour, or 1,000 milliamps for five hours.
 
-### Real-world expectation
+Phones mostly use cells around 3.7 to 3.9 volts, so the energy in watt-hours is roughly the mAh figure multiplied by the voltage and divided by 1,000. That puts a 5,000mAh phone battery at about 19Wh. This matters because a laptop battery is often quoted in Wh, not mAh, and the two numbers cannot be compared directly.
 
-A modern 5000mAh phone should get most people through a day of normal use. If it does not, the battery may be worn out or an app is running in the background.
+The practical point is simple: within phones of similar voltage, a higher mAh usually means a larger tank. Across different devices and battery chemistries, the comparison gets murky.
+
+### Why can a 4,500mAh phone outlast a 5,500mAh phone?
+
+Efficiency decides how quickly the tank empties. Five things matter more than most buyers expect:
+
+- **The chip.** A modern 4nm processor often finishes the same task using less power than an older 6nm or 8nm chip. A newer flagship with a smaller battery can beat an older budget phone with a larger one.
+- **The screen.** A 6.7-inch panel at a fixed 120Hz draws more than an LTPO panel that drops to 1Hz when the screen is still. Brightness also matters: a panel pushed to 1,000 nits outdoors uses far more power than one at 300 nits indoors.
+- **The modem and signal.** A weak 4G or 5G signal makes the radio work harder. Two phones with the same battery can differ by hours in a low-signal area.
+- **Background apps.** Social apps, location tracking and always-on sync wake the processor constantly. A clean phone with the same battery lasts longer.
+- **Battery age.** A three-year-old 5,000mAh cell may only hold 4,000mAh of usable charge. The number on the box describes a new battery, not a worn one.
+
+### How do you estimate real screen-on time?
+
+A rough estimate helps more than a spec sheet. Typical active drain is about 600mAh to 900mAh per hour for mixed browsing, messaging and video. Heavy gaming can pull 1,200mAh to 1,800mAh per hour.
+
+| Use pattern | Approximate drain | What 5,000mAh gives |
+| --- | --- | --- |
+| Reading, messaging, music | 400–600mAh per hour | 8–12 hours |
+| Mixed browsing and video | 700–1,000mAh per hour | 5–7 hours |
+| Gaming or hotspot | 1,200–1,800mAh per hour | 2.5–4 hours |
+
+To use this, divide your battery capacity by the drain rate for your heaviest habit. If you game for two hours and browse for four, the battery will not behave like the headline "all-day" claim. The estimate also assumes a healthy battery and a decent signal.
+
+### Does a bigger battery make a phone heavier?
+
+Yes. Capacity costs weight and thickness. A 5,000mAh phone usually sits around 190g to 210g, a 6,000mAh model often reaches 210g to 230g, and a 7,000mAh rugged phone can pass 230g. That is fine in a bag, less fine in a shirt pocket all day.
+
+This is why thin flagships accept a smaller battery. They trade endurance for weight, and they rely on efficient chips and fast charging to make up the difference.
+
+### When is a smaller battery the better buy?
+
+If you charge at a desk, in a car or beside your bed every day, a 4,500mAh phone with a 45W charger can be more practical than a heavy 6,000mAh phone with slow charging. Thirty minutes on a fast charger often adds more usable time than the extra capacity would have given you.
+
+A smaller battery also makes sense if you value a lighter phone, a flatter camera bump or a lower price. The right question is not "which number is biggest" but "which phone fits the way I charge and carry it".
+
+### What capacity should you buy in Nepal?
+
+For most people in Nepal, 5,000mAh is the safe default. It covers a normal day of calls, messaging, maps and video, and it is the capacity most service centres and accessory shops know well.
+
+Buy higher only when you have a reason:
+
+- **Travel or load-shedding:** 5,500mAh to 6,000mAh, or a 10,000mAh power bank, gives a buffer.
+- **Long shifts away from an outlet:** a 6,000mAh phone plus a 20W power bank is more flexible than one huge phone.
+- **Light use and pocketability:** 4,500mAh with an efficient chip is enough, and it will feel better in the hand.
+- **Gaming:** capacity helps, but heat matters more. A phone that throttles will drain quickly even with a large battery.
+
+Also check the charging wattage and the panel type. A 5,000mAh phone with 33W charging and an efficient screen is usually a better daily companion than a 6,000mAh phone with 10W charging and a power-hungry display. You can compare current models on our [smartphone page](/mobile-phones), or read the [power bank capacity guide](/blog/power-bank-capacity-mah-real-world-use) if you mainly need backup.
+
+### How do you check your phone's battery health?
+
+On an iPhone, open Settings, then Battery, then Battery Health and Charging. Maximum Capacity shows how much of the original capacity the battery still holds. Apple treats 80% as the point where service is recommended.
+
+On Android, the path varies. Samsung phones expose battery status through Settings and the Samsung Members diagnostics. Most other brands show usage statistics but not a true design-capacity figure. Apps such as AccuBattery estimate health from charge cycles, but treat the result as an estimate rather than a lab measurement.
+
+Warning signs matter more than any single number:
+
+- The phone shuts down at 15% to 20% even though the gauge says there is charge left.
+- The percentage jumps from 40% to 20% in minutes.
+- The back cover lifts or the phone rocks on a table.
+- The phone gets hot while idle or while charging slowly.
+
+A swollen battery is a safety issue. Stop charging it and have it inspected. Our [battery replacement service](/mobile-repair/battery-replacement) tests the cell and the charging circuit before fitting a replacement.
+
+### Is 5,000mAh enough for a full day?
+
+For most people, yes. A healthy 5,000mAh phone with a mid-range chip and a 6.5-inch screen usually lasts a full day of mixed use. If it does not, the cause is often an old battery, a weak signal or a background app rather than the capacity itself.
+
+If you routinely finish the day below 20%, carry a small power bank instead of buying a heavier phone. A 10,000mAh pack adds two charges and weighs far less than upgrading to a 7,000mAh handset.
     `,
     faqs: [
       {
-        question: "Does a bigger mAh always mean longer battery life?",
-        answer: "No. Processor efficiency and screen type matter just as much as the mAh number."
+        question: "What is the average smartphone battery capacity?",
+        answer: "Most smartphones sold in 2026 have between 4,800mAh and 5,200mAh. Budget phones often reach 5,000mAh to 6,000mAh, while thin flagships stay around 4,000mAh to 5,000mAh."
+      },
+      {
+        question: "Is 5,000mAh enough for a full day?",
+        answer: "For most people, yes. A healthy 5,000mAh phone with a mid-range chip usually covers a day of calls, messaging, maps and some video. Heavy gaming or a weak signal will shorten that."
+      },
+      {
+        question: "Why does my 5,000mAh phone die before evening?",
+        answer: "The usual causes are a worn battery, a power-hungry screen setting, background apps or a weak mobile signal. Check battery health first, then look at screen brightness, refresh rate and app usage."
+      },
+      {
+        question: "Does fast charging reduce battery capacity over time?",
+        answer: "Heat is the main cause of battery wear, and fast charging produces more heat. Occasional fast charging is fine; frequent charging to 100% in a hot room is harder on the cell than slower overnight charging."
+      },
+      {
+        question: "Is 6,000mAh better than 5,000mAh?",
+        answer: "Not automatically. A 6,000mAh phone with an inefficient chip and a bright screen can last less than a 5,000mAh phone with efficient hardware. Capacity is the tank size, not the fuel economy."
       }
     ]
   },
@@ -1077,7 +1217,9 @@ A VAT bill is proof of purchase and required for warranty claims.
   },
   {
     id: "phone-topic-10",
-    title: "MDMS Check Nepal: Verify Phone Warranty & Authenticity | Himal Electronics",
+    title: "Phone Warranty and MDMS Check in Nepal: What to Verify",
+    seoTitle: "Phone Warranty and MDMS Check Nepal: What to Verify",
+    seoDescription: "How to check a phone's MDMS registration, brand warranty and authenticity in Nepal, and what the results mean before you buy or claim service.",
     h1: "MDMS Check: Verify Phone Authenticity & Warranty in Nepal",
     slug: "check-phone-warranty-mdms-authenticity-nepal",
     cluster: "mobile-phones",
@@ -1098,6 +1240,7 @@ A VAT bill is proof of purchase and required for warranty claims.
     isPillar: false,
     readTime: "5 min read",
     publishedDate: "2026-02-05",
+    updatedDate: "2026-12-04",
     image: "/images/phone-lineup.jpg",
     excerpt: "Perform an MDMS check on your phone in Nepal. Verify IMEI registration, warranty status, and authenticity on the official NTA portal in under 2 minutes.",
     content: `
@@ -2573,7 +2716,9 @@ Use the right cable — Lightning for iPhone, Type-C for most Android phones, Mi
   },
   {
     id: "power-topic-7",
-    title: "Power Bank vs Wall Charger: When to Use Each for Long-Term Battery Health",
+    title: "Power Bank vs Wall Charger: Which Is Better for Battery Health?",
+    seoTitle: "Power Bank vs Wall Charger: Battery Health Explained",
+    seoDescription: "Does charging from a power bank damage your phone battery? Compare heat, voltage and charging habits, and see when each option is the safer choice.",
     h1: "Power Bank vs Wall Charger: Which Is Safer for Your Smartphone Battery?",
     slug: "power-bank-vs-wall-charger-battery-health",
     cluster: "power-banks",
@@ -2593,6 +2738,7 @@ Use the right cable — Lightning for iPhone, Type-C for most Android phones, Mi
     isPillar: false,
     readTime: "5 min read",
     publishedDate: "2026-02-11",
+    updatedDate: "2026-12-04",
     image: "/images/my-power-20000mah.jpg",
     excerpt: "Does charging your phone from a power bank damage its battery health? We examine the electrical facts and safe charging practices.",
     content: `
@@ -2785,7 +2931,9 @@ A power bank used and recharged every few months stays healthier than one left i
   },
   {
     id: "local-repair-guide-itahari-2026",
-    title: "Electronic Device Repair in Itahari: Prepare for Your Visit",
+    title: "Electronics Repair in Itahari: What to Bring and How to Book",
+    seoTitle: "Electronics Repair in Itahari: What to Bring and How to Book",
+    seoDescription: "Planning a repair visit in Itahari or Sundarharaincha? Send the model and fault first, bring the right accessories, and confirm parts before you travel.",
     h1: "How do you prepare for electronic device repair in Itahari?",
     slug: "electronic-device-repair-itahari-visit-guide",
     cluster: "mobile-repair",
@@ -2806,6 +2954,7 @@ A power bank used and recharged every few months stays healthier than one left i
     isPillar: true,
     readTime: "4 min read",
     publishedDate: "2026-11-17",
+    updatedDate: "2026-12-04",
     image: "/images/electronics-board-diagnostics.jpg",
     excerpt: "Prepare a phone, speaker, toy or other electronics repair enquiry for Himal's workshop near Itahari. Share the model and fault, then confirm availability before travelling.",
     content: `
@@ -2858,68 +3007,119 @@ To start an enquiry, use the [electronics repair service in Itahari](/electronic
   },
   {
     id: "imei-check-nepal-verify-phone",
-    title: "IMEI Check Nepal: How to Verify Phone IMEI Number",
-    h1: "IMEI Check Nepal: Verify Phone IMEI Number Before Buying",
+    title: "MDMS Registration Check Nepal: Verify IMEI Status in 2 Minutes",
+    h1: "MDMS registration check: how to verify your phone IMEI in Nepal",
     slug: "imei-check-nepal-verify-phone",
     cluster: "mobile-phones",
-    primaryQuery: "verify phone IMEI Nepal NTA",
-    secondaryQueries: ["check IMEI Nepal", "IMEI number check Nepal", "NTA IMEI verification Nepal"],
+    primaryQuery: "check mdms registration status",
+    secondaryQueries: ["MDMS check Nepal", "verify phone IMEI Nepal", "NTA MDMS portal", "IMEI registration status Nepal"],
     intent: "Problem-Solving",
-    targetAudience: "Anyone buying or selling a used smartphone in Nepal.",
-    problemSolved: "Step-by-step instructions to verify phone IMEI on the official NTA MDMS portal before purchasing.",
+    targetAudience: "Anyone buying or selling a used smartphone in Nepal, or checking whether their own phone is registered.",
+    problemSolved: "Step-by-step instructions to check MDMS registration status on the official NTA portal, read the result, and avoid a phone that will lose network access.",
     parentClusterUrl: "/mobile-phones",
     relatedClusterSlugs: ["check-phone-warranty-mdms-authenticity-nepal", "mobile-repair"],
     outline: [
-      "What is IMEI and why it matters when buying a phone",
-      "How to get your phone's 15-digit IMEI number (*#06#)",
-      "How to verify IMEI on the Nepal Telecommunications Authority portal",
-      "What the IMEI check results mean for buyers and sellers",
-      "How to protect yourself from buying blacklisted devices"
+      "What MDMS means in Nepal",
+      "How to check MDMS registration status",
+      "What the results mean",
+      "What to do if the IMEI is not found",
+      "Does MDMS check warranty?",
+      "What else to verify before buying"
     ],
-    isPillar: false,
-    readTime: "4 min read",
+    isPillar: true,
+    readTime: "6 min read",
     publishedDate: "2026-11-25",
+    updatedDate: "2026-12-04",
+    seoTitle: "MDMS Registration Check Nepal: Verify IMEI Status (2026)",
+    seoDescription: "Check MDMS registration status in Nepal in about two minutes. Dial *#06#, enter the IMEI on the NTA portal, and read the result before you buy or sell a phone.",
     image: "/images/phone-lineup.jpg",
-    excerpt: "Verify your phone's IMEI number in Nepal before buying. Learn how to check IMEI on the NTA MDMS portal and avoid blacklisted devices.",
+    excerpt: "An MDMS check takes about two minutes and can save you from buying a phone that will lose signal. Here is how to check the IMEI, read the result and verify the rest of the handset.",
     content: `
-An IMEI check is one of the most important steps before buying a used phone in Nepal. It tells you whether the device is registered on the Nepal Telecommunications Authority (NTA) network and whether it has been reported lost or stolen.
+An MDMS registration check tells you whether a phone is approved to use Nepali networks. It takes about two minutes, it is free, and it is the most useful check before buying a used handset in Nepal. A phone that passes can still have a worn battery or a cracked screen, but at least it will not lose signal a week after you pay.
 
-### What is IMEI?
+### What is MDMS?
 
-IMEI stands for International Mobile Equipment Identity. It is a unique 15-digit number assigned to every mobile device. Think of it as a fingerprint for your phone — no two devices have the same IMEI.
+MDMS stands for Mobile Device Management System. The Nepal Telecommunications Authority (NTA) uses it to link a phone's IMEI to a registered device so that approved handsets can connect to NTC, Ncell and Smart Cell networks. The system is meant to stop unregistered, lost and stolen devices from working on local mobile networks.
 
-### Step 1: Get the IMEI Number
+A phone that is not registered may still connect to Wi-Fi, take photos and run apps, which is why the problem is easy to miss in a quick demo. The signal is what disappears.
 
-Dial *#06# on the phone. The screen will display a 15-digit IMEI number. Write it down or take a screenshot. You will need this number to check the device on the NTA portal.
+### How do you check MDMS registration status?
 
-### Step 2: Check IMEI on the NTA MDMS Portal
+The check itself is simple. Do it before you hand over cash, and do it on the actual phone rather than trusting a screenshot.
 
-Visit the official Nepal Telecommunications Authority MDMS verification portal and enter the IMEI number. The check will return one of three results:
+1. Dial *#06# on the handset. The screen shows the 15-digit IMEI, and on a dual-SIM phone it shows two numbers, usually labelled IMEI1 and IMEI2.
+2. Write both numbers down, or photograph the screen. If the phone will not power on, use the IMEI printed on the box, the back label or the SIM tray.
+3. Open the official NTA MDMS verification portal in a browser.
+4. Enter the 15-digit IMEI and complete any captcha or verification step shown.
+5. Read the result before you agree to buy. If the seller is with you, check the number on the phone in front of them.
 
-- **Registered:** The device is approved for use on Nepali networks (NTC, Ncell, Smart Cell). Safe to proceed with the purchase.
-- **Blocked:** The device has been reported lost, stolen, or non-compliant. It may lose signal. Do not buy.
-- **Not found:** The IMEI is not in the database. The device is not registered in Nepal. Do not buy.
+Check both IMEI slots on a dual-SIM phone. A device can have one registered slot and one that is not, and the second slot may be the one you plan to use.
 
-### Why an IMEI Check Matters
+### What do the MDMS results mean?
 
-Buying a phone without checking its IMEI is risky. If the device is blocked or not registered, it may suddenly lose network access, making it useless as a phone. An IMEI check takes under two minutes and protects you from fraud.
+| Result | What it means | What to do |
+| --- | --- | --- |
+| Registered or approved | The IMEI is in the NTA database and allowed on Nepali networks | Safe to continue, but still check the bill, warranty and hardware |
+| Blocked or blacklisted | The device was reported lost, stolen or non-compliant | Do not buy. It may lose signal at any time |
+| Not found or not registered | The IMEI is not linked to a registered device in Nepal | Ask the seller for proof of registration, or walk away |
 
-### Keep the Proof
+A "registered" result is not a guarantee that the phone is genuine or that it has never been repaired. It only confirms network registration. Treat it as one checkpoint, not the whole inspection.
 
-If you buy the phone, keep the VAT bill and note the IMEI. The bill links the device to you and helps if there is ever an MDMS dispute.
+### What if the IMEI is not found?
 
-### Protect Yourself
+A "not found" result does not always mean the phone is stolen. A newly imported handset may take time to appear in the system, and a personally imported device may need to be registered through the NTA process. The rules and fees change, so confirm the current procedure on the NTA website or at a registered seller.
 
-Always check the IMEI before handing over cash. A registered device with a valid VAT bill is the safest purchase.
+What you should not do is pay first and hope. Ask the seller for the VAT bill and the registration paperwork. If they cannot explain why the IMEI is missing, choose another phone. There are enough registered handsets in the market that you do not need to take that risk.
+
+If the result says blocked, stop. A blocked IMEI is a strong signal that the device was reported lost or stolen. Buying it puts you in a dispute you cannot win.
+
+### Does an MDMS check tell you the warranty?
+
+No. MDMS confirms network registration, not warranty. Warranty depends on the brand, the model, the purchase date and whether the phone was sold through an authorised channel.
+
+To check warranty, keep the VAT bill and use the brand's own support tool with the IMEI or serial number. Our [warranty and authenticity guide](/blog/check-phone-warranty-mdms-authenticity-nepal) explains the difference between MDMS, brand warranty and a shop guarantee.
+
+### Can you check the IMEI without the phone in hand?
+
+Yes, if you have the number from the box or a photo of the label. But a seller can send a screenshot of a different device, so verify the IMEI on the handset itself when you meet. Dial *#06# in front of the seller and compare it with the box and the settings screen.
+
+### What else should you check before buying?
+
+MDMS is one item on a longer checklist. Before paying, also confirm:
+
+- The IMEI on the phone matches the box and the settings screen.
+- The phone is not locked to a previous Apple or Google account.
+- The battery holds charge and does not shut down early.
+- The screen, touch, cameras, speaker, microphone and charging port work.
+- The seller provides a VAT bill in their name.
+- The price matches the condition and the local market.
+
+Our [used phone buying checklist](/blog/new-vs-used-phone-buyers-checklist-nepal) covers these checks in order. If you are buying new, compare current models on the [smartphone page](/mobile-phones) and ask for the MDMS check at the counter before payment.
+
+### Why does MDMS matter for sellers too?
+
+If you are selling a phone, a registered IMEI makes the handset easier to sell and protects you from a dispute later. Keep the original bill, note the IMEI in the listing, and offer to let the buyer run the check on the device. A seller who refuses an IMEI check is telling you something useful.
     `,
     faqs: [
       {
-        question: "Can I check IMEI without the phone in hand?",
-        answer: "You need the 15-digit IMEI number. Ask the seller to provide it from *#06# or from the phone's box label before you agree to buy."
+        question: "How do I check MDMS registration status in Nepal?",
+        answer: "Dial *#06# to get the 15-digit IMEI, open the official NTA MDMS verification portal, enter the IMEI and read the result. Check both IMEI numbers on a dual-SIM phone before paying."
       },
       {
-        question: "Does IMEI check cost money in Nepal?",
-        answer: "No. Checking IMEI on the official NTA MDMS portal is free."
+        question: "Is the MDMS check free?",
+        answer: "Yes. Checking an IMEI on the official NTA MDMS portal is free. Be careful with third-party sites that charge for the same check."
+      },
+      {
+        question: "What does 'not found' mean on an MDMS check?",
+        answer: "It means the IMEI is not linked to a registered device in the NTA database. A newly imported phone may take time to appear, so ask the seller for registration proof before paying."
+      },
+      {
+        question: "Can a blocked phone be used on Wi-Fi?",
+        answer: "Yes. A blocked IMEI affects mobile network access, not Wi-Fi. The phone can still run apps and browse on Wi-Fi, which is why the check matters before you buy."
+      },
+      {
+        question: "Does MDMS check warranty?",
+        answer: "No. MDMS confirms network registration only. Warranty is checked separately with the brand using the IMEI or serial number and the VAT bill."
       }
     ]
   },

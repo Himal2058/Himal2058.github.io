@@ -35,11 +35,22 @@ const questionHeading = (value: string) => {
   return `What should you know about ${lower}?`;
 };
 
+const isTableRow = (line: string) => line.startsWith('|') && line.endsWith('|');
+
+const splitTableRow = (line: string) =>
+  line
+    .slice(1, -1)
+    .split('|')
+    .map(cell => cell.trim());
+
+const isTableSeparator = (row: string[]) =>
+  row.length > 0 && row.every(cell => /^:?-{2,}:?$/.test(cell));
+
 /**
  * Minimal Markdown renderer for the blog content stored in `data/blogs.ts`.
  * Supports headings (##–######), unordered/ordered lists, blockquotes,
- * horizontal rules, bold, italic and links. Input is escaped before
- * conversion so article text can never inject markup.
+ * pipe tables, horizontal rules, bold, italic and links. Input is escaped
+ * before conversion so article text can never inject markup.
  */
 export function renderMarkdownLite(source: string): string {
   const lines = source.replace(/\r\n/g, '\n').split('\n');
@@ -61,12 +72,42 @@ export function renderMarkdownLite(source: string): string {
     paragraph = [];
   };
 
-  for (const rawLine of lines) {
-    const line = rawLine.trim();
+  let i = 0;
+  while (i < lines.length) {
+    const line = lines[i].trim();
 
     if (!line) {
       flushList();
       flushParagraph();
+      i += 1;
+      continue;
+    }
+
+    // Pipe tables: | head | head | followed by | --- | --- |.
+    if (isTableRow(line)) {
+      const rows: string[][] = [];
+      while (i < lines.length && isTableRow(lines[i].trim())) {
+        rows.push(splitTableRow(lines[i].trim()));
+        i += 1;
+      }
+
+      if (rows.length >= 2 && isTableSeparator(rows[1])) {
+        flushList();
+        flushParagraph();
+        const header = rows[0];
+        const body = rows.slice(2);
+        const head = header.map(cell => `<th>${inline(cell)}</th>`).join('');
+        const bodyRows = body
+          .map(row => `<tr>${row.map(cell => `<td>${inline(cell)}</td>`).join('')}</tr>`)
+          .join('');
+        output.push(
+          `<div class="table-wrap"><table><thead><tr>${head}</tr></thead><tbody>${bodyRows}</tbody></table></div>`
+        );
+        continue;
+      }
+
+      // Not a valid table: treat the collected rows as normal paragraphs.
+      paragraph.push(...rows.map(row => `| ${row.join(' | ')} |`));
       continue;
     }
 
@@ -74,6 +115,7 @@ export function renderMarkdownLite(source: string): string {
       flushList();
       flushParagraph();
       output.push('<hr />');
+      i += 1;
       continue;
     }
 
@@ -85,6 +127,7 @@ export function renderMarkdownLite(source: string): string {
       // Older articles use ###; normalize that level rather than skipping H2.
       const level = Math.max(2, heading[1].length - 1);
       output.push(`<h${level}>${inline(questionHeading(heading[2]))}</h${level}>`);
+      i += 1;
       continue;
     }
 
@@ -95,6 +138,7 @@ export function renderMarkdownLite(source: string): string {
         list = { type: 'ul', items: [] };
       }
       list.items.push(line.replace(/^[-*]\s+/, ''));
+      i += 1;
       continue;
     }
 
@@ -105,6 +149,7 @@ export function renderMarkdownLite(source: string): string {
         list = { type: 'ol', items: [] };
       }
       list.items.push(line.replace(/^\d+[.)]\s+/, ''));
+      i += 1;
       continue;
     }
 
@@ -112,11 +157,13 @@ export function renderMarkdownLite(source: string): string {
       flushList();
       flushParagraph();
       output.push(`<blockquote>${inline(line.replace(/^>\s?/, ''))}</blockquote>`);
+      i += 1;
       continue;
     }
 
     flushList();
     paragraph.push(line);
+    i += 1;
   }
 
   flushList();

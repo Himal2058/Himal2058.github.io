@@ -226,4 +226,18 @@ export const contextualInternalLinks: Record<string, ContextualInternalLink> = {
     after: " to compare the lighting, plug and camera categories available from the store.",
     href: "/smart-home",
   },
+  "smartphone-battery-capacity-mah-explained": {
+    heading: "Compare phones by battery and charging",
+    before: "Once you know how much capacity you need, compare the charging speed, panel type and warranty of the phones in your budget. Browse ",
+    anchor: "Official Mobile Phones & Smartphones in Itahari, Nepal",
+    after: " to see the current models, or check the power bank category if you mainly need backup.",
+    href: "/mobile-phones",
+  },
+  "imei-check-nepal-verify-phone": {
+    heading: "Check a phone before you pay",
+    before: "MDMS is the first check, not the only one. Compare the handset condition, battery health and warranty against the asking price, and browse ",
+    anchor: "Official Mobile Phones & Smartphones in Itahari, Nepal",
+    after: " if you would rather buy a registered device with a VAT bill.",
+    href: "/mobile-phones",
+  },
 };
