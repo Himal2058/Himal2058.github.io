@@ -21,7 +21,24 @@ const directions = [
   {
     title: 'From Biratnagar or Dharan',
     copy: 'From Biratnagar, head north on the Koshi Highway to Itahari Chowk (about 25 minutes), then ten minutes east. From Dharan, drive south past Itahari. Either way, stay on the highway and skip the inner market lanes.'
+  },
+  {
+    title: 'From Inaruwa or Belbari',
+    copy: 'Come onto the east-west highway and head for Sundarharaincha. The shop is on the highway itself, so you do not need to turn into the market. If a bus drops you at the ward 4 stop, the counter is a short walk away.'
   }
+];
+
+const bringItems = [
+  'The phone, charger and cable you normally use, so a charging fault can be tested end to end.',
+  'The device passcode, or a note of it, so the bench can test the screen, camera and battery.',
+  'Any previous repair bill or warranty card if the device was bought or fixed elsewhere.',
+  'A short note of what happens and when it started, such as "drops to 20% then shuts down".'
+];
+
+const landmarks = [
+  'Look for the signboard with the shop name above the shutter, on the north side of the highway.',
+  'The counter sits at road level, so there is no staircase to climb with a TV or a speaker.',
+  'If you pass the ward 4 junction, you have gone a little too far. Turn back rather than guessing.'
 ];
 
 const nearby = ['Itahari', 'Sundarharaincha', 'Dharan', 'Biratnagar', 'Inaruwa', 'Belbari'];
@@ -116,7 +133,38 @@ export default function StoreLocationPage() {
             </div>
 
             <p className="mt-3 text-sm leading-6 text-muted">
-              Most customers come from {nearby.join(', ')}.
+              Most customers come from {nearby.join(', ')}. The road is paved the whole way, so a
+              scooter, a microbus or a car all work. Weekday mornings are usually the quietest time to
+              bring a device in, and Saturday is the busiest because the shop is open while most people
+              are off work.
+            </p>
+
+            <h2 className="heading-3 mt-8">Finding the shop</h2>
+            <ul className="mt-3 space-y-2 text-sm leading-6 text-muted">
+              {landmarks.map(item => (
+                <li key={item} className="flex gap-2">
+                  <MapPin className="mt-0.5 size-4 shrink-0 text-muted" aria-hidden="true" />
+                  <span>{item}</span>
+                </li>
+              ))}
+            </ul>
+            <p className="mt-3 text-sm leading-6 text-muted">
+              If you are unsure, call from the highway and we will guide you the last few hundred metres.
+              Several customers do this on their first visit, and it is faster than circling the market.
+            </p>
+
+            <h2 className="heading-3 mt-8">What to bring</h2>
+            <ul className="mt-3 space-y-2 text-sm leading-6 text-muted">
+              {bringItems.map(item => (
+                <li key={item} className="flex gap-2">
+                  <ArrowRight className="mt-1 size-3.5 shrink-0 text-muted" aria-hidden="true" />
+                  <span>{item}</span>
+                </li>
+              ))}
+            </ul>
+            <p className="mt-3 text-sm leading-6 text-muted">
+              You do not need the original box for a repair. Bring the box only if you are claiming a
+              product warranty, since the serial number and bill are checked against the unit.
             </p>
           </div>
 
@@ -166,6 +214,38 @@ export default function StoreLocationPage() {
             </Link>
           </div>
         </div>
+      </section>
+
+      {/* What the shop handles */}
+      <section className="container-page pt-10">
+        <h2 className="heading-3">What you can get done in one visit</h2>
+        <p className="mt-2 max-w-3xl text-sm leading-6 text-muted">
+          The counter and the repair bench are in the same building, so a screen, battery or charging
+          fault can often be assessed while you wait. Larger jobs such as board-level diagnosis may need
+          the device to stay overnight. Call or message first with the model and fault if you are
+          travelling from outside Sundarharaincha, and we will confirm whether the part is in stock
+          before you set out.
+        </p>
+        <ul className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          {[
+            { href: '/mobile-repair', label: 'Phone repair and screen replacement' },
+            { href: '/electronics-repair', label: 'Electronics and gadget repair' },
+            { href: '/repair-price', label: 'Repair price list' },
+            { href: '/mobile-phones', label: 'Buy a smartphone' },
+            { href: '/gadgets-accessories', label: 'Chargers, cables and earbuds' },
+            { href: '/warranty', label: 'Warranty and returns' }
+          ].map(item => (
+            <li key={item.href}>
+              <Link
+                href={item.href}
+                className="group flex items-center justify-between gap-3 rounded-card border border-line bg-surface p-4 transition hover:border-brand-300 hover:bg-brand-50/40"
+              >
+                <span className="text-sm font-medium text-ink group-hover:text-brand-700">{item.label}</span>
+                <ArrowRight className="size-4 shrink-0 text-muted" aria-hidden="true" />
+              </Link>
+            </li>
+          ))}
+        </ul>
       </section>
 
       <div className="mt-10">
