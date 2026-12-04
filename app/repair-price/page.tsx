@@ -9,7 +9,7 @@ import { JsonLd, getServiceSchema } from '@/components/JsonLd';
 import { canonicalMetadata } from '@/lib/seo';
 
 export const metadata = {
-  title: 'Repair Prices Nepal: Screen, Battery and Display Change Cost',
+  title: 'Repair Prices Nepal: Screen, Battery & Display Cost',
   description:
     'Phone repair price ranges in Itahari and Nepal: screen and display change, battery, charging port and water damage. Free check, price agreed before work starts.',
   ...canonicalMetadata('/repair-price'),

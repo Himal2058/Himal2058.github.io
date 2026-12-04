@@ -42,7 +42,7 @@ const localWorkshopPhotos = [
 ];
 
 export const metadata = {
-  title: 'Battery Repair & Electronic Device Service in Itahari | Himal Electronics',
+  title: 'Phone & Electronics Repair Itahari | Himal Electronics',
   description:
     'Battery repair and electronic device service in Sundarharaincha, Morang. Fast battery replacement, phone repair, gadget service with MDMS registered devices and warranty.',
   ...canonicalMetadata('/'),

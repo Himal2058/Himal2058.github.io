@@ -7,7 +7,7 @@ import { siteConfig, getWhatsAppLink } from '@/data/siteConfig';
 import { canonicalMetadata } from '@/lib/seo';
 
 export const metadata = {
-  title: 'Electronics Repair Near Itahari | Phones, Speakers, TVs | Himal',
+  title: 'Electronics Repair Near Itahari | Phones, TVs, Audio',
   description: 'Looking for electronics repair near me in Itahari or Sundarharaincha? Ask about phones, speakers, toys, gadgets, TVs, laptops and household electronics. Workshop in Sundarharaincha-4, Morang; confirm service and courier options first.',
   ...canonicalMetadata('/electronics-repair'),
 };

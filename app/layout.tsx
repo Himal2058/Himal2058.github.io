@@ -44,7 +44,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.siteUrl),
   title: {
     default: `${siteConfig.name} | Mobile Repair & Electronics Store Itahari`,
-    template: `%s | ${siteConfig.name}`
+    template: `%s | Himal`
   },
   description: 'Electronics shop and mobile repair workshop in Itahari, Sunsari. Screen and battery repairs, smartphones, accessories, smart home devices and power banks.',
   alternates: { canonical: canonicalUrl('/') },
