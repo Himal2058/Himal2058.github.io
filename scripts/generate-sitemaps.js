@@ -27,7 +27,6 @@ const staticPages = [
   { path: '/offers', changefreq: 'weekly', priority: 0.7 },
   { path: '/store-location', changefreq: 'monthly', priority: 0.7 },
   { path: '/customer-service', changefreq: 'weekly', priority: 0.6 },
-  { path: '/feedback', changefreq: 'monthly', priority: 0.5 },
   { path: '/mobile-repair', changefreq: 'weekly', priority: 0.8 },
   { path: '/electronics-repair', changefreq: 'weekly', priority: 0.8 },
   { path: '/electronic-device-repair-itahari', changefreq: 'weekly', priority: 0.8 },
@@ -83,15 +82,13 @@ function generateSitemap() {
     ...subcategoryPages.map((p) => ({ path: p, changefreq: 'weekly', priority: 0.7 })),
     ...products.map((p) => ({ path: `/products/${p.slug}`, changefreq: 'weekly', priority: 0.8 })),
     ...blogPosts.map((b) => ({ path: `/blog/${b.slug}`, changefreq: 'monthly', priority: 0.7 })),
-  ];
+  ].filter((page, index, all) => all.findIndex((candidate) => candidate.path === page.path) === index);
 
   let xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n`;
-  const today = new Date().toISOString().split('T')[0];
 
   for (const page of pages) {
     xml += `  <url>\n`;
     xml += `    <loc>${escapeXml(siteUrl + page.path)}</loc>\n`;
-    xml += `    <lastmod>${today}</lastmod>\n`;
     xml += `    <changefreq>${page.changefreq}</changefreq>\n`;
     xml += `    <priority>${page.priority}</priority>\n`;
     xml += `  </url>\n`;

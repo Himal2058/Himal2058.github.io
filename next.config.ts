@@ -1,6 +1,20 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  async redirects() {
+    return [
+      {
+        source: '/images/samsung-galaxy-a15.jfif',
+        destination: '/images/samsung-galaxy-a15.jpg',
+        permanent: true,
+      },
+      {
+        source: '/images/iphone-15.jfif',
+        destination: '/images/iphone-15.jpg',
+        permanent: true,
+      },
+    ];
+  },
   ...(process.env.GITHUB_PAGES === "true"
     ? {
         output: "export" as const,
