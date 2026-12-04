@@ -9,6 +9,8 @@ import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { ProductCard } from '@/components/ProductCard';
 import { CtaBand } from '@/components/CtaBand';
 import { JsonLd, getProductSchema } from '@/components/JsonLd';
+import { FAQAccordion } from '@/components/FAQAccordion';
+import { getProductContent } from '@/data/productContent';
 
 interface Props {
   params: Promise<{ 'brand-model': string }>;
@@ -19,6 +21,25 @@ const categories: Record<string, { name: string; url: string }> = {
   'gadgets-accessories': { name: 'Gadgets and accessories', url: '/gadgets-accessories' },
   'smart-home': { name: 'Smart home', url: '/smart-home' },
   'power-banks': { name: 'Power banks', url: '/power-banks' }
+};
+
+const relatedGuides: Record<string, { href: string; label: string }[]> = {
+  'mobile-phones': [
+    { href: '/blog/choose-smartphone-everyday-use-nepal', label: 'How to choose a phone for everyday use' },
+    { href: '/blog/check-phone-warranty-mdms-authenticity-nepal', label: 'How to verify warranty and MDMS' }
+  ],
+  'gadgets-accessories': [
+    { href: '/blog/usbc-cable-types-fast-charging-compatibility', label: 'USB-C cable types and fast charging' },
+    { href: '/blog/how-to-choose-earbuds-everyday-use', label: 'How to choose earbuds for daily use' }
+  ],
+  'smart-home': [
+    { href: '/blog/smart-home-guide-beginners-nepal', label: 'A beginner guide to smart home setup' },
+    { href: '/blog/wifi-requirements-smart-home-devices', label: 'Wi-Fi requirements for smart devices' }
+  ],
+  'power-banks': [
+    { href: '/blog/how-to-choose-power-bank-nepal', label: 'How to choose a power bank' },
+    { href: '/blog/power-bank-capacity-mah-real-world-use', label: 'What mAh means in real use' }
+  ]
 };
 
 export async function generateStaticParams() {
@@ -35,18 +56,20 @@ export async function generateMetadata({ params }: Props) {
     return { title: 'Product not found' };
   }
 
+  const url = `https://himalelectronics.vercel.app/products/${product.slug}`;
+
   return {
     title: product.seoTitle,
     description: product.seoDescription,
     alternates: {
-      canonical: `https://himalelectronics.vercel.app/products/${product.slug}`,
+      canonical: url,
     },
     openGraph: {
       title: product.seoTitle,
       description: product.seoDescription,
+      url,
+      type: 'website',
       images: [{ url: product.image }],
-      publishedTime: new Date().toISOString(),
-      modifiedTime: new Date().toISOString(),
     },
   };
 }
@@ -60,6 +83,8 @@ export default async function ProductDetailPage({ params }: Props) {
   }
 
   const parentCategory = categories[product.category] ?? { name: 'Products', url: '/products' };
+  const content = getProductContent(product.slug);
+  const guides = relatedGuides[product.category] ?? [];
 
   const relatedProducts = products
     .filter(item => item.category === product.category && item.id !== product.id)
@@ -83,7 +108,9 @@ Please confirm the final price, warranty, and next step.`;
           price: product.price,
           brand: product.brand,
           inStock: product.inStock,
-          warranty: product.warranty
+          warranty: product.warranty,
+          category: parentCategory.name,
+          sku: product.id
         })}
       />
 
@@ -191,6 +218,18 @@ Please confirm the final price, warranty, and next step.`;
         </div>
       </div>
 
+      {/* About this product */}
+      {content && content.intro.length > 0 && (
+        <section className="container-page pt-10">
+          <h2 className="heading-3">About the {product.name}</h2>
+          <div className="mt-3 max-w-3xl space-y-3 text-sm leading-6 text-ink-soft">
+            {content.intro.map(paragraph => (
+              <p key={paragraph.slice(0, 40)}>{paragraph}</p>
+            ))}
+          </div>
+        </section>
+      )}
+
       {/* Specifications */}
       <section className="container-page pt-10">
         <h2 className="heading-3">Specifications</h2>
@@ -203,6 +242,36 @@ Please confirm the final price, warranty, and next step.`;
           ))}
         </dl>
       </section>
+
+      {/* FAQs */}
+      {content && content.faqs.length > 0 && (
+        <section className="container-page pt-10">
+          <h2 className="heading-3">Questions about this product</h2>
+          <div className="mt-3 max-w-3xl">
+            <FAQAccordion faqs={content.faqs} />
+          </div>
+        </section>
+      )}
+
+      {/* Related guides */}
+      {guides.length > 0 && (
+        <section className="container-page pt-10">
+          <h2 className="heading-3">Related guides</h2>
+          <ul className="mt-3 grid gap-3 sm:grid-cols-2">
+            {guides.map(guide => (
+              <li key={guide.href}>
+                <Link
+                  href={guide.href}
+                  className="group flex items-center justify-between gap-3 rounded-card border border-line bg-surface p-4 transition hover:border-brand-300 hover:bg-brand-50/40"
+                >
+                  <span className="text-sm font-medium text-ink group-hover:text-brand-700">{guide.label}</span>
+                  <ArrowRight className="size-4 shrink-0 text-muted" aria-hidden="true" />
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
 
       {/* Related */}
       {relatedProducts.length > 0 && (

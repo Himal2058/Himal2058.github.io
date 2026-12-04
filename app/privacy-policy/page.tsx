@@ -7,14 +7,12 @@ export const metadata = {
   title: 'Privacy Policy',
   description:
     'What information the shop collects from this website and from repair work, and how it is used.',
-  ...canonicalMetadata('/privacy-policy')
+  ...canonicalMetadata('/privacy-policy'),
 };
 
 export default function PrivacyPolicyPage() {
   return (
     <>
-      <h1>Privacy policy</h1>
-
       <LegalPage
         title="Privacy policy"
         intro="What we collect, why we need it, and what we do not do with it."

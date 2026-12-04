@@ -5,13 +5,12 @@ import { canonicalMetadata } from '@/lib/seo';
 export const metadata = {
   title: 'Delivery and Pickup',
   description: 'Check product delivery and repair courier arrangements from Himal Product and Services in Sundarharaincha, Morang.',
-  ...canonicalMetadata('/delivery-pickup')
+  ...canonicalMetadata('/delivery-pickup'),
 };
 
 export default function DeliveryPickupPage() {
   return (
     <>
-      <h1>Delivery pickup</h1>
       <LegalPage
         title="Delivery and pickup"
         intro="Ask us to confirm product delivery before ordering. Repair courier-in is a separate arrangement and must be approved before you send a device."

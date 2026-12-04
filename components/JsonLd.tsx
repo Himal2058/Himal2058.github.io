@@ -175,24 +175,32 @@ export function getProductSchema(product: {
   brand: string;
   inStock: boolean;
   warranty: string;
+  category?: string;
+  sku?: string;
 }) {
+  const url = `${siteConfig.siteUrl}/products/${product.slug}`;
+
   return {
     "@context": "https://schema.org",
     "@type": "Product",
     "name": product.name,
-    "image": product.image,
+    "image": `${siteConfig.siteUrl}${product.image}`,
     "description": product.description,
+    "url": url,
+    "sku": product.sku || product.slug,
+    "category": product.category,
     "brand": {
       "@type": "Brand",
       "name": product.brand
     },
     "offers": {
       "@type": "Offer",
-      "url": `${siteConfig.siteUrl}/products/${product.slug}`,
+      "url": url,
       "priceCurrency": "NPR",
       "price": product.price,
       "availability": product.inStock ? "https://schema.org/InStock" : "https://schema.org/OutOfStock",
       "itemCondition": "https://schema.org/NewCondition",
+      "priceValidUntil": "2027-12-31",
       "seller": {
         "@type": "Organization",
         "name": siteConfig.name

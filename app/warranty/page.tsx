@@ -7,14 +7,12 @@ export const metadata = {
   title: 'Warranty and Returns',
   description:
     'Warranty terms on phones, chargers, power banks, earbuds and smart home devices bought at the shop, and how a claim is handled.',
-  ...canonicalMetadata('/warranty')
+  ...canonicalMetadata('/warranty'),
 };
 
 export default function WarrantyPage() {
   return (
     <>
-      <h1>Warranty</h1>
-
       <LegalPage
         title="Warranty and returns"
         intro="How long each type of product is covered, what is excluded, and what to bring when something fails."

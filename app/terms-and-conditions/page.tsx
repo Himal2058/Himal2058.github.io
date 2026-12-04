@@ -7,14 +7,12 @@ export const metadata = {
   title: 'Terms and Conditions',
   description:
     'Terms for sales, repairs and delivery at Himal Product and Services in Sundarharaincha, Morang.',
-  ...canonicalMetadata('/terms-and-conditions')
+  ...canonicalMetadata('/terms-and-conditions'),
 };
 
 export default function TermsAndConditionsPage() {
   return (
     <>
-      <h1>Terms and conditions</h1>
-
       <LegalPage
         title="Terms and conditions"
         intro="The plain terms that apply to a purchase or a repair at the shop."

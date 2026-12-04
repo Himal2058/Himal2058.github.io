@@ -133,5 +133,7 @@ function generateImageSitemap() {
   }
 }
 
-generateSitemap();
+// public/sitemap.xml is no longer generated here. The app/sitemap.ts route is
+// the single source of truth for URL sitemaps; generating a second file in
+// public/ would shadow it on some hosts.
 generateImageSitemap();

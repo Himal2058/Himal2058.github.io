@@ -50,7 +50,7 @@ export function Footer() {
           <div>
             <Link href="/" className="flex items-center gap-3">
               <span className="relative size-10 overflow-hidden rounded border border-line">
-                <Image src={siteAsset('/logo.jpg')} alt="" fill sizes="40px" className="object-cover" />
+                <Image src={siteAsset('/logo.jpg')} alt={`${siteConfig.shortName} logo`} fill sizes="40px" className="object-cover" />
               </span>
               <span className="flex flex-col leading-none">
                 <span className="text-base font-semibold text-ink">{siteConfig.shortName}</span>
@@ -166,8 +166,8 @@ export function Footer() {
             <Link href="/warranty" className="hover:text-ink hover:underline hover:underline-offset-2">
               Warranty
             </Link>
-            <Link href="/sitemap.xml" className="hover:text-ink hover:underline hover:underline-offset-2">
-              Sitemap
+            <Link href="/sitemap" className="hover:text-ink hover:underline hover:underline-offset-2">
+              Site index
             </Link>
             <a
               href={siteConfig.social.facebook}

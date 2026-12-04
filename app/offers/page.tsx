@@ -10,7 +10,7 @@ export const metadata = {
   title: 'Offers',
   description:
     'Current bundles on screen repairs, chargers and power banks at the Itahari shop. Prices include VAT and warranty.',
-  ...canonicalMetadata('/offers')
+  ...canonicalMetadata('/offers'),
 };
 
 const offers = [

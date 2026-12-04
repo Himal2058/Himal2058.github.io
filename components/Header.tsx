@@ -172,7 +172,7 @@ export function Header({ searchIndex }: { searchIndex: SearchItem[] }) {
             <span className="relative size-10 overflow-hidden rounded border border-line">
               <Image
                 src={siteAsset('/logo.jpg')}
-                alt=""
+                alt={`${siteConfig.shortName} logo`}
                 fill
                 sizes="40px"
                 className="object-cover"

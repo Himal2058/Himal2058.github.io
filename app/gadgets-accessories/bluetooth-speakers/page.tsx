@@ -21,8 +21,6 @@ export default function BluetoothSpeakersPage() {
 
   return (
     <>
-      <h1>Bluetooth speakers</h1>
-
       <SubcategoryView
         title="Bluetooth Speakers"
         h1="Portable Bluetooth Speakers in Itahari, Nepal"

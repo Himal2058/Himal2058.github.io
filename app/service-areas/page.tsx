@@ -10,7 +10,7 @@ export const metadata = {
   title: 'Service Areas | Itahari, Dharan, Biratnagar',
   description:
     'Repair and delivery coverage in Itahari, Sundarharaincha, Dharan and Biratnagar.',
-  ...canonicalMetadata('/service-areas')
+  ...canonicalMetadata('/service-areas'),
 };
 
 export default function ServiceAreasPage() {

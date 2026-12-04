@@ -9,7 +9,7 @@ import { canonicalMetadata } from '@/lib/seo';
 export const metadata = {
   title: 'Electronics Repair in Eastern Nepal | Himal Product and Services',
   description: 'Ask about repairs for phones, speakers, toys, gadgets, TVs, laptops and household electronics. Workshop in Sundarharaincha, Morang; contact us to confirm service and courier options.',
-  ...canonicalMetadata('/electronics-repair')
+  ...canonicalMetadata('/electronics-repair'),
 };
 
 const groups = [

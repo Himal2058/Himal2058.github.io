@@ -6,14 +6,12 @@ export const metadata = {
   title: 'Repair Policy',
   description:
     'What happens when you leave a phone with us: the free check, how we treat your data, and what the warranty covers.',
-  ...canonicalMetadata('/repair-policy')
+  ...canonicalMetadata('/repair-policy'),
 };
 
 export default function RepairPolicyPage() {
   return (
     <>
-      <h1>Repair policy</h1>
-
       <LegalPage
         title="Repair policy"
         intro="What we do with your device, what we will not do, and what the warranty on a repair covers."

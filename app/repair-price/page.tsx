@@ -12,7 +12,7 @@ export const metadata = {
   title: 'Repair Prices | Phone Screen, Battery and Port Repair',
   description:
     'Repair price ranges for phone screens, batteries, charging ports and water damage in Itahari. Free check, price agreed before work starts.',
-  ...canonicalMetadata('/repair-price')
+  ...canonicalMetadata('/repair-price'),
 };
 
 const benchmarks = [

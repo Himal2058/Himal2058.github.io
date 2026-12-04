@@ -20,7 +20,7 @@ export function GuideCard({ post }: GuideCardProps) {
     <article className="group overflow-hidden rounded-card border border-line bg-surface transition-[border-color,box-shadow,transform] duration-200 hover:-translate-y-0.5 hover:border-brand-200 hover:shadow-[var(--shadow-soft)]">
       <Link href={`/blog/${post.slug}`} aria-label={`Read ${post.title}`}>
         <div className="relative aspect-[16/9] overflow-hidden bg-brand-50">
-          <Image src={post.image} alt="" fill sizes="(min-width: 640px) 50vw, 100vw" className="object-cover transition-transform duration-500 group-hover:scale-[1.03]" />
+          <Image src={post.image} alt={post.title} fill sizes="(min-width: 640px) 50vw, 100vw" className="object-cover transition-transform duration-500 group-hover:scale-[1.03]" />
         </div>
       </Link>
       <div className="p-4">

@@ -198,7 +198,7 @@ export function GoogleReviews({
                   {review.author_photo ? (
                     <img
                       src={review.author_photo}
-                      alt=""
+                      alt={`${review.author_name} Google profile photo`}
                       width={40}
                       height={40}
                       loading="lazy"

@@ -1,11 +1,17 @@
 import { MetadataRoute } from 'next';
 import { siteConfig } from '@/data/siteConfig';
 import { products } from '@/data/products';
+import { getProductContent } from '@/data/productContent';
 import { repairServices } from '@/data/repairs';
 import { blogTopics } from '@/data/blogs';
 import { serviceLocations } from '@/data/locations';
 
 export const dynamic = 'force-static';
+
+// Real content revision date used for pages that are updated as a group. It is
+// intentionally fixed rather than `new Date()` so the sitemap does not claim
+// every URL changed on every deploy.
+const CONTENT_UPDATED = new Date('2026-12-04');
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = siteConfig.siteUrl;
@@ -33,9 +39,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/repair-policy',
     '/delivery-pickup',
     '/privacy-policy',
-    '/terms-and-conditions'
+    '/terms-and-conditions',
+    '/sitemap'
   ].map(route => ({
     url: `${baseUrl}${route}`,
+    lastModified: CONTENT_UPDATED,
     changeFrequency: 'weekly' as const,
     priority: route === '' ? 1.0 : route === '/electronic-device-repair-itahari' || route === '/electronics-repair' || route.startsWith('/mobile-') || route.startsWith('/gadgets') || route.startsWith('/smart-home') || route.startsWith('/power-banks') ? 0.9 : 0.7
   }));
@@ -43,6 +51,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // 2. Repair Service Sub-Pages
   const repairRoutes = repairServices.map(service => ({
     url: `${baseUrl}/mobile-repair/${service.slug}`,
+    lastModified: CONTENT_UPDATED,
     changeFrequency: 'weekly' as const,
     priority: 0.8
   }));
@@ -60,6 +69,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/smart-home/smart-security'
   ].map(route => ({
     url: `${baseUrl}${route}`,
+    lastModified: CONTENT_UPDATED,
     changeFrequency: 'weekly' as const,
     priority: 0.8
   }));
@@ -67,7 +77,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // 4. Dynamic Products
   const productRoutes = products.map(product => ({
     url: `${baseUrl}/products/${product.slug}`,
-    changeFrequency: 'daily' as const,
+    lastModified: new Date(getProductContent(product.slug)?.updatedDate ?? CONTENT_UPDATED),
+    changeFrequency: 'weekly' as const,
     priority: 0.85
   }));
 
@@ -82,6 +93,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // 6. Local Service Areas
   const locationRoutes = serviceLocations.map(loc => ({
     url: `${baseUrl}/service-areas/${loc.slug}`,
+    lastModified: CONTENT_UPDATED,
     changeFrequency: 'monthly' as const,
     priority: 0.75
   }));

@@ -11,7 +11,7 @@ export const metadata = {
   title: 'Contact Us',
   description:
     'Call the shop, send a WhatsApp message or use the contact form for repairs, products and delivery questions in Itahari and Morang.',
-  ...canonicalMetadata('/contact')
+  ...canonicalMetadata('/contact'),
 };
 
 const quickPaths = [
