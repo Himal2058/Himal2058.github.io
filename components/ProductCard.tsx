@@ -63,6 +63,7 @@ Please confirm the final price, warranty, and next step.`;
           href={getWhatsAppLink(orderMessage)}
           target="_blank"
           rel="noopener noreferrer"
+          aria-label={`Order ${product.name} on WhatsApp`}
           className="btn-primary mt-3 w-full"
         >
           <MessageSquare className="size-4" aria-hidden="true" />

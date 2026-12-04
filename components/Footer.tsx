@@ -147,7 +147,7 @@ export function Footer() {
             Find Himal Product and Services on Google
           </a>
           <span className="text-muted">Customers can view the Google listing and leave an honest review there.</span>
-          <a href={`https://wa.me/${siteConfig.whatsappRaw}`} target="_blank" rel="noopener noreferrer" className="font-semibold text-whatsapp underline-offset-4 hover:underline">
+          <a href={`https://wa.me/${siteConfig.whatsappRaw}`} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center font-semibold text-whatsapp underline-offset-4 hover:underline">
             WhatsApp {siteConfig.phone}
           </a>
         </div>
@@ -157,23 +157,23 @@ export function Footer() {
             &copy; {new Date().getFullYear()} {siteConfig.name}
           </p>
           <div className="flex flex-wrap items-center gap-x-4 gap-y-1">
-            <Link href="/privacy-policy" className="hover:text-ink hover:underline hover:underline-offset-2">
+            <Link href="/privacy-policy" className="inline-flex min-h-11 items-center hover:text-ink hover:underline hover:underline-offset-2">
               Privacy
             </Link>
-            <Link href="/terms-and-conditions" className="hover:text-ink hover:underline hover:underline-offset-2">
+            <Link href="/terms-and-conditions" className="inline-flex min-h-11 items-center hover:text-ink hover:underline hover:underline-offset-2">
               Terms
             </Link>
-            <Link href="/warranty" className="hover:text-ink hover:underline hover:underline-offset-2">
+            <Link href="/warranty" className="inline-flex min-h-11 items-center hover:text-ink hover:underline hover:underline-offset-2">
               Warranty
             </Link>
-            <Link href="/sitemap" className="hover:text-ink hover:underline hover:underline-offset-2">
+            <Link href="/sitemap" className="inline-flex min-h-11 items-center hover:text-ink hover:underline hover:underline-offset-2">
               Site index
             </Link>
             <a
               href={siteConfig.social.facebook}
               target="_blank"
               rel="noopener noreferrer"
-              className="hover:text-ink hover:underline hover:underline-offset-2"
+              className="inline-flex min-h-11 items-center hover:text-ink hover:underline hover:underline-offset-2"
             >
               Facebook
             </a>
@@ -181,7 +181,7 @@ export function Footer() {
               href={siteConfig.social.hamrobazaar}
               target="_blank"
               rel="noopener noreferrer"
-              className="hover:text-ink hover:underline hover:underline-offset-2"
+              className="inline-flex min-h-11 items-center hover:text-ink hover:underline hover:underline-offset-2"
             >
               Hamrobazaar
             </a>
@@ -189,7 +189,7 @@ export function Footer() {
               href={siteConfig.social.youtube}
               target="_blank"
               rel="noopener noreferrer"
-              className="hover:text-ink hover:underline hover:underline-offset-2"
+              className="inline-flex min-h-11 items-center hover:text-ink hover:underline hover:underline-offset-2"
             >
               YouTube
             </a>
