@@ -48,9 +48,10 @@ export default function ElectronicsRepairPage() {
             <span className="inline-flex items-center gap-1.5"><PackageCheck className="size-4 text-brand-700" aria-hidden="true" />Courier-in only after we confirm arrangements</span>
           </div>
           </div>
-          <div className="relative aspect-[4/3] overflow-hidden rounded-2xl border border-white/80 bg-canvas shadow-[var(--shadow-soft)]">
-            <Image src="/images/oscilloscope-board-testing.jpg" alt="Electronic circuit diagnostics with a bench oscilloscope at a repair workspace" fill priority sizes="(min-width: 1024px) 40vw, 100vw" className="object-cover" />
-            <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-ink/85 via-ink/30 to-transparent p-5 pt-16 text-white">
+          <div className="relative aspect-[4/3] overflow-hidden rounded-2xl border border-white/80 bg-ink shadow-[var(--shadow-soft)]">
+            <Image src="/images/hero-circuit-traces.webp" alt="Electronic circuit board with glowing diagnostic pathways" fill priority sizes="(min-width: 1024px) 40vw, 100vw" className="object-cover opacity-80" />
+            <div className="absolute inset-0 bg-gradient-to-t from-ink/95 via-ink/40 to-transparent" />
+            <div className="absolute inset-x-0 bottom-0 p-5 pt-16 text-white">
               <p className="text-sm font-semibold">Diagnosis before repair</p>
               <p className="mt-1 text-xs text-white/85">We confirm the fault, parts and estimate with you first.</p>
             </div>

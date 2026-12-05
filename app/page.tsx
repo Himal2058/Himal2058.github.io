@@ -148,7 +148,9 @@ export default async function Home() {
     <div>
       {/* Intro */}
       <section className="premium-hero home-hero border-b border-line">
-        <div className="container-page py-12 md:py-20">
+        <Image src="/himal-electronics-store.webp" alt="" fill priority quality={75} sizes="100vw" className="pointer-events-none object-cover object-[62%_center]" />
+        <div aria-hidden="true" className="pointer-events-none absolute inset-0 bg-gradient-to-r from-[#050e1e]/95 via-[#050e1e]/85 to-[#050e1e]/50" />
+        <div className="container-page relative z-10 py-12 md:py-20">
           <div className="grid items-center gap-9 lg:grid-cols-[1fr_1fr] lg:gap-14">
             <div className="hero-content">
               <div className="mb-4 flex items-center gap-3">
@@ -287,6 +289,21 @@ export default async function Home() {
             </Link>
           </div>
 
+          <div className="mt-5 grid gap-3 sm:grid-cols-2">
+            <Link href="/computer-robotics-services" className="card premium-card card-hover group p-5">
+              <Cpu className="size-5 text-brand-700" aria-hidden="true" />
+              <h3 className="mt-3 text-base font-semibold text-ink group-hover:text-brand-700">PC, laptop &amp; project help</h3>
+              <p className="mt-1 text-sm leading-6 text-muted">Computer setup and repair enquiries, plus coding and robotics project support in Morang and Sunsari.</p>
+              <span className="mt-3 inline-flex min-h-11 items-center gap-1 text-sm font-semibold text-brand-700">Explore computer &amp; robotics services <ArrowRight className="size-4" aria-hidden="true" /></span>
+            </Link>
+            <Link href="/mobile-phone-comparison-nepal" className="card premium-card card-hover group p-5">
+              <Smartphone className="size-5 text-brand-700" aria-hidden="true" />
+              <h3 className="mt-3 text-base font-semibold text-ink group-hover:text-brand-700">Compare phones for Nepal</h3>
+              <p className="mt-1 text-sm leading-6 text-muted">Compare camera systems, battery, performance, connectivity and Nepal market prices.</p>
+              <span className="mt-3 inline-flex min-h-11 items-center gap-1 text-sm font-semibold text-brand-700">Open comparison <ArrowRight className="size-4" aria-hidden="true" /></span>
+            </Link>
+          </div>
+
           <div className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
             {services.map(item => (
               <Link
@@ -343,9 +360,9 @@ export default async function Home() {
             <p className="mt-2 text-sm leading-6 text-muted">These workshop and device photos help you understand the diagnosis and repair environment before you visit. Exact repair options depend on inspection and parts availability.</p>
           </div>
           <div className="mt-6 grid gap-4 sm:grid-cols-3">
-            <figure className="card overflow-hidden"><div className="relative aspect-[4/3]"><Image src="/himal-workshop-repair-bench.webp" alt="Repair bench with microscope, meters and precision tools at Himal Electronics" fill quality={78} sizes="(min-width: 1024px) 30vw, 100vw" className="object-cover" /></div><figcaption className="p-3 text-sm text-muted">Repair bench and diagnostic tools</figcaption></figure>
-            <figure className="card overflow-hidden"><div className="relative aspect-[4/3]"><Image src="/himal-electronics-store.webp" alt="Phones, speakers and smart devices displayed inside the electronics shop" fill quality={78} sizes="(min-width: 1024px) 30vw, 100vw" className="object-cover" /></div><figcaption className="p-3 text-sm text-muted">Shop display and electronics range</figcaption></figure>
-            <figure className="card overflow-hidden"><div className="relative aspect-[4/3]"><Image src="/himal-electronics-brand-visual.webp" alt="Himal electronics themed circuit artwork" fill quality={78} sizes="(min-width: 1024px) 30vw, 100vw" className="object-cover" /></div><figcaption className="p-3 text-sm text-muted">Himal electronics identity</figcaption></figure>
+            <figure className="card overflow-hidden"><div className="relative aspect-[4/3]"><Image src="/himal-workshop-repair-bench.webp" alt="Repair bench with microscope, meters and precision tools at Himal Electronics" fill quality={75} sizes="(min-width: 1024px) 30vw, 100vw" className="object-cover" /></div><figcaption className="p-3 text-sm text-muted">Repair bench and diagnostic tools</figcaption></figure>
+            <figure className="card overflow-hidden"><div className="relative aspect-[4/3]"><Image src="/himal-electronics-store.webp" alt="Phones, speakers and smart devices displayed inside the electronics shop" fill quality={75} sizes="(min-width: 1024px) 30vw, 100vw" className="object-cover" /></div><figcaption className="p-3 text-sm text-muted">Shop display and electronics range</figcaption></figure>
+            <figure className="card overflow-hidden"><div className="relative aspect-[4/3]"><Image src="/himal-electronics-brand-visual.webp" alt="Himal electronics themed circuit artwork" fill quality={75} sizes="(min-width: 1024px) 30vw, 100vw" className="object-cover" /></div><figcaption className="p-3 text-sm text-muted">Himal electronics identity</figcaption></figure>
           </div>
         </div>
       </section>
@@ -563,7 +580,8 @@ export default async function Home() {
                                 ? `Workshop photo by ${photo.attribution}`
                                 : 'Photo from our Google Business Profile'
                             }
-                            loading={idx < 3 ? 'eager' : 'lazy'}
+                            loading="lazy"
+                            fetchPriority={idx === 0 ? 'low' : 'auto'}
                             className="size-full object-cover"
                           />
                         </div>
@@ -600,7 +618,7 @@ export default async function Home() {
                           src={item.image}
                           alt={item.alt}
                           fill
-                          quality={76}
+                          quality={75}
                           sizes="(min-width: 1024px) 25vw, (min-width: 640px) 33vw, 50vw"
                           className="object-cover transition-transform duration-500 group-hover:scale-105"
                         />

@@ -117,6 +117,19 @@ export default function MobileRepairPage() {
         </div>
       </section>
 
+      {/* Hero image */}
+      <section className="relative mt-6 aspect-[16/9] overflow-hidden rounded-card border border-line bg-ink">
+        <Image
+          src="/images/hero-circuit-wave.webp"
+          alt="Smartphone circuit board with glowing diagnostic pathways"
+          fill
+          priority
+          sizes="(min-width: 1024px) 70vw, 100vw"
+          className="object-cover opacity-80"
+        />
+        <div className="absolute inset-0 bg-gradient-to-t from-ink/90 via-ink/30 to-transparent" />
+      </section>
+
       <div className="container-page pt-6">
         <Link href="/electronics-repair" className="inline-flex min-h-11 items-center gap-2 rounded border border-line bg-surface px-3 text-sm font-medium text-brand-700 hover:bg-canvas">
           Looking for speaker, toy, TV, laptop or other electronics repair? See all repair enquiries <span aria-hidden="true">→</span>

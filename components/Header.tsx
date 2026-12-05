@@ -25,6 +25,7 @@ import {
 } from 'lucide-react';
 import { siteConfig, getWhatsAppLink, siteAsset } from '@/data/siteConfig';
 import type { SearchItem } from '@/data/search-index';
+import { TranslateToNepaliButton } from '@/components/LanguageTools';
 
 const primaryNav = [
   { href: '/electronics-repair', label: 'Electronics repair', icon: Wrench, hideOnLg: false },
@@ -144,7 +145,8 @@ export function Header({ searchIndex }: { searchIndex: SearchItem[] }) {
               <span>{siteConfig.openingHours.days} · {siteConfig.openingHours.hours}</span>
             </span>
           </div>
-          <div className="flex items-center gap-4">
+          <div className="flex flex-wrap items-center justify-end gap-2 sm:gap-4">
+            <TranslateToNepaliButton className="inline-flex min-h-8 items-center gap-1 whitespace-nowrap rounded px-1.5 text-xs font-medium text-ink-soft hover:bg-white hover:text-brand-700" />
             <a
               href={`tel:${siteConfig.phoneRaw}`}
               className="inline-flex items-center gap-1.5 text-ink hover:text-brand-700"

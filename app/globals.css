@@ -146,9 +146,7 @@ svg {
 }
 
 .premium-hero.home-hero {
-  background-image: linear-gradient(90deg, rgba(5, 14, 30, 0.94) 0%, rgba(5, 14, 30, 0.82) 48%, rgba(5, 14, 30, 0.38) 100%), url('/himal-electronics-store.webp');
-  background-position: center, right center;
-  background-size: cover;
+  background: #071528;
 }
 
 .premium-hero.repair-hero {
@@ -601,7 +599,7 @@ svg {
 
   .premium-hero.home-hero,
   .premium-hero.repair-hero {
-    background-position: center, 62% center;
+    background-position: center;
   }
 
   .hero-media,

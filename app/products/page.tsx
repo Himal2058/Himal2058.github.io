@@ -36,6 +36,19 @@ export default function ProductsPage() {
         </div>
       </section>
 
+      {/* Decorative banner */}
+      <section className="relative mt-6 aspect-[16/9] overflow-hidden rounded-card border border-line bg-ink">
+        <Image
+          src="/images/hero-chip-circuit.webp"
+          alt="Glowing circuit board representing the electronics we stock"
+          fill
+          priority
+          sizes="(min-width: 1024px) 70vw, 100vw"
+          className="object-cover opacity-70"
+        />
+        <div className="absolute inset-0 bg-gradient-to-t from-ink/90 via-ink/30 to-transparent" />
+      </section>
+
       <section className="container-page pt-7 md:pt-9" aria-label="Shop product categories">
         <div className="grid gap-4 sm:grid-cols-3">
           {productCollections.map(collection => (

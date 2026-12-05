@@ -48,7 +48,7 @@ export const blogTopics: BlogPost[] = [
     isPillar: true,
     readTime: "6 min read",
     publishedDate: "2026-03-15",
-    image: "/images/repair.jpg",
+    image: "/images/shop-interior.webp",
     excerpt: "Before assuming the battery or the board is gone, test the cable, the adapter and the port. Most charging faults turn out to be one of those.",
     content: `
 A phone that will not charge is one of the most common things we see at the counter. In most cases it is not the board. It is the cable, the lint in the port, or the adapter. Here is the order we check things in, and you can do the first two steps at home.
@@ -266,7 +266,7 @@ A new battery costs रू 1,200 to 4,500 depending on the model. It is worth it
     isPillar: false,
     readTime: "5 min read",
     publishedDate: "2026-03-08",
-    image: "/images/repair 4.jpg",
+    image: "/images/shop-bench.webp",
     excerpt: "Excessive heat damages battery health and processor performance. Discover how to identify whether your phone heat is software-related or a hardware fault.",
     content: `
 Some warmth is normal when charging or gaming. Real overheating — the phone becomes too hot to hold, or shuts down to protect itself — is a problem. Here is how to tell them apart and what to do.

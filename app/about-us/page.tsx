@@ -65,7 +65,7 @@ export default function AboutUsPage() {
       {/* Hero image */}
       <section className="relative mt-6 aspect-[16/9] overflow-hidden rounded-card border border-line bg-white">
         <Image
-          src="/images/repair.jpg"
+          src="/images/shop-interior.webp"
           alt="Himal Product and Services repair workshop bench"
           fill
           priority

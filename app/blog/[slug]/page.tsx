@@ -19,6 +19,7 @@ import { CtaBand } from '@/components/CtaBand';
 import { JsonLd, getArticleSchema, getFAQSchema } from '@/components/JsonLd';
 import { contextualInternalLinks } from '@/data/internalLinks';
 import { renderMarkdownLite } from '@/lib/markdown';
+import { ListenToGuide, TranslateToNepaliButton } from '@/components/LanguageTools';
 
 interface Props {
   params: Promise<{ slug: string }>;
@@ -125,6 +126,11 @@ export default async function BlogPostPage({ params }: Props) {
           <h1 className="display-1 mt-2 text-balance">{post.h1}</h1>
           <p className="lede mt-3">{post.excerpt}</p>
 
+          <div className="mt-4 flex flex-wrap gap-2">
+            <TranslateToNepaliButton />
+            <ListenToGuide targetId="guide-article" />
+          </div>
+
           <div className="mt-5 flex flex-wrap items-center gap-x-5 gap-y-2 border-y border-line py-2.5 text-xs text-muted">
             <span className="inline-flex items-center gap-1.5">
               <PenLine className="size-3.5" aria-hidden="true" />
@@ -169,11 +175,12 @@ export default async function BlogPostPage({ params }: Props) {
           <div className="min-w-0">
             {post.content ? (
               <div
+                id="guide-article"
                 className="prose-page"
                 dangerouslySetInnerHTML={{ __html: renderMarkdownLite(post.content) }}
               />
             ) : (
-              <div className="space-y-6">
+              <div id="guide-article" className="space-y-6">
                 <div className="rounded-card border border-line bg-surface p-4">
                   <p className="text-sm font-semibold text-ink">Quick answer</p>
                   <p className="mt-1 text-sm leading-6 text-ink-soft">{post.problemSolved}</p>

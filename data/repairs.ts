@@ -176,7 +176,7 @@ export const repairServices: RepairService[] = [
       }
     ],
     ctaText: "Bring a wet phone for emergency check",
-    image: "/images/repair 4.jpg"
+    image: "/images/shop-bench.webp"
   },
   {
     id: "repair-software",
@@ -281,7 +281,7 @@ export const repairServices: RepairService[] = [
       }
     ],
     ctaText: "Check Android repair availability",
-    image: "/images/repair.jpg"
+    image: "/images/shop-interior.webp"
   }
 ];
 

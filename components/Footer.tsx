@@ -9,6 +9,7 @@ const shopLinks = [
   { href: '/gadgets-accessories', label: 'Gadgets and accessories' },
   { href: '/smart-home', label: 'Smart home' },
   { href: '/power-banks', label: 'Power banks' },
+  { href: '/mobile-phone-comparison-nepal', label: 'Compare phones in Nepal' },
   { href: '/offers', label: 'Offers' },
   { href: '/products', label: 'All products' }
 ];
@@ -16,6 +17,7 @@ const shopLinks = [
 const repairLinks = [
   { href: '/electronic-device-repair-itahari', label: 'Electronics repair in Itahari' },
   { href: '/electronics-repair', label: 'Electronics repair' },
+  { href: '/computer-robotics-services', label: 'PC, laptop & robotics support' },
   { href: '/mobile-repair', label: 'All repairs' },
   { href: '/mobile-repair/screen-replacement', label: 'Screen replacement' },
   { href: '/mobile-repair/battery-replacement', label: 'Battery replacement' },

@@ -11,7 +11,7 @@ import { CtaBand } from '@/components/CtaBand';
 import { JsonLd } from '@/components/JsonLd';
 
 const cityImages: Record<string, string> = {
-  itahari: '/images/repair.jpg',
+  itahari: '/images/shop-interior.webp',
   'sundarharaincha-morang': '/images/electronics-board-diagnostics.jpg',
   dharan: '/images/phone-lineup.jpg',
   biratnagar: '/images/repair 6.jpg'
@@ -102,7 +102,7 @@ export default async function ServiceLocationDetailPage({ params }: Props) {
           {/* Hero image */}
           <section className="mt-6 aspect-[16/9] overflow-hidden rounded-card border border-line bg-white">
             <Image
-              src={cityImages[slug] ?? '/images/repair.jpg'}
+              src={cityImages[slug] ?? '/images/shop-interior.webp'}
               alt={`Himal workshop serving ${location.name}`}
               fill
               priority
