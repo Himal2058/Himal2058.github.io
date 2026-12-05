@@ -1,6 +1,6 @@
 import React from 'react';
 import Link from 'next/link';
-import { MapPin, ArrowRight } from 'lucide-react';
+import { MapPin, ArrowRight, Video } from 'lucide-react';
 import { siteConfig } from '@/data/siteConfig';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { CtaBand } from '@/components/CtaBand';
@@ -118,6 +118,23 @@ export default function AboutUsPage() {
               </span>
               <ArrowRight className="ml-auto mt-0.5 size-4 shrink-0 text-muted" aria-hidden="true" />
             </Link>
+
+            <a
+              href={siteConfig.social.youtube}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Watch Himal Product and Services on YouTube"
+              className="flex min-h-16 items-start gap-3 rounded-card border border-line bg-surface p-4 hover:border-line-strong"
+            >
+              <Video className="mt-0.5 size-5 shrink-0 text-brand-700" aria-hidden="true" />
+              <span>
+                <span className="block text-sm font-medium text-ink">See the workshop on YouTube</span>
+                <span className="mt-0.5 block text-xs leading-5 text-muted">
+                  Repair work, shop visits and customer questions from the team behind this site.
+                </span>
+              </span>
+              <ArrowRight className="ml-auto mt-0.5 size-4 shrink-0 text-muted" aria-hidden="true" />
+            </a>
           </div>
         </div>
       </section>
