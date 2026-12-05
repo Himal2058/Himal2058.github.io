@@ -55,6 +55,19 @@ export default function PrivacyPolicyPage() {
         <p>
           Email <strong>{siteConfig.email}</strong> or call <strong>{siteConfig.phone}</strong>.
         </p>
+
+        <h2>How long we keep it</h2>
+        <p>
+          Message and repair details are kept only as long as needed to complete the repair or order,
+          then removed from the shop&rsquo;s working inbox. WhatsApp keeps its own copy under its own
+          terms.
+        </p>
+
+        <h2>Your rights</h2>
+        <p>
+          You can ask for a copy of the details you gave us, or ask us to delete them, by emailing
+          <strong>{siteConfig.email}</strong> or calling <strong>{siteConfig.phone}</strong>.
+        </p>
       </LegalPage>
     </>
   );

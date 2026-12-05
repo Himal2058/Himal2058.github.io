@@ -146,6 +146,24 @@ export default async function ServiceLocationDetailPage({ params }: Props) {
         </div>
       </section>
 
+      {/* Planning your visit */}
+      <section className="container-page pt-10">
+        <div className="rounded-card border border-line bg-surface p-5 sm:px-6">
+          <h2 className="heading-3">Planning your visit from {location.name}</h2>
+          <p className="mt-2 text-sm leading-6 text-muted">
+            Send the device brand, model and fault on WhatsApp before you travel. The shop confirms
+            whether the part is in stock and gives an estimated price range first. Most screen and
+            battery jobs are finished in 45 to 90 minutes if the part is available, so you can wait
+            or collect the same day.
+          </p>
+          <p className="mt-2 text-sm leading-6 text-muted">
+            Bring the charger and cable you normally use, the device passcode if a screen or battery
+            test is needed, and the VAT bill if you are claiming warranty. Do not share your passcode
+            unless the technician explains why it is needed for a specific test.
+          </p>
+        </div>
+      </section>
+
       {/* Quick paths */}
       <section className="container-page pt-10">
         <div className="divide-y divide-line border-y border-line">

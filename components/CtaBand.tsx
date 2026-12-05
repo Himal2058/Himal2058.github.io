@@ -32,7 +32,7 @@ export function CtaBand({
               href={getWhatsAppLink(whatsappMessage)}
               target="_blank"
               rel="noopener noreferrer"
-              aria-label={`WhatsApp about ${title}`}
+              aria-label="WhatsApp"
               className="btn-outline"
             >
               <MessageSquare className="size-4" aria-hidden="true" />

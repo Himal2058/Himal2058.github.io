@@ -62,6 +62,24 @@ export default function ServiceAreasPage() {
         </div>
       </section>
 
+      {/* Delivery promise */}
+      <section className="container-page pt-8">
+        <div className="grid gap-4 md:grid-cols-3 text-sm">
+          <div className="p-3 rounded-card border border-line bg-surface">
+            <p className="text-xs font-semibold text-ink">Same day</p>
+            <p className="mt-1 text-muted leading-5">Orders confirmed before 1:00 PM leave the same afternoon.</p>
+          </div>
+          <div className="p-3 rounded-card border border-line bg-surface">
+            <p className="text-xs font-semibold text-ink">Courier to Nepal</p>
+            <p className="mt-1 text-muted leading-5">All seven provinces; timing confirmed before you book.</p>
+          </div>
+          <div className="p-3 rounded-card border border-line bg-surface">
+            <p className="text-xs font-semibold text-ink">Price first</p>
+            <p className="mt-1 text-muted leading-5">Estimate agreed before any part is ordered or repair starts.</p>
+          </div>
+        </div>
+      </section>
+
       {/* Nationwide */}
       <section className="container-page pt-8">
         <div className="rounded-card border border-line bg-surface px-5 py-5 sm:px-6">

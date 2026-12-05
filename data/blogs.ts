@@ -113,7 +113,7 @@ We test the phone on a USB power meter to see the actual voltage and current. A 
     updatedDate: "2026-12-04",
     seoTitle: "Cracked Screen Repair Nepal: Glass vs Display Cost",
     seoDescription: "Cracked display or dead touch? Learn how to tell glass damage from a broken panel, what a display change costs in Nepal, and when a repair is worth it.",
-    image: "/images/screen-replacement.jfif",
+    image: "/images/screen-replacement.jpg",
     excerpt: "A cracked screen is not always a full replacement. Here is how to tell whether it is the glass or the panel, what a display change costs in Nepal, and when repairing is worth it.",
     content: `
 A cracked screen is the most common repair we do. What matters for the price is not how big the crack looks, but which layer broke.

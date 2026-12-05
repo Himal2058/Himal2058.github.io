@@ -75,6 +75,13 @@ export default function WarrantyPage() {
           Bring the bill if you have it, but we can also look up a sale by phone number. A phone bought
           elsewhere is not covered here.
         </p>
+
+        <h2>How long a claim takes</h2>
+        <p>
+          Most shop-warranty claims are resolved in 3 to 7 working days once the product reaches the
+          bench. Manufacturer service-centre claims for smartphones can take longer, depending on the
+          brand and part availability. We will give you a date when you drop the product off.
+        </p>
       </LegalPage>
     </>
   );

@@ -55,6 +55,18 @@ export default function TermsAndConditionsPage() {
           Repaired devices are held for 60 days after we tell you they are ready. After that we may sell the
           parts to recover the bench cost, and we will tell you before that happens.
         </p>
+
+        <h2>Order changes and cancellation</h2>
+        <p>
+          An order can be changed before the part is ordered or the item is dispatched. Once a screen or
+          battery is fitted for your device, it cannot be returned unless the fault is ours.
+        </p>
+
+        <h2>Questions and complaints</h2>
+        <p>
+          Email <strong>{siteConfig.email}</strong>, call <strong>{siteConfig.phone}</strong>, or visit the
+          counter at <strong>{siteConfig.address.street}, {siteConfig.address.city}</strong>.
+        </p>
       </LegalPage>
     </>
   );

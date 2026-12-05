@@ -68,6 +68,18 @@ export default function RepairPolicyPage() {
           We hold a repaired device for up to 60 days after we tell you it is ready. Bring the intake slip or
           show the WhatsApp confirmation when you collect it.
         </p>
+
+        <h2>Backing up before you leave the device</h2>
+        <p>
+          Back up photos and contacts where possible before drop-off. Bench work does not touch your storage,
+          but accidents can happen during any hardware repair.
+        </p>
+
+        <h2>If you decline the estimate</h2>
+        <p>
+          The first bench check is free. If you decide not to proceed, you take the device back with no charge
+          for the diagnosis.
+        </p>
       </LegalPage>
     </>
   );

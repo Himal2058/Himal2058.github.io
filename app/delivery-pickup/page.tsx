@@ -38,6 +38,12 @@ export default function DeliveryPickupPage() {
 
         <h2>Pickup at the shop</h2>
         <p>You can collect an order or repaired device at <strong>{siteConfig.address.street}, {siteConfig.address.city}</strong>. Confirm the item is ready before travelling.</p>
+
+        <h2>Payment on delivery</h2>
+        <p>Cash on delivery is available in Itahari, Sundarharaincha, Dharan and Biratnagar. Courier orders outside these towns are confirmed with payment terms before dispatch.</p>
+
+        <h2>When you collect</h2>
+        <p>Bring a photo ID and the order confirmation message when you collect at the counter. The shop will show you the item and let you test it before you pay.</p>
       </LegalPage>
     </>
   );

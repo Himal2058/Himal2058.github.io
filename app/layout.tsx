@@ -112,7 +112,7 @@ export default function RootLayout({
         <link rel="icon" href={siteAsset("/logo.jpg")} />
         <link rel="preconnect" href="https://www.googletagmanager.com" />
       </head>
-      <body className="flex min-h-screen flex-col bg-canvas text-ink antialiased">
+      <body className="flex min-h-screen flex-col bg-canvas text-ink antialiased pb-24 sm:pb-0">
         <AnalyticsLoader />
         <a href="#main-content" className="skip-link">
           Skip to main content

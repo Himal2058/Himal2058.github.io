@@ -156,7 +156,7 @@ export function Header({ searchIndex }: { searchIndex: SearchItem[] }) {
               href={getWhatsAppLink('Hello Himal Product & Services, I would like to ask about your services.')}
               target="_blank"
               rel="noopener noreferrer"
-              aria-label="Message the shop on WhatsApp from the header"
+              aria-label="WhatsApp"
               className="hidden items-center gap-1.5 hover:text-ink sm:inline-flex"
             >
               <MessageSquare className="size-3.5" aria-hidden="true" />
@@ -169,7 +169,7 @@ export function Header({ searchIndex }: { searchIndex: SearchItem[] }) {
       <header className="sticky top-0 z-50 border-b border-line bg-white">
         <div className="container-page flex h-[4.5rem] items-center justify-between gap-4">
           {/* Brand */}
-          <Link href="/" className="flex shrink-0 items-center gap-3" aria-label={`${siteConfig.shortName} home`}>
+          <Link href="/" className="flex shrink-0 items-center gap-3" aria-label={`${siteConfig.shortName} – Mobile repair and electronics, Itahari`}>
             <span className="relative size-10 overflow-hidden rounded border border-line">
               <Image
                 src={siteAsset('/logo.jpg')}

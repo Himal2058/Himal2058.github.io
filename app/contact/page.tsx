@@ -75,6 +75,30 @@ export default function ContactPage() {
         </div>
       </section>
 
+      {/* What to tell us */}
+      <section className="container-page pt-8">
+        <h2 className="heading-3">What to include in your message</h2>
+        <ul className="mt-2 space-y-2 text-sm leading-6 text-ink-soft max-w-2xl">
+          <li>
+            The device brand, model and approximately how old it is.
+          </li>
+          <li>
+            What is not working — for example a cracked screen, battery dying fast, no charging, or
+            no sound.
+          </li>
+          <li>
+            What happened before the fault, such as a drop, liquid exposure or a recent repair.
+          </li>
+          <li>
+            Your town or ward so we can confirm delivery or courier timing.
+          </li>
+        </ul>
+        <p className="mt-3 text-sm leading-6 text-muted max-w-2xl">
+          Photos of the fault or the model label help the bench give a more accurate estimate before
+          you travel.
+        </p>
+      </section>
+
       <div className="container-page mt-8 grid items-start gap-8 lg:grid-cols-[0.85fr_1.15fr] lg:gap-12">
         {/* Contact details */}
         <div className="space-y-4">
