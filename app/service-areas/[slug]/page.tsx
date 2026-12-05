@@ -1,3 +1,4 @@
+import Image from 'next/image';
 import React from 'react';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
@@ -8,6 +9,13 @@ import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { FAQAccordion } from '@/components/FAQAccordion';
 import { CtaBand } from '@/components/CtaBand';
 import { JsonLd } from '@/components/JsonLd';
+
+const cityImages: Record<string, string> = {
+  itahari: '/images/repair.jpg',
+  'sundarharaincha-morang': '/images/electronics-board-diagnostics.jpg',
+  dharan: '/images/phone-lineup.jpg',
+  biratnagar: '/images/repair 6.jpg'
+};
 
 interface Props {
   params: Promise<{ slug: string }>;
@@ -90,6 +98,18 @@ export default async function ServiceLocationDetailPage({ params }: Props) {
           <p className="mt-3 text-sm text-muted">
             {location.travelTime} · {location.distanceFromHub}
           </p>
+
+          {/* Hero image */}
+          <section className="mt-6 aspect-[16/9] overflow-hidden rounded-card border border-line bg-white">
+            <Image
+              src={cityImages[slug] ?? '/images/repair.jpg'}
+              alt={`Himal workshop serving ${location.name}`}
+              fill
+              priority
+              sizes="(min-width: 1024px) 70vw, 100vw"
+              className="object-cover"
+            />
+          </section>
 
           <div className="mt-5 flex flex-col gap-2 sm:flex-row">
             <a

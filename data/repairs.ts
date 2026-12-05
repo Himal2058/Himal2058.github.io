@@ -13,6 +13,7 @@ export interface RepairService {
   supportedBrands: string[];
   faqs: { question: string; answer: string }[];
   ctaText: string;
+  image: string;
 }
 
 export const repairServices: RepairService[] = [
@@ -63,7 +64,8 @@ export const repairServices: RepairService[] = [
           "At our workshop, screen replacement ranges from about रू 1,800 to रू 14,500. The price depends on the model, whether only the glass or the full panel is replaced, and whether you choose an original or aftermarket part."
       }
     ],
-    ctaText: "Book a screen inspection"
+    ctaText: "Book a screen inspection",
+    image: "/images/screen-repair-image.jfif"
   },
   {
     id: "repair-battery",
@@ -102,7 +104,8 @@ export const repairServices: RepairService[] = [
           "A fresh cell brings back full-day reliability. It will not perform better than when the phone was brand new."
       }
     ],
-    ctaText: "Check battery replacement cost"
+    ctaText: "Check battery replacement cost",
+    image: "/images/repair 2.jpg"
   },
   {
     id: "repair-charging-port",
@@ -136,7 +139,8 @@ export const repairServices: RepairService[] = [
           "Very often. Pocket lint packs at the base of the port and stops the cable clicking in. We can clean it safely in about ten minutes."
       }
     ],
-    ctaText: "Get the charging port tested"
+    ctaText: "Get the charging port tested",
+    image: "/images/repair 3.jpg"
   },
   {
     id: "repair-water-damage",
@@ -171,7 +175,8 @@ export const repairServices: RepairService[] = [
           "No. Rice does not draw moisture from inside shielded components and leaves sticky starch dust behind. Disconnect the battery and get professional cleaning as soon as you can."
       }
     ],
-    ctaText: "Bring a wet phone for emergency check"
+    ctaText: "Bring a wet phone for emergency check",
+    image: "/images/repair 4.jpg"
   },
   {
     id: "repair-software",
@@ -205,7 +210,8 @@ export const repairServices: RepairService[] = [
           "Yes. This is usually a corrupted system partition or a power-button circuit issue. Reinstalling the official firmware revives most phones."
       }
     ],
-    ctaText: "Fix software issues"
+    ctaText: "Fix software issues",
+    image: "/images/repair 5.jpg"
   },
   {
     id: "repair-iphone",
@@ -239,7 +245,8 @@ export const repairServices: RepairService[] = [
           "We transfer the True Tone code with an EEPROM programmer and keep your original front sensor flex, so Face ID keeps working."
       }
     ],
-    ctaText: "Enquire about iPhone repair"
+    ctaText: "Enquire about iPhone repair",
+    image: "/images/repair 6.jpg"
   },
   {
     id: "repair-android",
@@ -273,7 +280,8 @@ export const repairServices: RepairService[] = [
           "We stock common screens, batteries and charging ports for popular models from the last four to five years. Rare parts arrive within 24 to 48 hours."
       }
     ],
-    ctaText: "Check Android repair availability"
+    ctaText: "Check Android repair availability",
+    image: "/images/repair.jpg"
   }
 ];
 

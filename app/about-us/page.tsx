@@ -1,3 +1,4 @@
+import Image from 'next/image';
 import React from 'react';
 import Link from 'next/link';
 import { MapPin, ArrowRight, Video } from 'lucide-react';
@@ -59,6 +60,18 @@ export default function AboutUsPage() {
             and Biratnagar. There is a repair bench at the back and a shop at the front.
           </p>
         </div>
+      </section>
+
+      {/* Hero image */}
+      <section className="relative mt-6 aspect-[16/9] overflow-hidden rounded-card border border-line bg-white">
+        <Image
+          src="/images/repair.jpg"
+          alt="Himal Product and Services repair workshop bench"
+          fill
+          priority
+          sizes="(min-width: 1024px) 70vw, 100vw"
+          className="object-cover"
+        />
       </section>
 
       {/* Story */}

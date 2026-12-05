@@ -1,3 +1,4 @@
+import Image from 'next/image';
 import React from 'react';
 import Link from 'next/link';
 import { MessageSquare, Phone, ArrowLeft, ArrowRight } from 'lucide-react';
@@ -36,6 +37,18 @@ When can I bring the phone in?`;
           ]}
         />
       </div>
+
+      {/* Hero image */}
+      <section className="relative mt-6 aspect-[16/9] overflow-hidden rounded-card border border-line bg-white">
+        <Image
+          src={service.image}
+          alt={service.title}
+          fill
+          priority
+          sizes="(min-width: 1024px) 70vw, 100vw"
+          className="object-cover"
+        />
+      </section>
 
       {/* Intro */}
       <section className="border-b border-line bg-surface">

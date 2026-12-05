@@ -1,3 +1,4 @@
+import Image from 'next/image';
 import React from 'react';
 import Link from 'next/link';
 import { ArrowRight } from 'lucide-react';
@@ -29,6 +30,18 @@ export default function ServiceAreasPage() {
             Biratnagar the same day, and courier covers the rest of Nepal.
           </p>
         </div>
+      </section>
+
+      {/* Hero image */}
+      <section className="relative mt-6 aspect-[16/9] overflow-hidden rounded-card border border-line bg-white">
+        <Image
+          src="/images/electronics-board-diagnostics.jpg"
+          alt="Workshop bench with electronics diagnostics tools"
+          fill
+          priority
+          sizes="(min-width: 1024px) 70vw, 100vw"
+          className="object-cover"
+        />
       </section>
 
       {/* Locations */}
