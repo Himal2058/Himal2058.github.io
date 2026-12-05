@@ -32,6 +32,7 @@ export interface SiteConfig {
     facebook: string;
     hamrobazaar: string;
     youtube: string;
+    youtubeChannelId: string;
     googleBusinessProfile: string;
   };
   policies: {
@@ -77,7 +78,8 @@ export const siteConfig: SiteConfig = {
   social: {
     facebook: "https://www.facebook.com/profile.php?id=61559803791585",
     hamrobazaar: "https://hamrobazaar.com/user/himal-products-and-service/77E0E07E-1BB2-4D56-B781-13DF38977DB5",
-    youtube: "https://www.youtube.com/@himalbhattarai-2058",
+    youtube: "https://www.youtube.com/channel/UC6Qddn_Avta58J1qGoAv48Q",
+    youtubeChannelId: "UC6Qddn_Avta58J1qGoAv48Q",
     googleBusinessProfile: "https://maps.app.goo.gl/rmAFNjCPzSJfZRxi8"
   },
   policies: {
