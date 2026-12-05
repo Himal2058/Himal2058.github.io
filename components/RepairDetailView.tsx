@@ -7,6 +7,7 @@ import { siteConfig, getWhatsAppLink } from '@/data/siteConfig';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { FAQAccordion } from '@/components/FAQAccordion';
 import { JsonLd, getServiceSchema } from '@/components/JsonLd';
+import { ScrollAutoplayVideo } from '@/components/ScrollAutoplayVideo';
 
 interface Props {
   service: RepairService;
@@ -115,6 +116,19 @@ When can I bring the phone in?`;
             ))}
           </ol>
         </section>
+
+        {service.slug === 'screen-replacement' && (
+          <section className="pt-8" aria-label="Phone screen repair demonstration">
+            <p className="eyebrow">Screen repair in progress</p>
+            <h2 className="heading-3 mb-3 mt-1">See how our technician handles a phone repair</h2>
+            <ScrollAutoplayVideo
+              src="/himal-phone-repair-demo.mp4"
+              poster="/himal-workshop-repair-bench.webp"
+              title="Himal Electronics technician repairing a smartphone"
+              caption="A short view of smartphone repair work at Himal Electronics."
+            />
+          </section>
+        )}
 
         {/* Price note */}
         <section className="pt-8">

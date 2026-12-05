@@ -166,7 +166,7 @@ export function Header({ searchIndex }: { searchIndex: SearchItem[] }) {
         </div>
       </div>
 
-      <header className="sticky top-0 z-50 border-b border-line bg-white">
+      <header className="site-header-glass sticky top-0 z-50 border-b border-line bg-white">
         <div className="container-page flex h-[4.5rem] items-center justify-between gap-4">
           {/* Brand */}
           <Link href="/" className="flex shrink-0 items-center gap-3" aria-label={`${siteConfig.shortName} Mobile repair and electronics, Itahari`}>

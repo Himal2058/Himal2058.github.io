@@ -43,7 +43,7 @@ export function FloatingWhatsApp() {
   return (
     <div className="fixed bottom-[max(1.25rem,env(safe-area-inset-bottom))] left-4 right-4 z-50 sm:left-auto sm:right-6">
       {open && (
-        <section aria-label="Customer help" className="mb-3 w-[min(22rem,calc(100vw-2rem))] overflow-hidden rounded-2xl border border-line bg-white shadow-[0_24px_80px_-24px_rgba(16,24,40,0.45)]">
+        <section aria-label="Customer help" className="support-glass mb-3 w-[min(22rem,calc(100vw-2rem))] overflow-hidden rounded-2xl border border-line bg-white shadow-[0_24px_80px_-24px_rgba(16,24,40,0.45)]">
           <div className="flex items-start justify-between gap-3 bg-brand-950 p-4 text-white">
             <div className="flex items-center gap-3">
               <span className="grid size-10 place-items-center rounded-xl bg-white/10"><MessageCircle className="size-5" aria-hidden="true" /></span>

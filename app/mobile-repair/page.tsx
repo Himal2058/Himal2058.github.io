@@ -15,6 +15,7 @@ import { FAQAccordion } from '@/components/FAQAccordion';
 import { GuideCard } from '@/components/GuideCard';
 import { CtaBand } from '@/components/CtaBand';
 import { JsonLd, getServiceSchema } from '@/components/JsonLd';
+import { ScrollAutoplayVideo } from '@/components/ScrollAutoplayVideo';
 
 export const metadata = {
   title: 'Phone Repair in Itahari & Morang | Himal Electronics',
@@ -135,6 +136,20 @@ export default function MobileRepairPage() {
             </li>
           ))}
         </ol>
+      </section>
+
+      <section className="container-page pt-8" aria-label="Phone repair video">
+        <div className="mb-3">
+          <p className="eyebrow">A look at the repair bench</p>
+          <h2 className="heading-3 mt-1">See a smartphone repair in progress</h2>
+        </div>
+        <ScrollAutoplayVideo
+          className="max-w-3xl"
+          src="/himal-phone-repair-demo.mp4"
+          poster="/himal-workshop-repair-bench.webp"
+          title="Himal Electronics technician repairing a smartphone"
+          caption="A short demonstration from the Himal electronics workshop."
+        />
       </section>
 
       {/* Diagnostic imagery */}

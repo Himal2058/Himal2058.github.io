@@ -27,18 +27,15 @@ import { GoogleReviews } from '@/components/GoogleReviews';
 import { getGoogleBusinessData } from '@/lib/google-business-profile';
 import { manualGoogleReviews } from '@/data/google-reviews';
 import { canonicalMetadata } from '@/lib/seo';
+import { ScrollAutoplayVideo } from '@/components/ScrollAutoplayVideo';
 
 export const revalidate = 86400;
 
 const localWorkshopPhotos = [
-  { image: '/images/electronics-board-diagnostics.jpg', alt: 'Repair bench at Himal Product and Services' },
-  { image: '/repair-studio.webp', alt: 'Workshop interior at Himal Product and Services' },
-  { image: '/images/repair 2.jpg', alt: 'Phone repair bench in Sundarharaincha' },
-  { image: '/images/repair 3.jpg', alt: 'Technician working on mobile repair' },
-  { image: '/images/repair 4.jpg', alt: 'Mobile repair workshop tools' },
-  { image: '/images/repair 5.jpg', alt: 'Repair tools and equipment' },
-  { image: '/images/repair 6.jpg', alt: 'Workshop counter at Himal Electronics' },
-  { image: '/images/samsung-galaxy-a15.jpg', alt: 'Samsung phone repair at Himal Electronics' },
+  { image: '/himal-workshop-repair-bench.webp', alt: 'Electronics repair bench with diagnostic tools at Himal Product and Services' },
+  { image: '/himal-electronics-store.webp', alt: 'Electronics shop display with phones, speakers and smart devices' },
+  { image: '/himal-electronics-brand-visual.webp', alt: 'Himal electronics brand artwork with circuit details' },
+  { image: '/himal-electronics-brand-emblem.webp', alt: 'Himal electronics emblem artwork' },
 ];
 
 export const metadata = {
@@ -150,7 +147,7 @@ export default async function Home() {
   return (
     <div>
       {/* Intro */}
-      <section className="premium-hero border-b border-line">
+      <section className="premium-hero home-hero border-b border-line">
         <div className="container-page py-12 md:py-20">
           <div className="grid items-center gap-9 lg:grid-cols-[1fr_1fr] lg:gap-14">
             <div className="hero-content">
@@ -198,23 +195,6 @@ export default async function Home() {
               </div>
             </div>
 
-            <div className="hero-media relative aspect-[5/4] overflow-hidden rounded-[1.75rem] border border-white/80 bg-canvas">
-              <Image
-                src={siteAsset('/repair-studio.webp')}
-                alt="Phone repair bench at Himal Product and Services"
-                fill
-                priority
-                sizes="(min-width: 1024px) 40vw, 100vw"
-                className="hero-photo object-cover"
-              />
-              <div className="hero-image-caption">
-                <span className="hero-image-caption-mark overflow-hidden bg-white p-0.5">
-                  <Image src={siteAsset('/logo.jpg')} alt="Himal Product & Services logo" width={40} height={40} className="size-full rounded-lg object-cover" />
-                </span>
-                <span><strong>Himal Product & Services</strong><small>Repair workshop · Sundarharaincha, Morang</small></span>
-              </div>
-              <span className="hero-image-tag"><span className="hero-image-tag-dot" /> REPAIR STUDIO</span>
-            </div>
           </div>
         </div>
       </section>
@@ -363,9 +343,9 @@ export default async function Home() {
             <p className="mt-2 text-sm leading-6 text-muted">These workshop and device photos help you understand the diagnosis and repair environment before you visit. Exact repair options depend on inspection and parts availability.</p>
           </div>
           <div className="mt-6 grid gap-4 sm:grid-cols-3">
-            <figure className="card overflow-hidden"><div className="relative aspect-[4/3]"><Image src={siteAsset('/images/repair 2.jpg')} alt="Technician checking an electronics circuit board" fill sizes="(min-width: 1024px) 30vw, 100vw" className="object-cover" /></div><figcaption className="p-3 text-sm text-muted">Circuit board diagnosis</figcaption></figure>
-            <figure className="card overflow-hidden"><div className="relative aspect-[4/3]"><Image src={siteAsset('/images/repair 3.jpg')} alt="Electronics board testing with diagnostic equipment" fill sizes="(min-width: 1024px) 30vw, 100vw" className="object-cover" /></div><figcaption className="p-3 text-sm text-muted">Bench testing</figcaption></figure>
-            <figure className="card overflow-hidden"><div className="relative aspect-[4/3]"><Image src={siteAsset('/images/repair.jpg')} alt="Small electronic devices and components prepared for repair" fill sizes="(min-width: 1024px) 30vw, 100vw" className="object-cover" /></div><figcaption className="p-3 text-sm text-muted">Small device repair</figcaption></figure>
+            <figure className="card overflow-hidden"><div className="relative aspect-[4/3]"><Image src="/himal-workshop-repair-bench.webp" alt="Repair bench with microscope, meters and precision tools at Himal Electronics" fill quality={78} sizes="(min-width: 1024px) 30vw, 100vw" className="object-cover" /></div><figcaption className="p-3 text-sm text-muted">Repair bench and diagnostic tools</figcaption></figure>
+            <figure className="card overflow-hidden"><div className="relative aspect-[4/3]"><Image src="/himal-electronics-store.webp" alt="Phones, speakers and smart devices displayed inside the electronics shop" fill quality={78} sizes="(min-width: 1024px) 30vw, 100vw" className="object-cover" /></div><figcaption className="p-3 text-sm text-muted">Shop display and electronics range</figcaption></figure>
+            <figure className="card overflow-hidden"><div className="relative aspect-[4/3]"><Image src="/himal-electronics-brand-visual.webp" alt="Himal electronics themed circuit artwork" fill quality={78} sizes="(min-width: 1024px) 30vw, 100vw" className="object-cover" /></div><figcaption className="p-3 text-sm text-muted">Himal electronics identity</figcaption></figure>
           </div>
         </div>
       </section>
@@ -620,6 +600,7 @@ export default async function Home() {
                           src={item.image}
                           alt={item.alt}
                           fill
+                          quality={76}
                           sizes="(min-width: 1024px) 25vw, (min-width: 640px) 33vw, 50vw"
                           className="object-cover transition-transform duration-500 group-hover:scale-105"
                         />
@@ -632,6 +613,13 @@ export default async function Home() {
               )}
             </div>
           </div>
+          <ScrollAutoplayVideo
+            className="mt-8 lg:mt-10"
+            src="/himal-phone-repair-demo.mp4"
+            poster="/himal-workshop-repair-bench.webp"
+            title="Himal Electronics technician repairing a smartphone"
+            caption="Watch a short demonstration of smartphone repair work at our Sundarharaincha workshop."
+          />
         </div>
       </section>
 
