@@ -9,8 +9,8 @@ import { RepairQuickStart } from '@/components/RepairQuickStart';
 import { ScrollAutoplayVideo } from '@/components/ScrollAutoplayVideo';
 
 export const metadata = {
-  title: 'Electronic Device Repair Service in Itahari | Himal Electronics',
-  description: 'Reliable electronic device repair service near Itahari for mobile phones, speakers, TVs, toys, gadgets and household electronics. Get a clear estimate before repair.',
+  title: 'Electronic Repair Near Itahari | Himal Electronics',
+  description: 'Looking for electronic repair near Itahari? Himal assesses phones, speakers, TVs, toys, gadgets and small household electronics in Sundarharaincha, Morang. Ask for an estimate.',
   alternates: { canonical: `${siteConfig.siteUrl}/electronic-device-repair-itahari` }
 };
 
@@ -29,9 +29,9 @@ const steps = [
 ];
 
 const faqs = [
-  { question: 'Where is your electronic repair shop near Itahari?', answer: 'Himal Product & Services is at Sundarharaincha-4, Morang, serving Itahari, Sunsari, Morang, Dharan and Biratnagar. Open the map link for exact directions.' },
+  { question: 'Where is your electronics repair shop near Itahari?', answer: 'Himal Product & Services is at Sundarharaincha-4, Morang, serving Itahari, Sunsari, Morang, Dharan and Biratnagar. Open the map link for exact directions.' },
   { question: 'What electronic devices do you repair?', answer: 'We assess mobile phones, tablets, Bluetooth speakers, earbuds, headphones, TVs, toys, smartwatches, chargers, power banks, gadgets and other small household electronics.' },
-  { question: 'Can I get a repair price before visiting?', answer: 'Yes. Send the device brand, model, fault and a photo. We can give an initial range, then confirm the final price after inspection.' },
+  { question: 'Can I get an electronics repair estimate before visiting?', answer: 'Yes. Send the device brand, model, fault and a photo. We can give an initial range, then confirm the final price after inspection.' },
   { question: 'Do you provide service outside Itahari?', answer: 'We accept enquiries across Nepal. Local customers can visit the workshop; courier and delivery options are confirmed by phone or WhatsApp.' }
 ];
 

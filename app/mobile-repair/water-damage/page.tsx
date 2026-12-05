@@ -4,8 +4,8 @@ import { RepairDetailView } from '@/components/RepairDetailView';
 import { notFound } from 'next/navigation';
 
 export const metadata = {
-  title: 'Mobile Water Damage Repair & Data Recovery in Itahari',
-  description: 'Emergency smartphone water damage treatment in Itahari, Sunsari. Ultrasonic motherboard cleaning and short-circuit repair to revive wet phones.',
+  title: 'Phone Water Damage Repair Near Itahari | Himal',
+  description: 'Ask about phone water-damage assessment near Itahari. Turn the device off, do not charge it, and contact Himal to confirm whether workshop inspection is available.',
   alternates: { canonical: 'https://himalelectronics.vercel.app/mobile-repair/water-damage' }
 };
 

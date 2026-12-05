@@ -1,15 +1,14 @@
 import React from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
-import { products } from '@/data/products';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { ProductCatalogue } from '@/components/ProductCatalogue';
 import { CtaBand } from '@/components/CtaBand';
 
 export const metadata = {
-  title: 'Products in Stock',
+  title: 'Electronics Shop in Itahari | Phones, Gadgets & Accessories',
   description:
-    'Everything on the shelf at Himal Product and Services in Itahari: smartphones, earbuds, chargers, smart home devices and power banks.',
+    'Shop electronics and mobile accessories at Himal Product and Services near Itahari: smartphones, earbuds, chargers, smart-home devices and power banks. Ask us to confirm stock and price.',
   alternates: { canonical: 'https://himalelectronics.vercel.app/products' }
 };
 
@@ -28,10 +27,9 @@ export default function ProductsPage() {
 
       <section className="border-b border-line bg-surface">
         <div className="container-page py-8 md:py-10">
-          <h1 className="display-1">Products in stock</h1>
+          <h1 className="display-1">Electronics, phones and gadgets in Itahari</h1>
           <p className="lede mt-3 max-w-2xl">
-            {products.length} items currently held at the shop. Prices include VAT, and the warranty is
-            handled at the counter, not through a call centre.
+            Browse phones, audio, chargers, smart-home devices and power banks from our shop near Itahari. Ask us to confirm live availability, price, VAT bill and warranty before ordering.
           </p>
         </div>
       </section>

@@ -7,8 +7,8 @@ import { siteConfig, getWhatsAppLink } from '@/data/siteConfig';
 import { canonicalMetadata } from '@/lib/seo';
 
 export const metadata = {
-  title: 'Electronics Repair Near Itahari | Phones, TVs, Audio',
-  description: 'Electronics repair near Itahari and Sundarharaincha: phones, speakers, toys, gadgets, TVs and laptops. Workshop in Sundarharaincha-4, Morang; confirm service first.',
+  title: 'Electronics Repair Shop Near Itahari | Himal Electronics',
+  description: 'Looking for an electronics repair shop near Itahari? Ask Himal in Sundarharaincha, Morang about phone, speaker, TV, toy, gadget and laptop faults. Confirm availability first.',
   ...canonicalMetadata('/electronics-repair'),
 };
 
@@ -61,7 +61,7 @@ export default function ElectronicsRepairPage() {
 
       <section className="section">
         <div className="container-page">
-          <div className="max-w-2xl"><p className="eyebrow">Device types and symptoms</p><h2 className="display-2 mt-1">What electronics repair enquiries can the workshop assess?</h2><p className="lede mt-2">The workshop assesses the device model and reported fault before confirming availability. A listed category is an invitation to ask; parts, safety, age and damage affect whether a repair is practical.</p><p className="mt-3 text-sm leading-6 text-muted">If you are searching for electronics repair near me in Itahari, Sundarharaincha, Dharan or Biratnagar, send the model and fault first. The workshop is on the highway at Sundarharaincha-4, Morang, and local customers can visit while courier-in is confirmed case by case.</p></div>
+          <div className="max-w-2xl"><p className="eyebrow">Device types and symptoms</p><h2 className="display-2 mt-1">What electronics repair enquiries can the workshop assess?</h2><p className="lede mt-2">The workshop assesses the device model and reported fault before confirming availability. A listed category is an invitation to ask; parts, safety, age and damage affect whether a repair is practical.</p><p className="mt-3 text-sm leading-6 text-muted">If you are searching for electronics repair near me in Itahari, Sundarharaincha, Dharan or Biratnagar, send the model and fault first. The workshop is on the highway at Sundarharaincha-4, Morang, and local customers can visit while courier-in is confirmed case by case.</p><p className="mt-3 text-sm leading-6 text-muted">For an electronics repair estimate, share the device name, brand, model, symptoms and your town. We will check whether the item can be assessed at our workshop and explain the next step.</p></div>
           <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {groups.map(({ title, icon: Icon, image, alt, examples, note }) => <article key={title} className="card premium-card overflow-hidden">
               <div className="relative aspect-[16/9] overflow-hidden bg-canvas">

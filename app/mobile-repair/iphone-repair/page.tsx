@@ -4,8 +4,8 @@ import { RepairDetailView } from '@/components/RepairDetailView';
 import { notFound } from 'next/navigation';
 
 export const metadata = {
-  title: 'Apple iPhone Repair Specialist in Itahari | Screen & Battery',
-  description: 'Certified Apple iPhone repairs in Itahari, Sunsari. Precision OLED screen replacement with True Tone transfer, battery health restoration, and camera repairs.',
+  title: 'iPhone Repair Near Itahari | Screen & Battery Checks',
+  description: 'Ask Himal about iPhone repair near Itahari, including screen, battery, charging and camera faults. Repair options, parts and timing are confirmed after inspection.',
   alternates: { canonical: 'https://himalelectronics.vercel.app/mobile-repair/iphone-repair' }
 };
 

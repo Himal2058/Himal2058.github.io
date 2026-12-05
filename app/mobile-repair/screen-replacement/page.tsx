@@ -4,8 +4,8 @@ import { RepairDetailView } from '@/components/RepairDetailView';
 import { notFound } from 'next/navigation';
 
 export const metadata = {
-  title: 'Cracked Display Repair Itahari | Screen Replacement',
-  description: 'Cracked display or dead touch? Screen and glass replacement in Itahari, usually 45–90 minutes, with original or aftermarket panels and a warranty.',
+  title: 'Phone Screen Repair Near Itahari | Himal Electronics',
+  description: 'Ask about phone screen repair near Itahari for cracked displays, lines or unresponsive touch. Part options, estimate, timing and applicable warranty are confirmed first.',
   alternates: { canonical: 'https://himalelectronics.vercel.app/mobile-repair/screen-replacement' }
 };
 

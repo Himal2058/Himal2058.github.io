@@ -6,8 +6,8 @@ import { siteConfig, getWhatsAppLink } from '@/data/siteConfig';
 import { canonicalMetadata } from '@/lib/seo';
 
 export const metadata = {
-  title: 'Laptop & PC Repair, Setup, Coding and Robotics | Morang',
-  description: 'Ask Himal Product & Services in Sundarharaincha, Morang about PC and laptop repair or setup, coding help and robotics projects. Confirm scope and availability first.',
+  title: 'Laptop & Computer Repair in Morang | Himal Electronics',
+  description: 'Looking for laptop or computer repair near Itahari? Ask Himal in Sundarharaincha, Morang about laptop and PC faults, setup, coding help and robotics projects. Confirm availability first.',
   ...canonicalMetadata('/computer-robotics-services')
 };
 

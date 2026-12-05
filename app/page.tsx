@@ -39,9 +39,9 @@ const localWorkshopPhotos = [
 ];
 
 export const metadata = {
-  title: 'Phone & Electronics Repair Itahari | Himal Electronics',
+  title: 'Electronics Repair & Phone Shop Near Itahari | Himal',
   description:
-    'Battery repair and electronic device service in Sundarharaincha, Morang. Fast phone repair with MDMS registered devices and warranty.',
+    'Himal Product & Services in Sundarharaincha, Morang offers phone and electronics repair enquiries, smartphones, gadgets and accessories. Ask about the fault, stock and price.',
   ...canonicalMetadata('/'),
 };
 

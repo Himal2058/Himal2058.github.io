@@ -18,9 +18,9 @@ import { JsonLd, getServiceSchema } from '@/components/JsonLd';
 import { ScrollAutoplayVideo } from '@/components/ScrollAutoplayVideo';
 
 export const metadata = {
-  title: 'Phone Repair in Itahari & Morang | Himal Electronics',
+  title: 'Mobile Phone Repair in Itahari & Morang | Himal',
   description:
-    'Phone repair in Sundarharaincha, Morang near Itahari. Screen, battery, charging and water-damage diagnostics. Ask first about courier-in from elsewhere in Nepal.',
+    'Mobile phone repair near Itahari: screen, battery, charging-port and water-damage diagnostics in Sundarharaincha, Morang. Ask about courier service from elsewhere in Nepal.',
   alternates: { canonical: 'https://himalelectronics.vercel.app/mobile-repair' }
 };
 
@@ -81,9 +81,9 @@ export default function MobileRepairPage() {
       {/* Intro */}
       <section className="border-b border-line bg-surface">
         <div className="container-page py-8 md:py-10">
-          <h1 className="display-1">Mobile phone repair in Itahari</h1>
+          <h1 className="display-1">Mobile phone repair in Itahari and Morang</h1>
           <p className="lede mt-3 max-w-2xl">
-            Himal Product and Services assesses phone faults at its workshop in Sundarharaincha, Morang. Share
+            Looking for a mobile repair shop near you? Himal Product and Services assesses phone faults at its workshop in Sundarharaincha, Morang. Share
             the model and symptoms before visiting; customers outside eastern Nepal should confirm courier
             intake and return arrangements with the shop first.
           </p>

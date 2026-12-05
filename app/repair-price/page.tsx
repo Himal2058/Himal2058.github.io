@@ -117,10 +117,9 @@ export default function RepairPricePage() {
       {/* Header */}
       <section className="border-b border-line bg-surface">
         <div className="container-page py-8 md:py-10">
-          <h1 className="display-1">Repair prices</h1>
+          <h1 className="display-1">Phone repair prices in Itahari and Nepal</h1>
           <p className="lede mt-3 max-w-2xl">
-            Rough ranges for the work we do most. The exact figure depends on your model and the part you
-            choose, and it is agreed with you before anything is opened.
+            Looking for phone repair cost in Nepal? These are indicative ranges for common repairs at our Morang workshop. The exact price depends on your phone model, part choice and inspection; we confirm it before work starts.
           </p>
         </div>
       </section>

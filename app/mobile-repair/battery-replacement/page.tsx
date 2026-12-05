@@ -4,8 +4,8 @@ import { RepairDetailView } from '@/components/RepairDetailView';
 import { notFound } from 'next/navigation';
 
 export const metadata = {
-  title: 'Mobile Phone Battery Replacement Itahari | 6 Months Warranty',
-  description: 'Certified smartphone battery replacement in Itahari, Sunsari. High-density batteries for Samsung, Xiaomi, and iPhone with 6 months replacement warranty.',
+  title: 'Phone Battery Replacement Near Itahari | Himal',
+  description: 'Ask about mobile phone battery replacement near Itahari for Samsung, Xiaomi, iPhone and other models. Battery availability, price and applicable warranty are confirmed first.',
   alternates: { canonical: 'https://himalelectronics.vercel.app/mobile-repair/battery-replacement' }
 };
 
