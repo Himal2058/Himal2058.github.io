@@ -13,6 +13,11 @@ const nextConfig: NextConfig = {
         destination: '/images/iphone-15.jpg',
         permanent: true,
       },
+      {
+        source: '/images/screen-repair-image.jfif',
+        destination: '/images/screen-replacement.jpg',
+        permanent: true,
+      },
     ];
   },
   ...(process.env.GITHUB_PAGES === "true"

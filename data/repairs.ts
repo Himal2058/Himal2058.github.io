@@ -65,7 +65,7 @@ export const repairServices: RepairService[] = [
       }
     ],
     ctaText: "Book a screen inspection",
-    image: "/images/screen-repair-image.jfif"
+    image: "/images/screen-replacement.jpg"
   },
   {
     id: "repair-battery",
