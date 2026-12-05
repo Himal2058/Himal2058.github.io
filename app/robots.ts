@@ -52,7 +52,7 @@ export default function robots(): MetadataRoute.Robots {
     rules: {
       userAgent: crawlers,
       allow: '/',
-      disallow: ['/api/', '/admin/', '/checkout/']
+      disallow: ['/api/', '/admin/']
     },
     sitemap: [
       `${siteConfig.siteUrl}/sitemap.xml`,

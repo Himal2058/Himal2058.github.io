@@ -28,8 +28,8 @@ export async function generateMetadata({ params }: Props) {
   }
 
   return {
-    title: location.heroTitle,
-    description: location.description,
+    title: location.seoTitle ?? location.heroTitle,
+    description: location.seoDescription ?? location.description,
     alternates: { canonical: `${siteConfig.siteUrl}/service-areas/${slug}` }
   };
 }

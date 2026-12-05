@@ -4,8 +4,8 @@ import { RepairDetailView } from '@/components/RepairDetailView';
 import { notFound } from 'next/navigation';
 
 export const metadata = {
-  title: 'Phone Screen Replacement in Itahari | AMOLED & Glass Repair',
-  description: 'Fast 45-minute smartphone screen replacement in Itahari, Sunsari. Original & OEM displays for Samsung, Redmi, iPhone, and Realme with touch warranty.',
+  title: 'Cracked Display Repair Itahari | Screen Replacement',
+  description: 'Cracked display or dead touch? Phone screen and glass replacement in Itahari, usually 45–90 minutes, with original or aftermarket panels and a written touch warranty.',
   alternates: { canonical: 'https://himalelectronics.vercel.app/mobile-repair/screen-replacement' }
 };
 

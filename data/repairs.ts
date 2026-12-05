@@ -56,6 +56,11 @@ export const repairServices: RepairService[] = [
         question: "How long does a screen replacement take?",
         answer:
           "Most popular models take 45 to 90 minutes if the part is in stock. If we have to order it, we will tell you the date before you leave the phone behind."
+      },
+      {
+        question: "How much does it cost to fix a cracked display?",
+        answer:
+          "At our workshop, screen replacement ranges from about रू 1,800 to रू 14,500. The price depends on the model, whether only the glass or the full panel is replaced, and whether you choose an original or aftermarket part."
       }
     ],
     ctaText: "Book a screen inspection"
