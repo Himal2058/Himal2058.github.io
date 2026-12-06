@@ -5,6 +5,7 @@ import { MapPin, ArrowRight, Video } from 'lucide-react';
 import { siteConfig } from '@/data/siteConfig';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { CtaBand } from '@/components/CtaBand';
+import { ScrollAutoplayVideo } from '@/components/ScrollAutoplayVideo';
 import { canonicalMetadata } from '@/lib/seo';
 
 export const metadata = {
@@ -150,6 +151,19 @@ export default function AboutUsPage() {
             </a>
           </div>
         </div>
+      </section>
+
+      {/* Workshop tour video */}
+      <section className="container-page pt-10">
+        <p className="eyebrow">Inside the workshop</p>
+        <h2 className="heading-3 mt-1">See where the repairs happen</h2>
+        <ScrollAutoplayVideo
+          className="mt-4 max-w-3xl"
+          src="/himal-itahari-workshop-tour.mp4"
+          poster="/himal-workshop-repair-bench.webp"
+          title="Tour of the Himal Electronics workshop in Itahari"
+          caption="A short look at the repair bench and workspace at our Sundarharaincha workshop."
+        />
       </section>
 
       {/* Policies */}
