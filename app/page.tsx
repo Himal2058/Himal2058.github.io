@@ -84,6 +84,12 @@ const services = [
     icon: BatteryCharging,
     title: 'Power banks',
     copy: '10,000mAh to 65W laptop banks with warranty and delivery.'
+  },
+  {
+    href: '/gadget-repair',
+    icon: Cpu,
+    title: 'Consoles & gadgets repair',
+    copy: 'Xbox, PlayStation, speakers, power banks, toys and almost anything electronic.'
   }
 ];
 

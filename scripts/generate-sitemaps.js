@@ -15,6 +15,22 @@ function readEntries(file) {
 const products = readEntries('data/products.ts');
 const blogPosts = readEntries('data/blogs.ts');
 
+// Gadget/console repair pages and their workshop photo galleries. Each block
+// is one service, with the primary image plus optional gallery images.
+function readGadgetEntries(file) {
+  const src = fs.readFileSync(path.join(root, file), 'utf8');
+  const blocks = src.split(/\n  \{\n    id: 'gadget-/).slice(1);
+  return blocks.map((block) => {
+    const slug = (block.match(/slug: '([^']+)'/) || [])[1];
+    const image = (block.match(/\n    image: '([^']+)'/) || [])[1];
+    const galleryBlock = (block.match(/gallery: \[([\s\S]*?)\]/) || [])[1] || '';
+    const gallery = [...galleryBlock.matchAll(/src: '([^']+)'/g)].map(m => m[1]);
+    return { slug, image, gallery: gallery.filter(i => i !== image) };
+  }).filter(e => e.slug && e.image);
+}
+
+const gadgetServices = readGadgetEntries('data/gadgetRepairs.ts');
+
 const staticPages = [
   { path: '/', changefreq: 'daily', priority: 1.0 },
   { path: '/about-us', changefreq: 'weekly', priority: 0.8 },
@@ -101,8 +117,15 @@ function generateSitemap() {
 
 function generateImageSitemap() {
   const entries = [
-    ...products.map((p) => ({ loc: `/products/${p.slug}`, image: p.image, title: p.slug.replace(/-/g, ' ') })),
-    ...blogPosts.map((b) => ({ loc: `/blog/${b.slug}`, image: b.image, title: b.slug.replace(/-/g, ' ') })),
+    ...products.map((p) => ({ loc: `/products/${p.slug}`, images: [p.image], title: p.slug.replace(/-/g, ' ') })),
+    ...blogPosts.map((b) => ({ loc: `/blog/${b.slug}`, images: [b.image], title: b.slug.replace(/-/g, ' ') })),
+    ...gadgetServices.map((g) => ({
+      loc: `/gadget-repair/${g.slug}`,
+      images: [g.image, ...g.gallery],
+      title: g.slug.replace(/-/g, ' ')
+    })),
+    { loc: '/gadget-repair', images: gadgetServices.flatMap(g => [g.image, ...g.gallery]), title: 'gadget and console repair' },
+    { loc: '/electronics-repair', images: ['/images/shop-gadgets-display.webp'], title: 'electronics repair workshop' },
   ];
 
   let xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n`;
@@ -110,18 +133,21 @@ function generateImageSitemap() {
   const missing = [];
 
   for (const entry of entries) {
-    if (!imageExists(entry.image)) {
-      missing.push(entry.image);
+    const validImages = [...new Set(entry.images)].filter(imageExists);
+    if (validImages.length === 0) {
+      missing.push(...entry.images.filter((image) => !imageExists(image)));
       continue;
     }
     xml += `  <url>\n`;
     xml += `    <loc>${escapeXml(siteUrl + entry.loc)}</loc>\n`;
-    xml += `    <image:image>\n`;
-    xml += `      <image:loc>${escapeXml(siteUrl + encodeURI(entry.image))}</image:loc>\n`;
-    xml += `      <image:title>${escapeXml(entry.title)}</image:title>\n`;
-    xml += `    </image:image>\n`;
+    for (const image of validImages) {
+      xml += `    <image:image>\n`;
+      xml += `      <image:loc>${escapeXml(siteUrl + encodeURI(image))}</image:loc>\n`;
+      xml += `      <image:title>${escapeXml(entry.title)}</image:title>\n`;
+      xml += `    </image:image>\n`;
+      count += 1;
+    }
     xml += `  </url>\n`;
-    count += 1;
   }
 
   xml += `</urlset>\n`;

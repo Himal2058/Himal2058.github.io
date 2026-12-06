@@ -75,6 +75,52 @@ export default function ElectronicsRepairPage() {
               </div>
             </article>)}
           </div>
+          {/* Real gadget display */}
+          <figure className="mt-6 overflow-hidden rounded-card border border-line bg-surface">
+            <div className="relative aspect-[16/9] bg-canvas">
+              <Image
+                src="/images/shop-gadgets-display.webp"
+                alt="Fans, earbuds, speakers and other small gadgets on display at the shop"
+                fill
+                sizes="(min-width: 1024px) 70vw, 100vw"
+                className="object-cover"
+              />
+            </div>
+            <figcaption className="p-3 text-xs text-muted">A sample of the small electronics and accessories we handle in the shop.</figcaption>
+          </figure>
+
+          {/* Highlighted console and gadget services */}
+          <aside className="mt-6 overflow-hidden rounded-card border border-brand-200 bg-brand-50/60 p-5">
+            <div className="flex flex-wrap items-start justify-between gap-3">
+              <div>
+                <p className="eyebrow">Popular enquiries from Morang &amp; Sunsari</p>
+                <h3 className="mt-1 text-lg font-semibold text-ink">Xbox, PlayStation, speakers, power banks and kids&rsquo; toys</h3>
+                <p className="mt-2 max-w-2xl text-sm leading-6 text-ink-soft">
+                  Customers have called us about <strong>Xbox and PS4 repair</strong> in Morang and Sunsari.
+                  We also take enquiries for PS5 consoles, Bluetooth speakers, power banks, electronic toys
+                  and almost any small electronic device. Bench check first, price agreed before work starts.
+                </p>
+              </div>
+              <Link href="/gadget-repair" className="btn-primary shrink-0">
+                See gadget and console repair <ArrowRight className="size-4" aria-hidden="true" />
+              </Link>
+            </div>
+            <div className="mt-4 flex flex-wrap gap-2 text-xs">
+              {[
+                { href: '/gadget-repair/xbox-repair', label: 'Xbox repair' },
+                { href: '/gadget-repair/playstation-repair', label: 'PS4 / PS5 repair' },
+                { href: '/gadget-repair/speaker-repair', label: 'Speaker repair' },
+                { href: '/gadget-repair/power-bank-repair', label: 'Power bank repair' },
+                { href: '/gadget-repair/toy-repair', label: 'Toy repair' },
+                { href: '/gadget-repair/almost-anything-electronic-repair', label: 'Almost anything' }
+              ].map(item => (
+                <Link key={item.href} href={item.href} className="rounded-full border border-line bg-white px-3 py-1.5 font-medium text-brand-700 hover:border-brand-300">
+                  {item.label}
+                </Link>
+              ))}
+            </div>
+          </aside>
+
           <aside className="mt-5 rounded-card border border-line bg-surface p-4 sm:flex sm:items-center sm:justify-between sm:gap-6">
             <div>
               <h3 className="font-semibold text-ink">What should I send before visiting the workshop?</h3>

@@ -3,6 +3,7 @@ import { siteConfig } from '@/data/siteConfig';
 import { products } from '@/data/products';
 import { getProductContent } from '@/data/productContent';
 import { repairServices } from '@/data/repairs';
+import { gadgetRepairServices } from '@/data/gadgetRepairs';
 import { blogTopics } from '@/data/blogs';
 import { serviceLocations } from '@/data/locations';
 
@@ -21,6 +22,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '',
     '/mobile-repair',
     '/electronics-repair',
+    '/gadget-repair',
     '/electronic-device-repair-itahari',
     '/computer-robotics-services',
     '/mobile-phone-comparison-nepal',
@@ -36,6 +38,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/about-us',
     '/contact',
     '/customer-service',
+    '/feedback',
     '/store-location',
     '/warranty',
     '/repair-policy',
@@ -56,6 +59,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
     lastModified: CONTENT_UPDATED,
     changeFrequency: 'weekly' as const,
     priority: 0.8
+  }));
+
+  // 2b. Gadget and console repair services
+  const gadgetRoutes = gadgetRepairServices.map(service => ({
+    url: `${baseUrl}/gadget-repair/${service.slug}`,
+    lastModified: CONTENT_UPDATED,
+    changeFrequency: 'weekly' as const,
+    priority: 0.85
   }));
 
   // 3. Subcategory Pages
@@ -103,6 +114,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     ...staticRoutes,
     ...repairRoutes,
+    ...gadgetRoutes,
     ...subcategoryRoutes,
     ...productRoutes,
     ...blogRoutes,

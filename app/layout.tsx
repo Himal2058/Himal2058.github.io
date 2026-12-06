@@ -8,6 +8,7 @@ import { JsonLd, getOrganizationSchema } from '@/components/JsonLd';
 import { siteConfig, siteAsset } from '@/data/siteConfig';
 import { products } from '@/data/products';
 import { repairServices } from '@/data/repairs';
+import { gadgetRepairServices } from '@/data/gadgetRepairs';
 import { blogTopics } from '@/data/blogs';
 import type { SearchItem } from '@/data/search-index';
 import { canonicalUrl } from '@/lib/seo';
@@ -21,6 +22,13 @@ const searchIndex: SearchItem[] = [
     type: 'repair' as const,
     title: service.title,
     href: `/mobile-repair/${service.slug}`,
+    meta: service.turnaroundTime,
+    keywords: `${service.title} ${service.slug}`.toLowerCase()
+  })),
+  ...gadgetRepairServices.map(service => ({
+    type: 'repair' as const,
+    title: service.title,
+    href: `/gadget-repair/${service.slug}`,
     meta: service.turnaroundTime,
     keywords: `${service.title} ${service.slug}`.toLowerCase()
   })),
