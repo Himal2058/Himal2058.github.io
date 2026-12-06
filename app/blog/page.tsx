@@ -1,3 +1,4 @@
+import Image from 'next/image';
 import React from 'react';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { BlogHub } from '@/components/BlogHub';
@@ -17,6 +18,19 @@ export default function BlogHubPage() {
         <div className="container-page pt-6">
           <Breadcrumbs items={[{ name: 'Guides', url: '/blog' }]} />
         </div>
+
+        {/* Decorative banner */}
+        <section className="relative mt-6 aspect-[16/9] overflow-hidden rounded-card border border-line bg-ink">
+          <Image
+            src="/images/hero-server-circuit.webp"
+            alt="Glowing electronic circuits representing the topics covered in these guides"
+            fill
+            priority
+            sizes="(min-width: 1024px) 70vw, 100vw"
+            className="object-cover opacity-70"
+          />
+          <div className="absolute inset-0 bg-gradient-to-t from-ink/90 via-ink/30 to-transparent" />
+        </section>
 
         <BlogHub />
 
