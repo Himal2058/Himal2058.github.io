@@ -406,6 +406,7 @@ For screen, battery, and port replacements, your passcode is not needed. If a wo
   {
     id: "repair-topic-7",
     title: "Mobile Repair Cost Factors in Nepal: What Determines the Price?",
+    seoTitle: "What Affects Mobile Repair Cost in Nepal?",
     h1: "Why Mobile Repair Prices Vary: A Transparent Breakdown for Nepal",
     slug: "mobile-repair-cost-factors-nepal",
     cluster: "mobile-repair",
@@ -1355,6 +1356,7 @@ A higher-rated cable will not damage a phone that charges slowly. The phone asks
   {
     id: "gadget-topic-2",
     title: "How to Choose Earbuds for Everyday Use: Sound, Fit, and Calling",
+    seoTitle: "How to Choose Earbuds for Daily Use",
     h1: "TWS Earbuds Buying Guide: Finding the Right Sound and Fit in Nepal",
     slug: "how-to-choose-earbuds-everyday-use",
     cluster: "gadgets-accessories",
@@ -1463,6 +1465,7 @@ Buy wired earphones for home and gaming. Buy wireless earbuds for travel and exe
   {
     id: "gadget-topic-4",
     title: "How to Choose a Bluetooth Speaker: Power, Bass, and Portability",
+    seoTitle: "How to Choose a Bluetooth Speaker",
     h1: "Portable Bluetooth Speaker Guide: Wattage, Bass, and Battery",
     slug: "how-to-choose-bluetooth-speaker-nepal",
     cluster: "gadgets-accessories",
@@ -1861,6 +1864,7 @@ Protects your charger and phone from voltage spikes common on local grids.
   {
     id: "smart-topic-1",
     title: "Smart Home Automation for Beginners in Nepal: Practical Setup Guide",
+    seoTitle: "Smart Home Automation in Nepal: Beginner Guide",
     h1: "Smart Home Automation in Nepal: How to Start Without Spending a Fortune",
     slug: "smart-home-guide-beginners-nepal",
     cluster: "smart-home",
@@ -2343,6 +2347,7 @@ Make sure your phone is on the same 2.4GHz Wi-Fi network as the device during pa
   {
     id: "smart-topic-10",
     title: "How Smart Devices Can Help Reduce Your Electricity Bill in Nepal",
+    seoTitle: "Can Smart Devices Cut Your Electricity Bill?",
     h1: "Lowering Electricity Bills with Smart Plugs and Automated Timers",
     slug: "how-smart-devices-reduce-electricity-bills-nepal",
     cluster: "smart-home",
@@ -2613,6 +2618,7 @@ Check your phone's fast-charging standard before buying. A 65W PD bank will not 
   {
     id: "power-topic-5",
     title: "How to Compare Power Bank Output Ratings (Watts, Volts, Amperes)",
+    seoTitle: "Power Bank Output Ratings Explained",
     h1: "Power Bank Output Ratings: Understanding Watts, Volts, and Amps",
     slug: "how-to-compare-power-bank-output-ratings",
     cluster: "power-banks",
@@ -2878,6 +2884,7 @@ If you only charge one phone once a day, a 10,000mAh slim bank is enough. Get 20
   {
     id: "power-topic-10",
     title: "How to Maintain and Store a Power Bank Safely for Long Lifespan",
+    seoTitle: "How to Store a Power Bank Safely",
     h1: "How to Prolong Your Power Bank's Lifespan: Storage, Cycles, and Care",
     slug: "how-to-maintain-store-power-bank-safely",
     cluster: "power-banks",
