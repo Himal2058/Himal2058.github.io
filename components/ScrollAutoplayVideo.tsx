@@ -49,7 +49,7 @@ export function ScrollAutoplayVideo({ src, poster, title, caption, className = '
         muted
         loop
         playsInline
-        preload="metadata"
+        preload="none"
         poster={poster}
         aria-label={title}
       >
