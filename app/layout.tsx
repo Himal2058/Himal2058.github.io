@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { SpeedInsights } from '@vercel/speed-insights/next';
 import './globals.css';
 import { Header } from '@/components/Header';
 import { Footer } from '@/components/Footer';
@@ -121,6 +122,7 @@ export default function RootLayout({
         <link rel="preconnect" href="https://www.googletagmanager.com" />
       </head>
       <body className="flex min-h-screen flex-col bg-canvas text-ink antialiased pb-24 sm:pb-0">
+        <SpeedInsights />
         <AnalyticsLoader />
         <a href="#main-content" className="skip-link">
           Skip to main content
