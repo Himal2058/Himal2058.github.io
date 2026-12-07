@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import Image from 'next/image';
-import { ArrowRight, BatteryCharging, Headphones, Lightbulb, MapPin, MessageSquare, PackageCheck, Smartphone, Wrench, Cpu } from 'lucide-react';
+import { ArrowRight, BatteryCharging, Headphones, Lightbulb, MapPin, MessageSquare, PackageCheck, Smartphone, Wrench, Cpu, Video } from 'lucide-react';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { CtaBand } from '@/components/CtaBand';
 import { siteConfig, getWhatsAppLink } from '@/data/siteConfig';
@@ -149,6 +149,14 @@ export default function ElectronicsRepairPage() {
         <div className="container-page grid gap-6 md:grid-cols-2">
           <article className="rounded-card border border-line bg-surface p-5"><h2 className="text-lg font-semibold text-ink">Where is the electronics repair workshop?</h2><p className="mt-2 text-sm leading-6 text-muted">The workshop is in Sundarharaincha-4, Morang. Contact the shop before travelling with a large or heavy device.</p><Link href="/service-areas" className="link-arrow mt-3">See eastern Nepal service areas <ArrowRight className="size-4" aria-hidden="true" /></Link></article>
           <article className="rounded-card border border-line bg-surface p-5"><h2 className="text-lg font-semibold text-ink">Can I send a device from another part of Nepal?</h2><p className="mt-2 text-sm leading-6 text-muted">Contact the shop first to confirm whether your device is suitable for courier-in repair and agree on packing, transport cost and return delivery before sending it.</p><a href={getWhatsAppLink('Namaste, I am in __ district and want to ask about sending my __ (brand/model) for repair. The fault is __. Please confirm if courier-in service is available and explain packing, transport cost and return delivery before I send it.')} target="_blank" rel="noopener noreferrer" className="link-arrow mt-3">Ask about courier-in service <ArrowRight className="size-4" aria-hidden="true" /></a></article>
+          <article className="rounded-card border border-line bg-surface p-5">
+            <Video className="size-5 text-brand-700" aria-hidden="true" />
+            <h2 className="mt-2 text-lg font-semibold text-ink">See our repair work on YouTube</h2>
+            <p className="mt-2 text-sm leading-6 text-muted">Watch repair work, shop visits and customer questions from the team behind this website.</p>
+            <a href={siteConfig.social.youtube} target="_blank" rel="noopener noreferrer" className="link-arrow mt-3">
+              Visit Himal Product and Services on YouTube <ArrowRight className="size-4" aria-hidden="true" />
+            </a>
+          </article>
         </div>
       </section>
 
