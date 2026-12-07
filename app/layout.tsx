@@ -7,47 +7,11 @@ import { FloatingWhatsApp } from '@/components/FloatingWhatsApp';
 import { AnalyticsLoader } from '@/components/AnalyticsLoader';
 import { JsonLd, getOrganizationSchema } from '@/components/JsonLd';
 import { siteConfig, siteAsset } from '@/data/siteConfig';
-import { products } from '@/data/products';
-import { repairServices } from '@/data/repairs';
-import { gadgetRepairServices } from '@/data/gadgetRepairs';
-import { blogTopics } from '@/data/blogs';
-import type { SearchItem } from '@/data/search-index';
+import { buildSearchIndex } from '@/data/search-builder';
 import { canonicalUrl } from '@/lib/seo';
 
-/**
- * Only these short strings are sent to the client. The full product and blog
- * records stay on the server, which keeps the header bundle small on mobile.
- */
-const searchIndex: SearchItem[] = [
-  ...repairServices.map(service => ({
-    type: 'repair' as const,
-    title: service.title,
-    href: `/mobile-repair/${service.slug}`,
-    meta: service.turnaroundTime,
-    keywords: `${service.title} ${service.slug}`.toLowerCase()
-  })),
-  ...gadgetRepairServices.map(service => ({
-    type: 'repair' as const,
-    title: service.title,
-    href: `/gadget-repair/${service.slug}`,
-    meta: service.turnaroundTime,
-    keywords: `${service.title} ${service.slug}`.toLowerCase()
-  })),
-  ...products.map(product => ({
-    type: 'product' as const,
-    title: product.name,
-    href: `/products/${product.slug}`,
-    meta: `रू ${product.price.toLocaleString('en-IN')}`,
-    keywords: `${product.name} ${product.brand}`.toLowerCase()
-  })),
-  ...blogTopics.map(blog => ({
-    type: 'blog' as const,
-    title: blog.title,
-    href: `/blog/${blog.slug}`,
-    meta: blog.readTime,
-    keywords: `${blog.title} ${blog.slug}`.toLowerCase()
-  }))
-];
+// Shared tiny index so header search and on-page search stay in sync.
+const searchIndex = buildSearchIndex();
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.siteUrl),

@@ -28,6 +28,8 @@ import { getGoogleBusinessData } from '@/lib/google-business-profile';
 import { manualGoogleReviews } from '@/data/google-reviews';
 import { canonicalMetadata } from '@/lib/seo';
 import { ScrollAutoplayVideo } from '@/components/ScrollAutoplayVideo';
+import { SiteSearch } from '@/components/SiteSearch';
+import { buildSearchIndex } from '@/data/search-builder';
 
 export const revalidate = 86400;
 
@@ -145,6 +147,7 @@ const commonFaults = [
 ];
 
 export default async function Home() {
+  const searchIndex = buildSearchIndex();
   const googleBusiness = await getGoogleBusinessData();
   const reviews = googleBusiness?.reviews.length ? googleBusiness.reviews : manualGoogleReviews;
   const googlePhotos = googleBusiness?.photos ?? [];
@@ -178,6 +181,11 @@ export default async function Home() {
                 Our electronics repair shop is in Sundarharaincha, Morang, near Itahari. Get an online estimate on WhatsApp
                 before you visit: we check the fault, explain the options, and confirm the price before work starts.
               </p>
+
+              <div className="mt-5">
+                <p className="mb-2 text-xs font-semibold uppercase tracking-wide text-muted">Search our site</p>
+                <SiteSearch index={searchIndex} />
+              </div>
 
               <RepairQuickStart />
 

@@ -187,6 +187,21 @@ export function GoogleReviews({
           )}
         </div>
 
+        {/* Factual trust signals — no invented ratings or review counts. */}
+        <ul className="mt-6 grid gap-3 border-t border-line pt-6 text-sm sm:grid-cols-2 lg:grid-cols-4" aria-label="Why customers trust this shop">
+          {[
+            { title: 'MDMS-registered phones', copy: 'Every new handset is registered with the NTA and sold with a VAT bill.' },
+            { title: 'Written warranty', copy: 'The warranty for the part and the repair is printed on your handover slip.' },
+            { title: 'Free first check', copy: 'We inspect the fault and explain the price before any paid work starts.' },
+            { title: 'Open since 2022', copy: 'A local repair bench and shop in Sundarharaincha, Morang.' }
+          ].map(item => (
+            <li key={item.title} className="rounded-card border border-line bg-white p-4">
+              <p className="text-sm font-semibold text-ink">{item.title}</p>
+              <p className="mt-1 text-xs leading-5 text-muted">{item.copy}</p>
+            </li>
+          ))}
+        </ul>
+
         {reviews.length > 0 ? (
           <div className="mt-8 grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
             {reviews.map((review, index) => (
