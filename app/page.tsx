@@ -175,7 +175,8 @@ export default async function Home() {
               <h1 className="display-1 mt-4 max-w-2xl">Electronic device and battery repair service in Itahari.</h1>
               <p className="lede mt-5 max-w-xl">
                 From a phone or Bluetooth speaker to a toy, gadget or household electronic, tell us what stopped working.
-                Our workshop is in Sundarharaincha, Morang. We check the device, explain the options, and confirm the price before work starts.
+                Our electronics repair shop is in Sundarharaincha, Morang, near Itahari. Get an online estimate on WhatsApp
+                before you visit: we check the fault, explain the options, and confirm the price before work starts.
               </p>
 
               <RepairQuickStart />

@@ -18,6 +18,7 @@ export function getOrganizationSchema() {
   return {
     "@context": "https://schema.org",
     "@type": "ElectronicsStore",
+    "@id": `${siteConfig.siteUrl}/#organization`,
     "name": siteConfig.name,
     "alternateName": siteConfig.shortName,
     "description": siteConfig.tagline,
@@ -26,13 +27,40 @@ export function getOrganizationSchema() {
     "image": `${siteConfig.siteUrl}/logo.jpg`,
     "telephone": siteConfig.phone,
     "email": siteConfig.email,
+    "priceRange": "रू 300 - रू 24000",
+    "areaServed": [
+      { "@type": "City", "name": "Itahari" },
+      { "@type": "City", "name": "Sundarharaincha" },
+      { "@type": "City", "name": "Dharan" },
+      { "@type": "City", "name": "Biratnagar" },
+      { "@type": "AdministrativeArea", "name": "Morang" },
+      { "@type": "AdministrativeArea", "name": "Sunsari" }
+    ],
+    "knowsAbout": [
+      "electronics repair",
+      "phone repair",
+      "screen replacement",
+      "battery replacement",
+      "charging port repair",
+      "water damage repair",
+      "Xbox repair",
+      "PlayStation repair",
+      "speaker repair",
+      "power bank repair",
+      "kids toy repair",
+      "smart home devices"
+    ],
     "contactPoint": [{
       "@type": "ContactPoint",
       "telephone": siteConfig.phone,
       "contactType": "customer service",
       "url": `https://wa.me/${siteConfig.whatsappRaw}`,
       "availableLanguage": ["en", "ne"],
-      "areaServed": "NP"
+      "areaServed": [
+        { "@type": "City", "name": "Itahari" },
+        { "@type": "City", "name": "Dharan" },
+        { "@type": "City", "name": "Biratnagar" }
+      ]
     }],
     "foundingDate": "2022",
     "address": {

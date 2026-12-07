@@ -5,6 +5,7 @@ import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { CtaBand } from '@/components/CtaBand';
 import { siteConfig, getWhatsAppLink } from '@/data/siteConfig';
 import { canonicalMetadata } from '@/lib/seo';
+import { JsonLd, getOrganizationSchema } from '@/components/JsonLd';
 
 export const metadata = {
   title: 'Electronics Repair Shop Near Itahari | Himal Electronics',
@@ -31,6 +32,7 @@ const steps = [
 export default function ElectronicsRepairPage() {
   return (
     <div className="pb-12 md:pb-16">
+      <JsonLd data={getOrganizationSchema()} />
       <div className="container-page pt-6"><Breadcrumbs items={[{ name: 'Electronics repair', url: '/electronics-repair' }]} /></div>
 
       <section className="premium-hero border-b border-line">
@@ -38,7 +40,7 @@ export default function ElectronicsRepairPage() {
           <div>
           <p className="hero-kicker"><span className="hero-kicker-dot" /> REPAIR SUPPORT FROM KOSHI PROVINCE</p>
           <h1 className="display-1 mt-4 max-w-4xl">Which electronics can you ask Himal to repair in eastern Nepal?</h1>
-          <p className="lede mt-4 max-w-3xl">Himal Product and Services accepts repair enquiries for phones, speakers, toys, gadgets, TVs and household electronics. The workshop is in Sundarharaincha, Morang; customers elsewhere in Nepal should contact the shop to confirm service and courier options.</p>
+          <p className="lede mt-4 max-w-3xl">Himal Product and Services is an electronics repair shop near Itahari, in Sundarharaincha-4, Morang. We accept enquiries for phones, speakers, toys, gadgets, TVs and household electronics. Ask for an <strong>online estimate</strong> on WhatsApp before you visit: send the model and fault and we will tell you what we can assess. Customers elsewhere in Nepal should confirm service and courier options first.</p>
           <div className="mt-6 flex flex-wrap gap-3">
             <a href={getWhatsAppLink('Namaste Himal Product and Services. I need a repair assessment. Device type: __. Brand/model: __. Problem: __. My town/district: __. I can send a photo: yes/no. Please confirm availability and whether I should bring or courier it.')} target="_blank" rel="noopener noreferrer" className="btn-primary"><MessageSquare className="size-4" aria-hidden="true" />Ask about a repair</a>
             <Link href="/mobile-repair" className="btn-outline">Phone repair and estimate <ArrowRight className="size-4" aria-hidden="true" /></Link>
@@ -133,7 +135,12 @@ export default function ElectronicsRepairPage() {
 
       <section className="section border-y border-line bg-surface">
         <div className="container-page grid gap-8 lg:grid-cols-[0.8fr_1.2fr]">
-          <div><p className="eyebrow">Assessment and approval</p><h2 className="display-2 mt-1">What happens after I request an electronics repair?</h2><p className="mt-3 text-sm leading-6 text-muted">The shop checks the device, explains the repair options and estimate, and waits for your approval before paid work starts.</p></div>
+          <div>
+            <p className="eyebrow">Online estimates and approval</p>
+            <h2 className="display-2 mt-1">Get an online estimate before you travel</h2>
+            <p className="mt-3 text-sm leading-6 text-muted">Message the brand, model and fault on WhatsApp. We reply with a starting estimate and tell you whether the part is in stock. This is a genuine online estimate from the bench, not an automated quote. After inspection we explain the exact price and start paid work only after you approve it.</p>
+            <p className="mt-2 text-sm leading-6 text-muted">If you are searching for an electronics repair shop near me in Itahari, Sundarharaincha, Morang or Sunsari, this is the fastest way to confirm availability and timing before you leave home.</p>
+          </div>
           <ol className="grid gap-3 sm:grid-cols-2">{steps.map(([title, copy], i) => <li key={title} className="rounded-card border border-line bg-white p-4"><span className="text-xs font-semibold text-brand-700">STEP {i + 1}</span><h3 className="mt-1 font-semibold text-ink">{title}</h3><p className="mt-1 text-sm leading-6 text-muted">{copy}</p></li>)}</ol>
         </div>
       </section>
