@@ -164,7 +164,7 @@ export default async function Home() {
           poster="/himal-electronics-store.webp"
           className="home-hero-video pointer-events-none absolute inset-0 size-full object-cover"
         />
-        <div aria-hidden="true" className="pointer-events-none absolute inset-0 bg-gradient-to-r from-[#050e1e]/85 via-[#050e1e]/65 to-[#050e1e]/30" />
+        <div aria-hidden="true" className="home-hero-overlay pointer-events-none absolute inset-0" />
         <div className="container-page relative z-10 py-12 md:py-20">
           <div className="grid items-center gap-9 lg:grid-cols-[1fr_1fr] lg:gap-14">
             <div className="hero-content">
