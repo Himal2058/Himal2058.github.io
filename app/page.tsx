@@ -637,7 +637,6 @@ export default async function Home() {
                           sizes="(min-width: 1024px) 25vw, (min-width: 640px) 33vw, 50vw"
                           className="object-cover transition-transform duration-500 group-hover:scale-105"
                         />
-                        <div className="absolute inset-0 bg-black/20 group-hover:bg-black/0 transition-opacity duration-300" />
                       </div>
                       <h3 className="px-3 py-2 text-xs font-medium text-muted truncate">{item.alt}</h3>
                     </article>
