@@ -29,6 +29,7 @@ import { manualGoogleReviews } from '@/data/google-reviews';
 import { canonicalMetadata } from '@/lib/seo';
 import { ScrollAutoplayVideo } from '@/components/ScrollAutoplayVideo';
 import { SiteSearch } from '@/components/SiteSearch';
+import { HeroVideo } from '@/components/HeroVideo';
 import { buildSearchIndex } from '@/data/search-builder';
 
 export const revalidate = 86400;
@@ -158,6 +159,11 @@ export default async function Home() {
       {/* Intro */}
       <section className="premium-hero home-hero border-b border-line">
         <Image src="/himal-electronics-store.webp" alt="Himal Electronics shop display with phones, speakers and smart devices" fill priority quality={75} fetchPriority="high" sizes="100vw" className="pointer-events-none object-cover object-[62%_center]" />
+        <HeroVideo
+          src="/himal-welcome-video.mp4"
+          poster="/himal-electronics-store.webp"
+          className="pointer-events-none absolute inset-0 size-full object-cover object-[55%_center]"
+        />
         <div aria-hidden="true" className="pointer-events-none absolute inset-0 bg-gradient-to-r from-[#050e1e]/95 via-[#050e1e]/85 to-[#050e1e]/50" />
         <div className="container-page relative z-10 py-12 md:py-20">
           <div className="grid items-center gap-9 lg:grid-cols-[1fr_1fr] lg:gap-14">
@@ -647,7 +653,7 @@ export default async function Home() {
           </div>
           <ScrollAutoplayVideo
             className="mt-8 lg:mt-10"
-            src="/himal-phone-repair-demo.mp4"
+            src="/himal-technician-repairing-smartphone.mp4"
             poster="/himal-workshop-repair-bench.webp"
             title="Himal Electronics technician repairing a smartphone"
             caption="Watch a short demonstration of smartphone repair work at our Sundarharaincha workshop."

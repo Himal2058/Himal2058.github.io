@@ -122,7 +122,7 @@ When can I bring the phone in?`;
             <p className="eyebrow">Screen repair in progress</p>
             <h2 className="heading-3 mb-3 mt-1">See how our technician handles a phone repair</h2>
             <ScrollAutoplayVideo
-              src="/himal-phone-repair-demo.mp4"
+              src="/himal-technician-repairing-smartphone.mp4"
               poster="/himal-workshop-repair-bench.webp"
               title="Himal Electronics technician repairing a smartphone"
               caption="A short view of smartphone repair work at Himal Electronics."

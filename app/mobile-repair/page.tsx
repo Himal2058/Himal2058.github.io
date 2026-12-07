@@ -158,7 +158,7 @@ export default function MobileRepairPage() {
         </div>
         <ScrollAutoplayVideo
           className="max-w-3xl"
-          src="/himal-phone-repair-demo.mp4"
+          src="/himal-technician-repairing-smartphone.mp4"
           poster="/himal-workshop-repair-bench.webp"
           title="Himal Electronics technician repairing a smartphone"
           caption="A short demonstration from the Himal electronics workshop."
