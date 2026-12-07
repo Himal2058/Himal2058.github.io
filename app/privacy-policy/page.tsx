@@ -51,6 +51,15 @@ export default function PrivacyPolicyPage() {
           sell contact details from repair requests or orders to advertisers.
         </p>
 
+        <h2>Microsoft Clarity</h2>
+        <p>
+          This site uses Microsoft Clarity to understand how visitors use the pages. Clarity may record
+          anonymous session replays, clicks and scrolling, and set cookies to measure visits. We use it only
+          to improve the website and do not use it to collect your repair or order details. You can opt out
+          of Clarity using the opt-out link on Microsoft&rsquo;s website or by blocking third-party cookies
+          in your browser.
+        </p>
+
         <h2>Questions</h2>
         <p>
           Email <strong>{siteConfig.email}</strong> or call <strong>{siteConfig.phone}</strong>.
