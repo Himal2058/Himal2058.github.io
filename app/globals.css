@@ -149,6 +149,19 @@ svg {
   background: #071528;
 }
 
+/* Hero video: bright, clear, and framed so the presenter sits beside the copy. */
+.home-hero-video {
+  object-position: 68% center;
+  filter: brightness(1.22) contrast(1.08) saturate(1.18);
+}
+
+@media (max-width: 767px) {
+  .home-hero-video {
+    object-position: 60% center;
+    filter: brightness(1.28) contrast(1.1) saturate(1.22);
+  }
+}
+
 .premium-hero.repair-hero {
   background-image: linear-gradient(90deg, rgba(5, 14, 30, 0.9) 0%, rgba(5, 14, 30, 0.72) 55%, rgba(5, 14, 30, 0.42) 100%), url('/himal-workshop-repair-bench.webp');
   background-position: center, right center;

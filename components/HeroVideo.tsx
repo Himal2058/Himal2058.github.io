@@ -17,6 +17,8 @@ interface HeroVideoProps {
  */
 export function HeroVideo({ src, poster, className = '' }: HeroVideoProps) {
   const videoRef = useRef<HTMLVideoElement>(null);
+  const audioContextRef = useRef<AudioContext | null>(null);
+  const gainRef = useRef<GainNode | null>(null);
   const [ready, setReady] = useState(false);
   const [muted, setMuted] = useState(true);
 
@@ -42,13 +44,52 @@ export function HeroVideo({ src, poster, className = '' }: HeroVideoProps) {
     }
   }, [ready]);
 
+  useEffect(() => {
+    return () => {
+      void audioContextRef.current?.close().catch(() => undefined);
+      audioContextRef.current = null;
+      gainRef.current = null;
+    };
+  }, []);
+
+  function enableAudioBoost(video: HTMLVideoElement) {
+    if (audioContextRef.current) {
+      void audioContextRef.current.resume().catch(() => undefined);
+      return;
+    }
+
+    const AudioCtx = window.AudioContext || (window as any).webkitAudioContext;
+    if (!AudioCtx) return;
+
+    try {
+      const context = new AudioCtx() as AudioContext;
+      const source = context.createMediaElementSource(video);
+      const gain = context.createGain();
+      // Modest boost so speech/ambience is clear without clipping.
+      gain.gain.value = 1.35;
+      source.connect(gain);
+      gain.connect(context.destination);
+      audioContextRef.current = context;
+      gainRef.current = gain;
+      void context.resume().catch(() => undefined);
+    } catch {
+      // If Web Audio is unavailable, plain volume still works.
+    }
+  }
+
   function toggleSound() {
     const video = videoRef.current;
     if (!video) return;
     const next = !muted;
-    video.muted = next;
-    video.volume = 1;
-    if (!next) void video.play().catch(() => undefined);
+
+    if (!next) {
+      enableAudioBoost(video);
+      video.muted = false;
+      video.volume = 1;
+      void video.play().catch(() => undefined);
+    } else {
+      video.muted = true;
+    }
     setMuted(next);
   }
 
@@ -71,7 +112,7 @@ export function HeroVideo({ src, poster, className = '' }: HeroVideoProps) {
         type="button"
         onClick={toggleSound}
         aria-label={muted ? 'Turn on video sound' : 'Turn off video sound'}
-        className="absolute bottom-4 right-4 z-20 inline-flex min-h-11 items-center gap-2 rounded-full border border-white/25 bg-black/55 px-3 text-xs font-semibold text-white backdrop-blur-sm transition hover:bg-black/75"
+        className="absolute bottom-4 right-4 z-20 inline-flex min-h-11 items-center gap-2 rounded-full border border-white/30 bg-black/60 px-3 text-xs font-semibold text-white backdrop-blur-sm transition hover:bg-black/80"
       >
         {muted ? <VolumeX className="size-4" aria-hidden="true" /> : <Volume2 className="size-4" aria-hidden="true" />}
         <span>{muted ? 'Sound off' : 'Sound on'}</span>
