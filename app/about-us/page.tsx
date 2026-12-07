@@ -157,13 +157,20 @@ export default function AboutUsPage() {
       <section className="container-page pt-10">
         <p className="eyebrow">Inside the workshop</p>
         <h2 className="heading-3 mt-1">See where the repairs happen</h2>
-        <ScrollAutoplayVideo
-          className="mt-4 max-w-3xl"
-          src="/himal-itahari-workshop-tour.mp4"
-          poster="/himal-workshop-repair-bench.webp"
-          title="Tour of the Himal Electronics workshop in Itahari"
-          caption="A short look at the repair bench and workspace at our Sundarharaincha workshop."
-        />
+        <div className="mt-4 grid gap-4 md:grid-cols-2">
+          <ScrollAutoplayVideo
+            src="/himal-itahari-workshop-tour.mp4"
+            poster="/himal-workshop-repair-bench.webp"
+            title="Tour of the Himal Electronics workshop in Itahari"
+            caption="A short look at the repair bench and workspace at our Sundarharaincha workshop."
+          />
+          <ScrollAutoplayVideo
+            src="/himal-shop-workbench.mp4"
+            poster="/himal-workshop-repair-bench.webp"
+            title="Technician at the Himal Electronics workbench"
+            caption="Diagnostics tools, a microscope and a technician at the bench in our shop."
+          />
+        </div>
       </section>
 
       {/* Policies */}

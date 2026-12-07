@@ -1,10 +1,11 @@
 import React from 'react';
 import Link from 'next/link';
-import { MapPin, Phone, Navigation, ArrowRight } from 'lucide-react';
+import { MapPin, Phone, Navigation, ArrowRight, Video } from 'lucide-react';
 import { siteConfig } from '@/data/siteConfig';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { CtaBand } from '@/components/CtaBand';
 import { JsonLd } from '@/components/JsonLd';
+import { ScrollAutoplayVideo } from '@/components/ScrollAutoplayVideo';
 
 export const metadata = {
   title: 'Store Location | Sundarharaincha, Morang',
@@ -115,6 +116,19 @@ export default function StoreLocationPage() {
             </a>
           </div>
         </div>
+      </section>
+
+      {/* Inside the shop */}
+      <section className="container-page pt-8">
+        <p className="eyebrow flex items-center gap-2"><Video className="size-4" aria-hidden="true" /> Inside the shop</p>
+        <h2 className="heading-3 mt-1">See the counter before you arrive</h2>
+        <ScrollAutoplayVideo
+          className="mt-4 max-w-3xl"
+          src="/himal-shop-display.mp4"
+          poster="/himal-electronics-store.webp"
+          title="Product display counter at Himal Electronics shop in Sundarharaincha"
+          caption="Phones, speakers and smartwatches on display at our shop on the Itahari highway."
+        />
       </section>
 
       {/* Directions + details */}

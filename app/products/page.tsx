@@ -4,6 +4,7 @@ import Image from 'next/image';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { ProductCatalogue } from '@/components/ProductCatalogue';
 import { CtaBand } from '@/components/CtaBand';
+import { ScrollAutoplayVideo } from '@/components/ScrollAutoplayVideo';
 
 export const metadata = {
   title: 'Electronics Shop in Itahari | Phones, Gadgets & Accessories',
@@ -61,6 +62,23 @@ export default function ProductsPage() {
             </Link>
           ))}
         </div>
+      </section>
+
+      {/* Shop display video */}
+      <section className="container-page pt-10">
+        <p className="eyebrow">Inside the shop</p>
+        <h2 className="heading-3 mt-1">See what is on the display counter</h2>
+        <p className="mt-2 max-w-2xl text-sm leading-6 text-muted">
+          Phones, audio gear and smartwatches on the counter in Sundarharaincha. Message us to confirm the
+          exact model, price and warranty before you visit.
+        </p>
+        <ScrollAutoplayVideo
+          className="mt-4 max-w-3xl"
+          src="/himal-shop-display.mp4"
+          poster="/himal-electronics-store.webp"
+          title="Product display counter at Himal Electronics shop"
+          caption="A look at the phones, speakers and smartwatches on display at our shop."
+        />
       </section>
 
       <ProductCatalogue />

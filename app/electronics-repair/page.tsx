@@ -6,6 +6,7 @@ import { CtaBand } from '@/components/CtaBand';
 import { siteConfig, getWhatsAppLink } from '@/data/siteConfig';
 import { canonicalMetadata } from '@/lib/seo';
 import { JsonLd, getOrganizationSchema } from '@/components/JsonLd';
+import { ScrollAutoplayVideo } from '@/components/ScrollAutoplayVideo';
 
 export const metadata = {
   title: 'Electronics Repair Shop Near Itahari | Himal Electronics',
@@ -157,6 +158,25 @@ export default function ElectronicsRepairPage() {
               Visit Himal Product and Services on YouTube <ArrowRight className="size-4" aria-hidden="true" />
             </a>
           </article>
+        </div>
+      </section>
+
+      {/* Workshop video */}
+      <section className="section">
+        <div className="container-page">
+          <p className="eyebrow">Inside the workshop</p>
+          <h2 className="heading-3 mt-1">See the bench before you visit</h2>
+          <p className="mt-2 max-w-2xl text-sm leading-6 text-muted">
+            A short look at the diagnostics bench where we check phones, audio gear, gadgets and other
+            electronics before we quote any repair.
+          </p>
+          <ScrollAutoplayVideo
+            className="mt-4 max-w-3xl"
+            src="/himal-shop-workbench.mp4"
+            poster="/himal-workshop-repair-bench.webp"
+            title="Himal Electronics technician at the repair workbench"
+            caption="Microscope, multimeter and tools on the bench at our Sundarharaincha workshop."
+          />
         </div>
       </section>
 
