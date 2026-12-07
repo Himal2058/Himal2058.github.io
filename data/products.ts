@@ -124,7 +124,7 @@ export const products: Product[] = [
     originalPrice: 4299,
     inStock: true,
     warranty: "6 Months Brand Replacement Warranty",
-    image: "/images/neckband-product.webp",
+    image: "/images/products.jpg",
     specs: {
       "Bluetooth": "v5.3 with Instant Auto-Pairing",
       "ANC": "Up to 30dB Active Noise Cancellation + ENC",
@@ -154,7 +154,7 @@ export const products: Product[] = [
     originalPrice: 3500,
     inStock: true,
     warranty: "1 Year Replacement Warranty",
-    image: "/images/images.jpg",
+    image: "/images/shop-gadgets-display.webp",
     specs: {
       "Technology": "Gallium Nitride (GaN)",
       "Total Output": "65W Max (PD 3.0, QC 4.0+, PPS)",
@@ -184,7 +184,7 @@ export const products: Product[] = [
     originalPrice: 1200,
     inStock: true,
     warranty: "6 Months Replacement Warranty",
-    image: "/images/images (1).jpg",
+    image: "/images/shop-gadgets-display.webp",
     specs: {
       "Wattage": "100W Power Delivery (20V / 5A) E-Marker Smart Chip",
       "Length": "2.0 Meters",
@@ -214,7 +214,7 @@ export const products: Product[] = [
     originalPrice: 5999,
     inStock: true,
     warranty: "1 Year Brand Warranty",
-    image: "/images/smartwatch-product.webp",
+    image: "/images/smartwatch-round.webp",
     specs: {
       "Display": "1.43\" Ultra AMOLED, 466x466, Always-On Display",
       "Calling": "Bluetooth Calling with speaker and mic",
@@ -245,7 +245,7 @@ export const products: Product[] = [
     originalPrice: 4800,
     inStock: true,
     warranty: "1 Year Official Warranty",
-    image: "/images/images (2).jpg",
+    image: "/images/jbl-speaker-repair.webp",
     specs: {
       "Audio Output": "16W Dual Drivers with BassBoost",
       "Battery Life": "Up to 20 Hours Continuous Playback",
@@ -338,7 +338,7 @@ export const products: Product[] = [
     originalPrice: 5200,
     inStock: true,
     warranty: "1 Year Replacement Warranty",
-    image: "/images/electronics-board-diagnostics.jpg",
+    image: "/images/shop-gadgets-display.webp",
     specs: {
       "Resolution": "2K Ultra HD (2304 x 1296)",
       "Field of View": "360° Horizontal Pan & 114° Vertical Tilt",
@@ -401,7 +401,7 @@ export const products: Product[] = [
     originalPrice: 2500,
     inStock: true,
     warranty: "1 Year Official Warranty",
-    image: "/images/my-power-20000mah.jpg",
+    image: "/images/power-bank-compact.webp",
     specs: {
       "Battery Capacity": "10,000mAh (37Wh)",
       "Output Wattage": "20W Type-C Power Delivery + 18W USB-A QC 3.0",

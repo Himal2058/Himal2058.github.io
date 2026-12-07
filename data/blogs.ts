@@ -1308,7 +1308,7 @@ Buying an unregistered phone means risking sudden network blockage. A quick MDMS
     isPillar: true,
     readTime: "6 min read",
     publishedDate: "2026-03-11",
-    image: "/images/images (1).jpg",
+    image: "/images/shop-gadgets-display.webp",
     excerpt: "Every USB-C cable looks the same, but a 60W cable will not charge a laptop properly and a generic cable slows down a Xiaomi or Oppo phone. Here is what to check.",
     content: `
 Every USB-C plug looks the same, so people assume every USB-C cable does the same job. It does not. The wire inside decides whether your phone charges in half an hour or takes most of the afternoon.
@@ -1376,7 +1376,7 @@ A higher-rated cable will not damage a phone that charges slowly. The phone asks
     isPillar: false,
     readTime: "5 min read",
     publishedDate: "2026-03-07",
-    image: "/images/neckband-product.webp",
+    image: "/images/shop-gadgets-display.webp",
     excerpt: "Tired of callers saying they can't hear your voice over traffic? Learn what specs matter most in budget and mid-range wireless earbuds.",
     content: `
 Wireless earbuds are everywhere now. Here is what to look for if you buy them for daily use.
@@ -1485,7 +1485,7 @@ Buy wired earphones for home and gaming. Buy wireless earbuds for travel and exe
     isPillar: false,
     readTime: "5 min read",
     publishedDate: "2026-02-26",
-    image: "/images/images (2).jpg",
+    image: "/images/jbl-speaker-repair.webp",
     excerpt: "Don't fall for fake wattage claims. Here is how to evaluate real acoustic wattage, bass radiators, and battery capacity in Bluetooth speakers.",
     content: `
 Bluetooth speaker specs are often exaggerated. Here is what actually matters.
@@ -1539,7 +1539,7 @@ Some speakers let you pair two units for left-right stereo. This is worth it if 
     isPillar: false,
     readTime: "5 min read",
     publishedDate: "2026-02-22",
-    image: "/images/images.jpg",
+    image: "/images/shop-gadgets-display.webp",
     excerpt: "Phone shipped without a charger? Learn how to choose a certified GaN adapter that charges your phone at maximum speed safely.",
     content: `
 Many phones no longer ship with a charger in the box. Here is how to pick the right one.
@@ -1593,7 +1593,7 @@ Buy from a known brand with over-voltage and short-circuit protection. Avoid unb
     isPillar: false,
     readTime: "4 min read",
     publishedDate: "2026-02-17",
-    image: "/images/images.jpg",
+    image: "/images/phone-screen-cracked.webp",
     excerpt: "Not all phone covers protect against drops. Learn the 3 physical engineering features that shield screens from concrete impacts.",
     content: `
 A phone case is cheap insurance against a cracked screen. Here is what actually protects your phone.
@@ -1751,7 +1751,7 @@ The product listing usually says which models it works with. If your phone model
     isPillar: false,
     readTime: "5 min read",
     publishedDate: "2026-02-04",
-    image: "/images/images.jpg",
+    image: "/images/phone-screen-cracked.webp",
     excerpt: "Should you get 9H tempered glass, flexible hydrogel, or matte anti-glare? We compare protection, clarity, and fingerprint scanner compatibility.",
     content: `
 Three main types of screen protectors. Here is how to choose.
@@ -1807,7 +1807,7 @@ For most phones, a good 9H tempered glass from a known brand is the best balance
     isPillar: false,
     readTime: "5 min read",
     publishedDate: "2026-02-01",
-    image: "/images/images.jpg",
+    image: "/images/products.jpg",
     excerpt: "From certified GaN chargers to high-capacity power banks, here are the 10 daily accessories that maximize your smartphone experience.",
     content: `
 You do not need dozens of accessories. Here are the ones that genuinely help day to day.
@@ -1941,7 +1941,7 @@ Nepal's grid has voltage spikes. Use a surge protector for your smart devices, e
     isPillar: false,
     readTime: "5 min read",
     publishedDate: "2026-03-08",
-    image: "/images/smart-wifi-switch.jpg",
+    image: "/images/shop-gadgets-display.webp",
     excerpt: "Should you spend रू 1,150 on a smart Wi-Fi bulb or stick to a standard रू 150 LED? We break down energy efficiency and real lifestyle value.",
     content: `
 A smart bulb costs about 7 to 8 times more than a regular LED. Here is whether it is worth it.
@@ -2254,7 +2254,7 @@ Timing your geyser to run only when needed can save रू 500–1,200 per month
     isPillar: false,
     readTime: "6 min read",
     publishedDate: "2026-02-09",
-    image: "/images/electronics-board-diagnostics.jpg",
+    image: "/images/shop-gadgets-display.webp",
     excerpt: "Keep an eye on your home or storefront in Itahari. Learn how to compare 2K resolution, human motion alerts, and offline memory card recording.",
     content: `
 Security cameras range from simple to complex. Here is what to compare before buying.
