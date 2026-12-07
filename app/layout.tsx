@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import Script from 'next/script';
 import { SpeedInsights } from '@vercel/speed-insights/next';
 import './globals.css';
 import { Header } from '@/components/Header';
@@ -84,9 +85,17 @@ export default function RootLayout({
       <head>
         <link rel="icon" href={siteAsset("/logo.jpg")} />
         <link rel="preconnect" href="https://www.googletagmanager.com" />
+        <link rel="preconnect" href="https://www.clarity.ms" />
       </head>
       <body className="flex min-h-screen flex-col bg-canvas text-ink antialiased pb-24 sm:pb-0">
         <SpeedInsights />
+        <Script id="microsoft-clarity" strategy="afterInteractive">{`
+          (function(c,l,a,r,i,t,y){
+            c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+            t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+            y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+          })(window, document, "clarity", "script", "zp8nas2o8c");
+        `}</Script>
         <AnalyticsLoader />
         <a href="#main-content" className="skip-link">
           Skip to main content
