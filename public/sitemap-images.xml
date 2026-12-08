@@ -680,6 +680,13 @@
     </image:image>
   </url>
   <url>
+    <loc>https://himalelectronics.vercel.app/mobile-repair</loc>
+    <image:image>
+      <image:loc>https://himalelectronics.vercel.app/images/himal-electronics-store-tour-poster.webp</image:loc>
+      <image:title>Himal Electronics storefront in Sundarharaincha, Morang</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://himalelectronics.vercel.app/customer-service</loc>
     <image:image>
       <image:loc>https://himalelectronics.vercel.app/images/himal-device-handover-counter-poster.webp</image:loc>

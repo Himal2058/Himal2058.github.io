@@ -24,6 +24,14 @@ const videos = [
     duration: 8
   },
   {
+    page: '/mobile-repair',
+    file: 'himal-electronics-store-tour.mp4',
+    title: 'Inside Himal Electronics, Sundarharaincha',
+    description: 'Real footage of the Himal Electronics storefront, technicians at the repair bench and the phone and accessory display in Sundarharaincha, Morang.',
+    thumb: '/images/himal-electronics-store-tour-poster.webp',
+    duration: 5
+  },
+  {
     page: '/mobile-repair/screen-replacement',
     file: 'himal-technician-repairing-smartphone.mp4',
     title: 'Phone screen and board repair in Itahari',

@@ -16,6 +16,7 @@ import { GuideCard } from '@/components/GuideCard';
 import { CtaBand } from '@/components/CtaBand';
 import { JsonLd, getServiceSchema } from '@/components/JsonLd';
 import { ScrollAutoplayVideo } from '@/components/ScrollAutoplayVideo';
+import { HeroVideo } from '@/components/HeroVideo';
 
 export const metadata = {
   title: 'Mobile Phone Repair in Itahari & Morang | Himal',
@@ -117,17 +118,14 @@ export default function MobileRepairPage() {
         </div>
       </section>
 
-      {/* Hero image */}
+      {/* Hero video: a real look at the shop, technicians and product display */}
       <section className="relative mt-6 aspect-[16/9] overflow-hidden rounded-card border border-line bg-ink">
-        <Image
-          src="/images/hero-circuit-wave.webp"
-          alt="Smartphone circuit board with glowing diagnostic pathways"
-          fill
-          priority
-          sizes="(min-width: 1024px) 70vw, 100vw"
-          className="object-cover opacity-80"
+        <HeroVideo
+          src="/himal-electronics-store-tour.mp4"
+          poster="/images/himal-electronics-store-tour-poster.webp"
+          className="pointer-events-none absolute inset-0 size-full object-cover"
+          showSoundToggle={false}
         />
-        <div className="absolute inset-0 bg-gradient-to-t from-ink/90 via-ink/30 to-transparent" />
       </section>
 
       <div className="container-page pt-6">

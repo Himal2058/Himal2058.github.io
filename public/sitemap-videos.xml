@@ -23,6 +23,17 @@
     </video:video>
   </url>
   <url>
+    <loc>https://himalelectronics.vercel.app/mobile-repair</loc>
+    <video:video>
+      <video:thumbnail_loc>https://himalelectronics.vercel.app/images/himal-electronics-store-tour-poster.webp</video:thumbnail_loc>
+      <video:title>Inside Himal Electronics, Sundarharaincha</video:title>
+      <video:description>Real footage of the Himal Electronics storefront, technicians at the repair bench and the phone and accessory display in Sundarharaincha, Morang.</video:description>
+      <video:content_loc>https://himalelectronics.vercel.app/himal-electronics-store-tour.mp4</video:content_loc>
+      <video:duration>5</video:duration>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
     <loc>https://himalelectronics.vercel.app/mobile-repair/screen-replacement</loc>
     <video:video>
       <video:thumbnail_loc>https://himalelectronics.vercel.app/images/screen-replacement.jpg</video:thumbnail_loc>

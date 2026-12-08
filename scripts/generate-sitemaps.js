@@ -131,7 +131,8 @@ function generateImageSitemap() {
     ['/images/himal-device-handover-counter-poster.webp', 'Illustrative device handover at a service counter'],
     ['/images/himal-service-counter-handover-poster.webp', 'Illustrative product handover at a service counter'],
     ['/images/himal-repair-bench-tools-poster.webp', 'Illustrative phone and tools on a repair bench'],
-    ['/images/himal-cracked-screen-repair-poster.webp', 'Illustrative cracked phone screen repair']
+    ['/images/himal-cracked-screen-repair-poster.webp', 'Illustrative cracked phone screen repair'],
+    ['/images/himal-electronics-store-tour-poster.webp', 'Himal Electronics storefront in Sundarharaincha, Morang']
   ]) photoTitles.set(src, title);
 
   const allGadgetImages = gadgetServices.flatMap(g => [g.image, ...g.gallery.map(p => p.src)]);
@@ -160,6 +161,11 @@ function generateImageSitemap() {
       loc: '/computer-robotics-services',
       images: ['/images/laptop-motherboard-repair.webp'],
       title: 'laptop and computer repair'
+    },
+    {
+      loc: '/mobile-repair',
+      images: ['/images/himal-electronics-store-tour-poster.webp'],
+      title: 'Himal Electronics shop and repair bench'
     },
     {
       loc: '/customer-service',
