@@ -9,7 +9,7 @@ import { JsonLd, getOrganizationSchema } from '@/components/JsonLd';
 import { ScrollAutoplayVideo } from '@/components/ScrollAutoplayVideo';
 
 export const metadata = {
-  title: 'Electronics Repair Shop Near Itahari | Himal Electronics',
+  title: 'Electronics Repair Itahari Nepal',
   description: 'Looking for an electronics repair shop near Itahari? Ask Himal in Sundarharaincha, Morang about phone, speaker, TV, toy, gadget and laptop faults. Confirm availability first.',
   ...canonicalMetadata('/electronics-repair'),
 };

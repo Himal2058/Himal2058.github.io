@@ -9,6 +9,8 @@ import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { FAQAccordion } from '@/components/FAQAccordion';
 import { CtaBand } from '@/components/CtaBand';
 import { JsonLd } from '@/components/JsonLd';
+import { RelatedGuides } from '@/components/RelatedGuides';
+import { guidesForPath } from '@/data/relatedGuides';
 
 const cityImages: Record<string, string> = {
   itahari: '/images/shop-interior.webp',
@@ -242,6 +244,8 @@ export default async function ServiceLocationDetailPage({ params }: Props) {
           </Link>
         </section>
       )}
+
+      <RelatedGuides slugs={guidesForPath(`/service-areas/${location.slug}`)} />
 
       <div className="mt-10">
         <CtaBand

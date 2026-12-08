@@ -6,6 +6,8 @@ import { serviceLocations } from '@/data/locations';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { CtaBand } from '@/components/CtaBand';
 import { canonicalMetadata } from '@/lib/seo';
+import { RelatedGuides } from '@/components/RelatedGuides';
+import { guidesForPath } from '@/data/relatedGuides';
 
 export const metadata = {
   title: 'Service Areas | Itahari, Dharan, Biratnagar',
@@ -111,6 +113,8 @@ export default function ServiceAreasPage() {
           </div>
         </div>
       </section>
+
+      <RelatedGuides slugs={guidesForPath('/service-areas')} />
 
       <div className="mt-10">
         <CtaBand

@@ -8,6 +8,8 @@ import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { FAQAccordion } from '@/components/FAQAccordion';
 import { CtaBand } from '@/components/CtaBand';
 import { JsonLd, getFAQSchema, getServiceSchema } from '@/components/JsonLd';
+import { RelatedGuides } from '@/components/RelatedGuides';
+import { guidesForPath } from '@/data/relatedGuides';
 
 interface Props {
   service: GadgetRepairService;
@@ -172,6 +174,11 @@ Please confirm whether you can assess it and the estimated cost.`;
             </div>
           </section>
         )}
+
+        <RelatedGuides
+          slugs={guidesForPath(`/gadget-repair/${service.slug}`)}
+          heading={`Guides about ${service.title.toLowerCase()}`}
+        />
 
         <div className="mt-8 flex flex-col gap-3 border-t border-line pt-5 text-sm sm:flex-row sm:items-center sm:justify-between">
           <Link href="/gadget-repair" className="inline-flex items-center gap-1.5 text-muted hover:text-brand-700 hover:underline">

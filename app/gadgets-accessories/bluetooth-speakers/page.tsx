@@ -3,13 +3,13 @@ import { products } from '@/data/products';
 import { SubcategoryView } from '@/components/SubcategoryView';
 
 export const metadata = {
-  title: 'Waterproof Bluetooth Speakers in Itahari Nepal | 16W Bass',
+  title: 'Bluetooth Speakers Nepal Itahari',
   description: 'Buy portable wireless speakers in Itahari. IPX7 waterproof, 20-hour battery life, and deep bass radiators for outdoor picnics and gatherings.',
   alternates: {
     canonical: 'https://himalelectronics.vercel.app/gadgets-accessories/bluetooth-speakers'
   },
   openGraph: {
-    title: 'Waterproof Bluetooth Speakers in Itahari Nepal | 16W Bass',
+    title: 'Bluetooth Speakers Nepal Itahari',
     description: 'Portable IPX7 Bluetooth speakers in Itahari with deep bass and 20-hour battery life.',
     url: 'https://himalelectronics.vercel.app/gadgets-accessories/bluetooth-speakers',
     type: 'website'

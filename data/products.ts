@@ -324,7 +324,7 @@ export const products: Product[] = [
     ],
     compatibility: "Fits standard 16A power sockets used in Nepali homes",
     description: "Heavy-duty 16A smart plug for geysers, ACs, room heaters and water pumps, with live power monitoring.",
-    seoTitle: "16A Smart Wi-Fi Plug for Geysers & ACs in Nepal (Itahari)",
+    seoTitle: "16A Smart Wi-Fi Plug Nepal",
     seoDescription: "Automate geysers and appliances with heavy-duty 16A smart plugs in Itahari. Live energy meter and 1-year warranty."
   },
   {

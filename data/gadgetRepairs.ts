@@ -284,7 +284,7 @@ Every repaired toy is tested before you collect it, and we explain what was done
     slug: 'almost-anything-electronic-repair',
     title: 'Almost Any Electronic Device Repair',
     h1: 'Almost any electronic device repair in Itahari',
-    seoTitle: 'Electronic Device Repair | Almost Anything in Itahari',
+    seoTitle: 'Electronic Device Repair Itahari',
     seoDescription: 'Not sure if it can be fixed? Himal Electronics in Sundarharaincha assesses almost any small electronic device. Send the model and fault for an honest answer.',
     shortDescription: 'Not sure if your device can be fixed? Send the model and fault — we assess almost any small electronic device honestly.',
     fullDescription: `People in Itahari, Morang and Sunsari often ask us the same question: "can you fix this?" Our answer is usually yes for small electronic devices, because most faults come down to power, connections, switches, batteries or a damaged board — all things a workshop can test.

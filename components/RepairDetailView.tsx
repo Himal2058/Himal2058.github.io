@@ -8,6 +8,8 @@ import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { FAQAccordion } from '@/components/FAQAccordion';
 import { JsonLd, getServiceSchema } from '@/components/JsonLd';
 import { ScrollAutoplayVideo } from '@/components/ScrollAutoplayVideo';
+import { RelatedGuides } from '@/components/RelatedGuides';
+import { guidesForPath } from '@/data/relatedGuides';
 
 interface Props {
   service: RepairService;
@@ -170,6 +172,11 @@ When can I bring the phone in?`;
             </div>
           </section>
         )}
+
+        <RelatedGuides
+          slugs={guidesForPath(`/mobile-repair/${service.slug}`)}
+          heading={`Guides about ${service.title.toLowerCase()}`}
+        />
 
         <div className="mt-8 flex flex-col gap-3 border-t border-line pt-5 text-sm sm:flex-row sm:items-center sm:justify-between">
           <Link href="/mobile-repair" className="inline-flex items-center gap-1.5 text-muted hover:text-brand-700 hover:underline">

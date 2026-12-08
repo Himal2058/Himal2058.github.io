@@ -5,7 +5,7 @@ import { BlogHub } from '@/components/BlogHub';
 import { CtaBand } from '@/components/CtaBand';
 
 export const metadata = {
-  title: 'Electronics Repair and Buying Guides | Himal Electronics',
+  title: 'Electronics Repair Guides Nepal',
   description:
     'Find practical answers about phone and electronics repair, product care, accessories and smart-home setup from Himal Product and Services in Morang, Nepal.',
   alternates: { canonical: 'https://himalelectronics.vercel.app/blog' }

@@ -7,7 +7,7 @@ import { siteConfig, getWhatsAppLink } from '@/data/siteConfig';
 import { canonicalMetadata } from '@/lib/seo';
 
 export const metadata = {
-  title: 'Laptop & Computer Repair in Morang | Himal Electronics',
+  title: 'Laptop Repair Morang Nepal',
   description: 'Looking for laptop or computer repair near Itahari? Ask Himal in Sundarharaincha, Morang about laptop and PC faults, setup, coding help and robotics projects. Confirm availability first.',
   ...canonicalMetadata('/computer-robotics-services')
 };

@@ -26,19 +26,23 @@ const categories: Record<string, { name: string; url: string }> = {
 const relatedGuides: Record<string, { href: string; label: string }[]> = {
   'mobile-phones': [
     { href: '/blog/choose-smartphone-everyday-use-nepal', label: 'How to choose a phone for everyday use' },
-    { href: '/blog/check-phone-warranty-mdms-authenticity-nepal', label: 'How to verify warranty and MDMS' }
+    { href: '/blog/check-phone-warranty-mdms-authenticity-nepal', label: 'How to verify warranty and MDMS' },
+    { href: '/blog/imei-check-nepal-verify-phone', label: 'IMEI check before you pay' }
   ],
   'gadgets-accessories': [
     { href: '/blog/usbc-cable-types-fast-charging-compatibility', label: 'USB-C cable types and fast charging' },
-    { href: '/blog/how-to-choose-earbuds-everyday-use', label: 'How to choose earbuds for daily use' }
+    { href: '/blog/how-to-choose-earbuds-everyday-use', label: 'How to choose earbuds for daily use' },
+    { href: '/blog/essential-smartphone-accessories-everyday-use', label: 'Everyday smartphone accessories' }
   ],
   'smart-home': [
     { href: '/blog/smart-home-guide-beginners-nepal', label: 'A beginner guide to smart home setup' },
-    { href: '/blog/wifi-requirements-smart-home-devices', label: 'Wi-Fi requirements for smart devices' }
+    { href: '/blog/wifi-requirements-smart-home-devices', label: 'Wi-Fi requirements for smart devices' },
+    { href: '/blog/smart-home-connectivity-problems-troubleshooting', label: 'Fix smart-home connection problems' }
   ],
   'power-banks': [
     { href: '/blog/how-to-choose-power-bank-nepal', label: 'How to choose a power bank' },
-    { href: '/blog/power-bank-capacity-mah-real-world-use', label: 'What mAh means in real use' }
+    { href: '/blog/power-bank-capacity-mah-real-world-use', label: 'What mAh means in real use' },
+    { href: '/blog/important-safety-considerations-using-power-bank', label: 'Power bank safety checks' }
   ]
 };
 
