@@ -124,7 +124,6 @@ export default function MobileRepairPage() {
           src="/himal-electronics-store-tour.mp4"
           poster="/images/himal-electronics-store-tour-poster.webp"
           className="pointer-events-none absolute inset-0 size-full object-cover"
-          showSoundToggle={false}
         />
       </section>
 

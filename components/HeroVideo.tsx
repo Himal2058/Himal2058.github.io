@@ -7,7 +7,6 @@ interface HeroVideoProps {
   src: string;
   poster: string;
   className?: string;
-  showSoundToggle?: boolean;
 }
 
 /**
@@ -16,7 +15,7 @@ interface HeroVideoProps {
  * unaffected. Reduced-motion users keep the still poster image. A small button
  * lets visitors opt into audio after they have interacted with the page.
  */
-export function HeroVideo({ src, poster, className = '', showSoundToggle = true }: HeroVideoProps) {
+export function HeroVideo({ src, poster, className = '' }: HeroVideoProps) {
   const videoRef = useRef<HTMLVideoElement>(null);
   const audioContextRef = useRef<AudioContext | null>(null);
   const gainRef = useRef<GainNode | null>(null);
@@ -109,17 +108,15 @@ export function HeroVideo({ src, poster, className = '', showSoundToggle = true 
       >
         {ready && <source src={src} type="video/mp4" />}
       </video>
-      {showSoundToggle && (
-        <button
-          type="button"
-          onClick={toggleSound}
-          aria-label={muted ? 'Turn on video sound' : 'Turn off video sound'}
-          className="absolute bottom-4 right-4 z-20 inline-flex min-h-11 items-center gap-2 rounded-full border border-white/30 bg-black/60 px-3 text-xs font-semibold text-white backdrop-blur-sm transition hover:bg-black/80"
-        >
-          {muted ? <VolumeX className="size-4" aria-hidden="true" /> : <Volume2 className="size-4" aria-hidden="true" />}
-          <span>{muted ? 'Sound off' : 'Sound on'}</span>
-        </button>
-      )}
+      <button
+        type="button"
+        onClick={toggleSound}
+        aria-label={muted ? 'Turn on video sound' : 'Turn off video sound'}
+        className="absolute bottom-4 right-4 z-20 inline-flex min-h-11 items-center gap-2 rounded-full border border-white/30 bg-black/60 px-3 text-xs font-semibold text-white backdrop-blur-sm transition hover:bg-black/80"
+      >
+        {muted ? <VolumeX className="size-4" aria-hidden="true" /> : <Volume2 className="size-4" aria-hidden="true" />}
+        <span>{muted ? 'Sound off' : 'Sound on'}</span>
+      </button>
     </>
   );
 }
