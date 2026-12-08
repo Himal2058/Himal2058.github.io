@@ -32,14 +32,14 @@
     <loc>https://himalelectronics.vercel.app/products/65w-gan-fast-wall-charger</loc>
     <image:image>
       <image:loc>https://himalelectronics.vercel.app/images/shop-gadgets-display.webp</image:loc>
-      <image:title>65w gan fast wall charger</image:title>
+      <image:title>Range of small gadgets and accessories in the shop</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://himalelectronics.vercel.app/products/100w-braided-usbc-cable-2m</loc>
     <image:image>
       <image:loc>https://himalelectronics.vercel.app/images/shop-gadgets-display.webp</image:loc>
-      <image:title>100w braided usbc cable 2m</image:title>
+      <image:title>Range of small gadgets and accessories in the shop</image:title>
     </image:image>
   </url>
   <url>
@@ -74,7 +74,7 @@
     <loc>https://himalelectronics.vercel.app/products/360-2k-smart-security-camera</loc>
     <image:image>
       <image:loc>https://himalelectronics.vercel.app/images/shop-gadgets-display.webp</image:loc>
-      <image:title>360 2k smart security camera</image:title>
+      <image:title>Range of small gadgets and accessories in the shop</image:title>
     </image:image>
   </url>
   <url>
@@ -242,14 +242,14 @@
     <loc>https://himalelectronics.vercel.app/blog/usbc-cable-types-fast-charging-compatibility</loc>
     <image:image>
       <image:loc>https://himalelectronics.vercel.app/images/shop-gadgets-display.webp</image:loc>
-      <image:title>usbc cable types fast charging compatibility</image:title>
+      <image:title>Range of small gadgets and accessories in the shop</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://himalelectronics.vercel.app/blog/how-to-choose-earbuds-everyday-use</loc>
     <image:image>
       <image:loc>https://himalelectronics.vercel.app/images/shop-gadgets-display.webp</image:loc>
-      <image:title>how to choose earbuds everyday use</image:title>
+      <image:title>Range of small gadgets and accessories in the shop</image:title>
     </image:image>
   </url>
   <url>
@@ -270,7 +270,7 @@
     <loc>https://himalelectronics.vercel.app/blog/how-to-select-right-charging-adapter</loc>
     <image:image>
       <image:loc>https://himalelectronics.vercel.app/images/shop-gadgets-display.webp</image:loc>
-      <image:title>how to select right charging adapter</image:title>
+      <image:title>Range of small gadgets and accessories in the shop</image:title>
     </image:image>
   </url>
   <url>
@@ -319,7 +319,7 @@
     <loc>https://himalelectronics.vercel.app/blog/smart-bulbs-vs-regular-led-bulbs</loc>
     <image:image>
       <image:loc>https://himalelectronics.vercel.app/images/shop-gadgets-display.webp</image:loc>
-      <image:title>smart bulbs vs regular led bulbs</image:title>
+      <image:title>Range of small gadgets and accessories in the shop</image:title>
     </image:image>
   </url>
   <url>
@@ -361,7 +361,7 @@
     <loc>https://himalelectronics.vercel.app/blog/smart-cameras-features-compare-before-buying</loc>
     <image:image>
       <image:loc>https://himalelectronics.vercel.app/images/shop-gadgets-display.webp</image:loc>
-      <image:title>smart cameras features compare before buying</image:title>
+      <image:title>Range of small gadgets and accessories in the shop</image:title>
     </image:image>
   </url>
   <url>
@@ -482,6 +482,10 @@
       <image:loc>https://himalelectronics.vercel.app/images/xbox-controller-repair.webp</image:loc>
       <image:title>xbox repair</image:title>
     </image:image>
+    <image:image>
+      <image:loc>https://himalelectronics.vercel.app/images/xbox-console-board-repair.webp</image:loc>
+      <image:title>Game console circuit board being repaired on a workbench</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://himalelectronics.vercel.app/gadget-repair/playstation-repair</loc>
@@ -491,15 +495,19 @@
     </image:image>
     <image:image>
       <image:loc>https://himalelectronics.vercel.app/images/playstation-bench-repair.webp</image:loc>
-      <image:title>playstation repair</image:title>
+      <image:title>PlayStation console repair on the workbench</image:title>
     </image:image>
     <image:image>
       <image:loc>https://himalelectronics.vercel.app/images/playstation-board.webp</image:loc>
-      <image:title>playstation repair</image:title>
+      <image:title>PlayStation motherboard on an anti-static mat</image:title>
     </image:image>
     <image:image>
       <image:loc>https://himalelectronics.vercel.app/images/console-board-repair.webp</image:loc>
-      <image:title>playstation repair</image:title>
+      <image:title>Game console internal board exposed</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://himalelectronics.vercel.app/images/playstation-board-rework.webp</image:loc>
+      <image:title>PlayStation motherboard being reworked with a hot-air tool</image:title>
     </image:image>
   </url>
   <url>
@@ -510,7 +518,11 @@
     </image:image>
     <image:image>
       <image:loc>https://himalelectronics.vercel.app/images/marshall-speaker-repair.webp</image:loc>
-      <image:title>speaker repair</image:title>
+      <image:title>Marshall speaker opened showing its drivers</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://himalelectronics.vercel.app/images/jbl-earbuds-repair.webp</image:loc>
+      <image:title>JBL wireless earbuds opened for battery and driver repair</image:title>
     </image:image>
   </url>
   <url>
@@ -519,12 +531,24 @@
       <image:loc>https://himalelectronics.vercel.app/images/my-power-20000mah.jpg</image:loc>
       <image:title>power bank repair</image:title>
     </image:image>
+    <image:image>
+      <image:loc>https://himalelectronics.vercel.app/images/power-bank-cell-testing.webp</image:loc>
+      <image:title>Power bank cells being tested with a multimeter</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://himalelectronics.vercel.app/images/power-bank-usb-board.webp</image:loc>
+      <image:title>Power bank USB output board being soldered</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://himalelectronics.vercel.app/gadget-repair/toy-repair</loc>
     <image:image>
       <image:loc>https://himalelectronics.vercel.app/images/electronics-learning-kit.webp</image:loc>
       <image:title>toy repair</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://himalelectronics.vercel.app/images/toy-car-repair.webp</image:loc>
+      <image:title>Electronic toy car being repaired on a workbench</image:title>
     </image:image>
   </url>
   <url>
@@ -535,7 +559,15 @@
     </image:image>
     <image:image>
       <image:loc>https://himalelectronics.vercel.app/images/shop-gadgets-display.webp</image:loc>
-      <image:title>almost anything electronic repair</image:title>
+      <image:title>Range of small gadgets and accessories in the shop</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://himalelectronics.vercel.app/images/small-device-cell-repair.webp</image:loc>
+      <image:title>Small coin-cell device opened for battery replacement</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://himalelectronics.vercel.app/images/smartwatch-battery-repair.webp</image:loc>
+      <image:title>Smartwatch opened showing its internal battery</image:title>
     </image:image>
   </url>
   <url>
@@ -545,20 +577,28 @@
       <image:title>gadget and console repair</image:title>
     </image:image>
     <image:image>
+      <image:loc>https://himalelectronics.vercel.app/images/xbox-console-board-repair.webp</image:loc>
+      <image:title>Game console circuit board being repaired on a workbench</image:title>
+    </image:image>
+    <image:image>
       <image:loc>https://himalelectronics.vercel.app/images/playstation-repair-gloves.webp</image:loc>
       <image:title>gadget and console repair</image:title>
     </image:image>
     <image:image>
       <image:loc>https://himalelectronics.vercel.app/images/playstation-bench-repair.webp</image:loc>
-      <image:title>gadget and console repair</image:title>
+      <image:title>PlayStation console repair on the workbench</image:title>
     </image:image>
     <image:image>
       <image:loc>https://himalelectronics.vercel.app/images/playstation-board.webp</image:loc>
-      <image:title>gadget and console repair</image:title>
+      <image:title>PlayStation motherboard on an anti-static mat</image:title>
     </image:image>
     <image:image>
       <image:loc>https://himalelectronics.vercel.app/images/console-board-repair.webp</image:loc>
-      <image:title>gadget and console repair</image:title>
+      <image:title>Game console internal board exposed</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://himalelectronics.vercel.app/images/playstation-board-rework.webp</image:loc>
+      <image:title>PlayStation motherboard being reworked with a hot-air tool</image:title>
     </image:image>
     <image:image>
       <image:loc>https://himalelectronics.vercel.app/images/jbl-speaker-repair.webp</image:loc>
@@ -566,15 +606,31 @@
     </image:image>
     <image:image>
       <image:loc>https://himalelectronics.vercel.app/images/marshall-speaker-repair.webp</image:loc>
-      <image:title>gadget and console repair</image:title>
+      <image:title>Marshall speaker opened showing its drivers</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://himalelectronics.vercel.app/images/jbl-earbuds-repair.webp</image:loc>
+      <image:title>JBL wireless earbuds opened for battery and driver repair</image:title>
     </image:image>
     <image:image>
       <image:loc>https://himalelectronics.vercel.app/images/my-power-20000mah.jpg</image:loc>
       <image:title>gadget and console repair</image:title>
     </image:image>
     <image:image>
+      <image:loc>https://himalelectronics.vercel.app/images/power-bank-cell-testing.webp</image:loc>
+      <image:title>Power bank cells being tested with a multimeter</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://himalelectronics.vercel.app/images/power-bank-usb-board.webp</image:loc>
+      <image:title>Power bank USB output board being soldered</image:title>
+    </image:image>
+    <image:image>
       <image:loc>https://himalelectronics.vercel.app/images/electronics-learning-kit.webp</image:loc>
       <image:title>gadget and console repair</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://himalelectronics.vercel.app/images/toy-car-repair.webp</image:loc>
+      <image:title>Electronic toy car being repaired on a workbench</image:title>
     </image:image>
     <image:image>
       <image:loc>https://himalelectronics.vercel.app/images/pc-board-teardown.webp</image:loc>
@@ -582,14 +638,41 @@
     </image:image>
     <image:image>
       <image:loc>https://himalelectronics.vercel.app/images/shop-gadgets-display.webp</image:loc>
-      <image:title>gadget and console repair</image:title>
+      <image:title>Range of small gadgets and accessories in the shop</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://himalelectronics.vercel.app/images/small-device-cell-repair.webp</image:loc>
+      <image:title>Small coin-cell device opened for battery replacement</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://himalelectronics.vercel.app/images/smartwatch-battery-repair.webp</image:loc>
+      <image:title>Smartwatch opened showing its internal battery</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://himalelectronics.vercel.app/electronics-repair</loc>
     <image:image>
       <image:loc>https://himalelectronics.vercel.app/images/shop-gadgets-display.webp</image:loc>
-      <image:title>electronics repair workshop</image:title>
+      <image:title>Range of small gadgets and accessories in the shop</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://himalelectronics.vercel.app/images/phone-board-microscope.webp</image:loc>
+      <image:title>Phone motherboard under a repair microscope</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://himalelectronics.vercel.app/images/tv-power-board-repair.webp</image:loc>
+      <image:title>TV power supply board being tested during repair</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://himalelectronics.vercel.app/images/appliance-board-repair.webp</image:loc>
+      <image:title>Household appliance control board being repaired</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://himalelectronics.vercel.app/computer-robotics-services</loc>
+    <image:image>
+      <image:loc>https://himalelectronics.vercel.app/images/laptop-motherboard-repair.webp</image:loc>
+      <image:title>Laptop motherboard being inspected at the workbench</image:title>
     </image:image>
   </url>
 </urlset>

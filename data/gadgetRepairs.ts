@@ -73,7 +73,8 @@ We do not promise that every console can be revived. What we do promise is an ho
     ],
     image: '/images/xbox-controller-repair.webp',
     gallery: [
-      { src: '/images/xbox-controller-repair.webp', alt: 'Xbox controller opened for repair', caption: 'Xbox controller being opened for button and stick repair.' }
+      { src: '/images/xbox-controller-repair.webp', alt: 'Xbox controller opened for repair', caption: 'Xbox controller being opened for button and stick repair.' },
+      { src: '/images/xbox-console-board-repair.webp', alt: 'Game console circuit board being repaired on a workbench', caption: 'Illustrative example of console board work. We check power, HDMI and disc-drive faults before quoting.' }
     ]
   },
   {
@@ -127,7 +128,8 @@ Our approach is straightforward: a bench check, a price you approve, and a teste
     gallery: [
       { src: '/images/playstation-bench-repair.webp', alt: 'PlayStation console repair on the workbench', caption: 'A console opened on the bench while a technician works on the board.' },
       { src: '/images/playstation-board.webp', alt: 'PlayStation motherboard on an anti-static mat', caption: 'PlayStation board on the anti-static mat during diagnosis.' },
-      { src: '/images/console-board-repair.webp', alt: 'Game console internal board exposed', caption: 'Internal board exposed for cleaning and component testing.' }
+      { src: '/images/console-board-repair.webp', alt: 'Game console internal board exposed', caption: 'Internal board exposed for cleaning and component testing.' },
+      { src: '/images/playstation-board-rework.webp', alt: 'PlayStation motherboard being reworked with a hot-air tool', caption: 'Illustrative board-level rework on a PlayStation board, the kind of fault we assess on the bench.' }
     ]
   },
   {
@@ -162,7 +164,7 @@ We test audio at the counter before handover so you know the repair actually wor
       'Play-test at the counter and explain the warranty'
     ],
     warrantyDetails: 'Depends on the part replaced; stated on the handover slip.',
-    supportedModels: ['Bluetooth speakers', 'Soundbars', 'Home theatre speakers', 'Wired PC speakers', 'Portable party speakers'],
+    supportedModels: ['Bluetooth speakers', 'Soundbars', 'Home theatre speakers', 'Wired PC speakers', 'Portable party speakers', 'Wireless earbuds and headphones'],
     faqs: [
       {
         question: 'Can you repair a Bluetooth speaker with no sound?',
@@ -176,7 +178,8 @@ We test audio at the counter before handover so you know the repair actually wor
     image: '/images/jbl-speaker-repair.webp',
     gallery: [
       { src: '/images/jbl-speaker-repair.webp', alt: 'JBL speakers being repaired at the workshop', caption: 'JBL portable speakers with an opened unit showing the internal driver and board.' },
-      { src: '/images/marshall-speaker-repair.webp', alt: 'Marshall speaker opened showing its drivers', caption: 'A Marshall speaker opened to inspect the drivers and internal wiring.' }
+      { src: '/images/marshall-speaker-repair.webp', alt: 'Marshall speaker opened showing its drivers', caption: 'A Marshall speaker opened to inspect the drivers and internal wiring.' },
+      { src: '/images/jbl-earbuds-repair.webp', alt: 'JBL wireless earbuds opened for battery and driver repair', caption: 'From our bench: JBL true wireless earbuds opened to check the cell, drivers and charging contacts.' }
     ]
   },
   {
@@ -222,7 +225,11 @@ We test output voltage and charging current before handover, and we explain any 
         answer: 'Sometimes. We measure the cells and the charging circuit first. If the cells are worn, replacement is often safer and cheaper than chasing the fault.'
       }
     ],
-    image: '/images/my-power-20000mah.jpg'
+    image: '/images/my-power-20000mah.jpg',
+    gallery: [
+      { src: '/images/power-bank-cell-testing.webp', alt: 'Power bank cells being tested with a multimeter', caption: 'Illustrative example of cell voltage testing. We measure cells and output before advising a repair.' },
+      { src: '/images/power-bank-usb-board.webp', alt: 'Power bank USB output board being soldered', caption: 'From our bench: a power bank USB output board during component work.' }
+    ]
   },
   {
     id: 'gadget-toys',
@@ -267,7 +274,10 @@ Every repaired toy is tested before you collect it, and we explain what was done
         answer: 'Yes. Send the toy type, model label and symptom on WhatsApp first so we can confirm availability before you travel.'
       }
     ],
-    image: '/images/electronics-learning-kit.webp'
+    image: '/images/electronics-learning-kit.webp',
+    gallery: [
+      { src: '/images/toy-car-repair.webp', alt: 'Electronic toy car being repaired on a workbench', caption: 'Illustrative example of toy-car repair: battery contacts, switch, wiring and motor are checked first.' }
+    ]
   },
   {
     id: 'gadget-almost-everything',
@@ -319,7 +329,9 @@ That is the reason customers bring devices to us after being told elsewhere that
     image: '/images/pc-board-teardown.webp',
     gallery: [
       { src: '/images/pc-board-teardown.webp', alt: 'Computer motherboard and components laid out for repair', caption: 'A board-level teardown — the kind of work we assess for many small electronic devices.' },
-      { src: '/images/shop-gadgets-display.webp', alt: 'Range of small gadgets and accessories in the shop', caption: 'Everyday gadgets and accessories from the shop range.' }
+      { src: '/images/shop-gadgets-display.webp', alt: 'Range of small gadgets and accessories in the shop', caption: 'Everyday gadgets and accessories from the shop range.' },
+      { src: '/images/small-device-cell-repair.webp', alt: 'Small coin-cell device opened for battery replacement', caption: 'Illustrative example of small-device cell work, including key fobs and trackers.' },
+      { src: '/images/smartwatch-battery-repair.webp', alt: 'Smartwatch opened showing its internal battery', caption: 'Illustrative example of smartwatch battery and internal inspection.' }
     ]
   }
 ];

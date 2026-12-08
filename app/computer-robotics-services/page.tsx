@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import Image from 'next/image';
 import { ArrowRight, Bot, Code2, Laptop, MapPin, MessageSquare, ShieldCheck, Wrench } from 'lucide-react';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { FAQAccordion } from '@/components/FAQAccordion';
@@ -42,6 +43,18 @@ export default function ComputerRoboticsServicesPage() {
 
     <section className="section"><div className="container-page"><div className="mx-auto max-w-3xl text-center"><p className="eyebrow">Support that starts with your goal</p><h2 className="display-2 mt-2">What computer and technology project can we discuss?</h2><p className="lede mt-3">The workshop is in Sundarharaincha-4, Morang, serving enquiries from the Itahari and eastern Nepal area. Each job is checked individually; availability is confirmed before travel or parts are arranged.</p></div>
       <div className="mx-auto mt-7 grid max-w-5xl gap-4 sm:grid-cols-2">{services.map(({ icon: Icon, title, text }) => <article key={title} className="card premium-card p-5 sm:p-6"><span className="icon-tile size-11 rounded-xl"><Icon className="size-5" aria-hidden="true" /></span><h3 className="mt-4 text-lg font-semibold text-ink">{title}</h3><p className="mt-2 text-sm leading-6 text-muted">{text}</p></article>)}</div>
+      <figure className="mx-auto mt-6 max-w-5xl overflow-hidden rounded-card border border-line bg-surface">
+        <div className="relative aspect-[16/9] bg-canvas">
+          <Image
+            src="/images/laptop-motherboard-repair.webp"
+            alt="Laptop motherboard being inspected with a magnifier and tweezers"
+            fill
+            sizes="(min-width: 1024px) 960px, 100vw"
+            className="object-cover"
+          />
+        </div>
+        <figcaption className="p-3 text-xs leading-5 text-muted">Illustrative example of board-level inspection. Send the exact model and symptoms so we can confirm whether it can be assessed here.</figcaption>
+      </figure>
     </div></section>
 
     <section className="section border-y border-line bg-surface"><div className="container-page"><div className="mx-auto grid max-w-5xl gap-8 lg:grid-cols-2">

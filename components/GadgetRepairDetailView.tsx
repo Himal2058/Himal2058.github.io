@@ -146,9 +146,9 @@ Please confirm whether you can assess it and the estimated cost.`;
         {/* Real workshop photos */}
         {service.gallery && service.gallery.length > 0 && (
           <section className="pt-8">
-            <h2 className="heading-3">Repair photos from our bench</h2>
+            <h2 className="heading-3">Photos of similar repair work</h2>
             <p className="mt-1 text-sm leading-6 text-muted">
-              These are examples of the work we assess in Sundarharaincha. Send your model and fault to confirm yours.
+              Some pictures show work at our bench in Sundarharaincha; others are illustrative examples of the same kind of fault. Send your model and fault to confirm yours.
             </p>
             <div className="mt-3 grid gap-3 sm:grid-cols-2">
               {service.gallery.map(photo => (
