@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+  <url>
+    <loc>https://himalelectronics.vercel.app/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://himalelectronics.vercel.app/himal-electronics-store.webp</video:thumbnail_loc>
+      <video:title>Welcome to Himal Electronics, Itahari</video:title>
+      <video:description>A short welcome from the Himal Electronics shop in Sundarharaincha, Morang, near Itahari. Phones, accessories and everyday electronics under one roof.</video:description>
+      <video:content_loc>https://himalelectronics.vercel.app/himal-welcome-video.mp4</video:content_loc>
+      <video:duration>8</video:duration>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://himalelectronics.vercel.app/mobile-repair</loc>
+    <video:video>
+      <video:thumbnail_loc>https://himalelectronics.vercel.app/himal-workshop-repair-bench.webp</video:thumbnail_loc>
+      <video:title>Smartphone repair at the Himal Electronics bench</video:title>
+      <video:description>A technician inspects and repairs a smartphone with a microscope, multimeter and hand tools at our Sundarharaincha workshop.</video:description>
+      <video:content_loc>https://himalelectronics.vercel.app/himal-technician-repairing-smartphone.mp4</video:content_loc>
+      <video:duration>8</video:duration>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://himalelectronics.vercel.app/mobile-repair/screen-replacement</loc>
+    <video:video>
+      <video:thumbnail_loc>https://himalelectronics.vercel.app/images/screen-replacement.jpg</video:thumbnail_loc>
+      <video:title>Phone screen and board repair in Itahari</video:title>
+      <video:description>Bench work on a phone display and internal board at Himal Electronics, near Itahari in Morang, Nepal.</video:description>
+      <video:content_loc>https://himalelectronics.vercel.app/himal-technician-repairing-smartphone.mp4</video:content_loc>
+      <video:duration>8</video:duration>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://himalelectronics.vercel.app/electronic-device-repair-itahari</loc>
+    <video:video>
+      <video:thumbnail_loc>https://himalelectronics.vercel.app/himal-workshop-repair-bench.webp</video:thumbnail_loc>
+      <video:title>Itahari phone repair demonstration</video:title>
+      <video:description>A short demonstration of phone diagnostics and repair from the Himal Electronics workshop serving Itahari, Morang and Sunsari.</video:description>
+      <video:content_loc>https://himalelectronics.vercel.app/himal-itahari-phone-repair-demo.mp4</video:content_loc>
+      <video:duration>8</video:duration>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://himalelectronics.vercel.app/about-us</loc>
+    <video:video>
+      <video:thumbnail_loc>https://himalelectronics.vercel.app/himal-workshop-repair-bench.webp</video:thumbnail_loc>
+      <video:title>Inside the Himal Electronics workshop</video:title>
+      <video:description>A look at the repair bench, tools and workspace at our Sundarharaincha-4 shop on the Itahari highway.</video:description>
+      <video:content_loc>https://himalelectronics.vercel.app/himal-itahari-workshop-tour.mp4</video:content_loc>
+      <video:duration>8</video:duration>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://himalelectronics.vercel.app/about-us</loc>
+    <video:video>
+      <video:thumbnail_loc>https://himalelectronics.vercel.app/himal-workshop-repair-bench.webp</video:thumbnail_loc>
+      <video:title>Technician at the Himal Electronics workbench</video:title>
+      <video:description>A technician uses a microscope, multimeter and precision tools on the repair bench at our Morang workshop.</video:description>
+      <video:content_loc>https://himalelectronics.vercel.app/himal-shop-workbench.mp4</video:content_loc>
+      <video:duration>10</video:duration>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://himalelectronics.vercel.app/electronics-repair</loc>
+    <video:video>
+      <video:thumbnail_loc>https://himalelectronics.vercel.app/himal-workshop-repair-bench.webp</video:thumbnail_loc>
+      <video:title>Electronics diagnostics bench in Morang</video:title>
+      <video:description>Microscope, multimeter and tools on the bench where phones, speakers, gadgets and other electronics are assessed before a repair quote.</video:description>
+      <video:content_loc>https://himalelectronics.vercel.app/himal-shop-workbench.mp4</video:content_loc>
+      <video:duration>10</video:duration>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://himalelectronics.vercel.app/products</loc>
+    <video:video>
+      <video:thumbnail_loc>https://himalelectronics.vercel.app/himal-electronics-store.webp</video:thumbnail_loc>
+      <video:title>Product display counter at Himal Electronics</video:title>
+      <video:description>Phones, a Bluetooth speaker and smartwatches on the display counter at our electronics shop near Itahari.</video:description>
+      <video:content_loc>https://himalelectronics.vercel.app/himal-shop-display.mp4</video:content_loc>
+      <video:duration>10</video:duration>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://himalelectronics.vercel.app/store-location</loc>
+    <video:video>
+      <video:thumbnail_loc>https://himalelectronics.vercel.app/himal-electronics-store.webp</video:thumbnail_loc>
+      <video:title>Inside the Himal Electronics shop</video:title>
+      <video:description>The product display counter at Himal Electronics, Sundarharaincha-4, Morang, on the highway near Itahari.</video:description>
+      <video:content_loc>https://himalelectronics.vercel.app/himal-shop-display.mp4</video:content_loc>
+      <video:duration>10</video:duration>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+</urlset>

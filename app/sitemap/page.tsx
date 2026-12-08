@@ -138,9 +138,17 @@ export default function HtmlSitemapPage() {
         </div>
 
         <p className="mt-8 border-t border-line pt-5 text-sm text-muted">
-          Looking for the machine-readable version? Use the{' '}
+          Machine-readable indexes:{' '}
           <a href="/sitemap.xml" className="text-brand-700 hover:underline hover:underline-offset-2">
             XML sitemap
+          </a>
+          {' · '}
+          <a href="/sitemap-images.xml" className="text-brand-700 hover:underline hover:underline-offset-2">
+            image sitemap
+          </a>
+          {' · '}
+          <a href="/sitemap-videos.xml" className="text-brand-700 hover:underline hover:underline-offset-2">
+            video sitemap
           </a>
           .
         </p>

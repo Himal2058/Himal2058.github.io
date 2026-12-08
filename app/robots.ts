@@ -56,7 +56,8 @@ export default function robots(): MetadataRoute.Robots {
     },
     sitemap: [
       `${siteConfig.siteUrl}/sitemap.xml`,
-      `${siteConfig.siteUrl}/sitemap-images.xml`
+      `${siteConfig.siteUrl}/sitemap-images.xml`,
+      `${siteConfig.siteUrl}/sitemap-videos.xml`
     ]
   };
 }

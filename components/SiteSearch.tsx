@@ -2,20 +2,23 @@
 
 import React, { useMemo, useState } from 'react';
 import Link from 'next/link';
-import { Search, Wrench, Package, BookOpen, ArrowRight, MessageSquare } from 'lucide-react';
+import { Search, Wrench, Package, BookOpen, FileText, ArrowRight, MessageSquare } from 'lucide-react';
 import type { SearchItem } from '@/data/search-index';
+import { searchItems } from '@/data/search-index';
 import { getWhatsAppLink } from '@/data/siteConfig';
 
 const icons = {
   repair: Wrench,
   product: Package,
-  blog: BookOpen
+  blog: BookOpen,
+  page: FileText
 };
 
 const labels = {
   repair: 'Repair service',
   product: 'Product',
-  blog: 'Guide'
+  blog: 'Guide',
+  page: 'Page'
 };
 
 /**
@@ -26,13 +29,9 @@ export function SiteSearch({ index }: { index: SearchItem[] }) {
   const [query, setQuery] = useState('');
   const [open, setOpen] = useState(false);
 
-  const results = useMemo(() => {
-    const q = query.trim().toLowerCase();
-    if (q.length < 2) return [];
-    return index.filter(item => item.keywords.includes(q)).slice(0, 12);
-  }, [query, index]);
+  const results = useMemo(() => searchItems(index, query).slice(0, 32), [query, index]);
 
-  const grouped = (type: SearchItem['type']) => results.filter(item => item.type === type).slice(0, 4);
+  const grouped = (type: SearchItem['type']) => results.filter(item => item.type === type).slice(0, 6);
 
   return (
     <div className="relative w-full max-w-2xl" role="search">
@@ -83,7 +82,7 @@ export function SiteSearch({ index }: { index: SearchItem[] }) {
             </div>
           ) : (
             <>
-              {(['repair', 'product', 'blog'] as const).map(type => {
+              {(['repair', 'product', 'blog', 'page'] as const).map(type => {
                 const items = grouped(type);
                 if (items.length === 0) return null;
                 const Icon = icons[type];

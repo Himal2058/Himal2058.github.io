@@ -25,6 +25,7 @@ import {
 } from 'lucide-react';
 import { siteConfig, getWhatsAppLink, siteAsset } from '@/data/siteConfig';
 import type { SearchItem } from '@/data/search-index';
+import { searchItems } from '@/data/search-index';
 import { TranslateToNepaliButton } from '@/components/LanguageTools';
 
 const primaryNav = [
@@ -52,13 +53,11 @@ export function Header({ searchIndex }: { searchIndex: SearchItem[] }) {
   const mobilePanelRef = useRef<HTMLDivElement>(null);
   const mobileCloseRef = useRef<HTMLButtonElement>(null);
 
-  const query = searchQuery.trim().toLowerCase();
-  const matches = query
-    ? searchIndex.filter(item => item.keywords.includes(query))
-    : [];
-  const filteredProducts = matches.filter(item => item.type === 'product').slice(0, 3);
-  const filteredRepairs = matches.filter(item => item.type === 'repair').slice(0, 3);
-  const filteredBlogs = matches.filter(item => item.type === 'blog').slice(0, 2);
+  const matches = searchItems(searchIndex, searchQuery).slice(0, 24);
+  const filteredProducts = matches.filter(item => item.type === 'product').slice(0, 4);
+  const filteredRepairs = matches.filter(item => item.type === 'repair').slice(0, 4);
+  const filteredBlogs = matches.filter(item => item.type === 'blog').slice(0, 4);
+  const filteredPages = matches.filter(item => item.type === 'page').slice(0, 3);
   const hasSearchResults = matches.length > 0;
   const repairItems = searchIndex.filter(item => item.type === 'repair');
 
@@ -213,7 +212,7 @@ export function Header({ searchIndex }: { searchIndex: SearchItem[] }) {
                 autoComplete="off"
                 role="combobox"
                 aria-autocomplete="list"
-                aria-expanded={searchOpen && query.length > 1}
+                aria-expanded={searchOpen && searchQuery.trim().length >= 2}
                 aria-controls="site-search-results"
                 className="h-10 w-full rounded border border-line bg-canvas pl-10 pr-10 text-sm text-ink placeholder:text-muted focus:border-line-strong focus:bg-white focus:outline-none"
               />
@@ -232,7 +231,7 @@ export function Header({ searchIndex }: { searchIndex: SearchItem[] }) {
               )}
             </div>
 
-            {searchOpen && query.length > 1 && (
+            {searchOpen && searchQuery.trim().length >= 2 && (
               <div
                 id="site-search-results"
                 className="absolute left-0 right-0 top-[calc(100%+0.5rem)] z-50 max-h-[26rem] overflow-y-auto rounded-card border border-line bg-white p-2"
@@ -279,6 +278,17 @@ export function Header({ searchIndex }: { searchIndex: SearchItem[] }) {
                     </SearchGroup>
                     <SearchGroup label="Guides">
                       {filteredBlogs.map(item => (
+                        <SearchResult
+                          key={item.href}
+                          href={item.href}
+                          onSelect={() => setSearchOpen(false)}
+                          title={item.title}
+                          meta={item.meta}
+                        />
+                      ))}
+                    </SearchGroup>
+                    <SearchGroup label="Pages">
+                      {filteredPages.map(item => (
                         <SearchResult
                           key={item.href}
                           href={item.href}
@@ -528,7 +538,7 @@ export function Header({ searchIndex }: { searchIndex: SearchItem[] }) {
                 />
               </div>
 
-              {query.length > 1 && (
+              {searchQuery.trim().length >= 2 && (
                 <div className="rounded-card border border-line bg-white p-2">
                   {hasSearchResults ? (
                     <div className="space-y-1">
@@ -551,6 +561,15 @@ export function Header({ searchIndex }: { searchIndex: SearchItem[] }) {
                         />
                       ))}
                       {filteredBlogs.map(item => (
+                        <SearchResult
+                          key={item.href}
+                          href={item.href}
+                          onSelect={closeMobile}
+                          title={item.title}
+                          meta={item.meta}
+                        />
+                      ))}
+                      {filteredPages.map(item => (
                         <SearchResult
                           key={item.href}
                           href={item.href}

@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "sitemaps": "node scripts/generate-sitemaps.js",
+    "sitemaps": "node scripts/generate-sitemaps.js && node scripts/generate-video-sitemap.js",
     "dev": "next dev",
     "build": "next build --webpack",
     "start": "next start",
