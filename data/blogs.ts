@@ -763,7 +763,7 @@ A phone with a metal or sturdy plastic frame survives drops better than a thin g
     isPillar: false,
     readTime: "5 min read",
     publishedDate: "2026-03-06",
-    image: "/images/samsung-galaxy-a15.jpg",
+    image: "/images/himal-electronics-store-tour-poster.webp",
     excerpt: "Buying a budget phone doesn't mean settling for bad performance. Learn what specs to demand and what compromises to avoid.",
     content: `
 Under रू 25,000, every phone makes compromises. Here is which ones to accept and which to avoid.
@@ -919,7 +919,7 @@ Stereo speakers are nice for videos and calls on speakerphone. A single bottom-f
     readTime: "5 min read",
     publishedDate: "2026-02-24",
     updatedDate: "2026-12-04",
-    image: "/images/screen-repair.jfif",
+    image: "/images/screen-repair.webp",
     excerpt: "Crucial checks for anyone buying a pre-owned smartphone in Nepal, including MDMS verification and hidden hardware diagnostics.",
     content: `
 A used phone can save money, but only if you check it properly first. Here is the checklist.
@@ -1114,7 +1114,7 @@ If you routinely finish the day below 20%, carry a small power bank instead of b
     isPillar: false,
     readTime: "5 min read",
     publishedDate: "2026-02-14",
-    image: "/images/repair 2.jpg",
+    image: "/images/screen-replacement.jfif",
     excerpt: "Why does a 48MP camera often beat a 108MP camera? Understand sensor size, OIS, and low-light optics before you buy.",
     content: `
 Megapixels are the most misunderstood camera spec. Here is what actually affects photo quality.
@@ -1887,7 +1887,7 @@ Protects your charger and phone from voltage spikes common on local grids.
     isPillar: true,
     readTime: "7 min read",
     publishedDate: "2026-03-13",
-    image: "/images/images (1).jpg",
+    image: "/images/arduino.avif",
     excerpt: "You don't need expensive wall rewiring or imported control hubs to automate your house in Nepal. Learn how to get started affordably under रू 10,000.",
     content: `
 Smart home automation is simpler than it sounds. You do not need rewiring or expensive hubs — just 2.4GHz Wi-Fi and a smartphone app.
@@ -1941,7 +1941,7 @@ Nepal's grid has voltage spikes. Use a surge protector for your smart devices, e
     isPillar: false,
     readTime: "5 min read",
     publishedDate: "2026-03-08",
-    image: "/images/hero-circuit-wave.webp",
+    image: "/images/images (1).jpg",
     excerpt: "Should you spend रू 1,150 on a smart Wi-Fi bulb or stick to a standard रू 150 LED? We break down energy efficiency and real lifestyle value.",
     content: `
 A smart bulb costs about 7 to 8 times more than a regular LED. Here is whether it is worth it.
@@ -2048,7 +2048,7 @@ Never put a geyser or heater on a 10A plug. The extra रू 300–500 for a 16A
     isPillar: false,
     readTime: "5 min read",
     publishedDate: "2026-02-28",
-    image: "/images/arduino.avif",
+    image: "/images/hero-circuit-wave.webp",
     excerpt: "Can't get your smart bulb or security camera to pair with your Wi-Fi router? Here is the exact 2.4GHz router tweak that solves it.",
     content: `
 Most smart bulbs, cameras, and plugs only work on 2.4GHz Wi-Fi. If your router uses a single network name for both 2.4GHz and 5GHz, pairing often fails. Here is the fix.
@@ -2638,7 +2638,7 @@ Check your phone's fast-charging standard before buying. A 65W PD bank will not 
     isPillar: false,
     readTime: "5 min read",
     publishedDate: "2026-02-21",
-    image: "/himal-electronics-circuit-hero.jpg",
+    image: "/images/small-device-cell-repair.webp",
     excerpt: "Learn how to read the tiny electrical specifications printed on power banks to calculate true charging speed.",
     content: `
 The spec label on a power bank uses volts, amps, and watts. Here is how to read them.
@@ -2692,7 +2692,7 @@ Match the power bank's output to what your device needs. Buying 65W for a phone 
     isPillar: false,
     readTime: "4 min read",
     publishedDate: "2026-02-16",
-    image: "/images/small-device-cell-repair.webp",
+    image: "/images/pc-board-teardown.webp",
     excerpt: "Will a fast power bank fry your earbuds? Learn how intelligent current handshake works and how to activate trickle-charging mode.",
     content: `
 A powerful power bank will not damage small devices — they only draw what they need. Here is how it works.
@@ -2745,7 +2745,7 @@ Use the right cable — Lightning for iPhone, Type-C for most Android phones, Mi
     readTime: "5 min read",
     publishedDate: "2026-02-11",
     updatedDate: "2026-12-04",
-    image: "/images/pc-board-teardown.webp",
+    image: "/images/phone-board-microscope.webp",
     excerpt: "Does charging your phone from a power bank damage its battery health? We examine the electrical facts and safe charging practices.",
     content: `
 A good power bank is safe for daily use. The real enemy of your battery is heat, not the power bank itself.
@@ -2795,7 +2795,7 @@ Cheap power banks with no temperature control can overheat. Stick to known brand
     isPillar: false,
     readTime: "4 min read",
     publishedDate: "2026-02-07",
-    image: "/images/phone-board-microscope.webp",
+    image: "/images/repair 2.jpg",
     excerpt: "Lithium batteries store significant chemical energy. Follow these crucial safety rules to prevent overheating, swelling, and fire hazards.",
     content: `
 Power banks contain lithium cells that store a lot of energy. Handle them safely.
@@ -3153,7 +3153,7 @@ If you are selling a phone, a registered IMEI makes the handset easier to sell a
     isPillar: false,
     readTime: "4 min read",
     publishedDate: "2026-11-26",
-    image: "/himal-electronics-repair-hero.jpg",
+    image: "/images/himal-service-counter-handover-poster.webp",
     excerpt: "Verify Samsung warranty status in Nepal. Check if your Samsung phone is still under warranty using serial number or IMEI on Samsung's official website.",
     content: `
 Samsung phones sold in Nepal come with a warranty that covers manufacturing defects for a specific period. Before buying a used Samsung phone or claiming service, you should verify the warranty status to know what is covered.
@@ -3223,7 +3223,7 @@ Before purchasing a used Samsung phone in Nepal, always verify the warranty stat
     isPillar: false,
     readTime: "4 min read",
     publishedDate: "2026-11-26",
-    image: "/himal-electronics-brand-emblem.webp",
+    image: "/images/himal-device-handover-counter-poster.webp",
     excerpt: "Verify iPhone warranty status in Nepal. Check if your iPhone is still under warranty using serial number on Apple's official website.",
     content: `
 Apple iPhones sold in Nepal come with a limited warranty that covers manufacturing defects for one year from the purchase date. Before buying a used iPhone or claiming service, you should verify the warranty status online.
