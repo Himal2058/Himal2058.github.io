@@ -539,7 +539,7 @@ If your phone used to fast charge and now only trickle-charges, the port or its 
     isPillar: false,
     readTime: "5 min read",
     publishedDate: "2026-02-20",
-    image: "/images/electronics-board-diagnostics.jpg",
+    image: "/images/jbl-earbuds-repair.webp",
     excerpt: "Can barely hear callers on your smartphone? Discover why earpieces get clogged and how professional sonic cleaning restores full volume.",
     content: `
 If people sound muffled on calls, or your speaker crackles, the issue is usually dirt or a blown component — both fixable.
@@ -646,7 +646,7 @@ Screen or battery repair on a phone under three years old: repair it. Motherboar
     isPillar: true,
     readTime: "6 min read",
     publishedDate: "2026-03-14",
-    image: "/images/phone-lineup.jpg",
+    image: "/images/redmi-note-13.jpg",
     excerpt: "Phones are sold on memory numbers, but most of the confusion is between RAM and storage. Here is how much of each you actually need.",
     content: `
 Phones are advertised with big numbers for memory, and most of the confusion is between two different things. RAM and storage do different jobs, and only one of them is worth paying extra for.
@@ -763,7 +763,7 @@ A phone with a metal or sturdy plastic frame survives drops better than a thin g
     isPillar: false,
     readTime: "5 min read",
     publishedDate: "2026-03-06",
-    image: "/images/phone-lineup.jpg",
+    image: "/images/samsung-galaxy-a15.jpg",
     excerpt: "Buying a budget phone doesn't mean settling for bad performance. Learn what specs to demand and what compromises to avoid.",
     content: `
 Under रू 25,000, every phone makes compromises. Here is which ones to accept and which to avoid.
@@ -813,7 +813,7 @@ Wireless charging, IP water resistance, and ultra-wide cameras are nice-to-haves
     isPillar: false,
     readTime: "5 min read",
     publishedDate: "2026-03-03",
-    image: "/images/phone-lineup.jpg",
+    image: "/images/iphone-15.jpg",
     excerpt: "A tailored guide for students balancing online lectures, PDF reading, light gaming, and budget limitations.",
     content: `
 Students need a phone that lasts all day, handles PDFs and study apps, and does not cost too much. Here is what to prioritize.
@@ -866,7 +866,7 @@ Under रू 20,000 you get a reliable student phone. Over रू 30,000 you are
     readTime: "6 min read",
     publishedDate: "2026-02-27",
     updatedDate: "2026-12-04",
-    image: "/images/phone-lineup.jpg",
+    image: "/images/images.jpg",
     excerpt: "Learn how to read past marketing jargon and spot the real hardware differences between competing smartphone models.",
     content: `
 Spec sheets are designed to confuse. Here is what the numbers actually mean.
@@ -919,7 +919,7 @@ Stereo speakers are nice for videos and calls on speakerphone. A single bottom-f
     readTime: "5 min read",
     publishedDate: "2026-02-24",
     updatedDate: "2026-12-04",
-    image: "/images/phone-lineup.jpg",
+    image: "/images/screen-repair.jfif",
     excerpt: "Crucial checks for anyone buying a pre-owned smartphone in Nepal, including MDMS verification and hidden hardware diagnostics.",
     content: `
 A used phone can save money, but only if you check it properly first. Here is the checklist.
@@ -974,7 +974,7 @@ Make a call, connect to Wi-Fi, test the camera, charge the phone, and check the 
     updatedDate: "2026-12-04",
     seoTitle: "Average Smartphone Battery Capacity: How Much mAh?",
     seoDescription: "Most phones now ship with about 5,000mAh, but mAh alone does not decide screen time. See average battery capacity by phone tier, real-world hours and how to check your battery health.",
-    image: "/images/phone-lineup.jpg",
+    image: "/images/power-bank-compact.webp",
     excerpt: "Most new phones ship with around 5,000mAh, yet a 4,500mAh flagship can outlast a 5,500mAh budget model. Here is what the number means and how much capacity you actually need.",
     content: `
 The average smartphone sold in 2026 has a battery between 4,800mAh and 5,200mAh. Budget and mid-range phones often go higher, at 5,000mAh to 6,000mAh, while thin flagships stay around 4,000mAh to 5,000mAh. A bigger number helps, but the processor, screen and software decide how long those milliamp-hours actually last.
@@ -1114,7 +1114,7 @@ If you routinely finish the day below 20%, carry a small power bank instead of b
     isPillar: false,
     readTime: "5 min read",
     publishedDate: "2026-02-14",
-    image: "/images/phone-lineup.jpg",
+    image: "/images/repair 2.jpg",
     excerpt: "Why does a 48MP camera often beat a 108MP camera? Understand sensor size, OIS, and low-light optics before you buy.",
     content: `
 Megapixels are the most misunderstood camera spec. Here is what actually affects photo quality.
@@ -1164,7 +1164,7 @@ More megapixels let you crop into a photo without losing detail. For everyday so
     isPillar: false,
     readTime: "5 min read",
     publishedDate: "2026-02-10",
-    image: "/images/phone-lineup.jpg",
+    image: "/himal-electronics-store.webp",
     excerpt: "A handy 10-point questionnaire to take into any mobile shop in Nepal to guarantee you get a legitimate, warranted phone.",
     content: `
 Ask these questions before you pay at any mobile shop in Nepal.
@@ -1242,7 +1242,7 @@ A VAT bill is proof of purchase and required for warranty claims.
     readTime: "5 min read",
     publishedDate: "2026-02-05",
     updatedDate: "2026-12-04",
-    image: "/images/phone-lineup.jpg",
+    image: "/himal-electronics-brand-visual.webp",
     excerpt: "Perform an MDMS check on your phone in Nepal. Verify IMEI registration, warranty status, and authenticity on the official NTA portal in under 2 minutes.",
     content: `
 MDMS registration is what keeps your phone connected to Nepali mobile networks. An MDMS check is essential before buying or selling any phone in Nepal to avoid network blocking and fraud.
@@ -1376,7 +1376,7 @@ A higher-rated cable will not damage a phone that charges slowly. The phone asks
     isPillar: false,
     readTime: "5 min read",
     publishedDate: "2026-03-07",
-    image: "/images/shop-gadgets-display.webp",
+    image: "/images/headphones-product.webp",
     excerpt: "Tired of callers saying they can't hear your voice over traffic? Learn what specs matter most in budget and mid-range wireless earbuds.",
     content: `
 Wireless earbuds are everywhere now. Here is what to look for if you buy them for daily use.
@@ -1430,7 +1430,7 @@ Budget earbuds often sound fine for music but terrible for calls. Read reviews s
     isPillar: false,
     readTime: "5 min read",
     publishedDate: "2026-03-04",
-    image: "/images/headphones-product.webp",
+    image: "/images/neckband-product.webp",
     excerpt: "Should you stay wireless or carry a wired backup? We compare latency, audio depth, and battery life to help you decide.",
     content: `
 Wired and wireless earphones each have a place. Here is how to choose.
@@ -1539,7 +1539,7 @@ Some speakers let you pair two units for left-right stereo. This is worth it if 
     isPillar: false,
     readTime: "5 min read",
     publishedDate: "2026-02-22",
-    image: "/images/shop-gadgets-display.webp",
+    image: "/images/download.jpg",
     excerpt: "Phone shipped without a charger? Learn how to choose a certified GaN adapter that charges your phone at maximum speed safely.",
     content: `
 Many phones no longer ship with a charger in the box. Here is how to pick the right one.
@@ -1643,7 +1643,7 @@ Thick, rugged cases trap heat. If you game or fast-charge while using the phone,
     isPillar: false,
     readTime: "5 min read",
     publishedDate: "2026-02-12",
-    image: "/images/products.jpg",
+    image: "/images/headphones-over-ear.webp",
     excerpt: "Tired of rebuying cables and chargers every season? Learn the daily habits that destroy accessories and how to preserve them.",
     content: `
 Accessories break because of how we use them, not just because they are cheap. Here is what kills them and how to make them last.
@@ -1697,7 +1697,7 @@ A रू 800 certified cable lasts two years. A रू 200 street cable lasts tw
     isPillar: false,
     readTime: "5 min read",
     publishedDate: "2026-02-08",
-    image: "/images/products.jpg",
+    image: "/images/keyboard-product.webp",
     excerpt: "Avoid compatibility surprises. Here is how to verify OS requirements, charging protocols, and Bluetooth audio codecs before clicking order.",
     content: `
 Accessories do not always work with every phone. Check before you buy.
@@ -1751,7 +1751,7 @@ The product listing usually says which models it works with. If your phone model
     isPillar: false,
     readTime: "5 min read",
     publishedDate: "2026-02-04",
-    image: "/images/phone-screen-cracked.webp",
+    image: "/images/screen-repair-image.jfif",
     excerpt: "Should you get 9H tempered glass, flexible hydrogel, or matte anti-glare? We compare protection, clarity, and fingerprint scanner compatibility.",
     content: `
 Three main types of screen protectors. Here is how to choose.
@@ -1807,7 +1807,7 @@ For most phones, a good 9H tempered glass from a known brand is the best balance
     isPillar: false,
     readTime: "5 min read",
     publishedDate: "2026-02-01",
-    image: "/images/products.jpg",
+    image: "/images/smartwatch-product.webp",
     excerpt: "From certified GaN chargers to high-capacity power banks, here are the 10 daily accessories that maximize your smartphone experience.",
     content: `
 You do not need dozens of accessories. Here are the ones that genuinely help day to day.
@@ -1887,7 +1887,7 @@ Protects your charger and phone from voltage spikes common on local grids.
     isPillar: true,
     readTime: "7 min read",
     publishedDate: "2026-03-13",
-    image: "/images/smart-wifi-switch.jpg",
+    image: "/images/images (1).jpg",
     excerpt: "You don't need expensive wall rewiring or imported control hubs to automate your house in Nepal. Learn how to get started affordably under रू 10,000.",
     content: `
 Smart home automation is simpler than it sounds. You do not need rewiring or expensive hubs — just 2.4GHz Wi-Fi and a smartphone app.
@@ -1941,7 +1941,7 @@ Nepal's grid has voltage spikes. Use a surge protector for your smart devices, e
     isPillar: false,
     readTime: "5 min read",
     publishedDate: "2026-03-08",
-    image: "/images/shop-gadgets-display.webp",
+    image: "/images/hero-circuit-wave.webp",
     excerpt: "Should you spend रू 1,150 on a smart Wi-Fi bulb or stick to a standard रू 150 LED? We break down energy efficiency and real lifestyle value.",
     content: `
 A smart bulb costs about 7 to 8 times more than a regular LED. Here is whether it is worth it.
@@ -2048,7 +2048,7 @@ Never put a geyser or heater on a 10A plug. The extra रू 300–500 for a 16A
     isPillar: false,
     readTime: "5 min read",
     publishedDate: "2026-02-28",
-    image: "/images/smart-wifi-switch.jpg",
+    image: "/images/arduino.avif",
     excerpt: "Can't get your smart bulb or security camera to pair with your Wi-Fi router? Here is the exact 2.4GHz router tweak that solves it.",
     content: `
 Most smart bulbs, cameras, and plugs only work on 2.4GHz Wi-Fi. If your router uses a single network name for both 2.4GHz and 5GHz, pairing often fails. Here is the fix.
@@ -2098,7 +2098,7 @@ Use the Tuya Smart or Smart Life app for most budget devices. Make sure your pho
     isPillar: false,
     readTime: "5 min read",
     publishedDate: "2026-02-23",
-    image: "/images/smart-wifi-switch.jpg",
+    image: "/images/electronic-learning-kit.avif",
     excerpt: "Understand how Google Assistant and Amazon Alexa integrate with smart devices, and why Tuya-compatible gadgets are easiest to maintain in Nepal.",
     content: `
 You do not need to pick one ecosystem and stick with it. Here is how the main options compare in Nepal.
@@ -2148,7 +2148,7 @@ Do not buy devices from five different brands with five different apps. Start wi
     isPillar: false,
     readTime: "5 min read",
     publishedDate: "2026-02-19",
-    image: "/images/smart-wifi-switch.jpg",
+    image: "/images/electronics-learning-kit.webp",
     excerpt: "Confused between smart wall switches and smart bulbs? We compare installation complexity, tenant-friendliness, and everyday family habits.",
     content: `
 Smart bulbs and smart switches both control your lights, but they solve different problems.
@@ -2254,7 +2254,7 @@ Timing your geyser to run only when needed can save रू 500–1,200 per month
     isPillar: false,
     readTime: "6 min read",
     publishedDate: "2026-02-09",
-    image: "/images/shop-gadgets-display.webp",
+    image: "/images/smartwatch-round.webp",
     excerpt: "Keep an eye on your home or storefront in Itahari. Learn how to compare 2K resolution, human motion alerts, and offline memory card recording.",
     content: `
 Security cameras range from simple to complex. Here is what to compare before buying.
@@ -2312,7 +2312,7 @@ Point cameras away from bedrooms and bathrooms. Use a physical shutter or turn t
     isPillar: false,
     readTime: "5 min read",
     publishedDate: "2026-02-06",
-    image: "/images/smart-wifi-switch.jpg",
+    image: "/images/hero-circuit-traces.webp",
     excerpt: "Device showing 'Device Offline' in Smart Life or Tuya? Follow this quick troubleshooting checklist to restore instant connection.",
     content: `
 Smart devices go offline for a few common reasons. Here is how to fix them.
@@ -2367,7 +2367,7 @@ Make sure your phone is on the same 2.4GHz Wi-Fi network as the device during pa
     isPillar: false,
     readTime: "4 min read",
     publishedDate: "2026-02-02",
-    image: "/images/smart-wifi-switch.jpg",
+    image: "/images/hero-server-circuit.webp",
     excerpt: "Leaving water geysers and heaters running wastes thousands of rupees every winter. Discover how automated 16A smart plugs pay for themselves.",
     content: `
 Water geysers and room heaters are the biggest electricity users in Nepali homes. Here is how a smart plug cuts the bill.
@@ -2483,7 +2483,7 @@ Nepal domestic airlines and international carriers allow power banks under 100Wh
     isPillar: false,
     readTime: "5 min read",
     publishedDate: "2026-03-05",
-    image: "/images/my-power-20000mah.jpg",
+    image: "/images/images (2).jpg",
     excerpt: "Understand the physics behind power bank energy transfer and learn how to calculate true usable battery capacity.",
     content: `
 Power bank labels use mAh, but that is not what your phone actually receives. Here is the math.
@@ -2533,7 +2533,7 @@ If a box says 50,000mAh for रू 1,000, the number is made up. The bank will b
     isPillar: false,
     readTime: "5 min read",
     publishedDate: "2026-03-01",
-    image: "/images/my-power-20000mah.jpg",
+    image: "/images/power-bank-cell-testing.webp",
     excerpt: "Make sure your next power bank has two-way USB-C Power Delivery. Learn why input recharging speed is just as important as output speed.",
     content: `
 Not all USB-C ports on a power bank work the same way. Here is what to check.
@@ -2583,7 +2583,7 @@ A power bank with a digital percentage display is much more useful than one with
     isPillar: false,
     readTime: "5 min read",
     publishedDate: "2026-02-25",
-    image: "/images/my-power-20000mah.jpg",
+    image: "/images/power-bank-usb-board.webp",
     excerpt: "Will your phone trigger fast charging with a new power bank? Here is how to cross-reference protocols before purchasing.",
     content: `
 Fast charging only works when both the power bank and the phone speak the same language. Here is how to match them.
@@ -2638,7 +2638,7 @@ Check your phone's fast-charging standard before buying. A 65W PD bank will not 
     isPillar: false,
     readTime: "5 min read",
     publishedDate: "2026-02-21",
-    image: "/images/my-power-20000mah.jpg",
+    image: "/himal-electronics-circuit-hero.jpg",
     excerpt: "Learn how to read the tiny electrical specifications printed on power banks to calculate true charging speed.",
     content: `
 The spec label on a power bank uses volts, amps, and watts. Here is how to read them.
@@ -2692,7 +2692,7 @@ Match the power bank's output to what your device needs. Buying 65W for a phone 
     isPillar: false,
     readTime: "4 min read",
     publishedDate: "2026-02-16",
-    image: "/images/my-power-20000mah.jpg",
+    image: "/images/small-device-cell-repair.webp",
     excerpt: "Will a fast power bank fry your earbuds? Learn how intelligent current handshake works and how to activate trickle-charging mode.",
     content: `
 A powerful power bank will not damage small devices — they only draw what they need. Here is how it works.
@@ -2745,7 +2745,7 @@ Use the right cable — Lightning for iPhone, Type-C for most Android phones, Mi
     readTime: "5 min read",
     publishedDate: "2026-02-11",
     updatedDate: "2026-12-04",
-    image: "/images/my-power-20000mah.jpg",
+    image: "/images/pc-board-teardown.webp",
     excerpt: "Does charging your phone from a power bank damage its battery health? We examine the electrical facts and safe charging practices.",
     content: `
 A good power bank is safe for daily use. The real enemy of your battery is heat, not the power bank itself.
@@ -2795,7 +2795,7 @@ Cheap power banks with no temperature control can overheat. Stick to known brand
     isPillar: false,
     readTime: "4 min read",
     publishedDate: "2026-02-07",
-    image: "/images/my-power-20000mah.jpg",
+    image: "/images/phone-board-microscope.webp",
     excerpt: "Lithium batteries store significant chemical energy. Follow these crucial safety rules to prevent overheating, swelling, and fire hazards.",
     content: `
 Power banks contain lithium cells that store a lot of energy. Handle them safely.
@@ -2849,7 +2849,7 @@ Do not throw a depleted power bank in the trash. Take it to an electronics waste
     isPillar: false,
     readTime: "5 min read",
     publishedDate: "2026-02-03",
-    image: "/images/my-power-20000mah.jpg",
+    image: "/himal-workshop-repair-bench.webp",
     excerpt: "Thinking of buying a massive 20,000mAh or 30,000mAh power bank? Make sure you check recharging times and physical weight first.",
     content: `
 High-capacity power banks sound useful, but they come with trade-offs. Here is what to check.
@@ -2904,7 +2904,7 @@ If you only charge one phone once a day, a 10,000mAh slim bank is enough. Get 20
     isPillar: false,
     readTime: "4 min read",
     publishedDate: "2026-01-30",
-    image: "/images/my-power-20000mah.jpg",
+    image: "/images/hero-chip-circuit.webp",
     excerpt: "Left your power bank in a drawer for six months and now it won't turn on? Learn how to store lithium cells properly to ensure years of service.",
     content: `
 A power bank left unused will die if you do not store it correctly. Here is how to make it last years.
@@ -2962,7 +2962,7 @@ A power bank used and recharged every few months stays healthier than one left i
     readTime: "4 min read",
     publishedDate: "2026-11-17",
     updatedDate: "2026-12-04",
-    image: "/images/electronics-board-diagnostics.jpg",
+    image: "/images/laptop-motherboard-repair.webp",
     excerpt: "Prepare a phone, speaker, toy or other electronics repair enquiry for Himal's workshop near Itahari. Share the model and fault, then confirm availability before travelling.",
     content: `
 Electronic device repair in Itahari starts with identifying the device and describing its fault to Himal Product and Services. The workshop is in Sundarharaincha-4, Morang; contact the shop before travelling to confirm service availability and next steps.
@@ -3039,7 +3039,7 @@ To start an enquiry, use the [electronics repair service in Itahari](/electronic
     updatedDate: "2026-12-04",
     seoTitle: "MDMS Registration Check Nepal: Verify IMEI Status",
     seoDescription: "Check MDMS registration status in Nepal in about two minutes. Dial *#06#, enter the IMEI on the NTA portal, and read the result before you buy or sell a phone.",
-    image: "/images/phone-lineup.jpg",
+    image: "/images/phone-screen-replacing.webp",
     excerpt: "An MDMS check takes about two minutes and can save you from buying a phone that will lose signal. Here is how to check the IMEI, read the result and verify the rest of the handset.",
     content: `
 An MDMS registration check tells you whether a phone is approved to use Nepali networks. It takes about two minutes, it is free, and it is the most useful check before buying a used handset in Nepal. A phone that passes can still have a worn battery or a cracked screen, but at least it will not lose signal a week after you pay.
@@ -3153,7 +3153,7 @@ If you are selling a phone, a registered IMEI makes the handset easier to sell a
     isPillar: false,
     readTime: "4 min read",
     publishedDate: "2026-11-26",
-    image: "/images/samsung-galaxy-a15.jpg",
+    image: "/himal-electronics-repair-hero.jpg",
     excerpt: "Verify Samsung warranty status in Nepal. Check if your Samsung phone is still under warranty using serial number or IMEI on Samsung's official website.",
     content: `
 Samsung phones sold in Nepal come with a warranty that covers manufacturing defects for a specific period. Before buying a used Samsung phone or claiming service, you should verify the warranty status to know what is covered.
@@ -3223,7 +3223,7 @@ Before purchasing a used Samsung phone in Nepal, always verify the warranty stat
     isPillar: false,
     readTime: "4 min read",
     publishedDate: "2026-11-26",
-    image: "/images/iphone-15.jpg",
+    image: "/himal-electronics-brand-emblem.webp",
     excerpt: "Verify iPhone warranty status in Nepal. Check if your iPhone is still under warranty using serial number on Apple's official website.",
     content: `
 Apple iPhones sold in Nepal come with a limited warranty that covers manufacturing defects for one year from the purchase date. Before buying a used iPhone or claiming service, you should verify the warranty status online.

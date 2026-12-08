@@ -168,9 +168,6 @@ export function Footer() {
             <Link href="/warranty" className="inline-flex min-h-11 items-center hover:text-ink hover:underline hover:underline-offset-2">
               Warranty
             </Link>
-            <Link href="/sitemap" className="inline-flex min-h-11 items-center hover:text-ink hover:underline hover:underline-offset-2">
-              Site index
-            </Link>
             <a
               href={siteConfig.social.facebook}
               target="_blank"
@@ -194,6 +191,14 @@ export function Footer() {
               className="inline-flex min-h-11 items-center hover:text-ink hover:underline hover:underline-offset-2"
             >
               YouTube
+            </a>
+            <a
+              href={siteConfig.social.reddit}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex min-h-11 items-center hover:text-ink hover:underline hover:underline-offset-2"
+            >
+              Reddit
             </a>
           </div>
         </div>
