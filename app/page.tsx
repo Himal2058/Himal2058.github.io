@@ -37,8 +37,8 @@ export const revalidate = 86400;
 const localWorkshopPhotos = [
   { image: '/himal-workshop-repair-bench.webp', alt: 'Electronics repair bench with diagnostic tools at Himal Product and Services' },
   { image: '/himal-electronics-store.webp', alt: 'Electronics shop display with phones, speakers and smart devices' },
-  { image: '/himal-electronics-brand-visual.webp', alt: 'Himal electronics brand artwork with circuit details' },
-  { image: '/himal-electronics-brand-emblem.webp', alt: 'Himal electronics emblem artwork' },
+  { image: '/himal-electronics-store-tour-poster.webp', alt: 'Himal Electronics storefront in Sundarharaincha with the shop sign and display windows' },
+  { image: '/images/jbl-earbuds-repair.webp', alt: 'JBL wireless earbuds opened for battery and driver repair at the shop' },
 ];
 
 export const metadata = {
@@ -383,7 +383,7 @@ export default async function Home() {
           <div className="mt-6 grid gap-4 sm:grid-cols-3">
             <figure className="card overflow-hidden"><div className="relative aspect-[4/3]"><Image src="/himal-workshop-repair-bench.webp" alt="Repair bench with microscope, meters and precision tools at Himal Electronics" fill quality={75} sizes="(min-width: 1024px) 30vw, 100vw" className="object-cover" /></div><figcaption className="p-3 text-sm text-muted">Repair bench and diagnostic tools</figcaption></figure>
             <figure className="card overflow-hidden"><div className="relative aspect-[4/3]"><Image src="/himal-electronics-store.webp" alt="Phones, speakers and smart devices displayed inside the electronics shop" fill quality={75} sizes="(min-width: 1024px) 30vw, 100vw" className="object-cover" /></div><figcaption className="p-3 text-sm text-muted">Shop display and electronics range</figcaption></figure>
-            <figure className="card overflow-hidden"><div className="relative aspect-[4/3]"><Image src="/himal-electronics-brand-visual.webp" alt="Himal electronics themed circuit artwork" fill quality={75} sizes="(min-width: 1024px) 30vw, 100vw" className="object-cover" /></div><figcaption className="p-3 text-sm text-muted">Himal electronics identity</figcaption></figure>
+            <figure className="card overflow-hidden"><div className="relative aspect-[4/3]"><Image src="/images/phone-board-microscope.webp" alt="Phone motherboard being worked on under a repair microscope" fill quality={75} sizes="(min-width: 1024px) 30vw, 100vw" className="object-cover" /></div><figcaption className="p-3 text-sm text-muted">Board-level inspection under the microscope</figcaption></figure>
           </div>
         </div>
       </section>

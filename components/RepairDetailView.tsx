@@ -120,22 +120,20 @@ When can I bring the phone in?`;
         {service.slug === 'screen-replacement' && (
           <section className="pt-8" aria-label="Phone screen repair demonstration">
             <p className="eyebrow">Screen repair in progress</p>
-            <h2 className="heading-3 mb-3 mt-1">See how our technician handles a phone repair</h2>
+            <h2 className="heading-3 mb-3 mt-1">See how a phone screen repair works</h2>
             <ScrollAutoplayVideo
+              src="/himal-cracked-screen-repair.mp4"
+              poster="/images/himal-cracked-screen-repair-poster.webp"
+              title="Illustrative video of a cracked phone screen being lifted"
+              caption="Illustrative clip of a cracked display being lifted from a phone. Not footage filmed at our workshop."
+            />
+            <ScrollAutoplayVideo
+              className="mt-4"
               src="/himal-technician-repairing-smartphone.mp4"
               poster="/himal-workshop-repair-bench.webp"
               title="Himal Electronics technician repairing a smartphone"
               caption="A short view of smartphone repair work at Himal Electronics."
             />
-            {service.slug === 'screen-replacement' && (
-              <ScrollAutoplayVideo
-                className="mt-4"
-                src="/himal-cracked-screen-repair.mp4"
-                poster="/images/himal-cracked-screen-repair-poster.webp"
-                title="Illustrative video of a cracked phone screen being lifted"
-                caption="Illustrative clip of a cracked display being lifted from a phone. Not footage filmed at our workshop."
-              />
-            )}
           </section>
         )}
 
