@@ -22,6 +22,7 @@ const sitePages: SearchItem[] = [
   { title: 'Computer and robotics services', href: '/computer-robotics-services', meta: 'PC support', keywords: 'laptop computer repair coding robotics project setup' },
   { title: 'About us', href: '/about-us', meta: 'Our shop', keywords: 'about us shop workshop since 2022 MDMS VAT bill warranty trust' },
   { title: 'Contact', href: '/contact', meta: 'Get in touch', keywords: 'contact call WhatsApp email address message online estimate' },
+  { title: 'Customer service', href: '/customer-service', meta: 'Help centre', keywords: 'customer service help support orders delivery payment handover counter video warranty returns' },
   { title: 'Warranty and returns', href: '/warranty', meta: 'Warranty', keywords: 'warranty returns MDMS VAT bill written slip replacement' },
   { title: 'Delivery and pickup', href: '/delivery-pickup', meta: 'Delivery', keywords: 'delivery pickup courier same day cash on delivery Itahari Dharan Biratnagar' },
   { title: 'Feedback', href: '/feedback', meta: 'Reviews', keywords: 'feedback review customer service rating comment Google reviews' },

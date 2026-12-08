@@ -2,6 +2,7 @@ import Link from 'next/link';
 import { ArrowRight, BadgeCheck, CreditCard, PackageCheck, RotateCcw, Truck, Wrench, Star } from 'lucide-react';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { ContactForm } from '@/components/ContactForm';
+import { ScrollAutoplayVideo } from '@/components/ScrollAutoplayVideo';
 import { siteConfig } from '@/data/siteConfig';
 
 export const metadata = {
@@ -53,6 +54,31 @@ export default function CustomerServicePage() {
                 <span><span className="block font-semibold text-ink group-hover:text-brand-700">{topic.title}</span><span className="mt-1 block text-sm leading-6 text-muted">{topic.copy}</span><span className="mt-2 inline-flex min-h-11 items-center gap-1 text-sm font-semibold text-brand-700">Get help <ArrowRight className="size-4" aria-hidden="true" /></span></span>
               </Link>
             ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="section border-t border-line bg-surface">
+        <div className="container-page">
+          <p className="eyebrow">At the counter</p>
+          <h2 className="display-2 mt-1">What a handover at the shop looks like</h2>
+          <p className="mt-2 max-w-2xl text-sm leading-6 text-muted">
+            These short clips illustrate a device or product being handed over at a service counter. They are
+            illustrative visuals, not footage filmed inside our Sundarharaincha shop.
+          </p>
+          <div className="mt-5 grid gap-4 md:grid-cols-2">
+            <ScrollAutoplayVideo
+              src="/himal-device-handover-counter.mp4"
+              poster="/images/himal-device-handover-counter-poster.webp"
+              title="Illustrative video of a customer receiving a boxed device at a counter"
+              caption="Illustrative clip: a boxed device handed to a customer at the counter."
+            />
+            <ScrollAutoplayVideo
+              src="/himal-service-counter-handover.mp4"
+              poster="/images/himal-service-counter-handover-poster.webp"
+              title="Illustrative video of a shop assistant showing a product box at the counter"
+              caption="Illustrative clip: a product box being explained at the service counter."
+            />
           </div>
         </div>
       </section>

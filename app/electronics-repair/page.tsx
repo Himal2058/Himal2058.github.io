@@ -177,6 +177,13 @@ export default function ElectronicsRepairPage() {
             title="Himal Electronics technician at the repair workbench"
             caption="Microscope, multimeter and tools on the bench at our Sundarharaincha workshop."
           />
+          <ScrollAutoplayVideo
+            className="mt-4 max-w-3xl"
+            src="/himal-repair-bench-tools.mp4"
+            poster="/images/himal-repair-bench-tools-poster.webp"
+            title="Illustrative video of a phone opened on a repair bench"
+            caption="Illustrative clip of tools and a phone on a repair bench. Not footage filmed at our workshop."
+          />
         </div>
       </section>
 

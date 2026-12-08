@@ -127,6 +127,15 @@ When can I bring the phone in?`;
               title="Himal Electronics technician repairing a smartphone"
               caption="A short view of smartphone repair work at Himal Electronics."
             />
+            {service.slug === 'screen-replacement' && (
+              <ScrollAutoplayVideo
+                className="mt-4"
+                src="/himal-cracked-screen-repair.mp4"
+                poster="/images/himal-cracked-screen-repair-poster.webp"
+                title="Illustrative video of a cracked phone screen being lifted"
+                caption="Illustrative clip of a cracked display being lifted from a phone. Not footage filmed at our workshop."
+              />
+            )}
           </section>
         )}
 

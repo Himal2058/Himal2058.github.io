@@ -78,6 +78,38 @@ const videos = [
     description: 'The product display counter at Himal Electronics, Sundarharaincha-4, Morang, on the highway near Itahari.',
     thumb: '/himal-electronics-store.webp',
     duration: 10
+  },
+  {
+    page: '/customer-service',
+    file: 'himal-device-handover-counter.mp4',
+    title: 'Device handover at the service counter',
+    description: 'Illustrative video of a customer receiving a boxed device at a shop counter. Not footage filmed inside the Himal Electronics shop.',
+    thumb: '/images/himal-device-handover-counter-poster.webp',
+    duration: 10
+  },
+  {
+    page: '/customer-service',
+    file: 'himal-service-counter-handover.mp4',
+    title: 'Product handover at the service counter',
+    description: 'Illustrative video of a shop assistant explaining a product box to a customer at the counter. Not footage filmed inside our shop.',
+    thumb: '/images/himal-service-counter-handover-poster.webp',
+    duration: 8
+  },
+  {
+    page: '/electronics-repair',
+    file: 'himal-repair-bench-tools.mp4',
+    title: 'Phone and tools on a repair bench',
+    description: 'Illustrative video of a phone opened on a repair bench with hand tools. Not footage filmed at the Himal Electronics workshop.',
+    thumb: '/images/himal-repair-bench-tools-poster.webp',
+    duration: 8
+  },
+  {
+    page: '/mobile-repair/screen-replacement',
+    file: 'himal-cracked-screen-repair.mp4',
+    title: 'Cracked phone screen being lifted for replacement',
+    description: 'Illustrative video of a cracked display being lifted from a phone during screen repair. Not footage filmed at our workshop.',
+    thumb: '/images/himal-cracked-screen-repair-poster.webp',
+    duration: 8
   }
 ];
 

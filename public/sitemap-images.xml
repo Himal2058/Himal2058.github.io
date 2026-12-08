@@ -667,12 +667,34 @@
       <image:loc>https://himalelectronics.vercel.app/images/appliance-board-repair.webp</image:loc>
       <image:title>Household appliance control board being repaired</image:title>
     </image:image>
+    <image:image>
+      <image:loc>https://himalelectronics.vercel.app/images/himal-repair-bench-tools-poster.webp</image:loc>
+      <image:title>Illustrative phone and tools on a repair bench</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://himalelectronics.vercel.app/computer-robotics-services</loc>
     <image:image>
       <image:loc>https://himalelectronics.vercel.app/images/laptop-motherboard-repair.webp</image:loc>
       <image:title>Laptop motherboard being inspected at the workbench</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://himalelectronics.vercel.app/customer-service</loc>
+    <image:image>
+      <image:loc>https://himalelectronics.vercel.app/images/himal-device-handover-counter-poster.webp</image:loc>
+      <image:title>Illustrative device handover at a service counter</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://himalelectronics.vercel.app/images/himal-service-counter-handover-poster.webp</image:loc>
+      <image:title>Illustrative product handover at a service counter</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://himalelectronics.vercel.app/mobile-repair/screen-replacement</loc>
+    <image:image>
+      <image:loc>https://himalelectronics.vercel.app/images/himal-cracked-screen-repair-poster.webp</image:loc>
+      <image:title>Illustrative cracked phone screen repair</image:title>
     </image:image>
   </url>
 </urlset>

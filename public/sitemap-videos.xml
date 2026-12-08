@@ -99,4 +99,48 @@
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
   </url>
+  <url>
+    <loc>https://himalelectronics.vercel.app/customer-service</loc>
+    <video:video>
+      <video:thumbnail_loc>https://himalelectronics.vercel.app/images/himal-device-handover-counter-poster.webp</video:thumbnail_loc>
+      <video:title>Device handover at the service counter</video:title>
+      <video:description>Illustrative video of a customer receiving a boxed device at a shop counter. Not footage filmed inside the Himal Electronics shop.</video:description>
+      <video:content_loc>https://himalelectronics.vercel.app/himal-device-handover-counter.mp4</video:content_loc>
+      <video:duration>10</video:duration>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://himalelectronics.vercel.app/customer-service</loc>
+    <video:video>
+      <video:thumbnail_loc>https://himalelectronics.vercel.app/images/himal-service-counter-handover-poster.webp</video:thumbnail_loc>
+      <video:title>Product handover at the service counter</video:title>
+      <video:description>Illustrative video of a shop assistant explaining a product box to a customer at the counter. Not footage filmed inside our shop.</video:description>
+      <video:content_loc>https://himalelectronics.vercel.app/himal-service-counter-handover.mp4</video:content_loc>
+      <video:duration>8</video:duration>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://himalelectronics.vercel.app/electronics-repair</loc>
+    <video:video>
+      <video:thumbnail_loc>https://himalelectronics.vercel.app/images/himal-repair-bench-tools-poster.webp</video:thumbnail_loc>
+      <video:title>Phone and tools on a repair bench</video:title>
+      <video:description>Illustrative video of a phone opened on a repair bench with hand tools. Not footage filmed at the Himal Electronics workshop.</video:description>
+      <video:content_loc>https://himalelectronics.vercel.app/himal-repair-bench-tools.mp4</video:content_loc>
+      <video:duration>8</video:duration>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://himalelectronics.vercel.app/mobile-repair/screen-replacement</loc>
+    <video:video>
+      <video:thumbnail_loc>https://himalelectronics.vercel.app/images/himal-cracked-screen-repair-poster.webp</video:thumbnail_loc>
+      <video:title>Cracked phone screen being lifted for replacement</video:title>
+      <video:description>Illustrative video of a cracked display being lifted from a phone during screen repair. Not footage filmed at our workshop.</video:description>
+      <video:content_loc>https://himalelectronics.vercel.app/himal-cracked-screen-repair.mp4</video:content_loc>
+      <video:duration>8</video:duration>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
 </urlset>

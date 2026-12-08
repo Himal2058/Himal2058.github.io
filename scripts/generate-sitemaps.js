@@ -127,7 +127,11 @@ function generateImageSitemap() {
     ['/images/phone-board-microscope.webp', 'Phone motherboard under a repair microscope'],
     ['/images/tv-power-board-repair.webp', 'TV power supply board being tested during repair'],
     ['/images/appliance-board-repair.webp', 'Household appliance control board being repaired'],
-    ['/images/laptop-motherboard-repair.webp', 'Laptop motherboard being inspected at the workbench']
+    ['/images/laptop-motherboard-repair.webp', 'Laptop motherboard being inspected at the workbench'],
+    ['/images/himal-device-handover-counter-poster.webp', 'Illustrative device handover at a service counter'],
+    ['/images/himal-service-counter-handover-poster.webp', 'Illustrative product handover at a service counter'],
+    ['/images/himal-repair-bench-tools-poster.webp', 'Illustrative phone and tools on a repair bench'],
+    ['/images/himal-cracked-screen-repair-poster.webp', 'Illustrative cracked phone screen repair']
   ]) photoTitles.set(src, title);
 
   const allGadgetImages = gadgetServices.flatMap(g => [g.image, ...g.gallery.map(p => p.src)]);
@@ -147,7 +151,8 @@ function generateImageSitemap() {
         '/images/shop-gadgets-display.webp',
         '/images/phone-board-microscope.webp',
         '/images/tv-power-board-repair.webp',
-        '/images/appliance-board-repair.webp'
+        '/images/appliance-board-repair.webp',
+        '/images/himal-repair-bench-tools-poster.webp'
       ],
       title: 'electronics repair workshop'
     },
@@ -155,6 +160,19 @@ function generateImageSitemap() {
       loc: '/computer-robotics-services',
       images: ['/images/laptop-motherboard-repair.webp'],
       title: 'laptop and computer repair'
+    },
+    {
+      loc: '/customer-service',
+      images: [
+        '/images/himal-device-handover-counter-poster.webp',
+        '/images/himal-service-counter-handover-poster.webp'
+      ],
+      title: 'customer service counter handover'
+    },
+    {
+      loc: '/mobile-repair/screen-replacement',
+      images: ['/images/himal-cracked-screen-repair-poster.webp'],
+      title: 'phone screen replacement'
     }
   ];
 
