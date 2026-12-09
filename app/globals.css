@@ -1011,3 +1011,39 @@ svg {
   .btn-accent::after,
   .btn-primary::after { display: none; }
 }
+
+/* ------------------------------------------------------------------ */
+/* Phones and touch devices: drop the GPU-heavy effects.               */
+/* Stacked backdrop blurs, animated blurred layers and scroll-linked    */
+/* header effects over a full-screen video can exhaust memory on        */
+/* mobile browsers and make the tab reload or crash.                    */
+/* ------------------------------------------------------------------ */
+@media (max-width: 767px), (pointer: coarse) {
+  .site-header-glass,
+  .support-glass,
+  .premium-hero .btn-outline,
+  .hero-console,
+  [class*='backdrop-blur'] {
+    -webkit-backdrop-filter: none !important;
+    backdrop-filter: none !important;
+  }
+  .site-header-glass { background: #fff; }
+  .hero-console { background: rgba(8, 16, 36, 0.78) !important; }
+
+  .premium-hero::after,
+  .section-dark::after,
+  .site-header-glass::before { display: none !important; animation: none !important; }
+  .site-header-glass { animation: none !important; }
+
+  .hero-console { animation: none !important; }
+  .btn-accent::after,
+  .btn-primary::after { display: none; }
+
+  /* Blurred copy behind contained photos is only decoration. */
+  .fit-backdrop { display: none; }
+
+  /* Skip painting long below-the-fold sections until they are near the screen. */
+  main > section,
+  main > div > section { content-visibility: auto; contain-intrinsic-size: auto 720px; }
+  .premium-hero, .home-hero { content-visibility: visible !important; }
+}

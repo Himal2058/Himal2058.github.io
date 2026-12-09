@@ -18,7 +18,7 @@ interface Props {
 export function FitImage({ src, alt, priority = false, sizes = '(min-width: 1024px) 70vw, 100vw', className = '', aspect = 'aspect-[16/9]' }: Props) {
   return (
     <div className={`relative ${aspect} overflow-hidden bg-ink ${className}`}>
-      <Image src={src} alt="" aria-hidden="true" fill sizes="25vw" quality={40} className="scale-125 object-cover opacity-70 blur-2xl" />
+      <Image src={src} alt="" aria-hidden="true" fill sizes="25vw" quality={40} className="fit-backdrop scale-125 object-cover opacity-70 blur-2xl" />
       <Image src={src} alt={alt} fill priority={priority} sizes={sizes} className="object-contain" />
     </div>
   );

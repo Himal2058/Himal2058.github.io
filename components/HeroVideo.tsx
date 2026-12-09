@@ -24,29 +24,51 @@ export function HeroVideo({ src, poster, className = '' }: HeroVideoProps) {
 
   useEffect(() => {
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-    // Phones and data-saver visitors keep the poster image: the hero video is
-    // several MB, which costs mobile data and slows the page on phones.
-    if (window.matchMedia('(max-width: 767px)').matches) return;
-    const connection = (navigator as Navigator & { connection?: { saveData?: boolean } }).connection;
+    // Data-saver visitors and very slow connections keep the poster image.
+    // Phones do get the video: it is a short ~3 MB clip that starts only after
+    // the page has loaded, so the headline and photo paint first.
+    const connection = (navigator as Navigator & { connection?: { saveData?: boolean; effectiveType?: string } }).connection;
     if (connection?.saveData) return;
+    if (connection?.effectiveType && /(^|-)2g$/.test(connection.effectiveType)) return;
 
-    const start = () => setReady(true);
-    if (typeof window.requestIdleCallback === 'function') {
-      const id = window.requestIdleCallback(start, { timeout: 1000 });
-      return () => window.cancelIdleCallback(id);
+    let cancelled = false;
+    const start = () => { if (!cancelled) setReady(true); };
+    const afterLoad = () => window.setTimeout(start, 400);
+    if (document.readyState === 'complete') {
+      const timer = afterLoad();
+      return () => { cancelled = true; window.clearTimeout(timer); };
     }
-    const timer = window.setTimeout(start, 120);
-    return () => window.clearTimeout(timer);
+    let timer = 0;
+    const onLoad = () => { timer = afterLoad(); };
+    window.addEventListener('load', onLoad, { once: true });
+    return () => { cancelled = true; window.removeEventListener('load', onLoad); window.clearTimeout(timer); };
   }, []);
 
   useEffect(() => {
     if (!ready) return;
     const video = videoRef.current;
-    if (video) {
-      video.muted = true;
-      void video.play().catch(() => undefined);
-    }
-  }, [ready]);
+    if (!video) return;
+    // Setting src directly and calling load() is the most reliable way to get
+    // iOS Safari and Android Chrome to start a muted inline video.
+    video.muted = true;
+    video.setAttribute('playsinline', '');
+    video.setAttribute('webkit-playsinline', '');
+    video.src = src;
+    video.load();
+    const tryPlay = () => { void video.play().catch(() => undefined); };
+    video.addEventListener('canplay', tryPlay, { once: true });
+    tryPlay();
+    // Browsers pause background videos; resume when the tab is visible again.
+    const onVisible = () => { if (!document.hidden) tryPlay(); };
+    document.addEventListener('visibilitychange', onVisible);
+    return () => {
+      video.removeEventListener('canplay', tryPlay);
+      document.removeEventListener('visibilitychange', onVisible);
+      video.pause();
+      video.removeAttribute('src');
+      video.load();
+    };
+  }, [ready, src]);
 
   useEffect(() => {
     return () => {
@@ -106,11 +128,10 @@ export function HeroVideo({ src, poster, className = '' }: HeroVideoProps) {
         loop
         playsInline
         autoPlay
-        preload="metadata"
+        preload="none"
         poster={poster}
         className={className}
       >
-        {ready && <source src={src} type="video/mp4" />}
         <track kind="captions" src="/no-speech.vtt" srcLang="en" label="English (no speech)" />
       </video>
       <button
