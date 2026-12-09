@@ -8,11 +8,7 @@ import {
   Zap,
   Watch,
   Volume2,
-  ShieldCheck,
-  CheckCircle2,
-  SlidersHorizontal,
-  ArrowRight,
-  Truck
+  ArrowRight
 } from 'lucide-react';
 import { products } from '@/data/products';
 import { blogTopics } from '@/data/blogs';

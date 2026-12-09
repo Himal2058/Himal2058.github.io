@@ -80,7 +80,7 @@ function addReportLine(lines, filePath, description) {
       if (modified) {
         fs.writeFileSync(pageFile, content, 'utf8');
       }
-    } catch (e) {
+    } catch {
       // ignore malformed URLs or missing files
     }
   }

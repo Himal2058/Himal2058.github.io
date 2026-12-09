@@ -54,7 +54,6 @@ export function SiteSearch({ index }: { index: SearchItem[] }) {
           }}
           placeholder="Search a fault, model, product or guide…"
           autoComplete="off"
-          aria-expanded={open && query.trim().length >= 2}
           aria-controls="hero-search-results"
           className="h-10 min-w-0 flex-1 bg-transparent px-1 text-sm text-ink placeholder:text-muted focus:outline-none"
         />

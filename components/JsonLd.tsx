@@ -1,8 +1,18 @@
 import React from 'react';
 import { siteConfig } from '@/data/siteConfig';
 
+/** JSON-serializable schema.org data (objects, arrays, and primitives). */
+export type JsonLdValue =
+  | string
+  | number
+  | boolean
+  | null
+  | undefined // dropped by JSON.stringify, e.g. optional "category"
+  | JsonLdValue[]
+  | { [key: string]: JsonLdValue };
+
 interface JsonLdProps {
-  data: Record<string, any>;
+  data: JsonLdValue;
 }
 
 export function JsonLd({ data }: JsonLdProps) {

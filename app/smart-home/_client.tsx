@@ -6,12 +6,7 @@ import {
   Lightbulb,
   Power,
   Camera,
-  ShieldCheck,
-  CheckCircle2,
-  SlidersHorizontal,
   ArrowRight,
-  Wifi,
-  Cpu,
   AlertCircle
 } from 'lucide-react';
 import { products } from '@/data/products';

@@ -1,6 +1,6 @@
 import React, { ReactNode } from 'react';
 import Link from 'next/link';
-import { ArrowRight, Phone, MessageSquare } from 'lucide-react';
+import { ArrowRight, Phone } from 'lucide-react';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { siteConfig, getWhatsAppLink } from '@/data/siteConfig';
 

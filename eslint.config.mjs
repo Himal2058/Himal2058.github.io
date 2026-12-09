@@ -12,7 +12,18 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Vendored agent skills and their helper scripts are not app code.
+    ".opencode/**",
+    ".codex-skills/**",
   ]),
+  {
+    // Standalone Node scripts in scripts/ are CommonJS by design
+    // (run directly with `node scripts/...`), so require() is correct there.
+    files: ["scripts/**/*.js"],
+    rules: {
+      "@typescript-eslint/no-require-imports": "off",
+    },
+  },
 ]);
 
 export default eslintConfig;

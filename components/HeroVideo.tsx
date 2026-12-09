@@ -26,10 +26,9 @@ export function HeroVideo({ src, poster, className = '' }: HeroVideoProps) {
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
 
     const start = () => setReady(true);
-    const idle = (window as any).requestIdleCallback;
-    if (typeof idle === 'function') {
-      const id = idle(start, { timeout: 1000 });
-      return () => (window as any).cancelIdleCallback(id);
+    if (typeof window.requestIdleCallback === 'function') {
+      const id = window.requestIdleCallback(start, { timeout: 1000 });
+      return () => window.cancelIdleCallback(id);
     }
     const timer = window.setTimeout(start, 120);
     return () => window.clearTimeout(timer);
@@ -58,7 +57,7 @@ export function HeroVideo({ src, poster, className = '' }: HeroVideoProps) {
       return;
     }
 
-    const AudioCtx = window.AudioContext || (window as any).webkitAudioContext;
+    const AudioCtx = window.AudioContext || (window as Window & { webkitAudioContext?: typeof AudioContext }).webkitAudioContext;
     if (!AudioCtx) return;
 
     try {

@@ -55,6 +55,10 @@ export function FeedbackForm() {
         if (Array.isArray(parsed)) savedOwnerReviews = parsed.filter((item): item is Review => isReview(item) && typeof item.editKey === 'string');
       }
     } catch {
+      // One-time hydration from localStorage, an external browser store that
+      // cannot be read during render (SSR has no window). This sync on mount
+      // is the legitimate use of an effect; the error is reported once here.
+      // eslint-disable-next-line react-hooks/set-state-in-effect -- localStorage hydration on mount
       if (!cancelled) setError('Some reviews saved in this browser could not be read.');
     }
     setReviews([...savedOwnerReviews, ...localReviews.filter(item => !savedOwnerReviews.some(owner => owner.id === item.id))]);

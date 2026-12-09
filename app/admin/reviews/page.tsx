@@ -1,5 +1,5 @@
 'use client';
-import { useEffect, useState } from 'react';
+import { useState } from 'react';
 
 type Review = { id: string; service: string; rating: number; name: string; location: string; comment: string; created_at: string; is_published: boolean };
 export default function AdminReviewsPage() {

@@ -125,7 +125,7 @@ export default function OffersPage() {
             to collect, send the ID photo in the WhatsApp thread first.
           </p>
           <p>
-            We do not publish a countdown or a fake "today only" timer. If an offer has ended, the page
+            We do not publish a countdown or a fake &ldquo;today only&rdquo; timer. If an offer has ended, the page
             is updated rather than left up to create pressure.
           </p>
         </div>

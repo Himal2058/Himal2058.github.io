@@ -28,9 +28,11 @@ Please confirm availability, delivery charge, final total, and expected time.`, 
 
   async function submit(event: React.FormEvent) {
     event.preventDefault();
+    // The server looks the product up by slug and applies the catalogue price;
+    // no price or total is sent from the browser.
     await fetch('/api/orders', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({
       customer_name: name, phone, delivery_address: method === 'delivery' ? address : 'Store pickup at Himal Product & Services',
-      payment_method: 'cod', subtotal: product.price, item: { slug: product.slug, name: product.name, quantity: 1, price: product.price }
+      payment_method: 'cod', item: { slug: product.slug, quantity: 1 }
     }) }).catch(() => undefined);
     setSent(true);
     window.open(getWhatsAppLink(message), '_blank', 'noopener,noreferrer');

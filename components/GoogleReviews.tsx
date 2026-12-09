@@ -211,6 +211,8 @@ export function GoogleReviews({
               >
                 <div className="flex items-start gap-3">
                   {review.author_photo ? (
+                    /* Google-hosted 40px avatars: already sized, next/image optimization would not help. */
+                    /* eslint-disable-next-line @next/next/no-img-element */
                     <img
                       src={review.author_photo}
                       alt={`${review.author_name} Google profile photo`}

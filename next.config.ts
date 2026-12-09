@@ -1,6 +1,9 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  // Pin file tracing to this repo so a stray lockfile in a parent folder
+  // (e.g. the Windows home directory) is not mistaken for the workspace root.
+  outputFileTracingRoot: process.cwd(),
   async redirects() {
     return [
       {

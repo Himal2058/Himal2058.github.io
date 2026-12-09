@@ -4,7 +4,7 @@ import React, { useRef, useState } from 'react';
 import Link from 'next/link';
 import { ArrowUpRight, ImagePlus, MessageCircle, Send, X } from 'lucide-react';
 import { usePathname } from 'next/navigation';
-import { getWhatsAppLink, siteConfig } from '@/data/siteConfig';
+import { getWhatsAppLink } from '@/data/siteConfig';
 
 export function FloatingWhatsApp() {
   const pathname = usePathname();
