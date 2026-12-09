@@ -311,7 +311,7 @@ We support students with project advice and parts checks through our [computer a
     relatedClusterSlugs: [],
     outline: ['The half-price rule', 'Age and parts', 'Safety faults', 'Data and sentimental value', 'How to get an honest answer'],
     readTime: '5 min read',
-    seoTitle: 'Repair or Replace? When Electronics Repair Is Not Worth It',
+    seoTitle: 'Repair or Replace? When Repair Is Not Worth It',
     seoDescription: 'Simple rules for deciding whether to repair or replace an old phone, TV, laptop or speaker, and how to get an honest estimate in Itahari.',
     image: '/images/tv-power-board-repair.webp',
     excerpt: 'A repair is worth it when it costs well under half a comparable new device. Here are the other checks.',

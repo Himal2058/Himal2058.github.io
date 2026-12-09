@@ -33,7 +33,9 @@ const companyLinks = [
   { href: '/customer-service', label: 'Customer service' },
   { href: '/delivery-pickup', label: 'Delivery and pickup' },
   { href: '/repair-policy', label: 'Repair policy' },
-  { href: '/blog', label: 'Guides' }
+  { href: '/blog', label: 'Guides' },
+  { href: '/faq', label: 'Repair FAQ' },
+  { href: '/sitemap', label: 'Sitemap' }
 ];
 
 const areas = [

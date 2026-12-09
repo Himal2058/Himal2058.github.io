@@ -5,13 +5,13 @@ import { canonicalUrl } from '@/lib/seo';
 const path = "/ne/mobile-repair";
 
 export const metadata: Metadata = {
-  title: "इटहरीमा मोबाइल मर्मत | स्क्रिन, ब्याट्री, चार्जिङ पोर्ट | हिमाल",
+  title: "इटहरीमा मोबाइल मर्मत | स्क्रिन, ब्याट्री, पोर्ट",
   description: "इटहरी, मोरङ र सुनसरीमा मोबाइल स्क्रिन फेर्ने, ब्याट्री, चार्जिङ पोर्ट, पानी परेको र सफ्टवेयर मर्मत। मूल्य पहिले, पहिलो जाँच निःशुल्क।",
   alternates: {
     canonical: canonicalUrl(path),
     languages: { ne: canonicalUrl(path), en: canonicalUrl("/mobile-repair"), 'x-default': canonicalUrl("/mobile-repair") }
   },
-  openGraph: { url: canonicalUrl(path), title: "इटहरीमा मोबाइल मर्मत | स्क्रिन, ब्याट्री, चार्जिङ पोर्ट | हिमाल", description: "इटहरी, मोरङ र सुनसरीमा मोबाइल स्क्रिन फेर्ने, ब्याट्री, चार्जिङ पोर्ट, पानी परेको र सफ्टवेयर मर्मत। मूल्य पहिले, पहिलो जाँच निःशुल्क।", locale: 'ne_NP' }
+  openGraph: { url: canonicalUrl(path), title: "इटहरीमा मोबाइल मर्मत | स्क्रिन, ब्याट्री, पोर्ट", description: "इटहरी, मोरङ र सुनसरीमा मोबाइल स्क्रिन फेर्ने, ब्याट्री, चार्जिङ पोर्ट, पानी परेको र सफ्टवेयर मर्मत। मूल्य पहिले, पहिलो जाँच निःशुल्क।", locale: 'ne_NP' }
 };
 
 const faqs = [

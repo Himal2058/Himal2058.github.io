@@ -5,13 +5,13 @@ import { canonicalUrl } from '@/lib/seo';
 const path = "/ne/electronics-repair";
 
 export const metadata: Metadata = {
-  title: "इटहरी नजिक इलेक्ट्रोनिक्स मर्मत | टिभी, ल्यापटप, स्पिकर | हिमाल",
+  title: "इटहरी नजिक इलेक्ट्रोनिक्स मर्मत | टिभी, ल्यापटप",
   description: "इटहरी, विराटनगर र धरानका लागि टिभी, ल्यापटप, स्पिकर, कन्सोल, पावर बैंक र गिजर मर्मत। फोटो पठाउनुहोस्, मर्मत सार्थक छ कि छैन इमानदारीसँग बताउँछौं।",
   alternates: {
     canonical: canonicalUrl(path),
     languages: { ne: canonicalUrl(path), en: canonicalUrl("/electronics-repair"), 'x-default': canonicalUrl("/electronics-repair") }
   },
-  openGraph: { url: canonicalUrl(path), title: "इटहरी नजिक इलेक्ट्रोनिक्स मर्मत | टिभी, ल्यापटप, स्पिकर | हिमाल", description: "इटहरी, विराटनगर र धरानका लागि टिभी, ल्यापटप, स्पिकर, कन्सोल, पावर बैंक र गिजर मर्मत। फोटो पठाउनुहोस्, मर्मत सार्थक छ कि छैन इमानदारीसँग बताउँछौं।", locale: 'ne_NP' }
+  openGraph: { url: canonicalUrl(path), title: "इटहरी नजिक इलेक्ट्रोनिक्स मर्मत | टिभी, ल्यापटप", description: "इटहरी, विराटनगर र धरानका लागि टिभी, ल्यापटप, स्पिकर, कन्सोल, पावर बैंक र गिजर मर्मत। फोटो पठाउनुहोस्, मर्मत सार्थक छ कि छैन इमानदारीसँग बताउँछौं।", locale: 'ne_NP' }
 };
 
 const faqs = [

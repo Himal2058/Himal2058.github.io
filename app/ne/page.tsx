@@ -5,13 +5,13 @@ import { canonicalUrl } from '@/lib/seo';
 const path = "/ne";
 
 export const metadata: Metadata = {
-  title: "हिमाल इलेक्ट्रोनिक्स | इटहरी नजिक मोबाइल र इलेक्ट्रोनिक्स मर्मत",
+  title: "हिमाल इलेक्ट्रोनिक्स | इटहरी नजिक मोबाइल मर्मत",
   description: "इटहरी, विराटनगर, धरान र पूर्वी नेपालका लागि मोबाइल, ल्यापटप, टिभी, स्पिकर र पावर बैंक मर्मत। WhatsApp मा मोडल पठाउनुहोस्, काम सुरु गर्नुअघि मूल्य थाहा पाउनुहोस्।",
   alternates: {
     canonical: canonicalUrl(path),
     languages: { ne: canonicalUrl(path), en: canonicalUrl("/"), 'x-default': canonicalUrl("/") }
   },
-  openGraph: { url: canonicalUrl(path), title: "हिमाल इलेक्ट्रोनिक्स | इटहरी नजिक मोबाइल र इलेक्ट्रोनिक्स मर्मत", description: "इटहरी, विराटनगर, धरान र पूर्वी नेपालका लागि मोबाइल, ल्यापटप, टिभी, स्पिकर र पावर बैंक मर्मत। WhatsApp मा मोडल पठाउनुहोस्, काम सुरु गर्नुअघि मूल्य थाहा पाउनुहोस्।", locale: 'ne_NP' }
+  openGraph: { url: canonicalUrl(path), title: "हिमाल इलेक्ट्रोनिक्स | इटहरी नजिक मोबाइल मर्मत", description: "इटहरी, विराटनगर, धरान र पूर्वी नेपालका लागि मोबाइल, ल्यापटप, टिभी, स्पिकर र पावर बैंक मर्मत। WhatsApp मा मोडल पठाउनुहोस्, काम सुरु गर्नुअघि मूल्य थाहा पाउनुहोस्।", locale: 'ne_NP' }
 };
 
 const faqs = [
