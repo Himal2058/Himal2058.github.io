@@ -106,11 +106,11 @@ export function HeroVideo({ src, poster, className = '' }: HeroVideoProps) {
         className={className}
       >
         {ready && <source src={src} type="video/mp4" />}
+        <track kind="captions" src="/no-speech.vtt" srcLang="en" label="English (no speech)" />
       </video>
       <button
         type="button"
         onClick={toggleSound}
-        aria-label={muted ? 'Turn on video sound' : 'Turn off video sound'}
         className="absolute bottom-4 right-4 z-20 inline-flex min-h-11 items-center gap-2 rounded-full border border-white/30 bg-black/60 px-3 text-xs font-semibold text-white backdrop-blur-sm transition hover:bg-black/80"
       >
         {muted ? <VolumeX className="size-4" aria-hidden="true" /> : <Volume2 className="size-4" aria-hidden="true" />}

@@ -54,6 +54,7 @@ export function ScrollAutoplayVideo({ src, poster, title, caption, className = '
         aria-label={title}
       >
         <source src={src} type="video/mp4" />
+        <track kind="captions" src="/no-speech.vtt" srcLang="en" label="English (no speech)" />
         Your browser does not support the workshop video.
       </video>
       <figcaption className="p-3 text-sm text-muted">{caption} <span className="text-xs">· Muted autoplay</span></figcaption>

@@ -31,7 +31,7 @@ export function TranslateToNepaliButton({ className = '' }: { className?: string
 
   return (
     <div className="inline-flex flex-wrap items-center gap-2">
-      <button type="button" onClick={openTranslator} className={className || 'btn-outline'} aria-label="Translate this page from English to Nepali with Google Translate">
+      <button type="button" onClick={openTranslator} className={className || 'btn-outline'}>
         <Languages className="size-4" aria-hidden="true" />
         <span>नेपालीमा पढ्नुहोस्</span>
       </button>
