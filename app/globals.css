@@ -899,3 +899,131 @@ svg {
   .reveal { animation: none !important; }
   .pulse-dot::after { animation: none !important; }
 }
+
+/* ------------------------------------------------------------------ */
+/* Motion pass: entrance, shimmer, shine and scroll-linked header.     */
+/* All CSS, GPU-friendly (transform/opacity), off for reduced motion.  */
+/* ------------------------------------------------------------------ */
+
+@keyframes himal-rise {
+  from { opacity: 0.001; transform: translateY(22px); }
+  to { opacity: 1; transform: none; }
+}
+
+/* Hero copy arrives line by line. Kept short so the headline paints fast. */
+.hero-stagger > * { animation: himal-rise 700ms cubic-bezier(0.2, 0.8, 0.2, 1) both; }
+.hero-stagger > *:nth-child(1) { animation-delay: 40ms; }
+.hero-stagger > *:nth-child(2) { animation-delay: 110ms; }
+.hero-stagger > *:nth-child(3) { animation-delay: 200ms; }
+.hero-stagger > *:nth-child(4) { animation-delay: 290ms; }
+.hero-stagger > *:nth-child(5) { animation-delay: 370ms; }
+.hero-stagger > *:nth-child(n + 6) { animation-delay: 440ms; }
+
+/* Repair console slides in, then floats gently. */
+@keyframes himal-console-in {
+  from { opacity: 0.001; transform: translateY(30px) scale(0.98); }
+  to { opacity: 1; transform: none; }
+}
+@media (min-width: 1024px) {
+  .hero-console {
+    animation: himal-console-in 900ms 250ms cubic-bezier(0.2, 0.8, 0.2, 1) both, himal-float 7s 1.4s ease-in-out infinite;
+  }
+}
+
+/* Slow shimmer through the gradient headline. */
+.text-gradient {
+  background-size: 220% 100%;
+  animation: himal-shimmer 7s ease-in-out infinite;
+}
+@keyframes himal-shimmer {
+  0%, 100% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+}
+
+/* Light sweep across primary buttons on hover. */
+.btn-accent,
+.btn-primary { position: relative; overflow: hidden; isolation: isolate; }
+.btn-accent::after,
+.btn-primary::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(110deg, transparent 30%, rgba(255, 255, 255, 0.35) 50%, transparent 70%);
+  transform: translateX(-120%);
+  transition: transform 700ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+.btn-accent:hover::after,
+.btn-primary:hover::after { transform: translateX(120%); }
+
+/* Icons lift and tilt when their card is hovered. */
+.icon-tile { transition: transform 350ms cubic-bezier(0.2, 0.8, 0.2, 1), background-color 200ms ease; }
+.group:hover .icon-tile,
+.glow-card:hover .icon-tile { transform: translateY(-2px) rotate(-6deg) scale(1.06); }
+
+/* Drifting light inside dark sections. */
+.section-dark::after {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  width: 38rem;
+  height: 38rem;
+  right: -12rem;
+  top: -16rem;
+  border-radius: 999px;
+  pointer-events: none;
+  background: radial-gradient(circle, rgba(52, 97, 255, 0.22), transparent 65%);
+  animation: himal-drift 18s ease-in-out infinite alternate;
+}
+@keyframes himal-drift {
+  from { transform: translate(0, 0); }
+  to { transform: translate(-10rem, 8rem); }
+}
+
+/* Header gains depth as the page scrolls (scroll-driven, no JS). */
+@supports (animation-timeline: scroll()) {
+  .site-header-glass {
+    animation: himal-header-depth linear both;
+    animation-timeline: scroll(root);
+    animation-range: 0 160px;
+  }
+  @keyframes himal-header-depth {
+    from { box-shadow: 0 0 0 rgba(10, 16, 32, 0); }
+    to { box-shadow: 0 14px 34px -18px rgba(10, 16, 32, 0.35); }
+  }
+
+  /* Thin reading-progress bar along the top of the header. */
+  .site-header-glass::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    height: 2px;
+    width: 100%;
+    transform-origin: 0 50%;
+    background: linear-gradient(90deg, var(--color-brand-500), var(--color-accent-500));
+    animation: himal-progress linear both;
+    animation-timeline: scroll(root);
+  }
+  @keyframes himal-progress {
+    from { transform: scaleX(0); }
+    to { transform: scaleX(1); }
+  }
+}
+
+/* Stagger reveals inside a grid so cards cascade instead of popping together. */
+@supports (animation-timeline: view()) {
+  .reveal:nth-child(3n + 2) { animation-range: entry 6% entry 42%; }
+  .reveal:nth-child(3n + 3) { animation-range: entry 12% entry 48%; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-stagger > *,
+  .hero-console,
+  .text-gradient,
+  .section-dark::after,
+  .site-header-glass,
+  .site-header-glass::before { animation: none !important; }
+  .btn-accent::after,
+  .btn-primary::after { display: none; }
+}

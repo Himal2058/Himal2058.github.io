@@ -154,7 +154,7 @@ export default async function Home() {
         <div aria-hidden="true" className="pointer-events-none absolute inset-x-0 bottom-0 h-40 bg-gradient-to-t from-midnight/80 to-transparent" />
         <div className="container-page relative z-10 py-14 md:py-24">
           <div className="grid items-center gap-10 lg:grid-cols-[1.15fr_0.85fr] lg:gap-14">
-            <div className="hero-content">
+            <div className="hero-content hero-stagger">
               <div className="mb-5 inline-flex items-center gap-3 rounded-full border border-white/20 bg-white/10 py-1.5 pl-1.5 pr-4 backdrop-blur-md">
                 <Image
                   src={siteAsset('/logo.jpg')}
@@ -209,7 +209,7 @@ export default async function Home() {
             </div>
 
             {/* Quick repair request + search, framed as a glass console */}
-            <div className="hero-content rounded-[1.75rem] border border-white/15 bg-white/10 p-4 shadow-[0_40px_80px_-40px_rgba(0,0,0,0.8)] backdrop-blur-xl sm:p-5">
+            <div className="hero-content hero-console rounded-[1.75rem] border border-white/15 bg-white/10 p-4 shadow-[0_40px_80px_-40px_rgba(0,0,0,0.8)] backdrop-blur-xl sm:p-5">
               <p className="flex items-center gap-2 px-1 text-xs font-semibold uppercase tracking-[0.14em] text-white/80">
                 <span className="pulse-dot" aria-hidden="true" /> Start a repair in 30 seconds
               </p>
