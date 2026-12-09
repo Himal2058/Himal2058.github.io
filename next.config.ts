@@ -26,8 +26,28 @@ const nextConfig: NextConfig = {
         trailingSlash: true,
       }
     : {}),
+  async headers() {
+    return [
+      {
+        source: "/:path*",
+        headers: [
+          { key: "X-Content-Type-Options", value: "nosniff" },
+          { key: "X-Frame-Options", value: "SAMEORIGIN" },
+          { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
+          {
+            key: "Content-Security-Policy",
+            value:
+              "default-src 'self' https: data: blob:; script-src 'self' 'unsafe-inline' 'unsafe-eval' https:; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data:; connect-src 'self' https:; frame-ancestors 'self';",
+          },
+        ],
+      },
+    ];
+  },
   images: {
     unoptimized: process.env.GITHUB_PAGES === "true",
+    // Keep generated srcsets at 2560px or below. Larger widths return 400 for
+    // smaller source images and were flagged by the crawl.
+    deviceSizes: [640, 750, 828, 1080, 1200, 1920, 2560],
     remotePatterns: [
       {
         protocol: "https",

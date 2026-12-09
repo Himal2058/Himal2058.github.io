@@ -5,7 +5,7 @@ import { notFound } from 'next/navigation';
 
 export const metadata = {
   title: 'iPhone Repair Near Itahari | Screen & Battery Checks',
-  description: 'Ask Himal about iPhone repair near Itahari, including screen, battery, charging and camera faults. Repair options, parts and timing are confirmed after inspection.',
+  description: 'Ask Himal about iPhone repair near Itahari, including screen, battery, charging and camera faults. Repair options, parts and timing are confirmed',
   alternates: { canonical: 'https://himalelectronics.vercel.app/mobile-repair/iphone-repair' }
 };
 

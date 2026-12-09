@@ -7,7 +7,7 @@ import { canonicalMetadata } from '@/lib/seo';
 
 export const metadata = {
   title: 'Smartphone Comparison Nepal: Camera, Battery & Price',
-  description: 'Compare Redmi Note 17, Samsung Galaxy A17 5G and Apple iPhone 17 specifications and Nepal market prices. Check variant, warranty and local stock before buying.',
+  description: 'Compare Redmi Note 17, Samsung Galaxy A17 5G and Apple iPhone 17 specifications and Nepal market prices. Check variant, warranty and local stock',
   ...canonicalMetadata('/mobile-phone-comparison-nepal')
 };
 

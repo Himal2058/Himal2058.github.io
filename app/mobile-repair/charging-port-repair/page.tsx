@@ -5,7 +5,7 @@ import { notFound } from 'next/navigation';
 
 export const metadata = {
   title: 'Phone Charging Port Repair Near Itahari | Himal',
-  description: 'Ask about phone charging-port repair near Itahari for loose USB-C or Lightning ports, charging problems and microphone faults. Inspection, price and timing are confirmed first.',
+  description: 'Ask about phone charging-port repair near Itahari for loose USB-C or Lightning ports, charging problems and microphone faults. Inspection, price and',
   alternates: { canonical: 'https://himalelectronics.vercel.app/mobile-repair/charging-port-repair' }
 };
 

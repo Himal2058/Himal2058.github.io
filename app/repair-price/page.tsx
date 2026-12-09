@@ -11,7 +11,7 @@ import { canonicalMetadata } from '@/lib/seo';
 export const metadata = {
   title: 'Repair Prices Nepal: Screen, Battery & Display Cost',
   description:
-    'Phone repair price ranges in Itahari and Nepal: screen and display change, battery, charging port and water damage. Free check, price agreed before work starts.',
+    'Phone repair price ranges in Itahari and Nepal: screen and display change, battery, charging port and water damage. Free check, price agreed before',
   ...canonicalMetadata('/repair-price'),
 };
 

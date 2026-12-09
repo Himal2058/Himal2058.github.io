@@ -954,7 +954,7 @@ Make a call, connect to Wi-Fi, test the camera, charge the phone, and check the 
   {
     id: "phone-topic-7",
     title: "Average Smartphone Battery Capacity: How Much mAh Do You Need?",
-    h1: "Average smartphone battery capacity: how much mAh do you actually need?",
+    h1: "Average Smartphone Battery Capacity in mAh",
     slug: "smartphone-battery-capacity-mah-explained",
     cluster: "mobile-phones",
     primaryQuery: "average smartphone battery capacity",
@@ -977,7 +977,7 @@ Make a call, connect to Wi-Fi, test the camera, charge the phone, and check the 
     publishedDate: "2026-02-18",
     updatedDate: "2026-12-04",
     seoTitle: "Phone Battery mAh Capacity Nepal",
-    seoDescription: "Most phones in Nepal now ship with about 5,000mAh, but mAh alone does not decide screen time. See average phone battery capacity, real-world hours and how to check battery health before you buy.",
+    seoDescription: "Most phones in Nepal now ship with about 5,000mAh, but mAh alone does not decide screen time. See average phone battery capacity, real-world hours",
     image: "/images/power-bank-compact.webp",
     excerpt: "Most new phones ship with around 5,000mAh, yet a 4,500mAh flagship can outlast a 5,500mAh budget model. Here is what the number means and how much capacity you actually need.",
     content: `
@@ -1314,7 +1314,7 @@ Buying an unregistered phone means risking sudden network blockage. A quick MDMS
     readTime: "6 min read",
     publishedDate: "2026-03-11",
     image: "/images/shop-gadgets-display.webp",
-    excerpt: "Every USB-C cable looks the same, but a 60W cable will not charge a laptop properly and a generic cable slows down a Xiaomi or Oppo phone. Here is what to check.",
+    excerpt: "Every USB-C cable looks the same, but a 60W cable will not charge a laptop properly and a generic cable slows down a Xiaomi or Oppo phone. Here is",
     content: `
 Every USB-C plug looks the same, so people assume every USB-C cable does the same job. It does not. The wire inside decides whether your phone charges in half an hour or takes most of the afternoon.
 
@@ -1761,7 +1761,7 @@ The product listing usually says which models it works with. If your phone model
     isPillar: false,
     readTime: "5 min read",
     publishedDate: "2026-02-04",
-    image: "/images/screen-repair-image.jfif",
+    image: "/images/screen-replacement.jpg",
     excerpt: "Should you get 9H tempered glass, flexible hydrogel, or matte anti-glare? We compare protection, clarity, and fingerprint scanner compatibility.",
     content: `
 Three main types of screen protectors. Here is how to choose.
@@ -1876,7 +1876,7 @@ Protects your charger and phone from voltage spikes common on local grids.
     id: "smart-topic-1",
     title: "Smart Home Automation for Beginners in Nepal: Practical Setup Guide",
     seoTitle: "Smart Home Automation in Nepal: Beginner Guide",
-    h1: "Smart Home Automation in Nepal: How to Start Without Spending a Fortune",
+    h1: "Start Smart Home Automation in Nepal on a Budget",
     slug: "smart-home-guide-beginners-nepal",
     cluster: "smart-home",
     primaryQuery: "smart home automation Nepal beginner guide",
@@ -2309,7 +2309,7 @@ Point cameras away from bedrooms and bathrooms. Use a physical shutter or turn t
     id: "smart-topic-9",
     title: "Common Smart-Home Connectivity Problems and Troubleshooting",
     seoTitle: "Smart Home Wi-Fi Problems Nepal",
-    h1: "Troubleshooting Smart Home Devices: Offline Errors and Connectivity Fixes",
+    h1: "Fix Smart Home Offline and Connectivity Errors",
     slug: "smart-home-connectivity-problems-troubleshooting",
     cluster: "smart-home",
     primaryQuery: "smart home device offline troubleshooting",
@@ -2582,7 +2582,7 @@ A power bank with a digital percentage display is much more useful than one with
     id: "power-topic-4",
     title: "Fast Charging Protocols Explained for Power Bank Buyers",
     seoTitle: "Fast Charging for Power Banks",
-    h1: "Power Bank Fast Charging: PD 3.0, QC 3.0, VOOC, and SuperCharge Decoded",
+    h1: "Power Bank Fast Charging: PD, QC, VOOC and SuperCharge",
     slug: "fast-charging-protocols-power-bank-buyers",
     cluster: "power-banks",
     primaryQuery: "fast charging protocols power bank explained",
@@ -2691,7 +2691,7 @@ Match the power bank's output to what your device needs. Buying 65W for a phone 
   {
     id: "power-topic-6",
     title: "Power Bank Compatibility With Different Phones",
-    h1: "Power Bank Phone Compatibility: iPhones, Samsung, Xiaomi & Low-Current Earbuds",
+    h1: "Power Bank Compatibility: iPhone, Samsung and Xiaomi",
     slug: "power-bank-compatibility-with-different-phones",
     cluster: "power-banks",
     primaryQuery: "power bank compatibility with different phones",
@@ -2743,7 +2743,7 @@ Use the right cable — Lightning for iPhone, Type-C for most Android phones, Mi
     title: "Power Bank vs Wall Charger: Which Is Better for Battery Health?",
     seoTitle: "Power Bank vs Wall Charger: Battery Health Explained",
     seoDescription: "Does charging from a power bank damage your phone battery? Compare heat, voltage and charging habits, and see when each option is the safer choice.",
-    h1: "Power Bank vs Wall Charger: Which Is Safer for Your Smartphone Battery?",
+    h1: "Power Bank vs Wall Charger: Battery Safety",
     slug: "power-bank-vs-wall-charger-battery-health",
     cluster: "power-banks",
     primaryQuery: "power bank vs wall charger battery health",
@@ -2850,7 +2850,7 @@ Do not throw a depleted power bank in the trash. Take it to an electronics waste
     id: "power-topic-9",
     title: "What to Check Before Buying a High-Capacity Power Bank",
     seoTitle: "High-Capacity Power Bank Guide",
-    h1: "20,000mAh to 30,000mAh Power Banks: Weight, Recharging Time, and Portability",
+    h1: "20,000 to 30,000mAh Power Banks: Weight and Charging Time",
     slug: "what-to-check-buying-high-capacity-power-bank",
     cluster: "power-banks",
     primaryQuery: "buying high capacity power bank 20000mah 30000mah",
@@ -3058,7 +3058,7 @@ To start an enquiry, use the [electronics repair service in Itahari](/electronic
     publishedDate: "2026-11-25",
     updatedDate: "2026-12-04",
     seoTitle: "MDMS Registration Check Nepal: Verify IMEI Status",
-    seoDescription: "Check MDMS registration status in Nepal in about two minutes. Dial *#06#, enter the IMEI on the NTA portal, and read the result before you buy or sell a phone.",
+    seoDescription: "Check MDMS registration status in Nepal in about two minutes. Dial *#06#, enter the IMEI on the NTA portal, and read the result before you buy or",
     image: "/images/phone-screen-replacing.webp",
     excerpt: "An MDMS check takes about two minutes and can save you from buying a phone that will lose signal. Here is how to check the IMEI, read the result and verify the rest of the handset.",
     content: `

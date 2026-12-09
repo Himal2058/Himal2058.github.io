@@ -4,7 +4,7 @@ import { SubcategoryView } from '@/components/SubcategoryView';
 
 export const metadata = {
   title: 'Smartwatch Price Nepal Itahari',
-  description: 'Shop Bluetooth calling smartwatches in Itahari, Sunsari. Always-On AMOLED displays, 24/7 health tracking, and 1-year warranty at Himal Product and Services.',
+  description: 'Shop Bluetooth calling smartwatches in Itahari, Sunsari. Always-On AMOLED displays, 24/7 health tracking, and 1-year warranty at Himal Product and',
   alternates: {
     canonical: 'https://himalelectronics.vercel.app/gadgets-accessories/smartwatches'
   },

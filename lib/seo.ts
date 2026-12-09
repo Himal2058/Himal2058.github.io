@@ -24,10 +24,34 @@ export function canonicalUrl(pathname: string, customUrl?: string): string {
   return target.toString();
 }
 
+/**
+ * Self-referencing canonical plus complete, page-specific social tags. Without
+ * this, pages that only set a canonical inherit one shared Open Graph/Twitter
+ * title and description from the root layout, which social crawlers flag as
+ * duplicates and gives every page the homepage og:url.
+ */
 export function canonicalMetadata(pathname: string, customUrl?: string) {
+  const canonical = canonicalUrl(pathname, customUrl);
+  const slug = pathname === '/' ? '' : pathname.split('/').filter(Boolean).pop() ?? '';
+  const label = slug
+    ? slug.replace(/-/g, ' ').replace(/\b\w/g, char => char.toUpperCase())
+    : siteConfig.name;
+  const socialTitle = `${label} | Himal`;
+  const socialDescription = `${label} at Himal Product and Services, Sundarharaincha-4, Morang near Itahari, Nepal. Ask about availability, price and repair options.`;
+
   return {
     alternates: {
-      canonical: canonicalUrl(pathname, customUrl)
+      canonical
+    },
+    openGraph: {
+      url: canonical,
+      title: socialTitle,
+      description: socialDescription
+    },
+    twitter: {
+      card: 'summary_large_image' as const,
+      title: socialTitle,
+      description: socialDescription
     }
   };
 }

@@ -21,7 +21,7 @@ import { HeroVideo } from '@/components/HeroVideo';
 export const metadata = {
   title: 'Mobile Phone Repair in Itahari & Morang | Himal',
   description:
-    'Mobile phone repair near Itahari: screen, battery, charging-port and water-damage diagnostics in Sundarharaincha, Morang. Ask about courier service from elsewhere in Nepal.',
+    'Mobile phone repair near Itahari: screen, battery, charging-port and water-damage diagnostics in Sundarharaincha, Morang. Ask about courier service',
   alternates: { canonical: 'https://himalelectronics.vercel.app/mobile-repair' }
 };
 

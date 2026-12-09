@@ -5,7 +5,7 @@ import { notFound } from 'next/navigation';
 
 export const metadata = {
   title: 'Phone Water Damage Repair Near Itahari | Himal',
-  description: 'Ask about phone water-damage assessment near Itahari. Turn the device off, do not charge it, and contact Himal to confirm whether workshop inspection is available.',
+  description: 'Ask about phone water-damage assessment near Itahari. Turn the device off, do not charge it, and contact Himal to confirm whether workshop inspection',
   alternates: { canonical: 'https://himalelectronics.vercel.app/mobile-repair/water-damage' }
 };
 

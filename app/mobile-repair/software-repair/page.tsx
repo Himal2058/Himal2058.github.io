@@ -5,7 +5,7 @@ import { notFound } from 'next/navigation';
 
 export const metadata = {
   title: 'Phone Software Repair Itahari',
-  description: 'Ask about phone software repair near Itahari for boot loops, update failures and repeated crashes. Back up your data when possible; data loss risk is discussed before work.',
+  description: 'Ask about phone software repair near Itahari for boot loops, update failures and repeated crashes. Back up your data when possible; data loss risk is',
   alternates: { canonical: 'https://himalelectronics.vercel.app/mobile-repair/software-repair' }
 };
 

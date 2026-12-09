@@ -10,7 +10,7 @@ import { ScrollAutoplayVideo } from '@/components/ScrollAutoplayVideo';
 
 export const metadata = {
   title: 'Electronics Repair Itahari Nepal',
-  description: 'Looking for an electronics repair shop near Itahari? Ask Himal in Sundarharaincha, Morang about phone, speaker, TV, toy, gadget and laptop faults. Confirm availability first.',
+  description: 'Looking for an electronics repair shop near Itahari? Ask Himal in Sundarharaincha, Morang about phone, speaker, TV, toy, gadget and laptop faults.',
   ...canonicalMetadata('/electronics-repair'),
 };
 
