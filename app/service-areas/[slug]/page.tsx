@@ -1,4 +1,3 @@
-import Image from 'next/image';
 import React from 'react';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
@@ -7,6 +6,7 @@ import { serviceLocations, getLocationBySlug } from '@/data/locations';
 import { siteConfig, getWhatsAppLink } from '@/data/siteConfig';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { FAQAccordion } from '@/components/FAQAccordion';
+import { FitImage } from '@/components/FitImage';
 import { CtaBand } from '@/components/CtaBand';
 import { JsonLd } from '@/components/JsonLd';
 import { RelatedGuides } from '@/components/RelatedGuides';
@@ -16,7 +16,12 @@ const cityImages: Record<string, string> = {
   itahari: '/images/shop-interior.webp',
   'sundarharaincha-morang': '/images/electronics-board-diagnostics.jpg',
   dharan: '/images/phone-lineup.jpg',
-  biratnagar: '/images/repair 6.jpg'
+  biratnagar: '/images/phone-board-magnifier-inspection.webp',
+  inaruwa: '/images/phone-screen-suction-cup-replacement.webp',
+  duhabi: '/images/tv-power-board-repair.webp',
+  urlabari: '/images/laptop-motherboard-repair.webp',
+  damak: '/images/cracked-phones-screen-repair-tools.webp',
+  birtamod: '/images/oscilloscope-motherboard-testing.webp'
 };
 
 interface Props {
@@ -102,15 +107,8 @@ export default async function ServiceLocationDetailPage({ params }: Props) {
           </p>
 
           {/* Hero image */}
-          <section className="mt-6 aspect-[16/9] overflow-hidden rounded-card border border-line bg-white">
-            <Image
-              src={cityImages[slug] ?? '/images/shop-interior.webp'}
-              alt={`Himal workshop serving ${location.name}`}
-              fill
-              priority
-              sizes="(min-width: 1024px) 70vw, 100vw"
-              className="object-cover"
-            />
+          <section className="mt-6 overflow-hidden rounded-card border border-line">
+            <FitImage src={cityImages[slug] ?? '/images/shop-interior.webp'} alt={`Himal workshop serving ${location.name}`} priority />
           </section>
 
           <div className="mt-5 flex flex-col gap-2 sm:flex-row">

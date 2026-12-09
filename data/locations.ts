@@ -148,6 +148,151 @@ export const serviceLocations: ServiceLocation[] = [
           "Yes. Orders confirmed before 1:00 PM reach Biratnagar within 4 to 6 hours, or first thing the next morning."
       }
     ]
+  },
+  {
+    id: "loc-inaruwa",
+    slug: "inaruwa",
+    name: "Inaruwa",
+    district: "Sunsari",
+    isPrimary: false,
+    distanceFromHub: "South-east of Itahari in Sunsari",
+    travelTime: "Courier or visit, confirmed on WhatsApp",
+    heroTitle: "Phone and electronics repair for Inaruwa",
+    seoTitle: "Phone Repair in Inaruwa | Screen, Battery, Courier",
+    seoDescription: "Phone, laptop and gadget repair for Inaruwa customers. Message the model and fault, get a price first, then visit our Sundarharaincha workshop or send it by courier.",
+    description:
+      "Inaruwa is a busy market town in Sunsari. Customers from Inaruwa visit our Sundarharaincha workshop on the Itahari corridor, or message the fault first and send the device by transport or courier once the estimate is agreed.",
+    localLandmarks: ["Inaruwa Bazaar", "Inaruwa Chowk", "Mahendra Highway junction", "Local school and college areas"],
+    servicesOffered: [
+      "Phone screen, battery and charging port repair",
+      "Laptop and TV fault assessment",
+      "Speaker, power bank and small gadget repair",
+      "Estimate on WhatsApp before you travel"
+    ],
+    deliveryCoverage: "Courier or transport pickup arranged after we confirm the estimate on WhatsApp.",
+    localFaqs: [
+      {
+        question: "Can I send a phone from Inaruwa without visiting?",
+        answer:
+          "Yes for most repairs. Message the model and fault on WhatsApp, agree the price, then send it by a trusted transport. We confirm arrival and keep you updated."
+      }
+    ]
+  },
+  {
+    id: "loc-duhabi",
+    slug: "duhabi",
+    name: "Duhabi",
+    district: "Sunsari",
+    isPrimary: false,
+    distanceFromHub: "Between Itahari and Biratnagar",
+    travelTime: "Short drive to our workshop",
+    heroTitle: "Repairs and electronics for Duhabi",
+    seoTitle: "Phone Repair in Duhabi",
+    seoDescription: "Phone, TV and gadget repair for Duhabi and Duhabi-Bhaluwa. Price agreed first, WhatsApp updates, and courier options from our Sundarharaincha workshop.",
+    description:
+      "Duhabi sits along the highway between Itahari and Biratnagar, so many customers pass our workshop on their way. Message first, we confirm the likely cause and the price, then you visit or send the device.",
+    localLandmarks: ["Duhabi Bazaar", "Mahendra Highway", "Industrial area near Duhabi", "Duhabi-Bhaluwa"],
+    servicesOffered: [
+      "Screen and battery work, usually the same day for common models",
+      "Charging port and water damage repair",
+      "Home and shop electronics checks",
+      "WhatsApp estimate before visiting"
+    ],
+    deliveryCoverage: "Delivery or pickup arranged by message for Duhabi addresses.",
+    localFaqs: [
+      {
+        question: "Is the workshop easy to reach from Duhabi?",
+        answer:
+          "Yes. We are in Sundarharaincha on the highway corridor. Message first so we can confirm the part is in stock before you come."
+      }
+    ]
+  },
+  {
+    id: "loc-urlabari",
+    slug: "urlabari",
+    name: "Urlabari",
+    district: "Morang",
+    isPrimary: false,
+    distanceFromHub: "North-east of Biratnagar in Morang",
+    travelTime: "Courier or visit",
+    heroTitle: "Phone and electronics repair for Urlabari",
+    seoTitle: "Phone Repair in Urlabari",
+    seoDescription: "Electronics and phone repair for Urlabari customers. Estimate on WhatsApp first, then visit Sundarharaincha or send the device by courier.",
+    description:
+      "Urlabari is a growing town in Morang. Customers message us the model and fault, we reply with a price range, and the device can be brought in or sent by transport.",
+    localLandmarks: ["Urlabari Chowk", "Urlabari Bazaar", "Highway junction", "Local campus area"],
+    servicesOffered: [
+      "Phone screen and battery replacement",
+      "Laptop checks and cleaning",
+      "TV, speaker and heater faults",
+      "Remote estimate by photo or video"
+    ],
+    deliveryCoverage: "Courier arranged after estimate confirmation.",
+    localFaqs: [
+      {
+        question: "Do you serve Urlabari?",
+        answer:
+          "Yes. We assess faults by WhatsApp first and tell you honestly whether a visit or a courier is better."
+      }
+    ]
+  },
+  {
+    id: "loc-damak",
+    slug: "damak",
+    name: "Damak",
+    district: "Jhapa",
+    isPrimary: false,
+    distanceFromHub: "East of Itahari in Jhapa",
+    travelTime: "Courier recommended",
+    heroTitle: "Phone and electronics repair for Damak",
+    seoTitle: "Phone Repair in Damak | Courier & Estimate",
+    seoDescription: "Phone and gadget repair for Damak customers. Get an estimate on WhatsApp, then send the device by courier to our Sundarharaincha workshop.",
+    description:
+      "Damak is further east in Jhapa, so most customers use WhatsApp for the estimate and send the device by transport or courier. We keep you updated at each step.",
+    localLandmarks: ["Damak Bazaar", "Damak Chowk", "Campus area", "East-west highway"],
+    servicesOffered: [
+      "Courier intake for screens, batteries and board repair",
+      "Laptop and TV faults assessed by photo or video first",
+      "Power banks and small gadgets",
+      "Return courier after the repair"
+    ],
+    deliveryCoverage: "Courier return arranged after repair, confirmed by message.",
+    localFaqs: [
+      {
+        question: "How do I send a phone from Damak?",
+        answer:
+          "Message the model and fault, agree the estimate, pack the phone safely and send it through a transport you trust. See our guide on sending a phone for repair by courier."
+      }
+    ]
+  },
+  {
+    id: "loc-birtamod",
+    slug: "birtamod",
+    name: "Birtamod",
+    district: "Jhapa",
+    isPrimary: false,
+    distanceFromHub: "Further east in Jhapa",
+    travelTime: "Courier recommended",
+    heroTitle: "Phone and electronics repair for Birtamod",
+    seoTitle: "Phone Repair in Birtamod | Courier & Estimate",
+    seoDescription: "Phone and electronics repair for Birtamod and Jhapa. Estimate on WhatsApp, courier to our Sundarharaincha workshop, and updates until it is back with you.",
+    description:
+      "Birtamod and the wider Jhapa area can reach us by WhatsApp and courier. We confirm the price first and explain the repair before any work starts.",
+    localLandmarks: ["Birtamod Chowk", "Birtamod Bazaar", "Charali and Surunga direction", "East-west highway"],
+    servicesOffered: [
+      "Remote estimate for phones, laptops and gadgets",
+      "Courier intake and return",
+      "Battery, screen and charging repairs",
+      "Honest advice when repair is not worth it"
+    ],
+    deliveryCoverage: "Courier intake and return arranged by message.",
+    localFaqs: [
+      {
+        question: "Is repair by courier worth it from Birtamod?",
+        answer:
+          "For screens, batteries and many faults, yes. We tell you up front if a repair costs more than the device is worth."
+      }
+    ]
   }
 ];
 

@@ -139,7 +139,7 @@ Please confirm the final price, warranty, and next step.`;
                 fill
                 priority
                 sizes="(min-width: 1024px) 45vw, 100vw"
-                className="object-cover"
+                className="object-contain p-4"
               />
             </div>
 

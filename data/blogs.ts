@@ -1,4 +1,5 @@
 import { gadgetRepairPosts } from './blogs-gadget-repair';
+import { localRepairPosts } from './blogs-local-repair';
 
 export interface BlogPost {
   id: string;
@@ -3507,7 +3508,8 @@ Send the appliance type, brand, model, symptom, your town and one clear photo of
     ]
   },
   // CLUSTER: Gadget, console, laptop and TV repair
-  ...gadgetRepairPosts
+  ...gadgetRepairPosts,
+  ...localRepairPosts
 ];
 export function getBlogBySlug(slug: string): BlogPost | undefined {
   return blogTopics.find(b => b.slug === slug);

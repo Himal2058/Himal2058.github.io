@@ -8,12 +8,12 @@ const root = path.resolve(__dirname, '..');
 // drift out of sync with the real image paths again.
 function readEntries(file) {
   const src = fs.readFileSync(path.join(root, file), 'utf8');
-  const matches = [...src.matchAll(/slug:\s*"([^"]+)"[\s\S]*?image:\s*"([^"]+)"/g)];
+  const matches = [...src.matchAll(/slug:\s*["']([^"']+)["'][\s\S]*?image:\s*["']([^"']+)["']/g)];
   return matches.map((m) => ({ slug: m[1], image: m[2] }));
 }
 
 const products = readEntries('data/products.ts');
-const blogPosts = [...readEntries('data/blogs.ts'), ...readEntries('data/blogs-gadget-repair.ts')];
+const blogPosts = [...readEntries('data/blogs.ts'), ...readEntries('data/blogs-gadget-repair.ts'), ...readEntries('data/blogs-local-repair.ts')];
 
 // Gadget/console repair pages and their workshop photo galleries. Each block
 // is one service, with the primary image plus optional gallery images.

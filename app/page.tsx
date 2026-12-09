@@ -274,7 +274,7 @@ export default async function Home() {
 
           <div className="mt-8 grid gap-4 md:grid-cols-3 lg:grid-rows-[auto_auto]">
             <Link href={featuredService.href} className="section-dark reveal group relative flex min-h-[22rem] flex-col justify-end overflow-hidden rounded-[1.75rem] p-6 sm:p-8 md:row-span-2">
-              <Image src="/images/phone-screen-replacing.webp" alt="Smartphone being opened for screen and battery repair" fill sizes="(min-width: 768px) 33vw, 100vw" className="-z-10 object-cover opacity-45 transition-transform duration-700 group-hover:scale-105" />
+              <Image src="/images/phone-board-magnifier-inspection.webp" alt="Smartphone being opened for screen and battery repair" fill sizes="(min-width: 768px) 33vw, 100vw" className="-z-10 object-cover opacity-45 transition-transform duration-700 group-hover:scale-105" />
               <div aria-hidden="true" className="absolute inset-0 -z-10 bg-gradient-to-t from-midnight via-midnight/60 to-transparent" />
               <span className="icon-tile size-12 bg-none bg-white/10 text-white ring-white/20"><featuredService.icon className="size-5" aria-hidden="true" /></span>
               <h3 className="mt-4 text-2xl font-bold">{featuredService.title}</h3>

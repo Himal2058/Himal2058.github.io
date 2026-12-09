@@ -9,9 +9,9 @@ const guideMap: Record<string, string[]> = {
     'repair-vs-replace-smartphone-guide'
   ],
   '/mobile-repair/battery-replacement': [
+    'swollen-phone-battery-warning-signs-nepal',
     'phone-battery-drains-quickly-causes-fixes',
-    'phone-overheating-causes-solutions',
-    'smartphone-battery-capacity-mah-explained'
+    'phone-wont-turn-on-causes-fixes-nepal'
   ],
   '/mobile-repair/charging-port-repair': [
     'phone-stops-charging-reasons-fixes',
@@ -19,9 +19,9 @@ const guideMap: Record<string, string[]> = {
     'how-to-select-right-charging-adapter'
   ],
   '/mobile-repair/water-damage': [
-    'what-to-check-before-giving-phone-for-repair',
-    'protect-data-before-phone-repair',
-    'mobile-repair-cost-factors-nepal'
+    'phone-fell-in-water-what-to-do-nepal',
+    'monsoon-electronics-care-eastern-nepal',
+    'protect-data-before-phone-repair'
   ],
   '/mobile-repair/software-repair': [
     'protect-data-before-phone-repair',
@@ -75,13 +75,13 @@ const guideMap: Record<string, string[]> = {
   ],
   '/electronics-repair': [
     'tv-sound-but-no-picture-repair-nepal',
-    'laptop-not-charging-or-turning-on-nepal',
-    'bluetooth-speaker-not-charging-repair-nepal'
+    'tv-no-picture-backlight-fault-nepal',
+    'monsoon-electronics-care-eastern-nepal'
   ],
   '/computer-robotics-services': [
     'laptop-not-charging-or-turning-on-nepal',
-    'protect-data-before-phone-repair',
-    'electronic-device-repair-itahari-visit-guide'
+    'laptop-slow-or-overheating-causes-fixes-nepal',
+    'protect-data-before-phone-repair'
   ],
   '/winter-heating-repair': [
     'geyser-not-heating-water-nepal',
@@ -109,16 +109,16 @@ const guideMap: Record<string, string[]> = {
     'smart-home-guide-beginners-nepal'
   ],
   '/service-areas': [
-    'electronic-device-repair-itahari-visit-guide',
-    'mobile-repair-cost-factors-nepal',
-    'check-phone-warranty-mdms-authenticity-nepal'
+    'send-phone-for-repair-courier-biratnagar-dharan-damak',
+    'choose-phone-repair-shop-itahari-biratnagar-dharan',
+    'electronic-device-repair-itahari-visit-guide'
   ]
 };
 
 const locationGuides = [
-  'electronic-device-repair-itahari-visit-guide',
-  'mobile-repair-cost-factors-nepal',
-  'check-phone-warranty-mdms-authenticity-nepal'
+  'send-phone-for-repair-courier-biratnagar-dharan-damak',
+  'choose-phone-repair-shop-itahari-biratnagar-dharan',
+  'mobile-repair-cost-factors-nepal'
 ];
 
 export function guidesForPath(path: string): string[] {

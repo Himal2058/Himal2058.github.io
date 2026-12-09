@@ -20,13 +20,13 @@ Please confirm the final price, warranty, and next step.`;
   return (
     <article className="card card-hover flex h-full flex-col overflow-hidden">
       <Link href={`/products/${product.slug}`} className="block">
-        <div className="relative aspect-[4/3] overflow-hidden border-b border-line bg-canvas">
+        <div className="relative aspect-[4/3] overflow-hidden border-b border-line bg-white">
           <Image
             src={product.image}
             alt={product.name}
             fill
             sizes="(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw"
-            className="object-cover"
+            className="object-contain p-3"
           />
         </div>
       </Link>

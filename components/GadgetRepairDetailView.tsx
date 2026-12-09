@@ -10,6 +10,7 @@ import { FAQAccordion } from '@/components/FAQAccordion';
 import { CtaBand } from '@/components/CtaBand';
 import { JsonLd, getFAQSchema, getServiceSchema } from '@/components/JsonLd';
 import { RelatedGuides } from '@/components/RelatedGuides';
+import { FitImage } from '@/components/FitImage';
 import { BenchMedia } from '@/components/BenchMedia';
 import { guidesForPath } from '@/data/relatedGuides';
 
@@ -56,15 +57,7 @@ Please confirm whether you can assess it and the estimated cost.`;
 
       {/* Hero image */}
       <section className="relative mt-6 aspect-[16/9] overflow-hidden rounded-card border border-line bg-ink">
-        <Image
-          src={service.image}
-          alt={service.title}
-          fill
-          priority
-          fetchPriority="high"
-          sizes="(min-width: 1024px) 70vw, 100vw"
-          className="object-cover opacity-90"
-        />
+        <FitImage src={service.image} alt={service.title} priority className="h-full w-full" aspect="" />
         <div className="absolute inset-0 bg-gradient-to-t from-ink/85 via-ink/20 to-transparent" />
       </section>
 

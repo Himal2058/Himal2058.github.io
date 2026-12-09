@@ -55,6 +55,14 @@
 - [Laptop not charging or not turning on](https://himalelectronics.vercel.app/blog/laptop-not-charging-or-turning-on-nepal): adapter, battery, DC jack and black-screen checks.
 - [TV has sound but no picture](https://himalelectronics.vercel.app/blog/tv-sound-but-no-picture-repair-nepal): the torch test for LED backlight faults, plus power board and panel faults.
 - [Electronic toy or RC car not working](https://himalelectronics.vercel.app/blog/electronic-toy-rc-car-repair-nepal): batteries, corroded contacts, switches, pairing and motors.
+- [Phone won't turn on](https://himalelectronics.vercel.app/blog/phone-wont-turn-on-causes-fixes-nepal): charge, forced restart and screen checks before a repair.
+- [Phone fell in water](https://himalelectronics.vercel.app/blog/phone-fell-in-water-what-to-do-nepal): what to do in the first hour to protect the board.
+- [How to choose a repair shop](https://himalelectronics.vercel.app/blog/choose-phone-repair-shop-itahari-biratnagar-dharan): checklist for Itahari, Biratnagar and Dharan.
+- [Send a phone for repair by courier](https://himalelectronics.vercel.app/blog/send-phone-for-repair-courier-biratnagar-dharan-damak): estimate first, pack safely, track and return.
+- [Laptop slow or overheating](https://himalelectronics.vercel.app/blog/laptop-slow-or-overheating-causes-fixes-nepal): dust, fan, thermal paste and storage checks.
+- [TV sound but no picture (backlight)](https://himalelectronics.vercel.app/blog/tv-no-picture-backlight-fault-nepal): backlight and power board faults explained.
+- [Monsoon care for electronics](https://himalelectronics.vercel.app/blog/monsoon-electronics-care-eastern-nepal): humidity, rain and lightning protection.
+- [Swollen phone battery](https://himalelectronics.vercel.app/blog/swollen-phone-battery-warning-signs-nepal): warning signs and safe steps.
 
 ## How a repair works
 
@@ -70,7 +78,7 @@ The workshop does board-level work (micro-soldering, charging ports, HDMI ports,
 - [About us](https://himalelectronics.vercel.app/about-us)
 - [Store location](https://himalelectronics.vercel.app/store-location)
 - [Contact](https://himalelectronics.vercel.app/contact)
-- [Service areas](https://himalelectronics.vercel.app/service-areas): Itahari, Sundarharaincha, Dharan and Biratnagar.
+- [Service areas](https://himalelectronics.vercel.app/service-areas): Itahari, Sundarharaincha, Dharan, Biratnagar, Inaruwa, Duhabi, Urlabari, Damak and Birtamod. Customers outside Itahari message first and can send devices by courier.
 - [Customer service](https://himalelectronics.vercel.app/customer-service)
 - [Delivery and pickup](https://himalelectronics.vercel.app/delivery-pickup)
 - [Feedback](https://himalelectronics.vercel.app/feedback)

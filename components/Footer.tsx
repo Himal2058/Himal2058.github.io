@@ -40,7 +40,10 @@ const areas = [
   { href: '/service-areas/itahari', label: 'Itahari' },
   { href: '/service-areas/sundarharaincha-morang', label: 'Sundarharaincha' },
   { href: '/service-areas/dharan', label: 'Dharan' },
-  { href: '/service-areas/biratnagar', label: 'Biratnagar' }
+  { href: '/service-areas/biratnagar', label: 'Biratnagar' },
+  { href: '/service-areas/inaruwa', label: 'Inaruwa' },
+  { href: '/service-areas/damak', label: 'Damak' },
+  { href: '/service-areas/birtamod', label: 'Birtamod' }
 ];
 
 export function Footer() {
