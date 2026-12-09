@@ -3,7 +3,7 @@ import { siteConfig } from '@/data/siteConfig';
 import { canonicalMetadata } from '@/lib/seo';
 
 export const metadata = {
-  title: 'Delivery and Pickup',
+  title: 'Delivery and Pickup Itahari Nepal',
   description: 'Check product delivery and repair courier arrangements from Himal Product and Services in Sundarharaincha, Morang.',
   ...canonicalMetadata('/delivery-pickup'),
 };

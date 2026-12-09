@@ -7,7 +7,7 @@ import { CtaBand } from '@/components/CtaBand';
 import { canonicalMetadata } from '@/lib/seo';
 
 export const metadata = {
-  title: 'Offers',
+  title: 'Latest Offers Itahari Nepal',
   description:
     'Current bundles on screen repairs, chargers and power banks at the Itahari shop. Prices include VAT and warranty.',
   ...canonicalMetadata('/offers'),

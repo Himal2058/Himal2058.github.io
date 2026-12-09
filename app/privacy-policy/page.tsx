@@ -4,7 +4,7 @@ import { siteConfig } from '@/data/siteConfig';
 import { canonicalMetadata } from '@/lib/seo';
 
 export const metadata = {
-  title: 'Privacy Policy',
+  title: 'Privacy Policy Nepal',
   description:
     'What information the shop collects from this website and from repair work, and how it is used.',
   ...canonicalMetadata('/privacy-policy'),

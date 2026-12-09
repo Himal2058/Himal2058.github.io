@@ -4,7 +4,7 @@ import { siteConfig } from '@/data/siteConfig';
 import { canonicalMetadata } from '@/lib/seo';
 
 export const metadata = {
-  title: 'Warranty and Returns',
+  title: 'Warranty and Returns Nepal',
   description:
     'Warranty terms on phones, chargers, power banks, earbuds and smart home devices bought at the shop, and how a claim is handled.',
   ...canonicalMetadata('/warranty'),

@@ -8,7 +8,7 @@ import { JsonLd } from '@/components/JsonLd';
 import { canonicalMetadata } from '@/lib/seo';
 
 export const metadata = {
-  title: 'Contact Us',
+  title: 'Contact Himal Electronics Itahari',
   description:
     'Call the shop, send a WhatsApp message or use the contact form for repairs, products and delivery questions in Itahari and Morang.',
   ...canonicalMetadata('/contact'),
