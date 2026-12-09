@@ -16,7 +16,9 @@ const shopLinks = [
 
 const repairLinks = [
   { href: '/electronics-repair', label: 'Electronics repair in Itahari' },
-  { href: '/computer-robotics-services', label: 'PC, laptop & robotics support' },
+  { href: '/computer-robotics-services', label: 'PC and laptop support' },
+  { href: '/robotics-projects', label: 'Robotics and projects' },
+  { href: '/robotics-parts', label: 'Robotics parts' },
   { href: '/mobile-repair', label: 'All repairs' },
   { href: '/mobile-repair/screen-replacement', label: 'Screen replacement' },
   { href: '/mobile-repair/battery-replacement', label: 'Battery replacement' },

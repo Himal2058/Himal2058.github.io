@@ -243,6 +243,13 @@ export default async function ServiceLocationDetailPage({ params }: Props) {
         </section>
       )}
 
+      <section className="container-page pt-8">
+        <p className="text-sm leading-6 text-muted">
+          Student or maker in {location.name}? We help with Arduino and ESP projects, CNC making, 3D printing, robotics, automation and smart home projects.{' '}
+          <Link href="/robotics-projects" className="text-brand-700 hover:underline">See project services</Link>.
+        </p>
+      </section>
+
       <RelatedGuides slugs={guidesForPath(`/service-areas/${location.slug}`)} />
 
       <div className="mt-10">

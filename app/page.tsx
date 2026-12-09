@@ -629,6 +629,11 @@ export default async function Home() {
             {' '}and the rest of eastern Nepal.{' '}
             <Link href="/blog" className="text-brand-700 hover:underline hover:underline-offset-2">Read all guides</Link>
           </p>
+          <p className="mt-3 text-sm leading-6 text-muted">
+            Student or maker project? We take on Arduino and ESP projects, CNC making, 3D printing, robotics, automation and smart home projects.{' '}
+            <Link href="/robotics-projects" className="text-brand-700 hover:underline hover:underline-offset-2">See project services</Link>{' '}or{' '}
+            <Link href="/robotics-parts" className="text-brand-700 hover:underline hover:underline-offset-2">robotics parts</Link>.
+          </p>
         </div>
       </section>
 

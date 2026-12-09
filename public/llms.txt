@@ -34,6 +34,10 @@
 - [Repair prices](https://himalelectronics.vercel.app/repair-price): starting estimates and what affects the final price.
 - [Repair policy](https://himalelectronics.vercel.app/repair-policy): estimate, warranty and data-privacy policy.
 
+## Projects and robotics
+- [Robotics and project services](https://himalelectronics.vercel.app/robotics-projects): Arduino and ESP projects, CNC making, 3D printing, robotics, automation and smart home projects near Itahari. Scope and estimate are agreed before work starts.
+- [Robotics parts](https://himalelectronics.vercel.app/robotics-parts): robotics materials by category for student and maker projects; availability confirmed on request.
+
 ## Products
 
 - [All products](https://himalelectronics.vercel.app/products): phones, accessories, smart home devices and power banks.

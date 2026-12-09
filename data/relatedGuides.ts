@@ -85,7 +85,23 @@ const guideMap: Record<string, string[]> = {
     'tv-no-picture-backlight-fault-nepal',
     'monsoon-electronics-care-eastern-nepal'
   ],
+  '/robotics-projects': [
+    'line-following-robot-parts-and-logic-nepal',
+    'arduino-i2c-lcd-wiring-guide-nepal',
+    'esp8266-vs-esp32-which-board-nepal',
+    'relay-home-automation-safety-basics-nepal',
+    '3d-printing-basics-for-student-projects-nepal',
+    'cnc-making-basics-for-projects-nepal'
+  ],
+  '/robotics-parts': [
+    'motor-driver-basics-arduino-nepal',
+    'line-following-robot-parts-and-logic-nepal',
+    'arduino-i2c-lcd-wiring-guide-nepal',
+    'arduino-robotics-school-project-help-nepal'
+  ],
   '/computer-robotics-services': [
+    'arduino-robotics-school-project-help-nepal',
+    'line-following-robot-parts-and-logic-nepal',
     'arduino-robotics-school-project-help-nepal',
     'laptop-not-charging-or-turning-on-nepal',
     'laptop-slow-or-overheating-causes-fixes-nepal',

@@ -7,6 +7,7 @@ import { gadgetRepairServices } from '@/data/gadgetRepairs';
 import { winterRepairServices } from '@/data/winterRepairs';
 import { blogTopics } from '@/data/blogs';
 import { serviceLocations } from '@/data/locations';
+import { projectServices } from '@/data/projectServices';
 
 export const dynamic = 'force-static';
 
@@ -24,6 +25,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/mobile-repair',
     '/electronics-repair',
     '/faq',
+    '/robotics-projects',
+    '/robotics-parts',
     '/ne',
     '/ne/mobile-repair',
     '/ne/electronics-repair',
@@ -116,6 +119,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: blog.isPillar ? 0.8 : 0.6
   }));
 
+  // Project service pages
+  const projectRoutes = projectServices.map(service => ({
+    url: `${baseUrl}/robotics-projects/${service.slug}`,
+    lastModified: CONTENT_UPDATED,
+    changeFrequency: 'monthly' as const,
+    priority: 0.75
+  }));
+
   // 6. Local Service Areas
   const locationRoutes = serviceLocations.map(loc => ({
     url: `${baseUrl}/service-areas/${loc.slug}`,
@@ -132,6 +143,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...subcategoryRoutes,
     ...productRoutes,
     ...blogRoutes,
-    ...locationRoutes
+    ...locationRoutes,
+    ...projectRoutes
   ];
 }

@@ -258,7 +258,7 @@ If a new charger and clean contacts do not help, message us the model and a phot
     secondaryQueries: ['arduino starter kit Nepal', 'school science project electronics', 'robotics project Itahari', 'electronics learning kit'],
     targetAudience: 'Students, parents and teachers in Morang and Sunsari.',
     problemSolved: 'Shows how to choose a first project, what parts are needed and where to get help when it does not work.',
-    parentClusterUrl: '/computer-robotics-services',
+    parentClusterUrl: '/robotics-projects',
     relatedClusterSlugs: [],
     outline: ['Pick a small first project', 'Parts you need', 'Common mistakes', 'When the project does not work', 'Getting help'],
     readTime: '6 min read',

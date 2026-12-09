@@ -31,10 +31,33 @@ const repairLandingPages: Record<string, LandingLink> = {
   '/power-banks': { href: '/power-banks', title: 'Power banks in Itahari', text: 'Power banks with real capacity, safe charging and warranty.' }
 };
 
+const projectLandingPages: Record<string, LandingLink> = {
+  '/robotics-projects': { href: '/robotics-projects', title: 'Robotics and project services', text: 'Arduino, ESP, CNC making, 3D printing, robotics, automation and smart home projects.' },
+  '/robotics-parts': { href: '/robotics-parts', title: 'Robotics parts', text: 'Boards, sensors, motors, drivers, displays and wiring for student and maker projects.' },
+  '/robotics-projects/arduino-projects': { href: '/robotics-projects/arduino-projects', title: 'Arduino project help', text: 'Wiring, code, sensors and displays for Arduino builds.' },
+  '/robotics-projects/esp32-esp8266-projects': { href: '/robotics-projects/esp32-esp8266-projects', title: 'ESP32 and ESP8266 projects', text: 'Wi-Fi switches, sensors and monitoring with ESP boards.' },
+  '/robotics-projects/cnc-making': { href: '/robotics-projects/cnc-making', title: 'CNC making', text: 'Panels, enclosures and prototypes cut from your design.' },
+  '/robotics-projects/3d-printing': { href: '/robotics-projects/3d-printing', title: '3D printing', text: 'Prototypes, enclosures and parts printed from your model.' },
+  '/robotics-projects/robotics': { href: '/robotics-projects/robotics', title: 'Robotics project help', text: 'Line followers, obstacle avoiders and other robot builds.' },
+  '/robotics-projects/automation-projects': { href: '/robotics-projects/automation-projects', title: 'Automation projects', text: 'Sensors, timers and relay control for homes and small businesses.' },
+  '/robotics-projects/smart-home-projects': { href: '/robotics-projects/smart-home-projects', title: 'Smart home projects', text: 'Himal Smart Home products and home automation.' }
+};
+
 const repairClusters = new Set(['mobile-repair', 'gadget-repair', 'winter-heating']);
 
 export function landingLinksFor(post: BlogPost): LandingLinkSet {
-  const primary = repairLandingPages[post.parentClusterUrl] ?? repairLandingPages['/electronics-repair'];
+  const primary = projectLandingPages[post.parentClusterUrl] ?? repairLandingPages[post.parentClusterUrl] ?? repairLandingPages['/electronics-repair'];
+  if (post.cluster === 'projects') {
+    return {
+      heading: 'Get help with this project',
+      primary,
+      more: [
+        projectLandingPages['/robotics-projects'],
+        projectLandingPages['/robotics-parts'],
+        { href: '/contact', title: 'Ask on WhatsApp', text: 'Send your project details to confirm scope and estimate first.' }
+      ].filter(link => link.href !== primary.href)
+    };
+  }
   const isRepair = repairClusters.has(post.cluster);
 
   const more: LandingLink[] = isRepair
