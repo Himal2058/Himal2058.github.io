@@ -167,12 +167,10 @@ export default async function Home() {
                 <span className="hidden text-xs text-white/70 sm:inline">· Sundarharaincha, Morang</span>
               </div>
               <h1 className="display-1 max-w-2xl">
-                Phone repair, gadgets and <span className="text-gradient">electronics near Itahari.</span>
+                Phone repair and electronics shop <span className="text-gradient">near Itahari</span>
               </h1>
               <p className="lede mt-5 max-w-xl text-[1.05rem]">
-                From a phone or Bluetooth speaker to a toy, gadget or household electronic, tell us what stopped working.
-                Our electronics repair shop is in Sundarharaincha, Morang, near Itahari. Get an online estimate on WhatsApp
-                before you visit: we check the fault, explain the options, and confirm the price before work starts.
+                Tell us what stopped working. Get an online estimate on WhatsApp before you visit. We confirm the price before work starts.
               </p>
 
               <div className="mt-6 flex flex-wrap items-center gap-3">
@@ -265,7 +263,7 @@ export default async function Home() {
           <div className="flex flex-wrap items-end justify-between gap-4">
             <div className="max-w-2xl">
               <p className="eyebrow">One local shop, help for everyday tech</p>
-              <h2 className="display-2 mt-3">What can you repair, buy or set up at Himal?</h2>
+              <h2 className="display-2 mt-3">Our services</h2>
               <p className="lede mt-3">Himal offers electronics repair, smartphones, accessories, power banks and smart-home devices. Ask the shop to confirm current product stock and repair availability.</p>
             </div>
             <Link href="/contact" className="link-arrow">
@@ -323,7 +321,7 @@ export default async function Home() {
         <div className="container-page">
           <div className="max-w-2xl">
             <p className="eyebrow">More than mobile repair</p>
-            <h2 className="display-2 mt-3">Can Himal assess phones, speakers, toys and other electronics?</h2>
+            <h2 className="display-2 mt-3">Repairs beyond phones</h2>
             <p className="lede mt-3">Yes. Himal Product and Services accepts repair enquiries for everyday electronics. For larger devices or less common models, send a photo, brand, model and fault first so the shop can confirm whether assessment is available.</p>
           </div>
           <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
@@ -345,7 +343,7 @@ export default async function Home() {
         <div className="container-page py-4">
           <div className="max-w-2xl">
             <p className="eyebrow">Start with the symptom</p>
-            <h2 className="display-2 mt-3">What common phone faults can the workshop assess?</h2>
+            <h2 className="display-2 mt-3">Common phone faults</h2>
             <p className="lede mt-3">The workshop assesses screen, battery, charging, audio, water exposure and software symptoms. Choose the closest description and share the model so the team can advise the next step.</p>
           </div>
           <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
@@ -368,7 +366,7 @@ export default async function Home() {
         <div className="container-page">
           <div className="max-w-2xl">
             <p className="eyebrow">Price guide</p>
-            <h2 className="display-2 mt-3">How much might a phone repair cost?</h2>
+            <h2 className="display-2 mt-3">Repair cost estimate</h2>
             <p className="lede mt-3">
               Pick your brand and the fault. The range covers the part and the labour. The exact price is
               confirmed after we look at the phone.
@@ -390,7 +388,7 @@ export default async function Home() {
           <div className="flex flex-wrap items-end justify-between gap-4">
             <div className="max-w-2xl">
               <p className="eyebrow">A real local workshop</p>
-              <h2 className="display-2 mt-3">What does electronics diagnosis look like?</h2>
+              <h2 className="display-2 mt-3">How we diagnose</h2>
               <p className="lede mt-3">These workshop and device photos help you understand the diagnosis and repair environment before you visit. Exact repair options depend on inspection and parts availability.</p>
             </div>
             <Link href="/about-us" className="link-arrow">
@@ -414,7 +412,7 @@ export default async function Home() {
         <div className="container-page grid gap-10 lg:grid-cols-2 lg:gap-16">
           <div>
             <p className="eyebrow">The process</p>
-            <h2 className="display-2 mt-3">What happens after you request a repair?</h2>
+            <h2 className="display-2 mt-3">How a repair works</h2>
             <ol className="step-rail mt-8 space-y-7">
               {steps.map(step => (
                 <li key={step.title} className="reveal">
@@ -430,7 +428,7 @@ export default async function Home() {
 
           <div className="glow-card reveal self-start p-6 sm:p-8">
             <p className="eyebrow">Clear, careful, and on your terms</p>
-            <h2 className="display-2 mt-3 text-2xl sm:text-[1.7rem]">How do you stay in control of a repair?</h2>
+            <h2 className="display-2 mt-3 ">You stay in control</h2>
             <p className="mt-3 text-sm leading-6 text-muted">
               We explain what we find, the likely cost, and the time needed before work starts. You can ask questions, take the estimate home, or say no.
             </p>
@@ -451,7 +449,7 @@ export default async function Home() {
       <section className="section bg-surface">
         <div className="container-page">
           <p className="eyebrow">Shop by what you need</p>
-          <h2 className="display-2 mt-3">What electronics and accessories can you shop for?</h2>
+          <h2 className="display-2 mt-3">Shop electronics</h2>
           <p className="lede mt-3 max-w-2xl">Browse phones, audio accessories, smart-home devices and power banks. Contact the shop to confirm availability before ordering.</p>
           <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
             {productCategories.map(category => (
@@ -470,7 +468,7 @@ export default async function Home() {
           </div>
 
           <div className="mt-14 flex flex-wrap items-baseline justify-between gap-2">
-            <h2 className="display-2 text-2xl sm:text-[1.7rem]">Which products can you order from the shop?</h2>
+            <h2 className="display-2 ">Order from the shop</h2>
             <Link href="/products" className="link-arrow">
               <span>All products</span>
               <ArrowRight className="size-4" aria-hidden="true" />
@@ -492,7 +490,7 @@ export default async function Home() {
           </span>
           <div className="max-w-3xl">
             <p className="eyebrow">Battery repair &amp; sustainable electronics</p>
-            <h2 className="display-2 mt-3">Why battery repair and recycling matter</h2>
+            <h2 className="display-2 mt-3">Battery repair and recycling</h2>
             <p className="lede mt-4">
               A failing battery is one of the most common reasons phones slow down or shut off unexpectedly.
               Our workshop replaces swollen, degraded, and damaged batteries with tested cells that restore
@@ -514,7 +512,7 @@ export default async function Home() {
         <div className="container-page grid gap-8 lg:grid-cols-[0.85fr_1.15fr] lg:items-center">
           <div>
             <p className="eyebrow">Visit us in person</p>
-            <h2 className="display-2 mt-3">Where is the Himal repair workshop?</h2>
+            <h2 className="display-2 mt-3">Find the workshop</h2>
             <p className="lede mt-3">
               The Himal workshop is at {siteConfig.address.street}, {siteConfig.address.city}, {siteConfig.address.province}. {siteConfig.address.landmark}
             </p>
@@ -566,7 +564,7 @@ export default async function Home() {
           <div className="glow-card flex flex-col gap-5 bg-gradient-to-br from-brand-50 to-white p-6 sm:flex-row sm:items-center sm:justify-between sm:p-8">
             <div className="max-w-2xl">
               <p className="eyebrow">Customer feedback</p>
-              <h2 className="display-2 mt-3 text-2xl sm:text-[1.7rem]">How can I share feedback about a repair or purchase?</h2>
+              <h2 className="display-2 mt-3 ">Share feedback</h2>
               <p className="mt-2 text-sm leading-6 text-ink-soft">Post a service review or send private feedback to the shop through WhatsApp. Tell us what went well and what we could improve.</p>
             </div>
             <Link href="/feedback" className="btn-primary shrink-0">Leave feedback <ArrowRight className="size-4" aria-hidden="true" /></Link>
@@ -579,7 +577,7 @@ export default async function Home() {
         <div className="container-page grid gap-8 lg:grid-cols-[0.8fr_1.2fr] lg:gap-14">
           <div>
             <p className="eyebrow">Good to know</p>
-            <h2 className="display-2 mt-3">What do customers ask Himal Product and Services?</h2>
+            <h2 className="display-2 mt-3">Common questions</h2>
             <p className="mt-3 text-sm leading-6 text-muted">
               Something else?{' '}
               <a href={getWhatsAppLink('Hello Himal Product & Services, I have a question: ')} target="_blank" rel="noopener noreferrer" className="font-semibold text-brand-700 underline underline-offset-2">
@@ -604,7 +602,7 @@ export default async function Home() {
           <div className="flex flex-col gap-8 lg:flex-row lg:items-start lg:gap-10">
             <div className="max-w-md">
               <p className="eyebrow">Our workshop on Google</p>
-              <h2 className="display-2 mt-3">See our workshop on Google Business Profile</h2>
+              <h2 className="display-2 mt-3">Our workshop on Google</h2>
               <p className="mt-3 text-sm leading-6 text-ink-soft">
                 View our workshop photos, repair bench, and customer photos on Google Business Profile.
                 Help us by leaving a photo review after your repair!

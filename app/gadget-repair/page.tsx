@@ -58,7 +58,7 @@ export default function GadgetRepairHubPage() {
         <div className="container-page py-10 md:py-14">
           <div className="hero-content max-w-3xl rounded-3xl border border-white/15 bg-slate-950/85 p-6 shadow-2xl backdrop-blur-md sm:p-9">
             <p className="hero-kicker"><span className="hero-kicker-dot" /> GAMING · AUDIO · POWER · TOYS · MORANG & SUNSARI</p>
-            <h1 className="display-1 mt-4">Xbox, PlayStation, speakers, power banks, toys — and almost anything.</h1>
+            <h1 className="display-1 mt-4">Gadget and console repair in Itahari</h1>
             <p className="lede mt-4">
               Himal Product &amp; Services in Sundarharaincha takes repair enquiries for far more than phones.
               Customers from Morang and Sunsari have called about <strong>Xbox and PS4 repair</strong>; we also

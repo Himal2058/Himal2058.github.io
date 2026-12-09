@@ -28,7 +28,7 @@ export default function WinterHeatingRepairPage() {
         <div className="container-page grid items-center gap-8 py-10 md:py-14 lg:grid-cols-[1.1fr_0.9fr]">
           <div>
             <p className="hero-kicker"><span className="hero-kicker-dot" /> WINTER REPAIR SUPPORT · KOSHI PROVINCE</p>
-            <h1 className="display-1 mt-4 max-w-4xl">Geyser and heater repair in Itahari and eastern Nepal</h1>
+            <h1 className="display-1 mt-4 max-w-4xl">Geyser and heater repair in Itahari</h1>
             <p className="lede mt-4 max-w-3xl">
               When winter arrives in Morang and Sunsari, geysers, room heaters and small heating appliances
               are used every day. Himal Electronics in Sundarharaincha takes repair enquiries for these

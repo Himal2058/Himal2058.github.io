@@ -160,9 +160,9 @@ svg {
 .home-hero-overlay {
   background: linear-gradient(
     90deg,
-    rgba(5, 14, 30, 0.82) 0%,
-    rgba(5, 14, 30, 0.6) 55%,
-    rgba(5, 14, 30, 0.25) 100%
+    rgba(5, 14, 30, 0.92) 0%,
+    rgba(5, 14, 30, 0.78) 55%,
+    rgba(5, 14, 30, 0.4) 100%
   );
 }
 
@@ -175,9 +175,9 @@ svg {
   .home-hero-overlay {
     background: linear-gradient(
       90deg,
-      rgba(5, 14, 30, 0.72) 0%,
-      rgba(5, 14, 30, 0.42) 60%,
-      rgba(5, 14, 30, 0.12) 100%
+      rgba(5, 14, 30, 0.9) 0%,
+      rgba(5, 14, 30, 0.7) 60%,
+      rgba(5, 14, 30, 0.3) 100%
     );
   }
 }
@@ -191,7 +191,7 @@ svg {
 .premium-hero.home-hero .display-1,
 .premium-hero.repair-hero .display-1 {
   color: #fff;
-  text-shadow: 0 2px 22px rgba(0, 0, 0, 0.32);
+  text-shadow: none;
 }
 
 .premium-hero.home-hero .lede,
@@ -303,7 +303,7 @@ svg {
   background: var(--color-line-strong);
 }
 
-.premium-hero .display-1 { color: var(--color-ink); letter-spacing: -0.055em; }
+.premium-hero .display-1 { color: var(--color-ink); letter-spacing: -0.02em; }
 .premium-hero .lede { color: var(--color-ink-soft); }
 .premium-hero .btn-outline { border-color: #c7d2e1; background: rgba(255,255,255,0.78); color: var(--color-ink); }
 .premium-hero .btn-outline:hover { border-color: var(--color-brand-500); background: #ffffff; }
@@ -459,13 +459,13 @@ svg {
   }
 
   .display-1 {
-    @apply text-[2.35rem] font-bold leading-[1.02] text-ink sm:text-5xl lg:text-[4.1rem];
-    letter-spacing: -0.035em;
+    @apply text-[2rem] font-semibold leading-[1.12] text-ink sm:text-[2.6rem] lg:text-5xl;
+    letter-spacing: -0.02em;
   }
 
   .display-2 {
-    @apply text-2xl font-bold leading-tight text-ink sm:text-[2.1rem];
-    letter-spacing: -0.03em;
+    @apply text-[1.6rem] font-semibold leading-snug text-ink sm:text-[1.9rem];
+    letter-spacing: -0.015em;
   }
 
   .heading-3 {
@@ -693,17 +693,11 @@ svg {
 /* ------------------------------------------------------------------ */
 
 .text-gradient {
-  background: linear-gradient(100deg, #ffffff 0%, #c7d6ff 45%, #ffc489 100%);
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
+  color: #ffc489;
 }
 
 .text-gradient-ink {
-  background: linear-gradient(100deg, var(--color-brand-700) 0%, var(--color-brand-500) 55%, var(--color-accent-600) 100%);
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
+  color: var(--color-brand-700);
 }
 
 /* Dark section with a faint circuit grid and cobalt/copper glows. */
@@ -930,15 +924,6 @@ svg {
   }
 }
 
-/* Slow shimmer through the gradient headline. */
-.text-gradient {
-  background-size: 220% 100%;
-  animation: himal-shimmer 7s ease-in-out infinite;
-}
-@keyframes himal-shimmer {
-  0%, 100% { background-position: 0% 50%; }
-  50% { background-position: 100% 50%; }
-}
 
 /* Light sweep across primary buttons on hover. */
 .btn-accent,
@@ -1020,7 +1005,6 @@ svg {
 @media (prefers-reduced-motion: reduce) {
   .hero-stagger > *,
   .hero-console,
-  .text-gradient,
   .section-dark::after,
   .site-header-glass,
   .site-header-glass::before { animation: none !important; }

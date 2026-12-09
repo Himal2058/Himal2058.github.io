@@ -43,7 +43,7 @@ export default function ComputerRoboticsServicesPage() {
     <div className="container-page pt-6"><Breadcrumbs items={[{ name: 'Computer, coding and robotics services', url: '/computer-robotics-services' }]} /></div>
     <section className="premium-hero repair-hero mt-4 border-y border-line"><div className="container-page py-10 md:py-16"><div className="hero-content max-w-3xl rounded-3xl border border-white/15 bg-slate-950/85 p-6 shadow-2xl backdrop-blur-md sm:p-9">
       <p className="hero-kicker"><span className="hero-kicker-dot" /> COMPUTER · CODING · ROBOTICS · KOSHI PROVINCE</p>
-      <h1 className="display-1 mt-4">Laptop and PC repair, setup and practical project support.</h1>
+      <h1 className="display-1 mt-4">Laptop and PC repair in Itahari</h1>
       <p className="lede mt-4">Himal Product &amp; Services takes enquiries about laptop and PC repair or setup, coding assistance and robotics projects. We discuss the device or project, confirm what is available, and agree the scope and estimate before starting.</p>
       <p className="mt-3 text-sm text-white/80" lang="ne">ल्यापटप/कम्प्युटरको समस्या वा कोडिङ र रोबोटिक्स परियोजनाबारे विवरण पठाउनुहोस्।</p>
       <div className="mt-5 flex flex-wrap gap-3"><a href={getWhatsAppLink(message)} target="_blank" rel="noopener noreferrer" className="btn-primary"><MessageSquare className="size-4" aria-hidden="true" /> Ask about your device or project</a><a href={siteConfig.googleMapsUrl} target="_blank" rel="noopener noreferrer" className="btn-outline"><MapPin className="size-4" aria-hidden="true" /> Shop directions</a></div>

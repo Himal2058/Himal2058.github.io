@@ -9,9 +9,10 @@ import { siteConfig, getWhatsAppLink } from '@/data/siteConfig';
 import { canonicalMetadata } from '@/lib/seo';
 import { JsonLd, getOrganizationSchema } from '@/components/JsonLd';
 import { ScrollAutoplayVideo } from '@/components/ScrollAutoplayVideo';
+import { FAQAccordion } from '@/components/FAQAccordion';
 
 export const metadata = {
-  title: 'Electronics Repair Itahari Nepal',
+  title: 'Electronics Repair Near Itahari, Nepal',
   description: 'Looking for an electronics repair shop near Itahari? Ask Himal in Sundarharaincha, Morang about phone, speaker, TV, toy, gadget and laptop faults.',
   ...canonicalMetadata('/electronics-repair'),
 };
@@ -33,6 +34,13 @@ const steps = [
   ['Test and collect', 'We check the repaired function with you and explain any warranty on the specific work or replacement part.']
 ];
 
+const faqs = [
+  { question: 'Where is your electronics repair shop near Itahari?', answer: 'Himal Product & Services is at Sundarharaincha-4, Morang, serving Itahari, Sunsari, Morang, Dharan and Biratnagar. Open the map link for exact directions.' },
+  { question: 'What electronic devices do you repair?', answer: 'We assess mobile phones, tablets, Bluetooth speakers, earbuds, headphones, TVs, toys, smartwatches, chargers, power banks, gadgets and other small household electronics.' },
+  { question: 'Can I get an electronics repair estimate before visiting?', answer: 'Yes. Send the device brand, model, fault and a photo. We can give an initial range, then confirm the final price after inspection.' },
+  { question: 'Do you provide service outside Itahari?', answer: 'We accept enquiries across Nepal. Local customers can visit the workshop; courier and delivery options are confirmed by phone or WhatsApp.' }
+];
+
 export default function ElectronicsRepairPage() {
   return (
     <div className="pb-12 md:pb-16">
@@ -43,7 +51,7 @@ export default function ElectronicsRepairPage() {
         <div className="container-page grid items-center gap-8 py-10 md:py-14 lg:grid-cols-[1.1fr_0.9fr]">
           <div>
           <p className="hero-kicker"><span className="hero-kicker-dot" /> REPAIR SUPPORT FROM KOSHI PROVINCE</p>
-          <h1 className="display-1 mt-4 max-w-4xl">Which electronics can you ask Himal to repair in eastern Nepal?</h1>
+          <h1 className="display-1 mt-4 max-w-4xl">Electronics repair near Itahari</h1>
           <p className="lede mt-4 max-w-3xl">Himal Product and Services is an electronics repair shop near Itahari, in Sundarharaincha-4, Morang. We accept enquiries for phones, speakers, toys, gadgets, TVs and household electronics. Ask for an <strong>online estimate</strong> on WhatsApp before you visit: send the model and fault and we will tell you what we can assess. Customers elsewhere in Nepal should confirm service and courier options first.</p>
           <div className="mt-6 flex flex-wrap gap-3">
             <a href={getWhatsAppLink('Namaste Himal Product and Services. I need a repair assessment. Device type: __. Brand/model: __. Problem: __. My town/district: __. I can send a photo: yes/no. Please confirm availability and whether I should bring or courier it.')} target="_blank" rel="noopener noreferrer" className="btn-primary"><MessageSquare className="size-4" aria-hidden="true" />Ask about a repair</a>
@@ -187,6 +195,14 @@ export default function ElectronicsRepairPage() {
             title="Illustrative video of a phone opened on a repair bench"
             caption="Illustrative clip of tools and a phone on a repair bench. Not footage filmed at our workshop."
           />
+        </div>
+      </section>
+
+      {/* FAQ (merged from the former /electronic-device-repair-itahari page) */}
+      <section className="section border-t border-line bg-canvas">
+        <div className="container-page">
+          <div className="max-w-2xl"><p className="eyebrow">Questions from local customers</p><h2 className="display-2 mt-1">What do Itahari customers ask about electronics repair?</h2></div>
+          <div className="mt-6 max-w-3xl"><FAQAccordion faqs={faqs} /></div>
         </div>
       </section>
 
