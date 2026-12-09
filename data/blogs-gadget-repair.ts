@@ -246,7 +246,7 @@ For a good-quality speaker, a port or battery repair is usually far cheaper than
     publishedDate: "2026-12-09",
     seoTitle: "Laptop Not Charging or Turning On? Guide Nepal",
     seoDescription: "Laptop not charging or not turning on? Check the adapter, battery, charging port and display in order. Practical steps and repair advice for Itahari and Morang.",
-    image: "/images/workshop/laptop-motherboard-cooling-fan-repair.webp",
+    image: "/images/laptop-motherboard-repair.webp",
     excerpt: "A laptop that will not start is stressful, especially before an exam or a deadline. Work through these steps in order and you will usually know where the fault is.",
     content: `We see laptops from students, offices and small businesses across Morang and Sunsari. These are the checks we run first, in the same order.
 

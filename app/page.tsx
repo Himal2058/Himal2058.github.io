@@ -46,15 +46,17 @@ export const metadata = {
   ...canonicalMetadata('/'),
 };
 
-/* Real photos from the Himal bench. Captions describe only what is shown. */
+/* Workshop and repair photos used across the site. */
 const benchPhotos = [
-  { image: '/images/workshop/electronics-repair-bench-itahari.webp', alt: 'Himal Electronics repair bench with circuit boards, a landline phone and soldering tools laid out for diagnosis', caption: 'Board-level work on the bench', className: 'sm:col-span-2 sm:row-span-2' },
-  { image: '/images/workshop/laptop-motherboard-cooling-fan-repair.webp', alt: 'Laptop motherboard with cooling fan and heat pipe removed during a repair at Himal Electronics', caption: 'Laptop motherboard and cooling fan', className: '' },
-  { image: '/images/workshop/iphone-screen-replacement-parts.webp', alt: 'iPhone opened for screen replacement with the old display, new panel and repair tools at Himal Electronics', caption: 'iPhone screen replacement', className: '' },
-  { image: '/images/workshop/desktop-pc-motherboard-diagnosis.webp', alt: 'Desktop PC motherboard being checked for power and capacitor faults at Himal Electronics', caption: 'Desktop PC power diagnosis', className: 'sm:row-span-2' },
-  { image: '/images/workshop/bluetooth-speaker-opened-for-repair.webp', alt: 'Portable Bluetooth speaker opened to reach the drivers and charging board during repair', caption: 'Bluetooth speaker teardown', className: 'sm:row-span-2' },
-  { image: '/images/workshop/power-supply-board-burnt-track-repair.webp', alt: 'Power supply circuit board with a burnt copper track being repaired at Himal Electronics', caption: 'Burnt track on a power board', className: 'sm:row-span-2' },
-  { image: '/images/workshop/phone-board-multimeter-testing.webp', alt: 'Phone logic board tested with a digital multimeter on the Himal Electronics bench', caption: 'Multimeter testing a phone board', className: '' },
+  { image: '/himal-workshop-repair-bench.webp', alt: 'Repair bench with microscope, meters and precision tools at Himal Electronics', caption: 'Repair bench and diagnostic tools', className: 'sm:col-span-2 sm:row-span-2' },
+  { image: '/images/phone-board-microscope.webp', alt: 'Phone motherboard being worked on under a repair microscope', caption: 'Board-level inspection', className: '' },
+  { image: '/images/screen-repair.webp', alt: 'Smartphone screen replacement in progress', caption: 'Screen replacement', className: '' },
+  { image: '/images/playstation-bench-repair.webp', alt: 'PlayStation console repair on the workbench', caption: 'Console repair', className: 'sm:row-span-2' },
+  { image: '/images/jbl-speaker-repair.webp', alt: 'JBL portable speakers with an opened unit showing the driver and board', caption: 'Speaker repair', className: 'sm:row-span-2' },
+  { image: '/images/laptop-motherboard-repair.webp', alt: 'Laptop motherboard being inspected at the workbench', caption: 'Laptop board inspection', className: 'sm:row-span-2' },
+  { image: '/images/tv-power-board-repair.webp', alt: 'TV power supply board being tested during repair', caption: 'TV power board testing', className: 'sm:col-span-2' },
+  { image: '/images/marshall-speaker-repair.webp', alt: 'Marshall speaker opened to inspect the drivers and internal wiring', caption: 'Marshall speaker', className: '' },
+  { image: '/images/power-bank-usb-board.webp', alt: 'Power bank USB output board during component work', caption: 'Power bank board', className: '' },
 ];
 
 const tickerItems = [
@@ -274,7 +276,7 @@ export default async function Home() {
 
           <div className="mt-8 grid gap-4 md:grid-cols-3 lg:grid-rows-[auto_auto]">
             <Link href={featuredService.href} className="section-dark reveal group relative flex min-h-[22rem] flex-col justify-end overflow-hidden rounded-[1.75rem] p-6 sm:p-8 md:row-span-2">
-              <Image src="/images/workshop/phone-board-multimeter-testing.webp" alt="Phone logic board tested with a multimeter during repair at Himal Electronics" fill sizes="(min-width: 768px) 33vw, 100vw" className="-z-10 object-cover opacity-45 transition-transform duration-700 group-hover:scale-105" />
+              <Image src="/images/phone-screen-replacing.webp" alt="Smartphone being opened for screen and battery repair" fill sizes="(min-width: 768px) 33vw, 100vw" className="-z-10 object-cover opacity-45 transition-transform duration-700 group-hover:scale-105" />
               <div aria-hidden="true" className="absolute inset-0 -z-10 bg-gradient-to-t from-midnight via-midnight/60 to-transparent" />
               <span className="icon-tile size-12 bg-none bg-white/10 text-white ring-white/20"><featuredService.icon className="size-5" aria-hidden="true" /></span>
               <h3 className="mt-4 text-2xl font-bold">{featuredService.title}</h3>
@@ -389,14 +391,14 @@ export default async function Home() {
             <div className="max-w-2xl">
               <p className="eyebrow">A real local workshop</p>
               <h2 className="display-2 mt-3">What does electronics diagnosis look like?</h2>
-              <p className="lede mt-3">These are real jobs from our bench: phones, laptops, desktop PCs, speakers and power boards. Exact repair options depend on inspection and parts availability.</p>
+              <p className="lede mt-3">These workshop and device photos help you understand the diagnosis and repair environment before you visit. Exact repair options depend on inspection and parts availability.</p>
             </div>
             <Link href="/about-us" className="link-arrow">
               <span>Meet the workshop</span>
               <ArrowRight className="size-4" aria-hidden="true" />
             </Link>
           </div>
-          <div className="mt-8 grid auto-rows-[11rem] grid-cols-2 gap-3 sm:auto-rows-[12rem] sm:grid-cols-4 sm:gap-4">
+          <div className="mt-8 grid grid-flow-dense auto-rows-[11rem] grid-cols-2 gap-3 sm:auto-rows-[12rem] sm:grid-cols-4 sm:gap-4">
             {benchPhotos.map(photo => (
               <figure key={photo.image} className={`mosaic-tile reveal bg-canvas ${photo.className}`}>
                 <Image src={photo.image} alt={photo.alt} fill quality={70} sizes="(min-width: 1024px) 30vw, 50vw" className="object-cover" />
@@ -649,9 +651,9 @@ export default async function Home() {
                   {[
                     { image: '/himal-workshop-repair-bench.webp', alt: 'Electronics repair bench with diagnostic tools at Himal Product and Services' },
                     { image: '/himal-electronics-store-tour-poster.webp', alt: 'Himal Electronics storefront in Sundarharaincha with the shop sign and display windows' },
-                    { image: '/images/workshop/laptop-chassis-teardown-repair.webp', alt: 'Laptop base opened for internal repair at Himal Electronics' },
-                    { image: '/images/workshop/crt-tv-repair-bench.webp', alt: 'Older CRT television opened for repair at Himal Electronics' },
-                    { image: '/images/workshop/iphone-display-test-after-repair.webp', alt: 'iPhone display tested after repair next to the replaced handset' },
+                    { image: '/images/himal-repair-bench-tools-poster.webp', alt: 'Phone and precision tools on a repair bench' },
+                    { image: '/images/xbox-controller-repair.webp', alt: 'Xbox controller opened for button and stick repair' },
+                    { image: '/images/power-bank-cell-testing.webp', alt: 'Power bank cells being tested with a multimeter' },
                     { image: '/images/jbl-earbuds-repair.webp', alt: 'JBL wireless earbuds opened for battery and driver repair at the shop' }
                   ].map(item => (
                     <figure key={item.image} className="mosaic-tile aspect-square bg-canvas">

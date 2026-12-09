@@ -63,7 +63,7 @@
 3. The customer approves or declines before any paid work starts.
 4. The repair is completed, the affected function is tested with the customer, and any warranty is explained.
 
-The workshop does board-level work (micro-soldering, charging ports, HDMI ports, power boards), battery replacement, screen replacement and internal cleaning. Real photos of past jobs are on the homepage.
+The workshop does board-level work (micro-soldering, charging ports, HDMI ports, power boards), battery replacement, screen replacement and internal cleaning.
 
 ## Shop information
 

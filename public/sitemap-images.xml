@@ -1,49 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
-    <loc>https://himalelectronics.vercel.app/</loc>
-    <image:image>
-      <image:loc>https://himalelectronics.vercel.app/images/workshop/electronics-repair-bench-itahari.webp</image:loc>
-      <image:title>Himal Electronics repair bench with circuit boards and soldering tools</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://himalelectronics.vercel.app/images/workshop/laptop-motherboard-cooling-fan-repair.webp</image:loc>
-      <image:title>Laptop motherboard and cooling fan during repair at Himal Electronics</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://himalelectronics.vercel.app/images/workshop/iphone-screen-replacement-parts.webp</image:loc>
-      <image:title>iPhone screen replacement at Himal Electronics</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://himalelectronics.vercel.app/images/workshop/desktop-pc-motherboard-diagnosis.webp</image:loc>
-      <image:title>Desktop PC motherboard power diagnosis at Himal Electronics</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://himalelectronics.vercel.app/images/workshop/bluetooth-speaker-opened-for-repair.webp</image:loc>
-      <image:title>Bluetooth speaker opened for repair at Himal Electronics</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://himalelectronics.vercel.app/images/workshop/power-supply-board-burnt-track-repair.webp</image:loc>
-      <image:title>Power supply board with a burnt track being repaired</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://himalelectronics.vercel.app/images/workshop/phone-board-multimeter-testing.webp</image:loc>
-      <image:title>Phone board tested with a multimeter at Himal Electronics</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://himalelectronics.vercel.app/images/workshop/laptop-chassis-teardown-repair.webp</image:loc>
-      <image:title>Laptop base opened for internal repair</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://himalelectronics.vercel.app/images/workshop/crt-tv-repair-bench.webp</image:loc>
-      <image:title>CRT television opened for repair</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://himalelectronics.vercel.app/images/workshop/iphone-display-test-after-repair.webp</image:loc>
-      <image:title>iPhone display tested after repair</image:title>
-    </image:image>
-  </url>
-  <url>
     <loc>https://himalelectronics.vercel.app/products/redmi-note-13-8gb-256gb</loc>
     <image:image>
       <image:loc>https://himalelectronics.vercel.app/images/redmi-note-13.jpg</image:loc>
@@ -571,8 +528,8 @@
   <url>
     <loc>https://himalelectronics.vercel.app/blog/laptop-not-charging-or-turning-on-nepal</loc>
     <image:image>
-      <image:loc>https://himalelectronics.vercel.app/images/workshop/laptop-motherboard-cooling-fan-repair.webp</image:loc>
-      <image:title>Laptop motherboard and cooling fan during repair at Himal Electronics</image:title>
+      <image:loc>https://himalelectronics.vercel.app/images/laptop-motherboard-repair.webp</image:loc>
+      <image:title>Laptop motherboard being inspected at the workbench</image:title>
     </image:image>
   </url>
   <url>
