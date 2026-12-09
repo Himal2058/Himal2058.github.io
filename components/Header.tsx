@@ -21,7 +21,8 @@ import {
   ShieldCheck,
   ArrowRight,
   Info,
-  LifeBuoy
+  LifeBuoy,
+  Bot
 } from 'lucide-react';
 import { siteConfig, getWhatsAppLink, siteAsset } from '@/data/siteConfig';
 import type { SearchItem } from '@/data/search-index';
@@ -30,9 +31,10 @@ import { TranslateToNepaliButton } from '@/components/LanguageTools';
 
 const primaryNav = [
   { href: '/electronics-repair', label: 'Electronics repair', icon: Wrench, hideOnLg: false },
+  { href: '/robotics-projects', label: 'Robotics', icon: Bot, hideOnLg: false },
   { href: '/products', label: 'Products', icon: ShoppingBag, hideOnLg: false },
   { href: '/mobile-phones', label: 'Smartphones', icon: Smartphone, hideOnLg: false },
-  { href: '/gadgets-accessories', label: 'Accessories', icon: Headphones, hideOnLg: false },
+  { href: '/gadgets-accessories', label: 'Accessories', icon: Headphones, hideOnLg: true },
   { href: '/smart-home', label: 'Smart home', icon: Lightbulb, hideOnLg: true },
   { href: '/power-banks', label: 'Power banks', icon: BatteryCharging, hideOnLg: true },
   { href: '/customer-service', label: 'Help Center', icon: LifeBuoy, hideOnLg: true }
