@@ -40,7 +40,7 @@ import { buildSearchIndex } from '@/data/search-builder';
 export const revalidate = 86400;
 
 export const metadata = {
-  title: 'Electronics Repair & Phone Shop Near Itahari | Himal',
+  title: 'Himal Electronics | Phone Repair & Gadget Shop Near Itahari',
   description:
     'Himal Product & Services in Sundarharaincha, Morang offers phone and electronics repair, smartphones and gadgets. Ask about the fault, stock and price.',
   ...canonicalMetadata('/'),
@@ -165,7 +165,7 @@ export default async function Home() {
                 <span className="hidden text-xs text-white/70 sm:inline">· Sundarharaincha, Morang</span>
               </div>
               <h1 className="display-1 max-w-2xl">
-                Electronic device and battery <span className="text-gradient">repair service in Itahari.</span>
+                Phone repair, gadgets and <span className="text-gradient">electronics near Itahari.</span>
               </h1>
               <p className="lede mt-5 max-w-xl text-[1.05rem]">
                 From a phone or Bluetooth speaker to a toy, gadget or household electronic, tell us what stopped working.
@@ -216,7 +216,7 @@ export default async function Home() {
                 <p className="mb-2 px-1 text-xs font-semibold uppercase tracking-wide text-ink-soft">Or search the site</p>
                 <SiteSearch index={searchIndex} />
               </div>
-              <Link href="/electronic-device-repair-itahari" className="mt-3 inline-flex min-h-11 items-center gap-1 px-1 text-sm font-semibold text-white underline-offset-4 hover:underline">
+              <Link href="/electronics-repair" className="mt-3 inline-flex min-h-11 items-center gap-1 px-1 text-sm font-semibold text-white underline-offset-4 hover:underline">
                 See Itahari repair services <ArrowRight className="size-4" aria-hidden="true" />
               </Link>
             </div>

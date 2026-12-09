@@ -354,7 +354,7 @@ export function Header({ searchIndex }: { searchIndex: SearchItem[] }) {
                   onClick={() => setRepairsOpen(open => !open)}
                   aria-expanded={repairsOpen}
                   aria-controls="repairs-menu"
-                  className={`inline-flex h-12 items-center gap-1.5 border-b-2 px-3 text-sm font-medium ${
+                  className={`inline-flex h-12 items-center gap-1.5 whitespace-nowrap border-b-2 px-2.5 text-sm font-medium ${
                     repairsOpen
                       ? 'border-ink text-ink'
                       : 'border-transparent text-ink-soft hover:text-ink'
@@ -429,7 +429,7 @@ export function Header({ searchIndex }: { searchIndex: SearchItem[] }) {
                 <Link
                   key={item.href}
                   href={item.href}
-                  className={`${item.hideOnLg ? 'hidden xl:inline-flex' : 'inline-flex'} h-12 items-center gap-1.5 border-b-2 border-transparent px-3 text-sm font-medium text-ink-soft hover:text-ink`}
+                  className={`${item.hideOnLg ? 'hidden xl:inline-flex' : 'inline-flex'} h-12 items-center gap-1.5 whitespace-nowrap border-b-2 border-transparent px-2.5 text-sm font-medium text-ink-soft hover:text-ink`}
                 >
                   <item.icon className="size-4 text-muted" aria-hidden="true" />
                   <span>{item.label}</span>
@@ -445,7 +445,7 @@ export function Header({ searchIndex }: { searchIndex: SearchItem[] }) {
                   onClick={() => setMoreOpen(open => !open)}
                   aria-expanded={moreOpen}
                   aria-controls="more-menu"
-                  className={`inline-flex h-12 items-center gap-1 border-b-2 px-3 text-sm font-medium ${
+                  className={`inline-flex h-12 items-center gap-1 whitespace-nowrap border-b-2 px-2.5 text-sm font-medium ${
                     moreOpen
                       ? 'border-ink text-ink'
                       : 'border-transparent text-ink-soft hover:text-ink'
