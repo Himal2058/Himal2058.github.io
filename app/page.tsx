@@ -26,6 +26,7 @@ import { ProductCard } from '@/components/ProductCard';
 import { RepairEstimator } from '@/components/RepairEstimator';
 import { FAQAccordion } from '@/components/FAQAccordion';
 import { CtaBand } from '@/components/CtaBand';
+import { RelatedGuides } from '@/components/RelatedGuides';
 import { RepairQuickStart } from '@/components/RepairQuickStart';
 import { GoogleReviews } from '@/components/GoogleReviews';
 import { getGoogleBusinessData } from '@/lib/google-business-profile';
@@ -587,6 +588,43 @@ export default async function Home() {
             </p>
           </div>
           <FAQAccordion faqs={homeFaqs} />
+        </div>
+      </section>
+
+      <section className="section">
+        <div className="container-page">
+          <RelatedGuides
+            className="pt-0"
+            heading="Repair guides from the workshop"
+            slugs={[
+              'phone-wont-turn-on-causes-fixes-nepal',
+              'phone-fell-in-water-what-to-do-nepal',
+              'original-vs-aftermarket-phone-screen-nepal',
+              'how-long-does-phone-repair-take-nepal',
+              'laptop-slow-or-overheating-causes-fixes-nepal',
+              'tv-no-picture-backlight-fault-nepal'
+            ]}
+          />
+          <p className="mt-5 text-sm leading-6 text-muted">
+            Serving customers in{' '}
+            {[
+              ['Itahari', 'itahari'],
+              ['Biratnagar', 'biratnagar'],
+              ['Dharan', 'dharan'],
+              ['Inaruwa', 'inaruwa'],
+              ['Duhabi', 'duhabi'],
+              ['Urlabari', 'urlabari'],
+              ['Damak', 'damak'],
+              ['Birtamod', 'birtamod']
+            ].map(([name, slug], index) => (
+              <React.Fragment key={slug}>
+                {index > 0 && ', '}
+                <Link href={`/service-areas/${slug}`} className="text-brand-700 hover:underline hover:underline-offset-2">{name}</Link>
+              </React.Fragment>
+            ))}
+            {' '}and the rest of eastern Nepal.{' '}
+            <Link href="/blog" className="text-brand-700 hover:underline hover:underline-offset-2">Read all guides</Link>
+          </p>
         </div>
       </section>
 

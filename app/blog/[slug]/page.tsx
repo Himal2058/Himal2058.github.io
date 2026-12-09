@@ -15,6 +15,7 @@ import { siteConfig } from '@/data/siteConfig';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { FAQAccordion } from '@/components/FAQAccordion';
 import { GuideCard } from '@/components/GuideCard';
+import { LandingLinks } from '@/components/LandingLinks';
 import { CtaBand } from '@/components/CtaBand';
 import { JsonLd, getArticleSchema, getFAQSchema } from '@/components/JsonLd';
 import { contextualInternalLinks } from '@/data/internalLinks';
@@ -214,6 +215,8 @@ export default async function BlogPostPage({ params }: Props) {
                 </div>
               </section>
             )}
+
+            <LandingLinks post={post} />
 
             {/* Contextual service link */}
             {contextualLink && (

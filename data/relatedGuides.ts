@@ -4,9 +4,9 @@
  */
 const guideMap: Record<string, string[]> = {
   '/mobile-repair/screen-replacement': [
+    'original-vs-aftermarket-phone-screen-nepal',
     'phone-screen-damage-repair-guide',
-    'what-to-consider-buying-screen-protector',
-    'repair-vs-replace-smartphone-guide'
+    'how-long-does-phone-repair-take-nepal'
   ],
   '/mobile-repair/battery-replacement': [
     'swollen-phone-battery-warning-signs-nepal',
@@ -29,16 +29,19 @@ const guideMap: Record<string, string[]> = {
     'repair-vs-replace-smartphone-guide'
   ],
   '/mobile-repair/iphone-repair': [
+    'phone-camera-blurry-black-not-opening-fix-nepal',
     'iphone-warranty-check-nepal',
     'check-phone-warranty-mdms-authenticity-nepal',
     'phone-screen-damage-repair-guide'
   ],
   '/mobile-repair/android-repair': [
+    'phone-camera-blurry-black-not-opening-fix-nepal',
     'check-phone-warranty-mdms-authenticity-nepal',
     'mobile-repair-cost-factors-nepal',
     'choose-smartphone-everyday-use-nepal'
   ],
   '/gadget-repair/xbox-repair': [
+    'game-controller-stick-drift-repair-nepal',
     'xbox-wont-turn-on-fix-nepal',
     'ps4-ps5-no-display-hdmi-repair-nepal',
     'electronic-device-repair-itahari-visit-guide'
@@ -49,6 +52,7 @@ const guideMap: Record<string, string[]> = {
     'electronic-device-repair-itahari-visit-guide'
   ],
   '/gadget-repair/speaker-repair': [
+    'earbuds-one-side-not-working-fix-nepal',
     'bluetooth-speaker-not-charging-repair-nepal',
     'how-to-choose-bluetooth-speaker-nepal',
     'how-to-choose-earbuds-everyday-use'
@@ -64,6 +68,8 @@ const guideMap: Record<string, string[]> = {
     'important-safety-considerations-using-power-bank'
   ],
   '/gadget-repair/almost-anything-electronic-repair': [
+    'smartwatch-not-charging-battery-repair-nepal',
+    'repair-or-replace-electronics-not-worth-it-nepal',
     'tv-sound-but-no-picture-repair-nepal',
     'laptop-not-charging-or-turning-on-nepal',
     'electronic-device-repair-itahari-visit-guide'
@@ -74,11 +80,13 @@ const guideMap: Record<string, string[]> = {
     'bluetooth-speaker-not-charging-repair-nepal'
   ],
   '/electronics-repair': [
+    'repair-or-replace-electronics-not-worth-it-nepal',
     'tv-sound-but-no-picture-repair-nepal',
     'tv-no-picture-backlight-fault-nepal',
     'monsoon-electronics-care-eastern-nepal'
   ],
   '/computer-robotics-services': [
+    'arduino-robotics-school-project-help-nepal',
     'laptop-not-charging-or-turning-on-nepal',
     'laptop-slow-or-overheating-causes-fixes-nepal',
     'protect-data-before-phone-repair'

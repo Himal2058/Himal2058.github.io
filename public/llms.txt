@@ -63,6 +63,14 @@
 - [TV sound but no picture (backlight)](https://himalelectronics.vercel.app/blog/tv-no-picture-backlight-fault-nepal): backlight and power board faults explained.
 - [Monsoon care for electronics](https://himalelectronics.vercel.app/blog/monsoon-electronics-care-eastern-nepal): humidity, rain and lightning protection.
 - [Swollen phone battery](https://himalelectronics.vercel.app/blog/swollen-phone-battery-warning-signs-nepal): warning signs and safe steps.
+- [Original vs aftermarket phone screens](https://himalelectronics.vercel.app/blog/original-vs-aftermarket-phone-screen-nepal): what each screen grade gives you.
+- [How long a phone repair takes](https://himalelectronics.vercel.app/blog/how-long-does-phone-repair-take-nepal): typical times by fault.
+- [Earbuds working on one side](https://himalelectronics.vercel.app/blog/earbuds-one-side-not-working-fix-nepal): contacts, pairing, battery and driver checks.
+- [Controller stick drift](https://himalelectronics.vercel.app/blog/game-controller-stick-drift-repair-nepal): causes and stick module repair.
+- [Smartwatch not charging](https://himalelectronics.vercel.app/blog/smartwatch-not-charging-battery-repair-nepal): charger, contact and battery checks.
+- [Arduino and robotics project help](https://himalelectronics.vercel.app/blog/arduino-robotics-school-project-help-nepal): first projects, parts and common mistakes.
+- [Repair or replace electronics](https://himalelectronics.vercel.app/blog/repair-or-replace-electronics-not-worth-it-nepal): when fixing is not worth it.
+- [Phone camera blurry or black](https://himalelectronics.vercel.app/blog/phone-camera-blurry-black-not-opening-fix-nepal): lens, software and module faults.
 
 ## How a repair works
 

@@ -51,7 +51,7 @@ If the phone was dropped, got wet or was left in a hot car, say so when you brin
 
 ## When it needs the bench
 
-If none of the above works, a technician will check three things in order: whether the phone draws current on a bench power supply, whether the battery holds voltage, and whether the board has a short. Many cases end with a battery replacement. Board faults are fixable too, but the estimate depends on which chip is damaged.
+If none of the above works, a technician will check three things in order: whether the phone draws current on a bench power supply, whether the battery holds voltage, and whether the board has a short. Many cases end with a [battery replacement](/mobile-repair/battery-replacement). Board faults are fixable too, but the estimate depends on which chip is damaged.
 
 ## How to ask for an estimate
 
@@ -105,7 +105,7 @@ Corrosion begins within hours, and clean water is far less harmful than salty, s
 
 ## What a cleaning involves
 
-We disconnect the battery, open the phone, inspect under a microscope, clean the board in an ultrasonic bath and dry it fully. Then we test charging, display, speakers, cameras and the battery. If a part is damaged, we show you which one and quote before replacing it. Water damage is never a guarantee of recovery, which is why speed matters.
+Our [water damage repair](/mobile-repair/water-damage) starts by disconnecting the battery, then we open the phone, inspect under a microscope, clean the board in an ultrasonic bath and dry it fully. Then we test charging, display, speakers, cameras and the battery. If a part is damaged, we show you which one and quote before replacing it. Water damage is never a guarantee of recovery, which is why speed matters.
 
 If you are in Biratnagar, Dharan, Damak or elsewhere in the east, message us first. We can tell you how to pack it and whether it is worth sending by courier.`,
     faqs: [
@@ -165,7 +165,7 @@ Back up first if you can, and tell the shop if you cannot. Remove screen locks o
 
 ## Where Himal Electronics fits
 
-We work from Sundarharaincha on the Itahari corridor. We give the price first, explain the options and keep you updated by WhatsApp. If you are in Biratnagar, Dharan, Damak or Inaruwa, you can message the model and fault and we will tell you whether a visit or a courier is better.`,
+We work from Sundarharaincha on the Itahari corridor (see all [areas we serve](/service-areas)). We give the price first, explain the options and keep you updated by WhatsApp. If you are in Biratnagar, Dharan, Damak or Inaruwa, you can message the model and fault and we will tell you whether a visit or a courier is better.`,
     faqs: [
       { question: 'Is the cheapest repair shop the best?', answer: 'Rarely. The cheapest quote often uses the lowest grade part. Compare the part, warranty and how clearly the shop explains the work, not only the price.' },
       { question: 'Should I get two quotes?', answer: 'Yes. Compare the part type, warranty and timing, not just the number.' },
@@ -215,7 +215,7 @@ Use a trusted transport or courier counter, keep the receipt and send us the tra
 
 ## Get it back
 
-When the repair is done, we send photos or a short video of the working phone, then arrange the return. Delivery can be arranged by courier or you can collect at the workshop if you are passing through the Itahari corridor.
+When the repair is done, we send photos or a short video of the working phone, then arrange the return. See the pages for [Biratnagar](/service-areas/biratnagar), [Dharan](/service-areas/dharan), [Damak](/service-areas/damak) and [Inaruwa](/service-areas/inaruwa). Delivery can be arranged by courier or you can collect at the workshop if you are passing through the Itahari corridor.
 
 Not every repair suits courier. Water damage is better handled quickly, and some faults need to be explained in person. Message us first and we will advise honestly.`,
     faqs: [
@@ -267,7 +267,7 @@ If the keyboard bulges, the trackpad lifts or the case no longer closes flat, st
 
 ## When a service helps
 
-A service includes opening the laptop, cleaning the fan and vents, replacing thermal paste, testing storage and memory, and checking the battery. We explain what we find and quote before any parts are replaced. Bring it to the Sundarharaincha workshop or message us first from Biratnagar, Dharan or Damak.`,
+A service includes opening the laptop, cleaning the fan and vents, replacing thermal paste, testing storage and memory, and checking the battery. We explain what we find and quote before any parts are replaced. Bring it to the Sundarharaincha workshop or message us first from [Biratnagar](/service-areas/biratnagar), [Dharan](/service-areas/dharan) or [Damak](/service-areas/damak). See our [computer and laptop services](/computer-robotics-services).`,
     faqs: [
       { question: 'How often should a laptop be cleaned inside?', answer: 'Every year or two is a sensible habit, sooner in dusty areas or if you use it on a bed or sofa.' },
       { question: 'Is an SSD upgrade worth it?', answer: 'For a laptop with a mechanical hard drive, yes. It is usually the most noticeable speed improvement.' },
@@ -313,7 +313,7 @@ TVs hold stored charge and the panel is fragile. Opening it without experience r
 
 ## What a TV repair involves
 
-We test the power board and backlight, tell you which part has failed, and quote before replacing anything. Bring a photo of the model label and the symptom when you message us. Larger TVs can sometimes be assessed by video before you decide.`,
+We test the power board and backlight (see [electronics repair](/electronics-repair)), tell you which part has failed, and quote before replacing anything. Bring a photo of the model label and the symptom when you message us. Larger TVs can sometimes be assessed by video before you decide.`,
     faqs: [
       { question: 'Is it worth repairing an old TV?', answer: 'Often yes if the panel is fine. A backlight or power board repair costs far less than a new TV. We tell you honestly if the panel is cracked.' },
       { question: 'Can thunderstorms damage a TV?', answer: 'Yes. Surges through the power line or antenna can damage the power board. Use a surge protector and unplug during storms.' },
@@ -401,7 +401,7 @@ Age, heat, cheap chargers and deep discharge cause gas to build up inside the ce
 
 ## What to do right now
 
-Stop charging, switch the device off and keep it away from flammable items. Bring it in for a battery replacement. Do not leave it charging overnight.
+Stop charging, switch the device off and keep it away from flammable items. Bring it in for a [battery replacement](/mobile-repair/battery-replacement). Do not leave it charging overnight.
 
 ## What not to do
 

@@ -13,7 +13,7 @@ function readEntries(file) {
 }
 
 const products = readEntries('data/products.ts');
-const blogPosts = [...readEntries('data/blogs.ts'), ...readEntries('data/blogs-gadget-repair.ts'), ...readEntries('data/blogs-local-repair.ts')];
+const blogPosts = [...readEntries('data/blogs.ts'), ...readEntries('data/blogs-gadget-repair.ts'), ...readEntries('data/blogs-local-repair.ts'), ...readEntries('data/blogs-broad-topics.ts')];
 
 // Gadget/console repair pages and their workshop photo galleries. Each block
 // is one service, with the primary image plus optional gallery images.
