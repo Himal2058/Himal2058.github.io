@@ -73,14 +73,14 @@ export const repairServices: RepairService[] = [
     media: {
       photos: [
         {
-          src: '/images/bench/iphone-screen-replacement-bench.webp',
-          alt: 'iPhone opened for screen replacement with the old display, new panel and tools at Himal Electronics',
-          caption: 'iPhone screen replacement on our bench'
+          src: '/images/phone-screen-suction-cup-replacement.webp',
+          alt: 'Technician lifting a cracked phone display with a suction cup during screen replacement',
+          caption: 'Illustrative: lifting a cracked display with a suction cup'
         },
         {
-          src: '/images/bench/iphone-display-test-after-screen-repair.webp',
-          alt: 'iPhone display switched on and tested after a screen replacement',
-          caption: 'New display tested before handover'
+          src: '/images/cracked-phones-screen-repair-tools.webp',
+          alt: 'Cracked phone screens next to new replacements and repair tools',
+          caption: 'Illustrative: damaged and replacement screens with repair tools'
         }
       ]
     }
@@ -127,9 +127,9 @@ export const repairServices: RepairService[] = [
     media: {
       photos: [
         {
-          src: '/images/bench/phone-board-multimeter-test.webp',
-          alt: 'Phone logic board tested with a digital multimeter during diagnosis',
-          caption: 'Board and battery checks with a multimeter'
+          src: '/images/phone-board-magnifier-inspection.webp',
+          alt: 'Technician inspecting a phone board under a magnifier during diagnosis',
+          caption: 'Illustrative: board inspection under magnification'
         }
       ]
     }
@@ -203,7 +203,7 @@ export const repairServices: RepairService[] = [
       }
     ],
     ctaText: "Bring a wet phone for emergency check",
-    image: "/images/bench/phone-board-multimeter-test.webp",
+    image: "/images/phone-board-magnifier-inspection.webp",
     media: {
       videos: [
         {
@@ -288,14 +288,14 @@ export const repairServices: RepairService[] = [
     media: {
       photos: [
         {
-          src: '/images/bench/iphone-screen-replacement-bench.webp',
-          alt: 'iPhone opened for screen replacement with the old display, new panel and tools at Himal Electronics',
-          caption: 'iPhone screen replacement on our bench'
+          src: '/images/phone-screen-suction-cup-replacement.webp',
+          alt: 'Technician lifting a cracked phone display with a suction cup during screen replacement',
+          caption: 'Illustrative: lifting a cracked display with a suction cup'
         },
         {
-          src: '/images/bench/iphone-display-test-after-screen-repair.webp',
-          alt: 'iPhone display switched on and tested after a screen replacement',
-          caption: 'New display tested before handover'
+          src: '/images/cracked-phones-screen-repair-tools.webp',
+          alt: 'Cracked phone screens next to new replacements and repair tools',
+          caption: 'Illustrative: damaged and replacement screens with repair tools'
         }
       ]
     }
@@ -337,9 +337,9 @@ export const repairServices: RepairService[] = [
     media: {
       photos: [
         {
-          src: '/images/bench/phone-board-multimeter-test.webp',
-          alt: 'Phone logic board tested with a digital multimeter during diagnosis',
-          caption: 'Board and battery checks with a multimeter'
+          src: '/images/phone-board-magnifier-inspection.webp',
+          alt: 'Technician inspecting a phone board under a magnifier during diagnosis',
+          caption: 'Illustrative: board inspection under magnification'
         }
       ]
     }

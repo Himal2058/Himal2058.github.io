@@ -197,8 +197,7 @@ We test audio at the counter before handover so you know the repair actually wor
     gallery: [
       { src: '/images/jbl-speaker-repair.webp', alt: 'JBL speakers being repaired at the workshop', caption: 'JBL portable speakers with an opened unit showing the internal driver and board.' },
       { src: '/images/marshall-speaker-repair.webp', alt: 'Marshall speaker opened showing its drivers', caption: 'A Marshall speaker opened to inspect the drivers and internal wiring.' },
-      { src: '/images/jbl-earbuds-repair.webp', alt: 'JBL wireless earbuds opened for battery and driver repair', caption: 'From our bench: JBL true wireless earbuds opened to check the cell, drivers and charging contacts.' },
-      { src: '/images/bench/bluetooth-speaker-drivers-opened.webp', alt: 'Portable Bluetooth speaker opened to reach the drivers and charging board', caption: 'From our bench: speaker opened to check the drivers and charging board.' }
+      { src: '/images/jbl-earbuds-repair.webp', alt: 'JBL wireless earbuds opened for battery and driver repair', caption: 'From our bench: JBL true wireless earbuds opened to check the cell, drivers and charging contacts.' }
     ]
   },
   {
@@ -358,9 +357,9 @@ That is the reason customers bring devices to us after being told elsewhere that
       { src: '/images/shop-gadgets-display.webp', alt: 'Range of small gadgets and accessories in the shop', caption: 'Everyday gadgets and accessories from the shop range.' },
       { src: '/images/small-device-cell-repair.webp', alt: 'Small coin-cell device opened for battery replacement', caption: 'Illustrative example of small-device cell work, including key fobs and trackers.' },
       { src: '/images/smartwatch-battery-repair.webp', alt: 'Smartwatch opened showing its internal battery', caption: 'Illustrative example of smartwatch battery and internal inspection.' },
-      { src: '/images/bench/crt-tv-opened-for-repair.webp', alt: 'CRT television opened on the bench for repair', caption: 'From our bench: an older CRT TV opened for repair.' },
-      { src: '/images/bench/power-board-burnt-track.webp', alt: 'Power supply board with a burnt copper track being repaired', caption: 'From our bench: a burnt track on a power board, repaired and tested.' },
-      { src: '/images/bench/monitor-power-board-wiring.webp', alt: 'Monitor power board and wiring checked during repair', caption: 'From our bench: monitor power board and wiring check.' }
+      { src: '/images/oscilloscope-motherboard-testing.webp', alt: 'Technician testing a motherboard with an oscilloscope probe', caption: 'Illustrative: oscilloscope testing of a circuit board.' },
+      { src: '/images/multimeter-power-board-testing.webp', alt: 'Technician testing a power board with multimeter probes', caption: 'Illustrative: multimeter testing of a power board.' },
+      { src: '/images/tv-power-board-repair.webp', alt: 'TV power board on the repair bench', caption: 'Illustrative: a TV power board under repair.' }
     ]
   }
 ];

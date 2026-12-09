@@ -594,10 +594,6 @@
       <image:loc>https://himalelectronics.vercel.app/images/jbl-earbuds-repair.webp</image:loc>
       <image:title>JBL wireless earbuds opened for battery and driver repair</image:title>
     </image:image>
-    <image:image>
-      <image:loc>https://himalelectronics.vercel.app/images/bench/bluetooth-speaker-drivers-opened.webp</image:loc>
-      <image:title>Portable Bluetooth speaker opened to reach the drivers and charging board</image:title>
-    </image:image>
   </url>
   <url>
     <loc>https://himalelectronics.vercel.app/gadget-repair/power-bank-repair</loc>
@@ -644,16 +640,16 @@
       <image:title>Smartwatch opened showing its internal battery</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://himalelectronics.vercel.app/images/bench/crt-tv-opened-for-repair.webp</image:loc>
-      <image:title>CRT television opened on the bench for repair</image:title>
+      <image:loc>https://himalelectronics.vercel.app/images/oscilloscope-motherboard-testing.webp</image:loc>
+      <image:title>Technician testing a motherboard with an oscilloscope probe</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://himalelectronics.vercel.app/images/bench/power-board-burnt-track.webp</image:loc>
-      <image:title>Power supply board with a burnt copper track being repaired</image:title>
+      <image:loc>https://himalelectronics.vercel.app/images/multimeter-power-board-testing.webp</image:loc>
+      <image:title>Technician testing a power board with multimeter probes</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://himalelectronics.vercel.app/images/bench/monitor-power-board-wiring.webp</image:loc>
-      <image:title>Monitor power board and wiring checked during repair</image:title>
+      <image:loc>https://himalelectronics.vercel.app/images/tv-power-board-repair.webp</image:loc>
+      <image:title>TV power supply board being tested during repair</image:title>
     </image:image>
   </url>
   <url>
@@ -699,10 +695,6 @@
       <image:title>JBL wireless earbuds opened for battery and driver repair</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://himalelectronics.vercel.app/images/bench/bluetooth-speaker-drivers-opened.webp</image:loc>
-      <image:title>Portable Bluetooth speaker opened to reach the drivers and charging board</image:title>
-    </image:image>
-    <image:image>
       <image:loc>https://himalelectronics.vercel.app/images/my-power-20000mah.jpg</image:loc>
       <image:title>gadget and console repair</image:title>
     </image:image>
@@ -739,16 +731,16 @@
       <image:title>Smartwatch opened showing its internal battery</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://himalelectronics.vercel.app/images/bench/crt-tv-opened-for-repair.webp</image:loc>
-      <image:title>CRT television opened on the bench for repair</image:title>
+      <image:loc>https://himalelectronics.vercel.app/images/oscilloscope-motherboard-testing.webp</image:loc>
+      <image:title>Technician testing a motherboard with an oscilloscope probe</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://himalelectronics.vercel.app/images/bench/power-board-burnt-track.webp</image:loc>
-      <image:title>Power supply board with a burnt copper track being repaired</image:title>
+      <image:loc>https://himalelectronics.vercel.app/images/multimeter-power-board-testing.webp</image:loc>
+      <image:title>Technician testing a power board with multimeter probes</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://himalelectronics.vercel.app/images/bench/monitor-power-board-wiring.webp</image:loc>
-      <image:title>Monitor power board and wiring checked during repair</image:title>
+      <image:loc>https://himalelectronics.vercel.app/images/tv-power-board-repair.webp</image:loc>
+      <image:title>TV power supply board being tested during repair</image:title>
     </image:image>
   </url>
   <url>
@@ -781,23 +773,11 @@
       <image:title>Laptop motherboard being inspected at the workbench</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://himalelectronics.vercel.app/images/bench/laptop-motherboard-cooling-fan.webp</image:loc>
-      <image:title>laptop and computer repair</image:title>
+      <image:loc>https://himalelectronics.vercel.app/images/oscilloscope-motherboard-testing.webp</image:loc>
+      <image:title>Technician testing a motherboard with an oscilloscope probe</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://himalelectronics.vercel.app/images/bench/laptop-base-opened-for-repair.webp</image:loc>
-      <image:title>laptop and computer repair</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://himalelectronics.vercel.app/images/bench/desktop-pc-motherboard-check.webp</image:loc>
-      <image:title>laptop and computer repair</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://himalelectronics.vercel.app/images/bench/desktop-pc-power-cable-check.webp</image:loc>
-      <image:title>laptop and computer repair</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://himalelectronics.vercel.app/images/bench/arduino-motor-driver-shield-project.webp</image:loc>
+      <image:loc>https://himalelectronics.vercel.app/images/pc-board-teardown.webp</image:loc>
       <image:title>laptop and computer repair</image:title>
     </image:image>
   </url>
@@ -826,11 +806,11 @@
       <image:title>Illustrative cracked phone screen repair</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://himalelectronics.vercel.app/images/bench/iphone-screen-replacement-bench.webp</image:loc>
+      <image:loc>https://himalelectronics.vercel.app/images/phone-screen-suction-cup-replacement.webp</image:loc>
       <image:title>phone screen replacement</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://himalelectronics.vercel.app/images/bench/iphone-display-test-after-screen-repair.webp</image:loc>
+      <image:loc>https://himalelectronics.vercel.app/images/cracked-phones-screen-repair-tools.webp</image:loc>
       <image:title>phone screen replacement</image:title>
     </image:image>
   </url>

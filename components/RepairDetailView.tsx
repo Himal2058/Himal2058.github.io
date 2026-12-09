@@ -142,8 +142,8 @@ When can I bring the phone in?`;
 
         {service.media && (
           <BenchMedia
-            heading="Photos from our bench"
-            intro="Real repair work at Himal Electronics in Sundarharaincha. Clips marked illustrative are examples, not footage from our shop."
+            heading="Repair photos"
+            intro="Illustrative photos and clips of the kind of repair work we do at Himal Electronics in Sundarharaincha. They are examples, not shots of your device."
             photos={service.media.photos}
             videos={service.media.videos}
           />

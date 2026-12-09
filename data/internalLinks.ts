@@ -14,7 +14,7 @@ export const contextualInternalLinks: Record<string, ContextualInternalLink> = {
     before: "If you are comparing repair options near Itahari, start with the workshop’s service details, device categories and contact steps. Visit the ",
     anchor: "electronics repair service page for Itahari and eastern Nepal",
     after: " to confirm the shop location and ask whether your model can be assessed.",
-    href: "/electronic-device-repair-itahari",
+    href: "/electronics-repair",
   },
   "phone-stops-charging-reasons-fixes": {
     heading: "When phone charging checks point to the port",
