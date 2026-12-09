@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import Script from 'next/script';
-import { Bricolage_Grotesque } from 'next/font/google';
+import { Inter } from 'next/font/google';
 import { SpeedInsights } from '@vercel/speed-insights/next';
 import './globals.css';
 import { Header } from '@/components/Header';
@@ -13,10 +13,10 @@ import { buildSearchIndex } from '@/data/search-builder';
 import { canonicalUrl } from '@/lib/seo';
 
 // Display face for headings only. Self-hosted by next/font, so no request to Google at runtime.
-const displayFont = Bricolage_Grotesque({
+const displayFont = Inter({
   subsets: ['latin'],
   display: 'swap',
-  variable: '--font-bricolage'
+  variable: '--font-inter'
 });
 
 // Shared tiny index so header search and on-page search stay in sync.
