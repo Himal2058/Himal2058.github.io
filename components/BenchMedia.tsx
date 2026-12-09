@@ -1,4 +1,4 @@
-import Image from 'next/image';
+import { FitImage } from '@/components/FitImage';
 import { ScrollAutoplayVideo } from '@/components/ScrollAutoplayVideo';
 
 export interface MediaPhoto {
@@ -40,8 +40,8 @@ export function BenchMedia({ heading = 'From the workshop', intro, photos = [], 
       {photos.length > 0 && (
         <div className="mt-3 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
           {photos.map(photo => (
-            <figure key={photo.src} className="mosaic-tile reveal aspect-[4/3] bg-canvas">
-              <Image src={photo.src} alt={photo.alt} fill sizes="(min-width: 1024px) 30vw, (min-width: 640px) 50vw, 100vw" className="object-cover" />
+            <figure key={photo.src} className="mosaic-tile reveal">
+              <FitImage src={photo.src} alt={photo.alt} aspect="aspect-[4/3]" sizes="(min-width: 1024px) 30vw, (min-width: 640px) 50vw, 100vw" />
               <figcaption>{photo.caption}</figcaption>
             </figure>
           ))}

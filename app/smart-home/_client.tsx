@@ -12,6 +12,7 @@ import {
 import { products } from '@/data/products';
 import { blogTopics } from '@/data/blogs';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
+import { FitImage } from '@/components/FitImage';
 import { ProductCard } from '@/components/ProductCard';
 import { FAQAccordion } from '@/components/FAQAccordion';
 import { GuideCard } from '@/components/GuideCard';
@@ -171,6 +172,26 @@ export default function SmartHomeClient() {
             </li>
           ))}
         </ol>
+      </section>
+
+      {/* Workshop photos */}
+      <section className="container-page pt-10">
+        <h2 className="heading-3">Himal smart home controllers</h2>
+        <p className="mt-1 max-w-2xl text-sm leading-6 text-muted">
+          Photos from our workshop in Sundarharaincha: a Himal-branded smart home controller with a relay board and Wi-Fi module. Ask us about wiring a switch, relay or controller for your home.
+        </p>
+        <div className="mt-3 grid gap-3 sm:grid-cols-3">
+          {[
+            { src: '/images/shop/himal-smart-home-controller.webp', alt: 'Himal Smart Home controller unit held in hand above a wall switch', caption: 'Himal Smart Home controller' },
+            { src: '/images/shop/himal-smart-home-controller-units.webp', alt: 'Several Himal smart home controller units with wiring on the bench', caption: 'Controller units ready for wiring' },
+            { src: '/images/shop/himal-smart-home-controller-wiring.webp', alt: 'Inside a Himal smart home controller showing the Wi-Fi board and wiring', caption: 'Inside a controller: Wi-Fi board and wiring' }
+          ].map(photo => (
+            <figure key={photo.src} className="overflow-hidden rounded-card border border-line bg-surface">
+              <FitImage src={photo.src} alt={photo.alt} aspect="aspect-[4/3]" sizes="(min-width: 640px) 33vw, 100vw" />
+              <figcaption className="p-3 text-xs leading-5 text-muted">{photo.caption}</figcaption>
+            </figure>
+          ))}
+        </div>
       </section>
 
       {/* Categories */}

@@ -195,6 +195,8 @@ We test audio at the counter before handover so you know the repair actually wor
     ],
     image: '/images/jbl-speaker-repair.webp',
     gallery: [
+{ src: '/images/shop/speaker-opened-drivers-repair.webp', alt: "Bluetooth speaker opened showing its drivers and enclosure", caption: "From our bench: a speaker opened to check the drivers and wiring" },
+
       { src: '/images/jbl-speaker-repair.webp', alt: 'JBL speakers being repaired at the workshop', caption: 'JBL portable speakers with an opened unit showing the internal driver and board.' },
       { src: '/images/marshall-speaker-repair.webp', alt: 'Marshall speaker opened showing its drivers', caption: 'A Marshall speaker opened to inspect the drivers and internal wiring.' },
       { src: '/images/jbl-earbuds-repair.webp', alt: 'JBL wireless earbuds opened for battery and driver repair', caption: 'From our bench: JBL true wireless earbuds opened to check the cell, drivers and charging contacts.' }
@@ -353,6 +355,12 @@ That is the reason customers bring devices to us after being told elsewhere that
     ],
     image: '/images/pc-board-teardown.webp',
     gallery: [
+{ src: '/images/shop/nikon-camera-repair-enquiry.webp', alt: "Nikon bridge camera brought in for repair assessment", caption: "From our bench: a Nikon camera brought in for assessment" },
+{ src: '/images/shop/nikon-camera-body-inspection.webp', alt: "Nikon camera body inspected from the side", caption: "From our bench: inspecting a camera body before opening it" },
+{ src: '/images/shop/gimbal-stabilizer-opened-boards.webp', alt: "Camera gimbal stabilizer opened with its boards exposed", caption: "From our bench: a gimbal stabilizer opened to check its boards" },
+{ src: '/images/shop/gimbal-stabilizer-ribbon-cables.webp', alt: "Gimbal stabilizer internals showing the ribbon cables between boards", caption: "From our bench: checking the ribbon cables inside a gimbal" },
+{ src: '/images/shop/electronic-circuit-board-repair.webp', alt: "Small electronic circuit board on the repair bench", caption: "From our bench: a small circuit board under inspection" },
+
       { src: '/images/pc-board-teardown.webp', alt: 'Computer motherboard and components laid out for repair', caption: 'A board-level teardown — the kind of work we assess for many small electronic devices.' },
       { src: '/images/shop-gadgets-display.webp', alt: 'Range of small gadgets and accessories in the shop', caption: 'Everyday gadgets and accessories from the shop range.' },
       { src: '/images/small-device-cell-repair.webp', alt: 'Small coin-cell device opened for battery replacement', caption: 'Illustrative example of small-device cell work, including key fobs and trackers.' },
