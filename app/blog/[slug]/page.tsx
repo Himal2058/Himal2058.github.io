@@ -28,6 +28,7 @@ interface Props {
 
 const clusterNames: Record<string, string> = {
   'mobile-repair': 'Mobile repair',
+  'gadget-repair': 'Gadget, console & TV repair',
   'mobile-phones': 'Smartphones',
   'gadgets-accessories': 'Gadgets & accessories',
   'smart-home': 'Smart home',

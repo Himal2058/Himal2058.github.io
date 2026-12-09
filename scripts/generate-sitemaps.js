@@ -13,7 +13,7 @@ function readEntries(file) {
 }
 
 const products = readEntries('data/products.ts');
-const blogPosts = readEntries('data/blogs.ts');
+const blogPosts = [...readEntries('data/blogs.ts'), ...readEntries('data/blogs-gadget-repair.ts')];
 
 // Gadget/console repair pages and their workshop photo galleries. Each block
 // is one service, with the primary image plus optional gallery images.
@@ -65,12 +65,38 @@ function generateImageSitemap() {
     ['/images/geyser-repair-service.webp', 'Technician inspecting an open electric geyser'],
     ['/images/geyser-repair-himal.webp', 'Electric water heater being repaired at a workshop'],
     ['/images/heater-repair-service.webp', 'Portable room heater with reflector and guard'],
-    ['/images/room-heater-repair.webp', 'Compact quartz room heater']
+    ['/images/room-heater-repair.webp', 'Compact quartz room heater'],
+    ['/images/workshop/electronics-repair-bench-itahari.webp', 'Himal Electronics repair bench with circuit boards and soldering tools'],
+    ['/images/workshop/laptop-motherboard-cooling-fan-repair.webp', 'Laptop motherboard and cooling fan during repair at Himal Electronics'],
+    ['/images/workshop/iphone-screen-replacement-parts.webp', 'iPhone screen replacement at Himal Electronics'],
+    ['/images/workshop/desktop-pc-motherboard-diagnosis.webp', 'Desktop PC motherboard power diagnosis at Himal Electronics'],
+    ['/images/workshop/bluetooth-speaker-opened-for-repair.webp', 'Bluetooth speaker opened for repair at Himal Electronics'],
+    ['/images/workshop/power-supply-board-burnt-track-repair.webp', 'Power supply board with a burnt track being repaired'],
+    ['/images/workshop/phone-board-multimeter-testing.webp', 'Phone board tested with a multimeter at Himal Electronics'],
+    ['/images/workshop/laptop-chassis-teardown-repair.webp', 'Laptop base opened for internal repair'],
+    ['/images/workshop/crt-tv-repair-bench.webp', 'CRT television opened for repair'],
+    ['/images/workshop/iphone-display-test-after-repair.webp', 'iPhone display tested after repair']
   ]) photoTitles.set(src, title);
 
   const allGadgetImages = gadgetServices.flatMap(g => [g.image, ...g.gallery.map(p => p.src)]);
 
   const entries = [
+    {
+      loc: '/',
+      images: [
+        '/images/workshop/electronics-repair-bench-itahari.webp',
+        '/images/workshop/laptop-motherboard-cooling-fan-repair.webp',
+        '/images/workshop/iphone-screen-replacement-parts.webp',
+        '/images/workshop/desktop-pc-motherboard-diagnosis.webp',
+        '/images/workshop/bluetooth-speaker-opened-for-repair.webp',
+        '/images/workshop/power-supply-board-burnt-track-repair.webp',
+        '/images/workshop/phone-board-multimeter-testing.webp',
+        '/images/workshop/laptop-chassis-teardown-repair.webp',
+        '/images/workshop/crt-tv-repair-bench.webp',
+        '/images/workshop/iphone-display-test-after-repair.webp'
+      ],
+      title: 'Himal Electronics repair workshop'
+    },
     ...products.map((p) => ({ loc: `/products/${p.slug}`, images: [p.image], title: p.slug.replace(/-/g, ' ') })),
     ...blogPosts.map((b) => ({ loc: `/blog/${b.slug}`, images: [b.image], title: b.slug.replace(/-/g, ' ') })),
     ...gadgetServices.map((g) => ({

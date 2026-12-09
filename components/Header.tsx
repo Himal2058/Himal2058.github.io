@@ -132,10 +132,11 @@ export function Header({ searchIndex }: { searchIndex: SearchItem[] }) {
   return (
     <>
       {/* Utility bar. Scrolls away; the sticky header below stays compact. */}
-      <div className="border-b border-line bg-canvas text-muted">
+      <div className="border-b border-white/10 bg-midnight text-white/70">
         <div className="container-page flex min-h-9 flex-wrap items-center justify-between gap-x-6 gap-y-1 py-1.5 text-xs">
           <div className="flex flex-wrap items-center gap-x-5 gap-y-1">
-            <span className="inline-flex items-center gap-1.5">
+            <span className="inline-flex items-center gap-2">
+              <span className="pulse-dot" aria-hidden="true" />
               <MapPin className="size-3.5" aria-hidden="true" />
               <span>Sundarharaincha-4, Morang</span>
             </span>
@@ -145,10 +146,10 @@ export function Header({ searchIndex }: { searchIndex: SearchItem[] }) {
             </span>
           </div>
           <div className="flex flex-wrap items-center justify-end gap-2 sm:gap-4">
-            <TranslateToNepaliButton className="inline-flex min-h-8 items-center gap-1 whitespace-nowrap rounded px-1.5 text-xs font-medium text-ink-soft hover:bg-white hover:text-brand-700" />
+            <TranslateToNepaliButton className="inline-flex min-h-8 items-center gap-1 whitespace-nowrap rounded px-1.5 text-xs font-medium text-white/80 hover:bg-white/10 hover:text-white" />
             <a
               href={`tel:${siteConfig.phoneRaw}`}
-              className="inline-flex items-center gap-1.5 text-ink hover:text-brand-700"
+              className="inline-flex items-center gap-1.5 font-semibold text-white hover:text-accent-300"
             >
               <Phone className="size-3.5" aria-hidden="true" />
               <span>{siteConfig.phone}</span>
@@ -158,7 +159,7 @@ export function Header({ searchIndex }: { searchIndex: SearchItem[] }) {
               target="_blank"
               rel="noopener noreferrer"
               aria-label="WhatsApp"
-              className="hidden items-center gap-1.5 hover:text-ink sm:inline-flex"
+              className="hidden items-center gap-1.5 hover:text-white sm:inline-flex"
             >
               <MessageSquare className="size-3.5" aria-hidden="true" />
               <span>WhatsApp</span>
@@ -168,10 +169,11 @@ export function Header({ searchIndex }: { searchIndex: SearchItem[] }) {
       </div>
 
       <header className="site-header-glass sticky top-0 z-50 border-b border-line bg-white">
+        <div aria-hidden="true" className="pointer-events-none absolute inset-x-0 bottom-0 h-px bg-gradient-to-r from-transparent via-brand-400/60 to-transparent" />
         <div className="container-page flex h-[4.5rem] items-center justify-between gap-4">
           {/* Brand */}
           <Link href="/" className="flex shrink-0 items-center gap-3">
-            <span className="relative size-10 overflow-hidden rounded border border-line">
+            <span className="relative size-11 overflow-hidden rounded-xl border border-line shadow-[var(--shadow-card)] ring-2 ring-white">
               <Image
                 src={siteAsset('/logo.jpg')}
                 alt={`${siteConfig.shortName} logo`}
@@ -182,7 +184,7 @@ export function Header({ searchIndex }: { searchIndex: SearchItem[] }) {
               />
             </span>
             <span className="flex flex-col leading-none">
-              <span className="text-base font-semibold text-ink">{siteConfig.shortName}</span>
+              <span className="font-[family-name:var(--font-display)] text-lg font-bold tracking-tight text-ink">{siteConfig.shortName}</span>
               <span className="mt-1 hidden text-xs text-muted sm:block">
                 Mobile repair and electronics, Itahari
               </span>
@@ -214,7 +216,7 @@ export function Header({ searchIndex }: { searchIndex: SearchItem[] }) {
                 aria-autocomplete="list"
                 aria-expanded={searchOpen && searchQuery.trim().length >= 2}
                 aria-controls="site-search-results"
-                className="h-10 w-full rounded border border-line bg-canvas pl-10 pr-10 text-sm text-ink placeholder:text-muted focus:border-line-strong focus:bg-white focus:outline-none"
+                className="h-11 w-full rounded-full border border-line bg-canvas pl-10 pr-10 text-sm text-ink placeholder:text-muted transition-shadow focus:border-brand-300 focus:bg-white focus:shadow-[0_0_0_4px_rgba(52,97,255,0.12)] focus:outline-none"
               />
               {searchQuery && (
                 <button
@@ -234,7 +236,7 @@ export function Header({ searchIndex }: { searchIndex: SearchItem[] }) {
             {searchOpen && searchQuery.trim().length >= 2 && (
               <div
                 id="site-search-results"
-                className="absolute left-0 right-0 top-[calc(100%+0.5rem)] z-50 max-h-[26rem] overflow-y-auto rounded-card border border-line bg-white p-2"
+                className="absolute left-0 right-0 top-[calc(100%+0.5rem)] z-50 max-h-[26rem] overflow-y-auto rounded-card border border-line bg-white p-2 shadow-[var(--shadow-pop)]"
               >
                 {!hasSearchResults ? (
                   <div className="flex items-start gap-2 p-3 text-sm text-muted">
@@ -330,7 +332,7 @@ export function Header({ searchIndex }: { searchIndex: SearchItem[] }) {
             aria-label="Open navigation menu"
             aria-expanded={mobileOpen}
             aria-controls="mobile-navigation"
-            className="rounded border border-line p-2.5 text-ink hover:bg-canvas lg:hidden"
+            className="rounded-full border border-line p-2.5 text-ink hover:bg-canvas lg:hidden"
           >
             <Menu className="size-5" aria-hidden="true" />
           </button>
@@ -369,7 +371,7 @@ export function Header({ searchIndex }: { searchIndex: SearchItem[] }) {
                 {repairsOpen && (
                   <div
                     id="repairs-menu"
-                    className="absolute left-0 top-full z-50 w-[36rem] overflow-hidden rounded-b-card border border-t-0 border-line bg-white"
+                    className="absolute left-0 top-full z-50 w-[36rem] overflow-hidden rounded-b-card border border-t-0 border-line bg-white shadow-[var(--shadow-pop)]"
                   >
                     <div className="grid grid-cols-[1.35fr_1fr]">
                       <div className="p-4">

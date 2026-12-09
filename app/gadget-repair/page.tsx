@@ -1,3 +1,5 @@
+import { RelatedGuides } from '@/components/RelatedGuides';
+import { guidesForPath } from '@/data/relatedGuides';
 import Image from 'next/image';
 import Link from 'next/link';
 import { ArrowRight, Gamepad2, Speaker, BatteryCharging, Baby, Wrench, MapPin, MessageSquare, ShieldCheck } from 'lucide-react';
@@ -171,7 +173,8 @@ export default function GadgetRepairHubPage() {
       </section>
 
       <div className="mt-10">
-        <CtaBand
+        <div className="pb-10"><RelatedGuides slugs={guidesForPath('/gadget-repair')} heading="Console, speaker and gadget repair guides" className="container-page" /></div>
+      <CtaBand
           title="Have a device we have not listed?"
           description="Send what it is and what is wrong. We assess almost any small electronic device and tell you honestly whether repair is practical."
           whatsappMessage="Hello Himal Product & Services, I have a device that is not listed. Device: __. Fault: __. My town: __. Can you assess it?"

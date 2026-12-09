@@ -1,3 +1,5 @@
+import { RelatedGuides } from '@/components/RelatedGuides';
+import { guidesForPath } from '@/data/relatedGuides';
 import Link from 'next/link';
 import Image from 'next/image';
 import { ArrowRight, BatteryCharging, Headphones, Lightbulb, MapPin, MessageSquare, PackageCheck, Smartphone, Wrench, Cpu, Video } from 'lucide-react';
@@ -189,6 +191,7 @@ export default function ElectronicsRepairPage() {
       </section>
 
       <div className="container-page -mb-4 flex justify-center"><Link href="/feedback" className="btn-outline">Already received a service? Leave feedback <ArrowRight className="size-4" aria-hidden="true" /></Link></div>
+      <div className="pb-10"><RelatedGuides slugs={guidesForPath('/electronics-repair')} heading="Electronics repair guides from the workshop" className="container-page" /></div>
       <CtaBand title="Not sure where to start?" description="Send the device type, model, what happened, and your town. A photo of the label or fault can help us guide you." whatsappMessage="Namaste Himal Product and Services. I need help with an electronics repair. Device: __. Brand/model: __. Problem: __. Town/district: __. Please advise availability." />
     </div>
   );

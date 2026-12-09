@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import Script from 'next/script';
+import { Bricolage_Grotesque } from 'next/font/google';
 import { SpeedInsights } from '@vercel/speed-insights/next';
 import './globals.css';
 import { Header } from '@/components/Header';
@@ -10,6 +11,13 @@ import { JsonLd, getOrganizationSchema } from '@/components/JsonLd';
 import { siteConfig, siteAsset } from '@/data/siteConfig';
 import { buildSearchIndex } from '@/data/search-builder';
 import { canonicalUrl } from '@/lib/seo';
+
+// Display face for headings only. Self-hosted by next/font, so no request to Google at runtime.
+const displayFont = Bricolage_Grotesque({
+  subsets: ['latin'],
+  display: 'swap',
+  variable: '--font-bricolage'
+});
 
 // Shared tiny index so header search and on-page search stay in sync.
 const searchIndex = buildSearchIndex();
@@ -81,7 +89,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en" className="scroll-smooth">
+    <html lang="en" className={`scroll-smooth ${displayFont.variable}`}>
       <head>
         <link rel="icon" href={siteAsset("/logo.jpg")} />
         <link rel="preconnect" href="https://www.googletagmanager.com" />

@@ -1,3 +1,5 @@
+import { gadgetRepairPosts } from './blogs-gadget-repair';
+
 export interface BlogPost {
   id: string;
   title: string;
@@ -3503,7 +3505,9 @@ Send the appliance type, brand, model, symptom, your town and one clear photo of
       { question: "When should I test winter appliances?", answer: "Test them in autumn or early winter, before the first cold night, so there is time to arrange a repair." },
       { question: "Do you take enquiries from Dharan and Biratnagar?", answer: "Yes. Message the appliance and fault first so the shop can confirm service and courier or pickup options." }
     ]
-  }
+  },
+  // CLUSTER: Gadget, console, laptop and TV repair
+  ...gadgetRepairPosts
 ];
 export function getBlogBySlug(slug: string): BlogPost | undefined {
   return blogTopics.find(b => b.slug === slug);

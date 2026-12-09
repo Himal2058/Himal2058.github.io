@@ -39,18 +39,18 @@ const guideMap: Record<string, string[]> = {
     'choose-smartphone-everyday-use-nepal'
   ],
   '/gadget-repair/xbox-repair': [
-    'electronic-device-repair-itahari-visit-guide',
-    'what-to-check-before-giving-phone-for-repair',
-    'repair-vs-replace-smartphone-guide'
+    'xbox-wont-turn-on-fix-nepal',
+    'ps4-ps5-no-display-hdmi-repair-nepal',
+    'electronic-device-repair-itahari-visit-guide'
   ],
   '/gadget-repair/playstation-repair': [
-    'electronic-device-repair-itahari-visit-guide',
-    'repair-vs-replace-smartphone-guide',
-    'mobile-repair-cost-factors-nepal'
+    'ps4-ps5-no-display-hdmi-repair-nepal',
+    'xbox-wont-turn-on-fix-nepal',
+    'electronic-device-repair-itahari-visit-guide'
   ],
   '/gadget-repair/speaker-repair': [
+    'bluetooth-speaker-not-charging-repair-nepal',
     'how-to-choose-bluetooth-speaker-nepal',
-    'wired-vs-wireless-earphones-considerations',
     'how-to-choose-earbuds-everyday-use'
   ],
   '/gadget-repair/power-bank-repair': [
@@ -59,14 +59,29 @@ const guideMap: Record<string, string[]> = {
     'power-bank-capacity-mah-real-world-use'
   ],
   '/gadget-repair/toy-repair': [
+    'electronic-toy-rc-car-repair-nepal',
     'electronic-device-repair-itahari-visit-guide',
-    'what-to-check-before-giving-phone-for-repair',
-    'mobile-repair-cost-factors-nepal'
+    'important-safety-considerations-using-power-bank'
   ],
   '/gadget-repair/almost-anything-electronic-repair': [
-    'electronic-device-repair-itahari-visit-guide',
-    'repair-vs-replace-smartphone-guide',
-    'what-to-check-before-giving-phone-for-repair'
+    'tv-sound-but-no-picture-repair-nepal',
+    'laptop-not-charging-or-turning-on-nepal',
+    'electronic-device-repair-itahari-visit-guide'
+  ],
+  '/gadget-repair': [
+    'ps4-ps5-no-display-hdmi-repair-nepal',
+    'xbox-wont-turn-on-fix-nepal',
+    'bluetooth-speaker-not-charging-repair-nepal'
+  ],
+  '/electronics-repair': [
+    'tv-sound-but-no-picture-repair-nepal',
+    'laptop-not-charging-or-turning-on-nepal',
+    'bluetooth-speaker-not-charging-repair-nepal'
+  ],
+  '/computer-robotics-services': [
+    'laptop-not-charging-or-turning-on-nepal',
+    'protect-data-before-phone-repair',
+    'electronic-device-repair-itahari-visit-guide'
   ],
   '/winter-heating-repair': [
     'geyser-not-heating-water-nepal',

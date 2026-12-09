@@ -16,15 +16,16 @@ export function CtaBand({
 }: CtaBandProps) {
   return (
     <section className="container-page pb-12 md:pb-16">
-      <div className="rounded-card border border-line bg-surface px-5 py-6 sm:px-7">
-        <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+      <div className="section-dark reveal rounded-[1.75rem] px-6 py-8 shadow-[var(--shadow-soft)] sm:px-10 sm:py-10">
+        <div className="flex flex-col gap-6 md:flex-row md:items-center md:justify-between">
           <div className="max-w-xl">
-            <h2 className="text-base font-semibold text-ink sm:text-lg">{title}</h2>
-            <p className="mt-1 text-sm leading-6 text-muted">{description}</p>
+            <p className="eyebrow">Talk to the workshop</p>
+            <h2 className="mt-2 text-2xl font-bold text-white sm:text-3xl">{title}</h2>
+            <p className="mt-2 text-sm leading-6 text-white/75">{description}</p>
           </div>
 
           <div className="flex flex-col gap-2 sm:flex-row sm:shrink-0">
-            <a href={`tel:${siteConfig.phoneRaw}`} className="btn-primary">
+            <a href={`tel:${siteConfig.phoneRaw}`} className="btn-accent">
               <Phone className="size-4" aria-hidden="true" />
               <span>{siteConfig.phone}</span>
             </a>
@@ -33,7 +34,7 @@ export function CtaBand({
               target="_blank"
               rel="noopener noreferrer"
               aria-label="WhatsApp"
-              className="btn-outline"
+              className="btn-on-dark"
             >
               <MessageSquare className="size-4" aria-hidden="true" />
               <span>WhatsApp</span>

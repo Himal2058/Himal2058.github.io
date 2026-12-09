@@ -8,7 +8,8 @@ import { GuideCard } from '@/components/GuideCard';
 
 const clusters = [
   { id: 'all', label: 'All topics' },
-  { id: 'mobile-repair', label: 'Repair' },
+  { id: 'mobile-repair', label: 'Phone repair' },
+  { id: 'gadget-repair', label: 'Gadget & TV repair' },
   { id: 'mobile-phones', label: 'Phones' },
   { id: 'gadgets-accessories', label: 'Gadgets' },
   { id: 'smart-home', label: 'Smart home' },
