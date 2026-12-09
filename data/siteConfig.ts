@@ -61,7 +61,7 @@ export const siteConfig: SiteConfig = {
     district: "Morang & Sunsari",
     province: "Koshi Province",
     country: "Nepal",
-    postalCode: "56600",
+    postalCode: "56705",
     landmark: "Direct corridor access between Itahari Chowk & Biratnagar Road",
     serviceHub: "Workshop in Sundarharaincha, Morang; repair enquiries from Itahari, Dharan, Biratnagar, Sunsari and Morang. Contact us first about service from elsewhere in Nepal."
   },
