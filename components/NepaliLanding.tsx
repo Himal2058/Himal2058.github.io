@@ -48,7 +48,7 @@ export function NepaliLanding({ eyebrow, h1, intro, sections, faqs, whatsappText
               </a>
             </div>
             <p className="mt-4 text-sm text-white/80">
-              सुन्दरहरैंचा-४, मोरङ (इटहरी करिडोर) · आइतबारदेखि शुक्रबार बिहान ८:०० – साँझ ७:०० · पहिलो जाँच निःशुल्क
+              सुन्दरहरैंचा-४, मोरङ (इटहरी करिडोर) · आइतबारदेखि शनिबार बिहान ८:०० – साँझ ७:०० · पहिलो जाँच निःशुल्क
             </p>
           </div>
         </div>

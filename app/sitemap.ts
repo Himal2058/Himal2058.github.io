@@ -23,9 +23,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '',
     '/mobile-repair',
     '/electronics-repair',
+    '/faq',
+    '/ne',
+    '/ne/mobile-repair',
+    '/ne/electronics-repair',
     '/gadget-repair',
     '/winter-heating-repair',
-    '/electronic-device-repair-itahari',
     '/computer-robotics-services',
     '/mobile-phone-comparison-nepal',
     '/mobile-phones',
@@ -52,7 +55,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     url: `${baseUrl}${route}`,
     lastModified: CONTENT_UPDATED,
     changeFrequency: 'weekly' as const,
-    priority: route === '' ? 1.0 : route === '/electronic-device-repair-itahari' || route === '/electronics-repair' || route.startsWith('/mobile-') || route.startsWith('/gadgets') || route.startsWith('/smart-home') || route.startsWith('/power-banks') ? 0.9 : 0.7
+    priority: route === '' ? 1.0 : route === '/electronics-repair' || route.startsWith('/mobile-') || route.startsWith('/gadgets') || route.startsWith('/smart-home') || route.startsWith('/power-banks') ? 0.9 : 0.7
   }));
 
   // 2. Repair Service Sub-Pages

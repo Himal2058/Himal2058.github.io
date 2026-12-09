@@ -7,6 +7,13 @@ const nextConfig: NextConfig = {
   async redirects() {
     return [
       {
+        // Merged into the main electronics repair page so the two stop
+        // competing for "electronic repair Itahari" searches.
+        source: '/electronic-device-repair-itahari',
+        destination: '/electronics-repair',
+        permanent: true,
+      },
+      {
         source: '/images/samsung-galaxy-a15.jfif',
         destination: '/images/samsung-galaxy-a15.jpg',
         permanent: true,
