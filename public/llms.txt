@@ -48,6 +48,11 @@
 
 ## Guides
 
+- [Wireless charging explained](https://himalelectronics.vercel.app/blog/wireless-charging-explained-is-it-worth-it-nepal): how it works and its trade-offs against a cable.
+- [Phone storage full](https://himalelectronics.vercel.app/blog/phone-storage-full-how-to-free-up-space-nepal): safe ways to free up space.
+- [Wi-Fi router buying guide](https://himalelectronics.vercel.app/blog/wifi-router-buying-guide-home-nepal): dual band, Wi-Fi 6, coverage and placement.
+- [Bluetooth speaker vs soundbar](https://himalelectronics.vercel.app/blog/bluetooth-speaker-vs-soundbar-which-to-buy-nepal): which suits TV and portable use.
+- [Check phone battery health](https://himalelectronics.vercel.app/blog/how-to-check-phone-battery-health-nepal): how to check it and when to replace the battery.
 - [Laptop buying guide](https://himalelectronics.vercel.app/blog/laptop-buying-guide-ram-ssd-processor-nepal): RAM, SSD, processor and used laptop checks.
 - [LED vs OLED vs QLED TV](https://himalelectronics.vercel.app/blog/led-vs-oled-vs-qled-tv-buying-guide-nepal): what the TV names mean and what to check.
 - [Smartwatch buying guide](https://himalelectronics.vercel.app/blog/smartwatch-buying-guide-what-to-check-nepal): compatibility, battery and health readings.

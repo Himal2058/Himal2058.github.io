@@ -542,5 +542,219 @@ If one side stops working, read [earbuds with one side not working](/blog/earbud
       { question: 'What does ANC mean?', answer: 'Active noise cancelling. It reduces steady background noise using microphones.' },
       { question: 'Which lasts longer, earbuds or a neckband?', answer: 'Neckbands often have bigger batteries, but check the specifications for the exact model.' }
     ]
+  },
+  {
+    ...common,
+    id: 'buying-guide-12',
+    title: 'Wireless Charging Explained: Is It Worth It?',
+    h1: 'Wireless charging explained: is it worth it?',
+    slug: 'wireless-charging-explained-is-it-worth-it-nepal',
+    primaryQuery: 'is wireless charging worth it',
+    secondaryQueries: ['wireless charging vs wired', 'does wireless charging damage battery', 'qi wireless charger'],
+    targetAudience: 'Phone owners wondering whether to buy a wireless charger.',
+    problemSolved: 'Explains how wireless charging works and its trade-offs against a cable.',
+    outline: ['Short answer', 'How it works', 'Trade-offs', 'Buying tips'],
+    readTime: '4 min read',
+    seoTitle: 'Wireless Charging Explained: Is It Worth It?',
+    seoDescription: 'How wireless charging works, how it compares with a cable on speed and heat, and what to check before you buy a charger.',
+    image: '/images/multimeter-power-board-testing.webp',
+    excerpt: 'Wireless charging is convenient but usually slower and warmer than a cable.',
+    content: `**Short answer:** wireless charging is convenient for a desk or bedside, because you just put the phone down. It is usually slower than a good cable and creates more heat, so keep a cable for when you need speed.
+
+## How it works
+
+A charging pad creates a magnetic field. A coil in the phone picks it up and turns it into charging current. Most phones that support it use the Qi standard, so check that your phone and the charger both support it.
+
+## Trade-offs
+
+- **Convenience:** no cable to plug in and less wear on the charging port.
+- **Speed:** usually slower than wired fast charging. See [fast charging explained](/blog/fast-charging-watts-heat-battery-health-explained).
+- **Heat:** more energy is lost as heat, which can add wear if the phone gets warm.
+- **Alignment:** the phone must sit on the coil. A thick case or a metal plate can block charging.
+- **Cost:** you pay for the pad as well as the adapter.
+
+## Buying tips
+
+1. Check that your phone supports wireless charging.
+2. Match the pad's power to what your phone accepts.
+3. Use a good adapter. A weak one slows the pad.
+4. Take off thick or metal cases, and keep cards and magnets off the pad.
+
+If the phone charges slowly or heats up, read [phone overheating](/blog/phone-overheating-causes-solutions) and [phone stops charging](/blog/phone-stops-charging-reasons-fixes). Browse [accessories](/gadgets-accessories).`,
+    faqs: [
+      { question: 'Is wireless charging slower than wired?', answer: 'Usually yes. It also makes more heat than a good cable.' },
+      { question: 'Does wireless charging damage the battery?', answer: 'Not by itself. Heat is what wears a battery, so avoid charging a hot phone and remove thick cases.' }
+    ]
+  },
+  {
+    ...common,
+    id: 'buying-guide-13',
+    title: 'Phone Storage Full: How to Free Up Space',
+    h1: 'Phone storage full: how to free up space',
+    slug: 'phone-storage-full-how-to-free-up-space-nepal',
+    cluster: 'mobile-repair',
+    parentClusterUrl: '/mobile-repair/software-repair',
+    primaryQuery: 'phone storage full',
+    secondaryQueries: ['how to free up phone storage', 'storage almost full android', 'clear cache phone'],
+    targetAudience: 'Phone owners whose storage is nearly full and whose phone has slowed down.',
+    problemSolved: 'Gives safe steps to find what uses storage and free it without losing data.',
+    outline: ['Short answer', 'Find what uses space', 'Free space safely', 'When it keeps filling'],
+    readTime: '5 min read',
+    seoTitle: 'Phone Storage Full: How to Free Up Space Safely',
+    seoDescription: 'How to find what is using your phone storage and free space safely: photos, videos, apps, downloads and cache.',
+    image: '/images/phone-screen-replacing.webp',
+    excerpt: 'Photos, videos and apps use most storage. Back up first, then clear what you do not need.',
+    content: `**Short answer:** back up your photos first, then remove large videos, unused apps and downloads, and clear app cache. A phone with almost no free storage can become slow and may fail to update or take photos.
+
+## Find what uses space
+
+Open the phone's storage settings. Most phones show a breakdown by photos, videos, apps and files. Start with the biggest category.
+
+## Free space safely
+
+1. **Back up photos and videos** to a cloud account or a computer, check they arrived, then remove them from the phone.
+2. **Delete large videos** and old screen recordings.
+3. **Uninstall apps you do not use.** You can reinstall them later.
+4. **Clear app cache** for large apps such as social and video apps. This does not delete your account.
+5. **Clean downloads and chat media.** Messaging apps store many photos and videos.
+6. **Use a memory card** if your phone has a slot, for photos and music.
+
+## When it keeps filling
+
+If space disappears again, the phone may simply be too small for your use. Check [RAM and storage](/blog/smartphone-ram-storage-guide) when you choose your next phone. If the phone is slow or glitchy even after cleaning, a [software repair](/mobile-repair/software-repair) may help. Always back up before any repair.`,
+    faqs: [
+      { question: 'Will clearing cache delete my data?', answer: 'No. Cache is temporary data. Apps rebuild it as you use them.' },
+      { question: 'Does a full phone run slower?', answer: 'Often yes, and it may fail to update or save photos. Keep some free space.' }
+    ]
+  },
+  {
+    ...common,
+    id: 'buying-guide-14',
+    title: 'Wi-Fi Router Buying Guide for Home',
+    h1: 'Wi-Fi router buying guide for home',
+    slug: 'wifi-router-buying-guide-home-nepal',
+    cluster: 'smart-home',
+    parentClusterUrl: '/smart-home',
+    primaryQuery: 'how to choose wifi router',
+    secondaryQueries: ['best router for home', 'dual band router', 'wifi 5 vs wifi 6'],
+    targetAudience: 'Households choosing a router for a home or small shop.',
+    problemSolved: 'Explains the router terms that matter and why placement matters more than specs.',
+    outline: ['Short answer', 'Terms', 'Placement', 'Check before buying'],
+    readTime: '5 min read',
+    seoTitle: 'Wi-Fi Router Buying Guide for Home',
+    seoDescription: 'How to choose a home Wi-Fi router: dual band, Wi-Fi 5 vs Wi-Fi 6, coverage, ports and placement.',
+    image: '/images/pc-board-teardown.webp',
+    excerpt: 'Placement and your internet plan matter as much as the router.',
+    content: `**Short answer:** choose a dual-band router that suits your home size and your internet plan, and place it in a central, open spot. A router cannot make your internet faster than the plan you pay for.
+
+## Terms that matter
+
+- **Dual band:** two frequencies. 2.4GHz reaches farther through walls but is slower. 5GHz is faster at shorter range.
+- **Wi-Fi 5 vs Wi-Fi 6:** Wi-Fi 6 handles many devices better. Your phones and laptops must support it to benefit.
+- **Coverage:** a larger or multi-floor home may need a mesh system or an extra access point.
+- **Ports:** wired ports for a computer, a TV box or a camera recorder.
+- **Antennas:** more antennas do not guarantee a better signal.
+
+## Placement
+
+Put the router high, in the middle of the home and away from metal and thick walls. A good position often fixes weak signal without buying anything.
+
+## Check before buying
+
+1. **Match it to your internet plan.** Check what speed your provider gives you.
+2. **Count devices,** including phones, TVs and smart home devices. See [Wi-Fi requirements for smart home devices](/blog/wifi-requirements-smart-home-devices).
+3. **Check the warranty** and who supports it.
+4. **Set a strong password** and change the default login.
+
+Browse [smart home](/smart-home) devices that work with your Wi-Fi.`,
+    faqs: [
+      { question: 'Will a new router make my internet faster?', answer: 'Only if the old router was the bottleneck. It cannot exceed the speed of your internet plan.' },
+      { question: 'What is dual band?', answer: 'A router that sends both 2.4GHz and 5GHz signals. 2.4GHz goes farther, 5GHz is faster up close.' }
+    ]
+  },
+  {
+    ...common,
+    id: 'buying-guide-15',
+    title: 'Bluetooth Speaker vs Soundbar: Which to Buy?',
+    h1: 'Bluetooth speaker vs soundbar: which to buy?',
+    slug: 'bluetooth-speaker-vs-soundbar-which-to-buy-nepal',
+    cluster: 'gadgets-accessories',
+    parentClusterUrl: '/gadgets-accessories',
+    primaryQuery: 'bluetooth speaker vs soundbar',
+    secondaryQueries: ['soundbar or home theatre', 'which speaker for tv', 'portable speaker buying guide'],
+    targetAudience: 'Buyers choosing audio for a TV or room.',
+    problemSolved: 'Compares the two for use at home, portability and TV connection.',
+    outline: ['Short answer', 'Table', 'Check before buying', 'Care'],
+    readTime: '4 min read',
+    seoTitle: 'Bluetooth Speaker vs Soundbar: Which to Buy?',
+    seoDescription: 'How a Bluetooth speaker and a soundbar differ in portability, TV connection and sound, and what to check before buying.',
+    image: '/images/jbl-speaker-repair.webp',
+    excerpt: 'A speaker travels with you. A soundbar belongs under the TV.',
+    content: `**Short answer:** buy a Bluetooth speaker if you want sound you can carry around. Buy a soundbar if you mainly want better sound from a TV. Check the ports on your TV first.
+
+## Side by side
+
+| | Bluetooth speaker | Soundbar |
+| --- | --- | --- |
+| Portable | Yes, usually battery powered | No, mains powered |
+| Best for | Music, outdoors, small rooms | TV and movies |
+| TV connection | Often by Bluetooth or cable | HDMI, optical or cable |
+| Setup | Pair with a phone | Connect to TV |
+
+## Check before buying
+
+1. **TV ports:** many soundbars use HDMI ARC or optical. Check what your TV has.
+2. **Room size:** a bigger room needs more output.
+3. **Battery and water resistance** for a portable speaker. See [IP ratings](/blog/phone-ip-rating-water-resistance-explained).
+4. **Bluetooth delay:** some Bluetooth connections delay sound slightly with video. A cable avoids that.
+5. **Warranty and service.**
+
+Read [how to choose a Bluetooth speaker](/blog/how-to-choose-bluetooth-speaker-nepal). If a speaker will not charge, see [Bluetooth speaker not charging](/blog/bluetooth-speaker-not-charging-repair-nepal). Browse [accessories](/gadgets-accessories).`,
+    faqs: [
+      { question: 'Can a Bluetooth speaker replace a soundbar?', answer: 'It can work for small rooms, but a soundbar connects to a TV more directly and is made for dialogue and movies.' },
+      { question: 'Why is my Bluetooth speaker out of sync with the TV?', answer: 'Bluetooth can add delay. Use a cable or an optical or HDMI connection if your devices allow it.' }
+    ]
+  },
+  {
+    ...common,
+    id: 'buying-guide-16',
+    title: 'How to Check Your Phone Battery Health',
+    h1: 'How to check your phone battery health',
+    slug: 'how-to-check-phone-battery-health-nepal',
+    cluster: 'mobile-repair',
+    parentClusterUrl: '/mobile-repair/battery-replacement',
+    primaryQuery: 'how to check phone battery health',
+    secondaryQueries: ['battery health iphone', 'when to replace phone battery', 'android battery health'],
+    targetAudience: 'Owners deciding whether their phone battery needs replacing.',
+    problemSolved: 'Explains how to check battery health and the signs that mean replacement.',
+    outline: ['Short answer', 'How to check', 'Signs to replace', 'Care'],
+    readTime: '4 min read',
+    seoTitle: 'How to Check Your Phone Battery Health',
+    seoDescription: 'How to check phone battery health on iPhone and Android, and the signs it is time for a battery replacement.',
+    image: '/images/phone-board-magnifier-inspection.webp',
+    excerpt: 'Battery health shows how much of its original capacity is left.',
+    content: `**Short answer:** battery health shows how much capacity the battery has kept compared with new. On iPhone it is in Settings under Battery. On Android the place depends on the brand, and some phones do not show it. Real-life signs matter too.
+
+## How to check
+
+- **iPhone:** open Settings, then Battery, then Battery Health.
+- **Android:** many brands have a battery or device care section, and some show battery health or a diagnostic. Others do not, so you may need to judge by use or ask a workshop to test it.
+
+## Signs it is time to replace
+
+1. The battery drains much faster than it used to. See [phone battery drains quickly](/blog/phone-battery-drains-quickly-causes-fixes).
+2. The phone shuts off with charge left.
+3. The phone gets hot while idle or charging.
+4. The back or screen bulges. **Stop using it.** See [swollen battery warning signs](/blog/swollen-phone-battery-warning-signs-nepal).
+
+## Care
+
+Avoid heat, avoid draining to zero often, and use a good charger. See [fast charging explained](/blog/fast-charging-watts-heat-battery-health-explained).
+
+When the battery has worn out, a [battery replacement](/mobile-repair/battery-replacement) can bring back most of the original life. Read [battery replacement cost](/blog/phone-battery-replacement-cost-nepal).`,
+    faqs: [
+      { question: 'What battery health percentage means replacement?', answer: 'There is no single number. Replace it when daily use suffers, the phone shuts off early or it heats up.' },
+      { question: 'My Android does not show battery health. What now?', answer: 'Judge by daily use, or ask a workshop to test the battery.' }
+    ]
   }
 ];
