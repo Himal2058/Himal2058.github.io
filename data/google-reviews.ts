@@ -59,5 +59,5 @@ export const manualGoogleReviews: GoogleBusinessReview[] = [
   },
 ];
 
-/** Profile totals shown in the dashboard on 2026-12-09 (7 reviews, 4.7 average). Update when it changes. */
-export const manualGoogleAggregate = { rating: 4.7, count: 7 };
+/** Profile totals shown in the dashboard on 2026-12-09 (7 reviews, 5.0 average). Update when it changes. */
+export const manualGoogleAggregate = { rating: 5, count: 7 };
