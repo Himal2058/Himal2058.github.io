@@ -477,6 +477,34 @@
     </image:image>
   </url>
   <url>
+    <loc>https://himalelectronics.vercel.app/blog/geyser-not-heating-water-nepal</loc>
+    <image:image>
+      <image:loc>https://himalelectronics.vercel.app/images/geyser-repair-service.webp</image:loc>
+      <image:title>Technician inspecting an open electric geyser</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://himalelectronics.vercel.app/blog/room-heater-not-working-nepal</loc>
+    <image:image>
+      <image:loc>https://himalelectronics.vercel.app/images/heater-repair-service.webp</image:loc>
+      <image:title>Portable room heater with reflector and guard</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://himalelectronics.vercel.app/blog/electric-water-heater-safety-nepal</loc>
+    <image:image>
+      <image:loc>https://himalelectronics.vercel.app/images/geyser-repair-himal.webp</image:loc>
+      <image:title>Electric water heater being repaired at a workshop</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://himalelectronics.vercel.app/blog/winter-electronics-repair-checklist-itahari</loc>
+    <image:image>
+      <image:loc>https://himalelectronics.vercel.app/images/room-heater-repair.webp</image:loc>
+      <image:title>Compact quartz room heater</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://himalelectronics.vercel.app/gadget-repair/xbox-repair</loc>
     <image:image>
       <image:loc>https://himalelectronics.vercel.app/images/xbox-controller-repair.webp</image:loc>
@@ -702,6 +730,58 @@
     <image:image>
       <image:loc>https://himalelectronics.vercel.app/images/himal-cracked-screen-repair-poster.webp</image:loc>
       <image:title>Illustrative cracked phone screen repair</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://himalelectronics.vercel.app/winter-heating-repair</loc>
+    <image:image>
+      <image:loc>https://himalelectronics.vercel.app/images/geyser-repair-himal.webp</image:loc>
+      <image:title>Electric water heater being repaired at a workshop</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://himalelectronics.vercel.app/images/geyser-repair-service.webp</image:loc>
+      <image:title>Technician inspecting an open electric geyser</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://himalelectronics.vercel.app/images/heater-repair-service.webp</image:loc>
+      <image:title>Portable room heater with reflector and guard</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://himalelectronics.vercel.app/images/room-heater-repair.webp</image:loc>
+      <image:title>Compact quartz room heater</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://himalelectronics.vercel.app/winter-heating-repair/geyser-repair</loc>
+    <image:image>
+      <image:loc>https://himalelectronics.vercel.app/images/geyser-repair-himal.webp</image:loc>
+      <image:title>Electric water heater being repaired at a workshop</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://himalelectronics.vercel.app/images/geyser-repair-service.webp</image:loc>
+      <image:title>Technician inspecting an open electric geyser</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://himalelectronics.vercel.app/winter-heating-repair/room-heater-repair</loc>
+    <image:image>
+      <image:loc>https://himalelectronics.vercel.app/images/heater-repair-service.webp</image:loc>
+      <image:title>Portable room heater with reflector and guard</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://himalelectronics.vercel.app/images/room-heater-repair.webp</image:loc>
+      <image:title>Compact quartz room heater</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://himalelectronics.vercel.app/winter-heating-repair/other-heating-appliance-repair</loc>
+    <image:image>
+      <image:loc>https://himalelectronics.vercel.app/images/room-heater-repair.webp</image:loc>
+      <image:title>Compact quartz room heater</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://himalelectronics.vercel.app/images/geyser-repair-service.webp</image:loc>
+      <image:title>Technician inspecting an open electric geyser</image:title>
     </image:image>
   </url>
 </urlset>

@@ -14,7 +14,8 @@ import {
   ShieldCheck,
   Droplets,
   Cpu,
-  Volume2
+  Volume2,
+  Flame
 } from 'lucide-react';
 import { siteConfig, getWhatsAppLink, siteAsset } from '@/data/siteConfig';
 import { products } from '@/data/products';
@@ -93,6 +94,12 @@ const services = [
     icon: Cpu,
     title: 'Consoles & gadgets repair',
     copy: 'Xbox, PlayStation, speakers, power banks, toys and almost anything electronic.'
+  },
+  {
+    href: '/winter-heating-repair',
+    icon: Flame,
+    title: 'Geyser & heater repair',
+    copy: 'Winter service: geysers, room heaters and heating appliances. Ask for an online estimate.'
   }
 ];
 

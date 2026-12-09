@@ -12,7 +12,8 @@ const clusters = [
   { id: 'mobile-phones', label: 'Phones' },
   { id: 'gadgets-accessories', label: 'Gadgets' },
   { id: 'smart-home', label: 'Smart home' },
-  { id: 'power-banks', label: 'Power banks' }
+  { id: 'power-banks', label: 'Power banks' },
+  { id: 'winter-heating', label: 'Winter heating' }
 ];
 
 export function BlogHub() {

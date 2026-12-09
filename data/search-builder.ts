@@ -1,6 +1,7 @@
 import { products } from '@/data/products';
 import { repairServices } from '@/data/repairs';
 import { gadgetRepairServices } from '@/data/gadgetRepairs';
+import { winterRepairServices } from '@/data/winterRepairs';
 import { blogTopics } from '@/data/blogs';
 import type { SearchItem } from '@/data/search-index';
 
@@ -8,6 +9,7 @@ const sitePages: SearchItem[] = [
   { title: 'Electronics repair near Itahari', href: '/electronics-repair', meta: 'Repair enquiries', keywords: 'electronics repair shop near me Itahari Morang Sunsari Dharan Biratnagar phone speaker TV toy laptop online estimate' },
   { title: 'Mobile phone repair', href: '/mobile-repair', meta: 'Phone repair', keywords: 'mobile phone repair screen battery charging port water damage software Itahari Morang' },
   { title: 'Gadget and console repair', href: '/gadget-repair', meta: 'Consoles and gadgets', keywords: 'Xbox PlayStation PS4 PS5 speaker power bank kids toy repair gaming console Itahari Morang Sunsari' },
+  { title: 'Winter heating repair', href: '/winter-heating-repair', meta: 'Geyser and heater repair', keywords: 'geyser repair water heater room heater heating appliance winter Nepal Itahari Morang Sunsari Dharan Biratnagar not heating leak thermostat element' },
   { title: 'All products', href: '/products', meta: 'Shop', keywords: 'products phones accessories power banks smart home earbuds chargers cables smartwatch shop Itahari' },
   { title: 'Smartphones', href: '/mobile-phones', meta: 'Phones', keywords: 'smartphone Samsung Redmi Apple iPhone Vivo Realme MDMS VAT bill' },
   { title: 'Chargers and cables', href: '/gadgets-accessories/chargers-cables', meta: 'Accessories', keywords: 'charger GaN 65W USB C cable fast charging braided' },
@@ -56,6 +58,20 @@ export function buildSearchIndex(): SearchItem[] {
       type: 'repair' as const,
       title: service.title,
       href: `/gadget-repair/${service.slug}`,
+      meta: service.turnaroundTime,
+      keywords: [
+        service.title,
+        service.slug,
+        service.shortDescription,
+        service.fullDescription.slice(0, 500),
+        service.commonSymptoms.join(' '),
+        service.supportedModels.join(' ')
+      ].join(' ').toLowerCase()
+    })),
+    ...winterRepairServices.map(service => ({
+      type: 'repair' as const,
+      title: service.title,
+      href: `/winter-heating-repair/${service.slug}`,
       meta: service.turnaroundTime,
       keywords: [
         service.title,

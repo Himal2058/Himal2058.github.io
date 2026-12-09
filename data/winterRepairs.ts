@@ -1,0 +1,184 @@
+export interface WinterRepairService {
+  id: string;
+  slug: string;
+  title: string;
+  h1: string;
+  seoTitle: string;
+  seoDescription: string;
+  shortDescription: string;
+  fullDescription: string;
+  estimatedPriceRange: string;
+  turnaroundTime: string;
+  commonSymptoms: string[];
+  diagnosticProcess: string[];
+  warrantyDetails: string;
+  supportedModels: string[];
+  faqs: { question: string; answer: string }[];
+  image: string;
+  gallery?: { src: string; alt: string; caption: string }[];
+}
+
+/**
+ * Seasonal heating repair enquiries. Nepal's winter brings geysers, room
+ * heaters and small heating appliances back into daily use, so these are kept
+ * separate from phone and gadget repairs for both readers and search engines.
+ */
+export const winterRepairServices: WinterRepairService[] = [
+  {
+    id: 'winter-geyser',
+    slug: 'geyser-repair',
+    title: 'Geyser Repair in Itahari, Morang & Sunsari',
+    h1: 'Geyser repair in Itahari, Morang and Sunsari',
+    seoTitle: 'Geyser Repair Itahari Nepal | Winter Service',
+    seoDescription: 'Geyser not heating, leaking or tripping? Himal Electronics assesses electric water heaters in Sundarharaincha, Morang near Itahari. Ask on WhatsApp first.',
+    shortDescription: 'Electric geyser and water heater enquiries: no hot water, slow heating, leaks, tripping and faulty thermostats.',
+    fullDescription: `When winter arrives in Morang and Sunsari, a geyser that worked last season often fails on the first cold morning. We take repair enquiries for electric storage water heaters at our workshop in Sundarharaincha-4, on the highway near Itahari. Message the brand, capacity and symptom before you travel so we can tell you whether we can assess it.
+
+The faults we are most often asked about are water that never gets hot, a unit that takes far too long to heat, water that is too hot or too cold, leaking from the tank or pipe joints, a breaker that trips, and a heater that makes noise. Some are thermostat or element faults; others are limescale, a worn seal or a supply problem.
+
+We check the power supply, thermostat, heating element, earthing and leaks before quoting anything. If a part is not available locally, we say so before ordering. Paid work starts only after you approve the estimate.`,
+    estimatedPriceRange: 'रू 800 to 6,000 (estimate only)',
+    turnaroundTime: 'Often same day for simple faults; 1–3 days if a part is ordered',
+    commonSymptoms: [
+      'Water stays cold or takes much longer than usual to heat',
+      'Water is too hot, too cold or temperature keeps changing',
+      'Water leaking from the tank, pipe or valve area',
+      'Breaker trips or the geyser cuts out during use',
+      'Rusty water, rumbling noise or a burnt smell'
+    ],
+    diagnosticProcess: [
+      'Check the socket, cable, breaker and earthing before opening the unit',
+      'Inspect the thermostat and heating element for continuity and signs of limescale',
+      'Look for leaks, corroded joints and a damaged anode or seal',
+      'Explain the fault, part cost and labour, then wait for your approval',
+      'Test heating and check for leaks again before handover'
+    ],
+    warrantyDetails: 'Depends on the part replaced and the fault found. The terms are written on the handover slip.',
+    supportedModels: ['Electric storage geysers', 'Instant water heaters', 'Wall-mounted water heaters', 'Popular Nepal-market brands'],
+    faqs: [
+      {
+        question: 'My geyser has power but the water stays cold. Can you check it?',
+        answer: 'Yes. Send the brand, capacity and a photo of the label on WhatsApp. We check the thermostat, element and supply before quoting a repair.'
+      },
+      {
+        question: 'Is it safe to keep using a geyser that leaks?',
+        answer: 'No. Switch it off and stop using it until the leak is inspected. Water near electrical parts is a safety risk.'
+      },
+      {
+        question: 'Do you repair geysers outside Itahari?',
+        answer: 'We take enquiries from Morang, Sunsari, Dharan and Biratnagar. Confirm availability and pickup or courier options before travelling.'
+      }
+    ],
+    image: '/images/geyser-repair-himal.webp',
+    gallery: [
+      { src: '/images/geyser-repair-service.webp', alt: 'Technician working on an open electric geyser', caption: 'Illustrative example of geyser internal inspection and repair work.' },
+      { src: '/images/geyser-repair-himal.webp', alt: 'Electric water heater being repaired at a service bench', caption: 'A wall-mounted electric water heater during inspection.' }
+    ]
+  },
+  {
+    id: 'winter-room-heater',
+    slug: 'room-heater-repair',
+    title: 'Room Heater Repair in Itahari, Morang & Sunsari',
+    h1: 'Room heater repair in Itahari, Morang and Sunsari',
+    seoTitle: 'Room Heater Repair Itahari Nepal | Winter Service',
+    seoDescription: 'Room heater not heating, smelling burnt or switching off? Himal Electronics checks heaters and blowers in Sundarharaincha, Morang near Itahari.',
+    shortDescription: 'Fan heaters, rod heaters and blower heaters: no heat, weak heat, burning smell, fan faults and switch problems.',
+    fullDescription: `Room heaters come out of storage every winter in eastern Nepal, and faults often appear on the first use. We take enquiries for fan heaters, quartz rod heaters, blower heaters and similar small room heaters at our Sundarharaincha workshop near Itahari.
+
+Common reports include a heater that switches on but blows cold air, weak or uneven heat, a burning smell, a fan that will not turn, a switch or knob that feels loose, and a unit that trips the breaker. Dust, a failed heating element, a stuck thermostat and damaged wiring are typical causes.
+
+Bring the model and a short note of what happens, or message us on WhatsApp first. We check the element, fan, thermostat and cord safely before giving a price, and we do not start paid work without your approval.`,
+    estimatedPriceRange: 'रू 500 to 3,500 (estimate only)',
+    turnaroundTime: 'Often same day for cleaning and simple part faults',
+    commonSymptoms: [
+      'Switches on but blows cold air or gives very little heat',
+      'Burning smell, smoke or a discoloured guard',
+      'Fan does not spin or makes a grinding noise',
+      'Thermostat cuts power too early or never cuts out',
+      'Loose switch, damaged cord or a plug that gets hot'
+    ],
+    diagnosticProcess: [
+      'Check the cord, plug, switch and household socket first',
+      'Inspect the heating element, reflector and thermostat for damage',
+      'Clean dust carefully and test the fan and airflow',
+      'Quote the repair only after the fault is identified',
+      'Run a short heat test and explain safe use before handover'
+    ],
+    warrantyDetails: 'Depends on the part replaced. Written details are provided on the handover slip.',
+    supportedModels: ['Fan heaters', 'Quartz and rod heaters', 'Blower heaters', 'Small portable room heaters'],
+    faqs: [
+      {
+        question: 'My heater smells burnt. Should I keep using it?',
+        answer: 'No. Switch it off and unplug it. A burning smell can mean dust burning off or an overheating element, and both need inspection.'
+      },
+      {
+        question: 'Can you repair a heater bought in India or online?',
+        answer: 'Send the model, voltage rating and a photo before you travel. We will tell you whether the part and voltage are suitable for use in Nepal.'
+      },
+      {
+        question: 'Do you clean heaters before winter?',
+        answer: 'Yes, we take enquiries for safe dust cleaning and function checks. We confirm the model and condition first.'
+      }
+    ],
+    image: '/images/heater-repair-service.webp',
+    gallery: [
+      { src: '/images/heater-repair-service.webp', alt: 'Portable room heater with reflector and grille', caption: 'Illustrative image of a common portable room heater.' },
+      { src: '/images/room-heater-repair.webp', alt: 'Compact quartz room heater', caption: 'Compact heaters are checked for element, fan and thermostat faults.' }
+    ]
+  },
+  {
+    id: 'winter-other-heating',
+    slug: 'other-heating-appliance-repair',
+    title: 'Other Heating Appliance Repair in Itahari',
+    h1: 'Other heating appliance repair in Itahari and Morang',
+    seoTitle: 'Heating Appliance Repair Itahari Nepal | Winter',
+    seoDescription: 'Immersion rods, electric kettles, heating pads and other heating appliances checked in Sundarharaincha, Morang near Itahari. Ask before you visit.',
+    shortDescription: 'Immersion rods, kettles, heating pads and other small heating appliances: power, element, thermostat and cord faults.',
+    fullDescription: `Not every winter heating problem is a geyser or a room heater. Customers around Itahari and Morang also ask us about immersion rods, electric kettles, heating pads, small convection heaters and other plug-in heating appliances.
+
+Typical faults are a appliance that does not heat, a loose or damaged cord, a thermostat that cuts out too soon, a burnt element, water that never boils, or a plug that becomes hot. Because these appliances carry both heat and mains power, we check the cord, earthing and element before testing anything else.
+
+Message us the appliance type, brand and fault on WhatsApp. We will tell you whether it can be assessed safely at the workshop, explain the likely approach and confirm the price before any paid work starts.`,
+    estimatedPriceRange: 'रू 500 to 5,000 (estimate only)',
+    turnaroundTime: 'Same day for many small appliances; parts may take 1–3 days',
+    commonSymptoms: [
+      'Appliance does not heat at all or heats unevenly',
+      'Plug, cord or switch becomes unusually hot',
+      'Thermostat cuts out too early or does not cut out',
+      'Water does not boil or takes far too long',
+      'Burning smell, sparks or visible damage to the element'
+    ],
+    diagnosticProcess: [
+      'Inspect the cord, plug, switch and earthing before powering the appliance',
+      'Test the element and thermostat with the correct meter range',
+      'Check for scale, moisture ingress and damaged insulation',
+      'Explain whether repair is sensible or replacement is safer',
+      'Test the repaired function briefly before handover'
+    ],
+    warrantyDetails: 'Depends on the part replaced and the appliance condition. Stated on the handover slip.',
+    supportedModels: ['Immersion rods', 'Electric kettles', 'Heating pads', 'Small convection heaters', 'Other plug-in heating appliances'],
+    faqs: [
+      {
+        question: 'Is it worth repairing a small heating appliance?',
+        answer: 'It depends on the fault and the price of a replacement. We check it first and tell you honestly when replacement is the safer or cheaper choice.'
+      },
+      {
+        question: 'Do you handle 220V appliances bought abroad?',
+        answer: 'Send the voltage rating and a photo first. We only assess appliances suitable for safe use on Nepal mains power.'
+      },
+      {
+        question: 'Can I bring the appliance without an appointment?',
+        answer: 'Please message first. Confirming the model and fault saves a trip and lets us tell you whether the part is available.'
+      }
+    ],
+    image: '/images/room-heater-repair.webp',
+    gallery: [
+      { src: '/images/room-heater-repair.webp', alt: 'Small electric heating appliance', caption: 'Illustrative image of a small portable heating appliance.' },
+      { src: '/images/geyser-repair-service.webp', alt: 'Technician repairing a heating appliance', caption: 'Heating appliances are checked for cord, element and thermostat faults.' }
+    ]
+  }
+];
+
+export function getWinterRepairBySlug(slug: string): WinterRepairService | undefined {
+  return winterRepairServices.find(service => service.slug === slug);
+}

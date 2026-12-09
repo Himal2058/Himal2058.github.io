@@ -3295,6 +3295,214 @@ AppleCare+ extends coverage beyond the standard one-year warranty and includes a
         answer: "No. Accidental damage like cracked screens is not covered under standard warranty. AppleCare+ covers accidental damage with a service fee."
       }
     ]
+  },
+
+  // CLUSTER: Winter Heating Repair
+  {
+    id: "winter-topic-1",
+    title: "Geyser Not Heating Water? Causes and Fixes in Nepal",
+    h1: "Geyser not heating water? What to check first",
+    slug: "geyser-not-heating-water-nepal",
+    cluster: "winter-heating",
+    primaryQuery: "geyser not heating water Nepal",
+    secondaryQueries: ["water heater not heating Itahari", "geyser thermostat fault Nepal", "geyser repair Morang"],
+    intent: "Problem-Solving",
+    targetAudience: "Households in Itahari, Morang and Sunsari whose electric geyser fails during winter.",
+    problemSolved: "Separates simple checks from element, thermostat and limescale faults that need a bench inspection.",
+    parentClusterUrl: "/winter-heating-repair",
+    relatedClusterSlugs: ["geyser-repair", "other-heating-appliance-repair"],
+    outline: [
+      "Start with power and the breaker",
+      "Check the thermostat setting",
+      "Limescale and slow heating",
+      "Leaks and rusty water",
+      "When to ask for a repair estimate"
+    ],
+    isPillar: true,
+    readTime: "6 min read",
+    publishedDate: "2026-12-09",
+    seoTitle: "Geyser Not Heating? Fixes in Nepal",
+    seoDescription: "Geyser not heating water in Nepal? Check power, thermostat, element and limescale before calling a repair shop. A practical guide for Itahari and Morang.",
+    image: "/images/geyser-repair-service.webp",
+    excerpt: "A cold shower on a winter morning usually has a simple explanation. Here is what to check before you pay for a repair.",
+    content: `## Start with power and the breaker
+
+Before assuming the heating element has failed, check the socket, cable and breaker. A geyser draws a lot of current, so a loose plug or a tripped breaker can look exactly like a dead heater. Plug another appliance into the same socket if you can, and reset the breaker once. If it trips again, stop and ask for help rather than forcing it.
+
+## Check the thermostat setting
+
+Many winter complaints are simply a thermostat that was turned down last summer. Turn the dial up slowly and wait. An electric storage geyser needs time to heat a full tank; a few minutes of running water will not feel hot. If the water becomes very hot very quickly, or stays cold no matter how long you wait, the thermostat may be faulty.
+
+## Limescale and slow heating
+
+Hard water leaves mineral scale on the element. The geyser still draws power, but heat does not reach the water efficiently. You may notice a longer wait for hot water, a rumbling noise, or rust-coloured water. This is a case where a technician should inspect the element and tank; opening a sealed unit at home is not worth the risk.
+
+## Leaks and rusty water
+
+Any leak from the tank or pipe joints needs attention immediately, especially when water is near electrical parts. Switch the unit off and do not use it until it has been checked. Rusty water can also point to a worn anode or corrosion inside the tank.
+
+## When to ask for a repair estimate
+
+Message the shop with the brand, capacity, age and exact symptom. A photo of the label and the pipe area helps confirm the model before you travel. In Itahari, Morang and Sunsari, Himal Electronics takes geyser repair enquiries and explains the part cost and labour after inspection, before any paid work starts.
+
+If the tank itself is badly corroded, replacement may be safer than repair. An honest answer is more useful than a temporary fix.`,
+    faqs: [
+      { question: "Why is my geyser water only mildly warm?", answer: "It can be a low thermostat setting, limescale on the element, or a failing thermostat. A technician can test the element and thermostat safely." },
+      { question: "Can I repair a leaking geyser myself?", answer: "No. Switch it off and stop using it. Water near electrical connections is dangerous and the joint or tank needs inspection." }
+    ]
+  },
+  {
+    id: "winter-topic-2",
+    title: "Room Heater Not Working? Winter Checks in Nepal",
+    h1: "Room heater not working? Checks before you call for repair",
+    slug: "room-heater-not-working-nepal",
+    cluster: "winter-heating",
+    primaryQuery: "room heater not working Nepal",
+    secondaryQueries: ["fan heater blowing cold air", "heater burning smell Nepal", "room heater repair Itahari"],
+    intent: "Problem-Solving",
+    targetAudience: "People using fan, rod and blower heaters in eastern Nepal during winter.",
+    problemSolved: "Explains dust, element, fan and thermostat faults and when a heater is unsafe to keep using.",
+    parentClusterUrl: "/winter-heating-repair",
+    relatedClusterSlugs: ["room-heater-repair", "winter-electronics-repair-checklist-itahari"],
+    outline: [
+      "Cold air from a running heater",
+      "Burning smell and dust",
+      "Fan and thermostat faults",
+      "Cord, plug and switch checks",
+      "When to book a repair"
+    ],
+    isPillar: false,
+    readTime: "5 min read",
+    publishedDate: "2026-12-09",
+    seoTitle: "Room Heater Not Working? Nepal Winter Guide",
+    seoDescription: "Room heater not working this winter in Nepal? Check cold air, burning smell, fan and thermostat faults, then ask for an estimate in Itahari.",
+    image: "/images/heater-repair-service.webp",
+    excerpt: "A heater that blows cold air or smells burnt is usually telling you something. Here is how to read the signs safely.",
+    content: `## Cold air from a running heater
+
+If the fan spins but the air stays cold, the heating element or its power circuit may have failed. Some heaters have two element settings; try the second setting before assuming the worst. If neither setting produces heat, the appliance needs testing with a meter.
+
+## Burning smell and dust
+
+A heater stored through the monsoon collects dust. On first use, that dust can burn off and smell odd for a few minutes. A persistent burning smell, smoke or a discoloured guard is different: unplug it immediately. Dust near a hot element is also a fire risk, so careful cleaning is worthwhile before winter use.
+
+## Fan and thermostat faults
+
+A fan that does not spin will overheat the element. A thermostat that cuts power too early gives weak heat; one that never cuts out can overheat. Both are bench jobs rather than home experiments.
+
+## Cord, plug and switch checks
+
+A hot plug, loose switch or frayed cord is a clear stop-use sign. These parts carry the full heater current and are inexpensive compared with the risk of a burnt connection.
+
+## When to book a repair
+
+Send the heater type, brand and symptom before visiting a workshop. In Itahari and Morang, Himal Electronics checks the element, fan, thermostat and cord before quoting a repair. If the appliance is old or the part is unavailable, we will say so plainly.`,
+    faqs: [
+      { question: "Why does my heater smell burnt?", answer: "Light dust burn-off can clear in minutes. A continuing smell, smoke or discolouration means stop using it and have it inspected." },
+      { question: "Can a fan heater be repaired?", answer: "Often yes. Element, fan, switch and thermostat faults are commonly repairable, but the shop should test it before quoting." }
+    ]
+  },
+  {
+    id: "winter-topic-3",
+    title: "Electric Water Heater Safety in Winter Nepal",
+    h1: "Electric water heater safety tips for winter in Nepal",
+    slug: "electric-water-heater-safety-nepal",
+    cluster: "winter-heating",
+    primaryQuery: "electric water heater safety Nepal",
+    secondaryQueries: ["geyser safety tips winter", "water heater earthing Nepal", "geyser leakage danger Itahari"],
+    intent: "Informational",
+    targetAudience: "Families using electric geysers and water heaters during Nepal's winter.",
+    problemSolved: "Gives practical safety checks without encouraging unsafe do-it-yourself electrical work.",
+    parentClusterUrl: "/winter-heating-repair",
+    relatedClusterSlugs: ["geyser-repair", "geyser-not-heating-water-nepal"],
+    outline: [
+      "Use a proper socket and earthing",
+      "Check the cord and plug",
+      "Never ignore leaks",
+      "Scale and water quality",
+      "When to call a technician"
+    ],
+    isPillar: false,
+    readTime: "5 min read",
+    publishedDate: "2026-12-09",
+    seoTitle: "Electric Water Heater Safety Nepal | Winter",
+    seoDescription: "Electric water heater safety for Nepal's winter: earthing, plugs, leaks and limescale checks. Practical advice from a repair workshop near Itahari.",
+    image: "/images/geyser-repair-himal.webp",
+    excerpt: "A few winter safety habits make electric water heaters safer for the whole family.",
+    content: `## Use a proper socket and earthing
+
+An electric geyser should be plugged into a correctly earthed socket with the right rating. Avoid extension boards and loose adapters. If you feel a tingling sensation when touching the tap or the shell, stop using it and have the earthing checked.
+
+## Check the cord and plug
+
+Heat at the plug, a frayed cord or a switch that clicks loosely are warning signs. These are inexpensive parts but they carry high current, so replacement should be done properly rather than taped over.
+
+## Never ignore leaks
+
+Water and mains electricity are a dangerous combination. Even a small leak from a pipe joint should be inspected. Switch the unit off before looking at the connections.
+
+## Scale and water quality
+
+In areas with hard water, limescale shortens element life and raises running costs. If heating has become slow, ask for an element check rather than turning the thermostat to maximum.
+
+## When to call a technician
+
+Call a repair shop if the breaker trips, the water is discoloured, the unit leaks, or heating suddenly changes. Himal Electronics in Sundarharaincha takes geyser repair enquiries from Itahari, Morang and Sunsari and explains the estimate after inspection.`,
+    faqs: [
+      { question: "Can I use an extension cord with a geyser?", answer: "It is not recommended. Geysers draw high current and should use a properly rated, earthed socket." },
+      { question: "What should I do if the tap water gives a small shock?", answer: "Stop using the heater and get the earthing and circuit checked immediately. Do not touch the unit while it is powered." }
+    ]
+  },
+  {
+    id: "winter-topic-4",
+    title: "Winter Electronics Repair Checklist for Itahari",
+    h1: "Winter electronics repair checklist for Itahari households",
+    slug: "winter-electronics-repair-checklist-itahari",
+    cluster: "winter-heating",
+    primaryQuery: "winter electronics repair Itahari",
+    secondaryQueries: ["geyser repair Itahari", "heater repair Morang", "winter appliance check Nepal"],
+    intent: "Informational",
+    targetAudience: "Households around Itahari, Morang and Sunsari preparing heaters and electronics for winter.",
+    problemSolved: "A short pre-winter checklist that helps people spot faults early and prepare useful information for a repair enquiry.",
+    parentClusterUrl: "/winter-heating-repair",
+    relatedClusterSlugs: ["geyser-repair", "room-heater-repair", "other-heating-appliance-repair"],
+    outline: [
+      "Check heating appliances before the first cold night",
+      "Look at cords, plugs and sockets",
+      "Clean dust carefully",
+      "Test slowly and watch for warning signs",
+      "What to send in a repair enquiry"
+    ],
+    isPillar: false,
+    readTime: "4 min read",
+    publishedDate: "2026-12-09",
+    seoTitle: "Winter Electronics Checklist Itahari | Himal",
+    seoDescription: "Pre-winter electronics checklist for Itahari and Morang: geysers, room heaters, cords and dust checks, plus what to send when asking for a repair.",
+    image: "/images/room-heater-repair.webp",
+    excerpt: "Ten minutes of checks now can prevent a cold morning scramble or an unsafe appliance.",
+    content: `## Check heating appliances before the first cold night
+
+Take geysers, room heaters and immersion rods out of storage early. Test each one for a short period in a safe place, with a working socket and away from curtains or bedding.
+
+## Look at cords, plugs and sockets
+
+A hot plug, cracked insulation or a loose switch is a stop-use sign. Replace damaged leads properly rather than taping them. Avoid running several heaters from one extension board.
+
+## Clean dust carefully
+
+Dust from months in storage can burn when a heater warms up. Wipe the outside and follow the manufacturer's guidance for grilles and filters. Do not open a sealed geyser tank at home.
+
+## Test slowly and watch for warning signs
+
+Weak heat, strange smells, rusty water, a tripping breaker or a noisy fan are worth investigating before heavy use. The earlier you notice them, the easier the repair usually is.
+
+## What to send in a repair enquiry
+
+Send the appliance type, brand, model, symptom, your town and one clear photo of the label or fault. Himal Electronics in Sundarharaincha confirms availability and gives an estimate after inspection, before paid work begins.`,
+    faqs: [
+      { question: "When should I test winter appliances?", answer: "Test them in autumn or early winter, before the first cold night, so there is time to arrange a repair." },
+      { question: "Do you take enquiries from Dharan and Biratnagar?", answer: "Yes. Message the appliance and fault first so the shop can confirm service and courier or pickup options." }
+    ]
   }
 ];
 export function getBlogBySlug(slug: string): BlogPost | undefined {

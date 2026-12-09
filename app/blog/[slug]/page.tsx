@@ -30,7 +30,8 @@ const clusterNames: Record<string, string> = {
   'mobile-phones': 'Smartphones',
   'gadgets-accessories': 'Gadgets & accessories',
   'smart-home': 'Smart home',
-  'power-banks': 'Power banks'
+  'power-banks': 'Power banks',
+  'winter-heating': 'Winter heating repair'
 };
 
 export async function generateStaticParams() {

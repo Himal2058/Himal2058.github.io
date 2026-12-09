@@ -68,6 +68,26 @@ const guideMap: Record<string, string[]> = {
     'repair-vs-replace-smartphone-guide',
     'what-to-check-before-giving-phone-for-repair'
   ],
+  '/winter-heating-repair': [
+    'geyser-not-heating-water-nepal',
+    'room-heater-not-working-nepal',
+    'winter-electronics-repair-checklist-itahari'
+  ],
+  '/winter-heating-repair/geyser-repair': [
+    'geyser-not-heating-water-nepal',
+    'electric-water-heater-safety-nepal',
+    'winter-electronics-repair-checklist-itahari'
+  ],
+  '/winter-heating-repair/room-heater-repair': [
+    'room-heater-not-working-nepal',
+    'winter-electronics-repair-checklist-itahari',
+    'electric-water-heater-safety-nepal'
+  ],
+  '/winter-heating-repair/other-heating-appliance-repair': [
+    'winter-electronics-repair-checklist-itahari',
+    'electric-water-heater-safety-nepal',
+    'room-heater-not-working-nepal'
+  ],
   '/products': [
     'choose-smartphone-everyday-use-nepal',
     'how-to-choose-power-bank-nepal',

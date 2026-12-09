@@ -20,6 +20,10 @@
 - [Power bank repair](https://himalelectronics.vercel.app/gadget-repair/power-bank-repair): power banks that will not charge, hold little capacity or have port and cell faults.
 - [Kids toy repair](https://himalelectronics.vercel.app/gadget-repair/toy-repair): electronic toys, remote cars and learning kits — battery contacts, switches, motors and wiring.
 - [Almost anything electronic](https://himalelectronics.vercel.app/gadget-repair/almost-anything-electronic-repair): send the device type and fault for an honest assessment of almost any small electronic device.
+- [Winter heating repair](https://himalelectronics.vercel.app/winter-heating-repair): winter hub for geyser, room heater and other heating appliance repair enquiries in Itahari, Morang and Sunsari. Ask for an online estimate before visiting.
+- [Geyser repair](https://himalelectronics.vercel.app/winter-heating-repair/geyser-repair): electric water heaters that do not heat, leak, trip the breaker or have thermostat and element faults.
+- [Room heater repair](https://himalelectronics.vercel.app/winter-heating-repair/room-heater-repair): fan, rod and blower heaters with no heat, weak heat, burning smell, fan or thermostat faults.
+- [Other heating appliance repair](https://himalelectronics.vercel.app/winter-heating-repair/other-heating-appliance-repair): immersion rods, kettles, heating pads and other plug-in heating appliances.
 - [Electronics repair](https://himalelectronics.vercel.app/electronics-repair): electronics repair shop near Itahari in Sundarharaincha, Morang. Phones, audio devices, small gadgets, TVs and home electronics. Customers can get an online estimate on WhatsApp before visiting; price is confirmed after bench inspection and before paid work starts.
 - [Mobile repair](https://himalelectronics.vercel.app/mobile-repair): phone repair services and what to expect at the workshop.
 - [Screen replacement](https://himalelectronics.vercel.app/mobile-repair/screen-replacement): cracked glass and failed display repair.
@@ -41,6 +45,10 @@
 ## Guides
 
 - [Repair and product guides](https://himalelectronics.vercel.app/blog): practical articles about phone faults, batteries, charging, screens and buying electronics.
+- [Geyser not heating water](https://himalelectronics.vercel.app/blog/geyser-not-heating-water-nepal): power, thermostat, element and limescale checks for Nepal's winter.
+- [Room heater not working](https://himalelectronics.vercel.app/blog/room-heater-not-working-nepal): cold air, burning smell, fan and thermostat checks.
+- [Electric water heater safety](https://himalelectronics.vercel.app/blog/electric-water-heater-safety-nepal): earthing, plugs, leaks and limescale safety advice.
+- [Winter electronics checklist](https://himalelectronics.vercel.app/blog/winter-electronics-repair-checklist-itahari): pre-winter checks for Itahari and Morang households.
 
 ## Shop information
 

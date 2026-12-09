@@ -3,6 +3,7 @@ import React from 'react';
 import Link from 'next/link';
 import { MessageSquare, Phone, ArrowLeft, ArrowRight, MapPin, ShieldCheck } from 'lucide-react';
 import { GadgetRepairService } from '@/data/gadgetRepairs';
+import { WinterRepairService } from '@/data/winterRepairs';
 import { siteConfig, getWhatsAppLink } from '@/data/siteConfig';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { FAQAccordion } from '@/components/FAQAccordion';
@@ -12,10 +13,18 @@ import { RelatedGuides } from '@/components/RelatedGuides';
 import { guidesForPath } from '@/data/relatedGuides';
 
 interface Props {
-  service: GadgetRepairService;
+  service: GadgetRepairService | WinterRepairService;
+  hubHref?: string;
+  hubLabel?: string;
+  eyebrow?: string;
 }
 
-export function GadgetRepairDetailView({ service }: Props) {
+export function GadgetRepairDetailView({
+  service,
+  hubHref = '/gadget-repair',
+  hubLabel = 'Gadget and console repair',
+  eyebrow = 'Gadget and console repair · Koshi Province'
+}: Props) {
   const whatsappMessage = `Hello Himal Product & Services, I would like to ask about ${service.title}.
 - My device: ___
 - Fault: ___
@@ -28,7 +37,7 @@ Please confirm whether you can assess it and the estimated cost.`;
         data={getServiceSchema({
           title: service.title,
           description: service.shortDescription,
-          url: `/gadget-repair/${service.slug}`,
+          url: `${hubHref}/${service.slug}`,
           priceRange: service.estimatedPriceRange
         })}
       />
@@ -38,8 +47,8 @@ Please confirm whether you can assess it and the estimated cost.`;
         <Breadcrumbs
           items={[
             { name: 'Electronics repair', url: '/electronics-repair' },
-            { name: 'Gadget and console repair', url: '/gadget-repair' },
-            { name: service.title, url: `/gadget-repair/${service.slug}` }
+            { name: hubLabel, url: hubHref },
+            { name: service.title, url: `${hubHref}/${service.slug}` }
           ]}
         />
       </div>
@@ -61,7 +70,7 @@ Please confirm whether you can assess it and the estimated cost.`;
       {/* Intro */}
       <section className="container-page pt-8">
         <div className="max-w-3xl">
-          <p className="eyebrow">Gadget and console repair · Koshi Province</p>
+          <p className="eyebrow">{eyebrow}</p>
           <h1 className="display-1 mt-2">{service.h1}</h1>
           <p className="lede mt-3">{service.shortDescription}</p>
           <p className="mt-3 flex flex-wrap items-center gap-x-5 gap-y-2 text-sm text-muted">
@@ -176,14 +185,14 @@ Please confirm whether you can assess it and the estimated cost.`;
         )}
 
         <RelatedGuides
-          slugs={guidesForPath(`/gadget-repair/${service.slug}`)}
+          slugs={guidesForPath(`${hubHref}/${service.slug}`)}
           heading={`Guides about ${service.title.toLowerCase()}`}
         />
 
         <div className="mt-8 flex flex-col gap-3 border-t border-line pt-5 text-sm sm:flex-row sm:items-center sm:justify-between">
-          <Link href="/gadget-repair" className="inline-flex items-center gap-1.5 text-muted hover:text-brand-700 hover:underline">
+          <Link href={hubHref} className="inline-flex items-center gap-1.5 text-muted hover:text-brand-700 hover:underline">
             <ArrowLeft className="size-4" aria-hidden="true" />
-            <span>All gadget and console repairs</span>
+            <span>All {hubLabel.toLowerCase()}</span>
           </Link>
           <Link href="/electronics-repair" className="inline-flex items-center gap-1.5 text-brand-700 hover:underline hover:underline-offset-2">
             <span>All electronics repair enquiries</span>

@@ -61,7 +61,11 @@ function generateImageSitemap() {
     ['/images/himal-service-counter-handover-poster.webp', 'Illustrative product handover at a service counter'],
     ['/images/himal-repair-bench-tools-poster.webp', 'Illustrative phone and tools on a repair bench'],
     ['/images/himal-cracked-screen-repair-poster.webp', 'Illustrative cracked phone screen repair'],
-    ['/images/himal-electronics-store-tour-poster.webp', 'Himal Electronics storefront in Sundarharaincha, Morang']
+    ['/images/himal-electronics-store-tour-poster.webp', 'Himal Electronics storefront in Sundarharaincha, Morang'],
+    ['/images/geyser-repair-service.webp', 'Technician inspecting an open electric geyser'],
+    ['/images/geyser-repair-himal.webp', 'Electric water heater being repaired at a workshop'],
+    ['/images/heater-repair-service.webp', 'Portable room heater with reflector and guard'],
+    ['/images/room-heater-repair.webp', 'Compact quartz room heater']
   ]) photoTitles.set(src, title);
 
   const allGadgetImages = gadgetServices.flatMap(g => [g.image, ...g.gallery.map(p => p.src)]);
@@ -108,6 +112,31 @@ function generateImageSitemap() {
       loc: '/mobile-repair/screen-replacement',
       images: ['/images/himal-cracked-screen-repair-poster.webp'],
       title: 'phone screen replacement'
+    },
+    {
+      loc: '/winter-heating-repair',
+      images: [
+        '/images/geyser-repair-himal.webp',
+        '/images/geyser-repair-service.webp',
+        '/images/heater-repair-service.webp',
+        '/images/room-heater-repair.webp'
+      ],
+      title: 'winter heating repair Itahari'
+    },
+    {
+      loc: '/winter-heating-repair/geyser-repair',
+      images: ['/images/geyser-repair-himal.webp', '/images/geyser-repair-service.webp'],
+      title: 'geyser repair Itahari'
+    },
+    {
+      loc: '/winter-heating-repair/room-heater-repair',
+      images: ['/images/heater-repair-service.webp', '/images/room-heater-repair.webp'],
+      title: 'room heater repair Itahari'
+    },
+    {
+      loc: '/winter-heating-repair/other-heating-appliance-repair',
+      images: ['/images/room-heater-repair.webp', '/images/geyser-repair-service.webp'],
+      title: 'heating appliance repair Itahari'
     }
   ];
 

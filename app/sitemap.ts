@@ -4,6 +4,7 @@ import { products } from '@/data/products';
 import { getProductContent } from '@/data/productContent';
 import { repairServices } from '@/data/repairs';
 import { gadgetRepairServices } from '@/data/gadgetRepairs';
+import { winterRepairServices } from '@/data/winterRepairs';
 import { blogTopics } from '@/data/blogs';
 import { serviceLocations } from '@/data/locations';
 
@@ -12,7 +13,7 @@ export const dynamic = 'force-static';
 // Real content revision date used for pages that are updated as a group. It is
 // intentionally fixed rather than `new Date()` so the sitemap does not claim
 // every URL changed on every deploy.
-const CONTENT_UPDATED = new Date('2026-12-05');
+const CONTENT_UPDATED = new Date('2026-12-09');
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = siteConfig.siteUrl;
@@ -23,6 +24,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/mobile-repair',
     '/electronics-repair',
     '/gadget-repair',
+    '/winter-heating-repair',
     '/electronic-device-repair-itahari',
     '/computer-robotics-services',
     '/mobile-phone-comparison-nepal',
@@ -64,6 +66,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // 2b. Gadget and console repair services
   const gadgetRoutes = gadgetRepairServices.map(service => ({
     url: `${baseUrl}/gadget-repair/${service.slug}`,
+    lastModified: CONTENT_UPDATED,
+    changeFrequency: 'weekly' as const,
+    priority: 0.85
+  }));
+
+  // 2c. Winter heating repair services
+  const winterRoutes = winterRepairServices.map(service => ({
+    url: `${baseUrl}/winter-heating-repair/${service.slug}`,
     lastModified: CONTENT_UPDATED,
     changeFrequency: 'weekly' as const,
     priority: 0.85
@@ -115,6 +125,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...staticRoutes,
     ...repairRoutes,
     ...gadgetRoutes,
+    ...winterRoutes,
     ...subcategoryRoutes,
     ...productRoutes,
     ...blogRoutes,
