@@ -1,6 +1,7 @@
 import { gadgetRepairPosts } from './blogs-gadget-repair';
 import { localRepairPosts } from './blogs-local-repair';
 import { broadTopicPosts } from './blogs-broad-topics';
+import { searchQueryPosts } from './blogs-search-queries';
 
 export interface BlogPost {
   id: string;
@@ -517,6 +518,10 @@ If your phone used to fast charge and now only trickle-charges, the port or its 
     `,
     faqs: [
       {
+        question: "How do I know if my charging port is damaged?",
+        answer: "Common signs: the phone charges only when the cable is held at an angle, the cable feels loose, charging is very slow, or the phone does not detect the charger at all. Try a different cable and charger first, and clean the port gently before assuming it is damaged."
+      },
+      {
         question: "Can dirt in my charging port cause it to stop charging?",
         answer: "Very often. Pocket lint packs at the base of the port and stops the cable clicking in. We can clean it safely in about ten minutes."
       }
@@ -689,6 +694,10 @@ The system itself takes 15 to 22GB before you install anything. A 50MP photo is 
 The type of storage matters too. UFS 3.1 is noticeably faster than UFS 2.2, and eMMC is the slowest of the three. A phone with 8GB RAM and slow eMMC storage can still feel sluggish.
     `,
     faqs: [
+      {
+        question: "How much RAM and storage is good for a phone?",
+        answer: "For most people in Nepal, a phone with 6GB to 8GB of RAM and 128GB of storage is a comfortable balance. Choose more storage if you shoot lots of video or keep many apps, and more RAM if you game or multitask heavily."
+      },
       {
         question: "Does more RAM improve battery life?",
         answer: "Adequate RAM prevents the operating system from constantly killing and restarting apps from scratch, which actually saves battery power compared to an under-equipped 4GB device."
@@ -1078,6 +1087,14 @@ For most people, yes. A healthy 5,000mAh phone with a mid-range chip and a 6.5-i
 If you routinely finish the day below 20%, carry a small power bank instead of buying a heavier phone. A 10,000mAh pack adds two charges and weighs far less than upgrading to a 7,000mAh handset.
     `,
     faqs: [
+      {
+        question: "What does battery mAh mean?",
+        answer: "mAh is milliampere-hour, a measure of how much charge the battery stores. More mAh means more stored energy, but real hours of use depend on how much current the phone draws. See our guide to how many hours 5000, 6000 and 6500 mAh batteries last."
+      },
+      {
+        question: "How many hours does a 6500mAh battery last?",
+        answer: "Divide the capacity by the phone's average current draw. At 600 mA that is about 10 hours, at 1,500 mA under heavy use about 4 hours. Real results vary by phone, screen and battery age."
+      },
       {
         question: "What is the average smartphone battery capacity?",
         answer: "Most smartphones sold in 2026 have between 4,800mAh and 5,200mAh. Budget phones often reach 5,000mAh to 6,000mAh, while thin flagships stay around 4,000mAh to 5,000mAh."
@@ -2527,6 +2544,14 @@ If a box says 50,000mAh for रू 1,000, the number is made up. The bank will b
     `,
     faqs: [
       {
+        question: "Does mAh matter in a power bank?",
+        answer: "Yes, it sets how much energy the power bank holds, but you never get the full number out because of conversion losses. A 10,000mAh power bank usually gives a 5,000mAh phone roughly one full charge, not two."
+      },
+      {
+        question: "What is power bank mAh?",
+        answer: "It is the capacity of the internal battery, measured in milliampere-hours. Compare it with your phone battery to estimate how many charges you get."
+      },
+      {
         question: "Does a 50,000mAh power bank for रू 1,000 exist?",
         answer: "No. That claim is invented. Stick to known brands with realistic capacity ratings."
       }
@@ -3511,7 +3536,8 @@ Send the appliance type, brand, model, symptom, your town and one clear photo of
   // CLUSTER: Gadget, console, laptop and TV repair
   ...gadgetRepairPosts,
   ...localRepairPosts,
-  ...broadTopicPosts
+  ...broadTopicPosts,
+  ...searchQueryPosts
 ];
 export function getBlogBySlug(slug: string): BlogPost | undefined {
   return blogTopics.find(b => b.slug === slug);
