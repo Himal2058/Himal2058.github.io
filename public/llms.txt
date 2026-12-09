@@ -49,6 +49,21 @@
 - [Room heater not working](https://himalelectronics.vercel.app/blog/room-heater-not-working-nepal): cold air, burning smell, fan and thermostat checks.
 - [Electric water heater safety](https://himalelectronics.vercel.app/blog/electric-water-heater-safety-nepal): earthing, plugs, leaks and limescale safety advice.
 - [Winter electronics checklist](https://himalelectronics.vercel.app/blog/winter-electronics-repair-checklist-itahari): pre-winter checks for Itahari and Morang households.
+- [PS4 or PS5 no display](https://himalelectronics.vercel.app/blog/ps4-ps5-no-display-hdmi-repair-nepal): cable, TV and Safe Mode checks, and when a PlayStation HDMI port repair is needed.
+- [Xbox won't turn on](https://himalelectronics.vercel.app/blog/xbox-wont-turn-on-fix-nepal): power cycle, socket, power supply and overheating checks for Series S, Series X and Xbox One.
+- [Bluetooth speaker not charging or no sound](https://himalelectronics.vercel.app/blog/bluetooth-speaker-not-charging-repair-nepal): JBL and Marshall charging port, battery, driver and pairing faults.
+- [Laptop not charging or not turning on](https://himalelectronics.vercel.app/blog/laptop-not-charging-or-turning-on-nepal): adapter, battery, DC jack and black-screen checks.
+- [TV has sound but no picture](https://himalelectronics.vercel.app/blog/tv-sound-but-no-picture-repair-nepal): the torch test for LED backlight faults, plus power board and panel faults.
+- [Electronic toy or RC car not working](https://himalelectronics.vercel.app/blog/electronic-toy-rc-car-repair-nepal): batteries, corroded contacts, switches, pairing and motors.
+
+## How a repair works
+
+1. The customer sends the device type, brand, model and fault on WhatsApp (+977 9807391472) or brings it to the workshop.
+2. The technician diagnoses the fault and explains the repair options, price and timing.
+3. The customer approves or declines before any paid work starts.
+4. The repair is completed, the affected function is tested with the customer, and any warranty is explained.
+
+The workshop does board-level work (micro-soldering, charging ports, HDMI ports, power boards), battery replacement, screen replacement and internal cleaning. Real photos of past jobs are on the homepage.
 
 ## Shop information
 
