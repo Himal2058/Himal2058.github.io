@@ -27,7 +27,7 @@ export const serviceLocations: ServiceLocation[] = [
     travelTime: "Same day delivery",
     heroTitle: "Repairs and electronics for Itahari",
     seoTitle: "Phone Repair in Itahari | Screen & Battery",
-    seoDescription: "Phone and electronics repair 10 minutes from Itahari Chowk. Screen and battery work in 45–90 minutes, MDMS-registered phones, and a price agreed",
+    seoDescription: "Phone and electronics repair 10 minutes from Itahari Chowk. Screen and battery work in 45–90 minutes, MDMS phones, price agreed first.",
     description:
       "We are ten minutes east of Itahari Chowk on the highway. People come from the college area and the wards around the main junction for screen and battery work, phones, and small smart home devices.",
     localLandmarks: [
@@ -67,7 +67,7 @@ export const serviceLocations: ServiceLocation[] = [
     travelTime: "Walk in",
     heroTitle: "The shop in Sundarharaincha-4",
     seoTitle: "Electronics Shop in Sundarharaincha, Morang",
-    seoDescription: "Visit our electronics shop and repair workshop in Sundarharaincha-4, Morang. Phone screens, batteries, gadgets and smart home devices, with parking",
+    seoDescription: "Visit our electronics shop and repair workshop in Sundarharaincha-4, Morang. Phones, batteries, gadgets and smart home devices, with highway parking.",
     description:
       "This is the actual storefront and workshop. Opened in 2022, it has the repair bench at the back and the product shelves at the front. Walk in during shop hours.",
     localLandmarks: [
@@ -130,7 +130,7 @@ export const serviceLocations: ServiceLocation[] = [
     travelTime: "4 to 6 hours",
     heroTitle: "Repairs and electronics for Biratnagar",
     seoTitle: "Phone Repair in Biratnagar | Screen & Battery",
-    seoDescription: "Electronics and phone repair for Biratnagar. Screen, battery and charging repairs, MDMS-registered devices, and delivery or courier arranged after",
+    seoDescription: "Electronics and phone repair for Biratnagar. Screen, battery and charging work, MDMS phones, and courier arranged after confirmation.",
     description:
       "Biratnagar is the commercial centre of Koshi. We deliver there twice a day and take in iPhone and flagship Android work that smaller counters send on to us.",
     localLandmarks: ["Traffic Chowk", "Hospital Chowk", "Tinkuna and Rani", "Airport Road"],

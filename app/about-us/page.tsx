@@ -11,7 +11,7 @@ import { canonicalMetadata } from '@/lib/seo';
 export const metadata = {
   title: 'About Himal Product & Services | Itahari Repair Shop',
   description:
-    'Independent repair workshop in Sundarharaincha-4, Morang. Open since 2022, serving Itahari, Dharan and Biratnagar with MDMS phones, VAT bills and',
+    'Independent repair workshop in Sundarharaincha-4, Morang since 2022, serving Itahari, Dharan and Biratnagar with MDMS phones and VAT bills.',
   ...canonicalMetadata('/about-us'),
 };
 

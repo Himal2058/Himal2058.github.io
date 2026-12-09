@@ -7,12 +7,13 @@ import { CtaBand } from '@/components/CtaBand';
 import { ScrollAutoplayVideo } from '@/components/ScrollAutoplayVideo';
 import { RelatedGuides } from '@/components/RelatedGuides';
 import { guidesForPath } from '@/data/relatedGuides';
+import { canonicalMetadata } from '@/lib/seo';
 
 export const metadata = {
   title: 'Electronics Shop Itahari Nepal',
   description:
-    'Shop electronics and mobile accessories at Himal Product and Services near Itahari: smartphones, earbuds, chargers, smart-home devices and power',
-  alternates: { canonical: 'https://himalelectronics.vercel.app/products' }
+    'Shop electronics and mobile accessories near Itahari: smartphones, earbuds, chargers, smart-home devices and power banks. Confirm stock and price.',
+  ...canonicalMetadata('/products')
 };
 
 const productCollections = [

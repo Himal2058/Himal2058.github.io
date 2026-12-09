@@ -8,7 +8,7 @@ import { canonicalMetadata } from '@/lib/seo';
 
 export const metadata = {
   title: 'Laptop Repair Morang Nepal',
-  description: 'Looking for laptop or computer repair near Itahari? Ask Himal in Sundarharaincha, Morang about laptop and PC faults, setup, coding help and robotics',
+  description: 'Laptop and computer repair near Itahari: faults, setup, coding and robotics projects in Sundarharaincha, Morang. Confirm availability first.',
   ...canonicalMetadata('/computer-robotics-services')
 };
 

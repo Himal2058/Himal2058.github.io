@@ -10,7 +10,7 @@ import { canonicalMetadata } from '@/lib/seo';
 
 export const metadata = {
   title: 'Gadget & Console Repair in Itahari | Xbox, PS4, PS5',
-  description: 'Xbox, PS4 and PS5 repair, speaker, power bank, kids toy and almost-any-device repair enquiries in Itahari, Morang and Sunsari. Ask Himal Electronics',
+  description: 'Xbox, PS4 and PS5 repair, speaker, power bank, toy and gadget enquiries in Itahari, Morang and Sunsari. Ask Himal before you travel.',
   ...canonicalMetadata('/gadget-repair')
 };
 

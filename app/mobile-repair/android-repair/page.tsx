@@ -5,7 +5,7 @@ import { notFound } from 'next/navigation';
 
 export const metadata = {
   title: 'Android Phone Repair Near Itahari | Samsung & Redmi',
-  description: 'Ask about Android phone repair near Itahari for Samsung, Redmi, Xiaomi, Realme, Vivo and OnePlus models. Parts, repair options and applicable',
+  description: 'Android phone repair near Itahari for Samsung, Redmi, Xiaomi, Realme, Vivo and OnePlus. Parts and warranty confirmed first.',
   alternates: { canonical: 'https://himalelectronics.vercel.app/mobile-repair/android-repair' }
 };
 

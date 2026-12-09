@@ -30,7 +30,7 @@ export const gadgetRepairServices: GadgetRepairService[] = [
     title: 'Xbox Repair in Itahari, Morang & Sunsari',
     h1: 'Xbox repair in Itahari, Morang and Sunsari',
     seoTitle: 'Xbox Repair in Itahari | Morang & Sunsari',
-    seoDescription: 'Xbox One and Series X/S repair enquiries in Itahari, Morang and Sunsari. HDMI, power, disc drive, overheating and controller faults assessed at',
+    seoDescription: 'Xbox One and Series X/S repair enquiries in Itahari, Morang and Sunsari. HDMI, power, disc, overheating and controller faults checked.',
     shortDescription: 'Xbox One and Series X/S enquiries: no power, HDMI failure, disc drive faults, overheating and controller problems.',
     fullDescription: `Xbox owners in Morang and Sunsari have contacted our shop about console faults, including Xbox One and Series X/S units. We assess the console at our workshop in Sundarharaincha-4, on the highway between Itahari and Biratnagar, and explain what we find before any work starts.
 
@@ -138,7 +138,7 @@ Our approach is straightforward: a bench check, a price you approve, and a teste
     title: 'Speaker & Audio Repair in Itahari',
     h1: 'Speaker and audio repair in Itahari and Morang',
     seoTitle: 'Speaker Repair in Itahari | Bluetooth & Home Audio',
-    seoDescription: 'Bluetooth speaker, soundbar and home audio repair enquiries in Itahari and Morang. No power, no sound, distortio,n charging and pairing faults',
+    seoDescription: 'Bluetooth speaker, soundbar and home audio repair in Itahari and Morang. No power, no sound, distortion or pairing faults assessed.',
     shortDescription: 'Bluetooth speakers, soundbars and audio systems: no power, no sound, distortion, pairing and charging faults.',
     fullDescription: `Speakers and audio gear are among the most common non-phone devices brought to our workshop in Sundarharaincha. We take enquiries about Bluetooth speakers, home audio systems, soundbars and wired speakers from Itahari, Morang, Dharan and Biratnagar.
 
@@ -285,7 +285,7 @@ Every repaired toy is tested before you collect it, and we explain what was done
     title: 'Almost Any Electronic Device Repair',
     h1: 'Almost any electronic device repair in Itahari',
     seoTitle: 'Electronic Device Repair Itahari',
-    seoDescription: 'Not sure if it can be fixed? Himal Electronics in Sundarharaincha assesses almost any small electronic device. Send the model and fault for an honest',
+    seoDescription: 'Not sure it can be fixed? Himal Electronics in Sundarharaincha assesses small electronic devices. Send the model and fault for an honest answer.',
     shortDescription: 'Not sure if your device can be fixed? Send the model and fault — we assess almost any small electronic device honestly.',
     fullDescription: `People in Itahari, Morang and Sunsari often ask us the same question: "can you fix this?" Our answer is usually yes for small electronic devices, because most faults come down to power, connections, switches, batteries or a damaged board — all things a workshop can test.
 

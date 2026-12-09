@@ -44,7 +44,7 @@ const localWorkshopPhotos = [
 export const metadata = {
   title: 'Electronics Repair & Phone Shop Near Itahari | Himal',
   description:
-    'Himal Product & Services in Sundarharaincha, Morang offers phone and electronics repair enquiries, smartphones, gadgets and accessories. Ask about',
+    'Himal Product & Services in Sundarharaincha, Morang offers phone and electronics repair, smartphones and gadgets. Ask about the fault, stock and price.',
   ...canonicalMetadata('/'),
 };
 

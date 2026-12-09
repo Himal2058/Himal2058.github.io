@@ -977,7 +977,7 @@ Make a call, connect to Wi-Fi, test the camera, charge the phone, and check the 
     publishedDate: "2026-02-18",
     updatedDate: "2026-12-04",
     seoTitle: "Phone Battery mAh Capacity Nepal",
-    seoDescription: "Most phones in Nepal now ship with about 5,000mAh, but mAh alone does not decide screen time. See average phone battery capacity, real-world hours",
+    seoDescription: "Most phones in Nepal ship with about 5,000mAh, but mAh alone does not decide screen time. See real-world battery life before you buy.",
     image: "/images/power-bank-compact.webp",
     excerpt: "Most new phones ship with around 5,000mAh, yet a 4,500mAh flagship can outlast a 5,500mAh budget model. Here is what the number means and how much capacity you actually need.",
     content: `
@@ -1314,7 +1314,7 @@ Buying an unregistered phone means risking sudden network blockage. A quick MDMS
     readTime: "6 min read",
     publishedDate: "2026-03-11",
     image: "/images/shop-gadgets-display.webp",
-    excerpt: "Every USB-C cable looks the same, but a 60W cable will not charge a laptop properly and a generic cable slows down a Xiaomi or Oppo phone. Here is",
+    excerpt: "USB-C cables differ: a 60W cable will not charge a laptop and a generic cable slows some phones. Learn what to check before buying.",
     content: `
 Every USB-C plug looks the same, so people assume every USB-C cable does the same job. It does not. The wire inside decides whether your phone charges in half an hour or takes most of the afternoon.
 
@@ -3058,7 +3058,7 @@ To start an enquiry, use the [electronics repair service in Itahari](/electronic
     publishedDate: "2026-11-25",
     updatedDate: "2026-12-04",
     seoTitle: "MDMS Registration Check Nepal: Verify IMEI Status",
-    seoDescription: "Check MDMS registration status in Nepal in about two minutes. Dial *#06#, enter the IMEI on the NTA portal, and read the result before you buy or",
+    seoDescription: "Check MDMS status in Nepal in about two minutes. Dial *#06#, enter the IMEI on the NTA portal, and read the result before buying.",
     image: "/images/phone-screen-replacing.webp",
     excerpt: "An MDMS check takes about two minutes and can save you from buying a phone that will lose signal. Here is how to check the IMEI, read the result and verify the rest of the handset.",
     content: `
