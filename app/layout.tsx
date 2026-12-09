@@ -1,6 +1,5 @@
 import type { Metadata } from 'next';
 import Script from 'next/script';
-import { Inter } from 'next/font/google';
 import { SpeedInsights } from '@vercel/speed-insights/next';
 import './globals.css';
 import { Header } from '@/components/Header';
@@ -11,13 +10,6 @@ import { JsonLd, getOrganizationSchema } from '@/components/JsonLd';
 import { siteConfig, siteAsset } from '@/data/siteConfig';
 import { buildSearchIndex } from '@/data/search-builder';
 import { canonicalUrl } from '@/lib/seo';
-
-// Display face for headings only. Self-hosted by next/font, so no request to Google at runtime.
-const displayFont = Inter({
-  subsets: ['latin'],
-  display: 'swap',
-  variable: '--font-inter'
-});
 
 // Shared tiny index so header search and on-page search stay in sync.
 const searchIndex = buildSearchIndex();
@@ -89,7 +81,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en" className={`scroll-smooth ${displayFont.variable}`}>
+    <html lang="en" className={`scroll-smooth`}>
       <head>
         <link rel="icon" href={siteAsset("/logo.jpg")} />
         <link rel="preconnect" href="https://www.googletagmanager.com" />
