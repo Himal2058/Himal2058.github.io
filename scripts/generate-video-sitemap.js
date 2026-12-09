@@ -118,6 +118,38 @@ const videos = [
     description: 'Illustrative video of a cracked display being lifted from a phone during screen repair. Not footage filmed at our workshop.',
     thumb: '/images/himal-cracked-screen-repair-poster.webp',
     duration: 8
+  },
+  {
+    page: '/gadget-repair/xbox-repair',
+    file: 'videos/console-board-repair-demo.mp4',
+    title: 'Console motherboard repair demonstration',
+    description: 'Illustrative clip of game console board work, the kind of HDMI, power and controller repair Himal Electronics does near Itahari.',
+    thumb: '/images/posters/console-board-repair-demo.webp',
+    duration: 8
+  },
+  {
+    page: '/gadget-repair/playstation-repair',
+    file: 'videos/console-board-repair-demo.mp4',
+    title: 'PlayStation board repair demonstration',
+    description: 'Illustrative clip of console motherboard work for PlayStation no-display, HDMI and power faults, repaired near Itahari.',
+    thumb: '/images/posters/console-board-repair-demo.webp',
+    duration: 8
+  },
+  {
+    page: '/gadget-repair/power-bank-repair',
+    file: 'videos/power-bank-charging-phone.mp4',
+    title: 'Power bank charging a smartphone',
+    description: 'Illustrative clip of a power bank charging a phone. Himal Electronics repairs power banks that stop charging or drain fast.',
+    thumb: '/images/posters/power-bank-charging-phone.webp',
+    duration: 10
+  },
+  {
+    page: '/mobile-repair/water-damage',
+    file: 'videos/phone-water-damage-repair.mp4',
+    title: 'Avoiding phone water damage',
+    description: 'Illustrative clip: a spill next to a phone is a common cause of water damage. Switch it off and bring it to Himal Electronics quickly.',
+    thumb: '/images/posters/phone-water-damage-repair.webp',
+    duration: 10
   }
 ];
 

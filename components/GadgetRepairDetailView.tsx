@@ -10,6 +10,7 @@ import { FAQAccordion } from '@/components/FAQAccordion';
 import { CtaBand } from '@/components/CtaBand';
 import { JsonLd, getFAQSchema, getServiceSchema } from '@/components/JsonLd';
 import { RelatedGuides } from '@/components/RelatedGuides';
+import { BenchMedia } from '@/components/BenchMedia';
 import { guidesForPath } from '@/data/relatedGuides';
 
 interface Props {
@@ -172,6 +173,10 @@ Please confirm whether you can assess it and the estimated cost.`;
               ))}
             </div>
           </section>
+        )}
+
+        {"videos" in service && service.videos && service.videos.length > 0 && (
+          <BenchMedia heading={`${service.title.split(' in ')[0]} on video`} videos={service.videos} />
         )}
 
         {/* FAQ */}

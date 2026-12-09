@@ -1,3 +1,5 @@
+import type { MediaVideo } from '@/components/BenchMedia';
+
 export interface GadgetRepairService {
   id: string;
   slug: string;
@@ -16,6 +18,8 @@ export interface GadgetRepairService {
   faqs: { question: string; answer: string }[];
   image: string;
   gallery?: { src: string; alt: string; caption: string }[];
+  /** Optional short clips shown with the gallery. */
+  videos?: MediaVideo[];
 }
 
 /**
@@ -75,7 +79,14 @@ We do not promise that every console can be revived. What we do promise is an ho
     gallery: [
       { src: '/images/xbox-controller-repair.webp', alt: 'Xbox controller opened for repair', caption: 'Xbox controller being opened for button and stick repair.' },
       { src: '/images/xbox-console-board-repair.webp', alt: 'Game console circuit board being repaired on a workbench', caption: 'Illustrative example of console board work. We check power, HDMI and disc-drive faults before quoting.' }
-    ]
+    ],
+    videos: [{
+        src: '/videos/console-board-repair-demo.mp4',
+        poster: '/images/posters/console-board-repair-demo.webp',
+        title: 'Console motherboard repair demonstration',
+        caption: 'Illustrative clip of console board work with a controller on the bench.',
+        portrait: true
+      }]
   },
   {
     id: 'gadget-playstation',
@@ -130,7 +141,14 @@ Our approach is straightforward: a bench check, a price you approve, and a teste
       { src: '/images/playstation-board.webp', alt: 'PlayStation motherboard on an anti-static mat', caption: 'PlayStation board on the anti-static mat during diagnosis.' },
       { src: '/images/console-board-repair.webp', alt: 'Game console internal board exposed', caption: 'Internal board exposed for cleaning and component testing.' },
       { src: '/images/playstation-board-rework.webp', alt: 'PlayStation motherboard being reworked with a hot-air tool', caption: 'Illustrative board-level rework on a PlayStation board, the kind of fault we assess on the bench.' }
-    ]
+    ],
+    videos: [{
+        src: '/videos/console-board-repair-demo.mp4',
+        poster: '/images/posters/console-board-repair-demo.webp',
+        title: 'Console motherboard repair demonstration',
+        caption: 'Illustrative clip of console board work with a controller on the bench.',
+        portrait: true
+      }]
   },
   {
     id: 'gadget-speaker',
@@ -179,7 +197,8 @@ We test audio at the counter before handover so you know the repair actually wor
     gallery: [
       { src: '/images/jbl-speaker-repair.webp', alt: 'JBL speakers being repaired at the workshop', caption: 'JBL portable speakers with an opened unit showing the internal driver and board.' },
       { src: '/images/marshall-speaker-repair.webp', alt: 'Marshall speaker opened showing its drivers', caption: 'A Marshall speaker opened to inspect the drivers and internal wiring.' },
-      { src: '/images/jbl-earbuds-repair.webp', alt: 'JBL wireless earbuds opened for battery and driver repair', caption: 'From our bench: JBL true wireless earbuds opened to check the cell, drivers and charging contacts.' }
+      { src: '/images/jbl-earbuds-repair.webp', alt: 'JBL wireless earbuds opened for battery and driver repair', caption: 'From our bench: JBL true wireless earbuds opened to check the cell, drivers and charging contacts.' },
+      { src: '/images/bench/bluetooth-speaker-drivers-opened.webp', alt: 'Portable Bluetooth speaker opened to reach the drivers and charging board', caption: 'From our bench: speaker opened to check the drivers and charging board.' }
     ]
   },
   {
@@ -229,7 +248,14 @@ We test output voltage and charging current before handover, and we explain any 
     gallery: [
       { src: '/images/power-bank-cell-testing.webp', alt: 'Power bank cells being tested with a multimeter', caption: 'Illustrative example of cell voltage testing. We measure cells and output before advising a repair.' },
       { src: '/images/power-bank-usb-board.webp', alt: 'Power bank USB output board being soldered', caption: 'From our bench: a power bank USB output board during component work.' }
-    ]
+    ],
+    videos: [{
+        src: '/videos/power-bank-charging-phone.mp4',
+        poster: '/images/posters/power-bank-charging-phone.webp',
+        title: 'Power bank charging a smartphone',
+        caption: 'Illustrative clip of a power bank charging a phone.',
+        portrait: true
+      }]
   },
   {
     id: 'gadget-toys',
@@ -331,7 +357,10 @@ That is the reason customers bring devices to us after being told elsewhere that
       { src: '/images/pc-board-teardown.webp', alt: 'Computer motherboard and components laid out for repair', caption: 'A board-level teardown — the kind of work we assess for many small electronic devices.' },
       { src: '/images/shop-gadgets-display.webp', alt: 'Range of small gadgets and accessories in the shop', caption: 'Everyday gadgets and accessories from the shop range.' },
       { src: '/images/small-device-cell-repair.webp', alt: 'Small coin-cell device opened for battery replacement', caption: 'Illustrative example of small-device cell work, including key fobs and trackers.' },
-      { src: '/images/smartwatch-battery-repair.webp', alt: 'Smartwatch opened showing its internal battery', caption: 'Illustrative example of smartwatch battery and internal inspection.' }
+      { src: '/images/smartwatch-battery-repair.webp', alt: 'Smartwatch opened showing its internal battery', caption: 'Illustrative example of smartwatch battery and internal inspection.' },
+      { src: '/images/bench/crt-tv-opened-for-repair.webp', alt: 'CRT television opened on the bench for repair', caption: 'From our bench: an older CRT TV opened for repair.' },
+      { src: '/images/bench/power-board-burnt-track.webp', alt: 'Power supply board with a burnt copper track being repaired', caption: 'From our bench: a burnt track on a power board, repaired and tested.' },
+      { src: '/images/bench/monitor-power-board-wiring.webp', alt: 'Monitor power board and wiring checked during repair', caption: 'From our bench: monitor power board and wiring check.' }
     ]
   }
 ];

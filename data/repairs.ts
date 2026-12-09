@@ -1,3 +1,5 @@
+import type { MediaPhoto, MediaVideo } from '@/components/BenchMedia';
+
 export interface RepairService {
   id: string;
   slug: string;
@@ -14,6 +16,8 @@ export interface RepairService {
   faqs: { question: string; answer: string }[];
   ctaText: string;
   image: string;
+  /** Optional workshop photos and short clips shown on the service page. */
+  media?: { photos?: MediaPhoto[]; videos?: MediaVideo[] };
 }
 
 export const repairServices: RepairService[] = [
@@ -65,7 +69,21 @@ export const repairServices: RepairService[] = [
       }
     ],
     ctaText: "Book a screen inspection",
-    image: "/images/screen-replacement.jpg"
+    image: "/images/screen-replacement.jpg",
+    media: {
+      photos: [
+        {
+          src: '/images/bench/iphone-screen-replacement-bench.webp',
+          alt: 'iPhone opened for screen replacement with the old display, new panel and tools at Himal Electronics',
+          caption: 'iPhone screen replacement on our bench'
+        },
+        {
+          src: '/images/bench/iphone-display-test-after-screen-repair.webp',
+          alt: 'iPhone display switched on and tested after a screen replacement',
+          caption: 'New display tested before handover'
+        }
+      ]
+    }
   },
   {
     id: "repair-battery",
@@ -105,7 +123,16 @@ export const repairServices: RepairService[] = [
       }
     ],
     ctaText: "Check battery replacement cost",
-    image: "/images/repair 2.jpg"
+    image: "/images/repair 2.jpg",
+    media: {
+      photos: [
+        {
+          src: '/images/bench/phone-board-multimeter-test.webp',
+          alt: 'Phone logic board tested with a digital multimeter during diagnosis',
+          caption: 'Board and battery checks with a multimeter'
+        }
+      ]
+    }
   },
   {
     id: "repair-charging-port",
@@ -176,7 +203,18 @@ export const repairServices: RepairService[] = [
       }
     ],
     ctaText: "Bring a wet phone for emergency check",
-    image: "/images/shop-bench.webp"
+    image: "/images/bench/phone-board-multimeter-test.webp",
+    media: {
+      videos: [
+        {
+          src: '/videos/phone-water-damage-repair.mp4',
+          poster: '/images/posters/phone-water-damage-repair.webp',
+          title: 'Phone next to a glass of water, a common cause of water damage',
+          caption: 'Illustrative clip: spills beside a phone are a common cause of water damage. Switch it off and bring it in quickly.',
+          portrait: true
+        }
+      ]
+    }
   },
   {
     id: "repair-software",
@@ -246,7 +284,21 @@ export const repairServices: RepairService[] = [
       }
     ],
     ctaText: "Enquire about iPhone repair",
-    image: "/images/repair 6.jpg"
+    image: "/images/repair 6.jpg",
+    media: {
+      photos: [
+        {
+          src: '/images/bench/iphone-screen-replacement-bench.webp',
+          alt: 'iPhone opened for screen replacement with the old display, new panel and tools at Himal Electronics',
+          caption: 'iPhone screen replacement on our bench'
+        },
+        {
+          src: '/images/bench/iphone-display-test-after-screen-repair.webp',
+          alt: 'iPhone display switched on and tested after a screen replacement',
+          caption: 'New display tested before handover'
+        }
+      ]
+    }
   },
   {
     id: "repair-android",
@@ -281,7 +333,16 @@ export const repairServices: RepairService[] = [
       }
     ],
     ctaText: "Check Android repair availability",
-    image: "/images/shop-interior.webp"
+    image: "/images/phone-board-microscope.webp",
+    media: {
+      photos: [
+        {
+          src: '/images/bench/phone-board-multimeter-test.webp',
+          alt: 'Phone logic board tested with a digital multimeter during diagnosis',
+          caption: 'Board and battery checks with a multimeter'
+        }
+      ]
+    }
   }
 ];
 

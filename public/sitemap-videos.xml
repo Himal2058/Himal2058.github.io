@@ -154,4 +154,48 @@
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
   </url>
+  <url>
+    <loc>https://himalelectronics.vercel.app/gadget-repair/xbox-repair</loc>
+    <video:video>
+      <video:thumbnail_loc>https://himalelectronics.vercel.app/images/posters/console-board-repair-demo.webp</video:thumbnail_loc>
+      <video:title>Console motherboard repair demonstration</video:title>
+      <video:description>Illustrative clip of game console board work, the kind of HDMI, power and controller repair Himal Electronics does near Itahari.</video:description>
+      <video:content_loc>https://himalelectronics.vercel.app/videos/console-board-repair-demo.mp4</video:content_loc>
+      <video:duration>8</video:duration>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://himalelectronics.vercel.app/gadget-repair/playstation-repair</loc>
+    <video:video>
+      <video:thumbnail_loc>https://himalelectronics.vercel.app/images/posters/console-board-repair-demo.webp</video:thumbnail_loc>
+      <video:title>PlayStation board repair demonstration</video:title>
+      <video:description>Illustrative clip of console motherboard work for PlayStation no-display, HDMI and power faults, repaired near Itahari.</video:description>
+      <video:content_loc>https://himalelectronics.vercel.app/videos/console-board-repair-demo.mp4</video:content_loc>
+      <video:duration>8</video:duration>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://himalelectronics.vercel.app/gadget-repair/power-bank-repair</loc>
+    <video:video>
+      <video:thumbnail_loc>https://himalelectronics.vercel.app/images/posters/power-bank-charging-phone.webp</video:thumbnail_loc>
+      <video:title>Power bank charging a smartphone</video:title>
+      <video:description>Illustrative clip of a power bank charging a phone. Himal Electronics repairs power banks that stop charging or drain fast.</video:description>
+      <video:content_loc>https://himalelectronics.vercel.app/videos/power-bank-charging-phone.mp4</video:content_loc>
+      <video:duration>10</video:duration>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://himalelectronics.vercel.app/mobile-repair/water-damage</loc>
+    <video:video>
+      <video:thumbnail_loc>https://himalelectronics.vercel.app/images/posters/phone-water-damage-repair.webp</video:thumbnail_loc>
+      <video:title>Avoiding phone water damage</video:title>
+      <video:description>Illustrative clip: a spill next to a phone is a common cause of water damage. Switch it off and bring it to Himal Electronics quickly.</video:description>
+      <video:content_loc>https://himalelectronics.vercel.app/videos/phone-water-damage-repair.mp4</video:content_loc>
+      <video:duration>10</video:duration>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
 </urlset>

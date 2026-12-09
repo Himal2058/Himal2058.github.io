@@ -594,6 +594,10 @@
       <image:loc>https://himalelectronics.vercel.app/images/jbl-earbuds-repair.webp</image:loc>
       <image:title>JBL wireless earbuds opened for battery and driver repair</image:title>
     </image:image>
+    <image:image>
+      <image:loc>https://himalelectronics.vercel.app/images/bench/bluetooth-speaker-drivers-opened.webp</image:loc>
+      <image:title>Portable Bluetooth speaker opened to reach the drivers and charging board</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://himalelectronics.vercel.app/gadget-repair/power-bank-repair</loc>
@@ -639,6 +643,18 @@
       <image:loc>https://himalelectronics.vercel.app/images/smartwatch-battery-repair.webp</image:loc>
       <image:title>Smartwatch opened showing its internal battery</image:title>
     </image:image>
+    <image:image>
+      <image:loc>https://himalelectronics.vercel.app/images/bench/crt-tv-opened-for-repair.webp</image:loc>
+      <image:title>CRT television opened on the bench for repair</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://himalelectronics.vercel.app/images/bench/power-board-burnt-track.webp</image:loc>
+      <image:title>Power supply board with a burnt copper track being repaired</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://himalelectronics.vercel.app/images/bench/monitor-power-board-wiring.webp</image:loc>
+      <image:title>Monitor power board and wiring checked during repair</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://himalelectronics.vercel.app/gadget-repair</loc>
@@ -683,6 +699,10 @@
       <image:title>JBL wireless earbuds opened for battery and driver repair</image:title>
     </image:image>
     <image:image>
+      <image:loc>https://himalelectronics.vercel.app/images/bench/bluetooth-speaker-drivers-opened.webp</image:loc>
+      <image:title>Portable Bluetooth speaker opened to reach the drivers and charging board</image:title>
+    </image:image>
+    <image:image>
       <image:loc>https://himalelectronics.vercel.app/images/my-power-20000mah.jpg</image:loc>
       <image:title>gadget and console repair</image:title>
     </image:image>
@@ -717,6 +737,18 @@
     <image:image>
       <image:loc>https://himalelectronics.vercel.app/images/smartwatch-battery-repair.webp</image:loc>
       <image:title>Smartwatch opened showing its internal battery</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://himalelectronics.vercel.app/images/bench/crt-tv-opened-for-repair.webp</image:loc>
+      <image:title>CRT television opened on the bench for repair</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://himalelectronics.vercel.app/images/bench/power-board-burnt-track.webp</image:loc>
+      <image:title>Power supply board with a burnt copper track being repaired</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://himalelectronics.vercel.app/images/bench/monitor-power-board-wiring.webp</image:loc>
+      <image:title>Monitor power board and wiring checked during repair</image:title>
     </image:image>
   </url>
   <url>

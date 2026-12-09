@@ -9,6 +9,7 @@ import { FAQAccordion } from '@/components/FAQAccordion';
 import { JsonLd, getServiceSchema } from '@/components/JsonLd';
 import { ScrollAutoplayVideo } from '@/components/ScrollAutoplayVideo';
 import { RelatedGuides } from '@/components/RelatedGuides';
+import { BenchMedia } from '@/components/BenchMedia';
 import { guidesForPath } from '@/data/relatedGuides';
 
 interface Props {
@@ -137,6 +138,15 @@ When can I bring the phone in?`;
               caption="A short view of smartphone repair work at Himal Electronics."
             />
           </section>
+        )}
+
+        {service.media && (
+          <BenchMedia
+            heading="Photos from our bench"
+            intro="Real repair work at Himal Electronics in Sundarharaincha. Clips marked illustrative are examples, not footage from our shop."
+            photos={service.media.photos}
+            videos={service.media.videos}
+          />
         )}
 
         {/* Price note */}
