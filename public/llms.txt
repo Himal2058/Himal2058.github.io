@@ -48,6 +48,10 @@
 
 ## Guides
 
+- [Laptop buying guide](https://himalelectronics.vercel.app/blog/laptop-buying-guide-ram-ssd-processor-nepal): RAM, SSD, processor and used laptop checks.
+- [LED vs OLED vs QLED TV](https://himalelectronics.vercel.app/blog/led-vs-oled-vs-qled-tv-buying-guide-nepal): what the TV names mean and what to check.
+- [Smartwatch buying guide](https://himalelectronics.vercel.app/blog/smartwatch-buying-guide-what-to-check-nepal): compatibility, battery and health readings.
+- [Earbuds vs neckband vs headphones](https://himalelectronics.vercel.app/blog/tws-earbuds-vs-neckband-vs-headphones-nepal): how they compare and what ANC means.
 - [iPhone vs Android](https://himalelectronics.vercel.app/blog/iphone-vs-android-which-to-buy-nepal): how the two compare on choice, updates, repairs and what to check when buying in Nepal.
 - [AMOLED vs LCD screens](https://himalelectronics.vercel.app/blog/amoled-vs-lcd-phone-screen-explained): differences in blacks, battery and repair cost.
 - [60, 90 and 120Hz refresh rate](https://himalelectronics.vercel.app/blog/phone-refresh-rate-60-90-120hz-explained): what refresh rate changes and what it costs in battery.

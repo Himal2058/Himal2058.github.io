@@ -350,5 +350,197 @@ Compare more features in our guide to [important specifications](/blog/important
       { question: 'Does a 5G phone work on 4G?', answer: 'Yes. A 5G phone also connects to 4G networks.' },
       { question: 'Do I need 5G?', answer: 'Only if 5G service is available where you use the phone and your plan supports it. Ask your network provider.' }
     ]
+  },
+  {
+    ...common,
+    id: 'buying-guide-8',
+    title: 'Laptop Buying Guide: RAM, SSD and Processor Explained',
+    h1: 'Laptop buying guide: RAM, SSD and processor explained',
+    slug: 'laptop-buying-guide-ram-ssd-processor-nepal',
+    cluster: 'gadget-repair',
+    parentClusterUrl: '/computer-robotics-services',
+    primaryQuery: 'laptop buying guide',
+    secondaryQueries: ['how much ram do i need in a laptop', 'ssd vs hdd laptop', 'which laptop to buy for students'],
+    targetAudience: 'Students and families buying a new or used laptop.',
+    problemSolved: 'Explains the parts that decide how a laptop feels and what to check before buying.',
+    outline: ['Short answer', 'RAM', 'Storage', 'Processor', 'Used laptop checks'],
+    readTime: '6 min read',
+    seoTitle: 'Laptop Buying Guide: RAM, SSD and Processor Explained',
+    seoDescription: 'How to choose a laptop: how much RAM and what kind of storage you need, how the processor matters and what to check on a used laptop.',
+    image: '/images/laptop-motherboard-repair.webp',
+    excerpt: 'An SSD, enough RAM and a healthy battery matter more for daily speed than any brand name.',
+    content: `**Short answer:** for most students and office work, look for a laptop with an SSD (not a hard disk only), enough RAM for your use, a recent mid-range processor and a battery that still holds a charge. These matter more for daily speed than the brand name.
+
+## RAM
+
+RAM is the memory the laptop uses for open programs. Too little makes it slow when you open many tabs or apps.
+
+- **Light use** (browsing, documents, video calls): a modest amount can work.
+- **Study, many tabs, light editing:** more RAM helps.
+- **Design, video editing, programming:** get more, and check that RAM can be upgraded.
+
+## Storage
+
+- **SSD:** much faster to start up and open files than a hard disk. It is the single biggest speed upgrade for an older laptop.
+- **Hard disk (HDD):** cheaper for large storage, slower.
+- Some laptops have both. Choose by how much you store and how fast you need it.
+
+## Processor
+
+A newer, mid-range processor handles everyday work well. Higher models help with heavy tasks and often use more battery and make more heat. Compare the exact model, not just the family name.
+
+## Battery, screen and keyboard
+
+Check real battery life, a bright enough screen and a comfortable keyboard. A weak battery or a damaged hinge is costly to fix.
+
+## Buying a used laptop
+
+1. Test the screen for lines, dead spots and a weak backlight.
+2. Check the keyboard and trackpad.
+3. Check the battery and charging.
+4. Look at the hinges, ports and fan noise.
+5. Ask for the bill and the seller's warranty.
+
+If a laptop you own is slow, it may only need cleaning or an SSD: read [laptop slow or overheating](/blog/laptop-slow-or-overheating-causes-fixes-nepal) and [laptop not charging or turning on](/blog/laptop-not-charging-or-turning-on-nepal). See our [laptop and PC help](/computer-robotics-services).`,
+    faqs: [
+      { question: 'Is an SSD better than a hard disk?', answer: 'For speed, yes. An SSD starts the laptop and opens files much faster. Hard disks are cheaper for large storage.' },
+      { question: 'How much RAM do I need?', answer: 'It depends on your use. Light work needs less, while study with many tabs, editing or programming benefits from more.' },
+      { question: 'Can a slow laptop be made faster?', answer: 'Often. Cleaning, an SSD and more RAM can help, if the laptop supports them.' }
+    ]
+  },
+  {
+    ...common,
+    id: 'buying-guide-9',
+    title: 'LED vs OLED vs QLED TV: What the Names Mean',
+    h1: 'LED vs OLED vs QLED TV: what the names mean',
+    slug: 'led-vs-oled-vs-qled-tv-buying-guide-nepal',
+    cluster: 'gadget-repair',
+    parentClusterUrl: '/electronics-repair',
+    primaryQuery: 'led vs oled vs qled',
+    secondaryQueries: ['which tv to buy', 'smart tv buying guide', '4k vs full hd tv'],
+    targetAudience: 'Families choosing a TV.',
+    problemSolved: 'Explains TV panel names and what to check beyond them.',
+    outline: ['Short answer', 'Panel types', 'Size and resolution', 'Check before buying'],
+    readTime: '5 min read',
+    seoTitle: 'LED vs OLED vs QLED TV: What the Names Mean',
+    seoDescription: 'What LED, OLED and QLED TVs are, how resolution and size matter, and what to check before you buy a TV.',
+    image: '/images/screen-repair.webp',
+    excerpt: 'The panel name is only part of the picture. Size, room and warranty matter as much.',
+    content: `**Short answer:** LED TVs use a backlight and are the most common and affordable. OLED TVs make their own light per pixel, giving very deep blacks. QLED is an LED TV with an added layer for colour. The right TV depends on your room, your distance and your budget.
+
+## Panel types
+
+| | LED (LCD) | QLED | OLED |
+| --- | --- | --- | --- |
+| Light source | Backlight | Backlight with colour layer | Each pixel makes light |
+| Blacks | Good | Good | Very deep |
+| Brightness in a bright room | Good | Often strong | Varies by model |
+| Cost | Usually lowest | Middle | Usually highest |
+
+## Size and resolution
+
+- **Choose size by viewing distance.** A bigger TV in a small room can be tiring to watch.
+- **Resolution:** Full HD is fine for smaller screens. 4K helps on larger ones when you have 4K content.
+- **Smart features:** check the apps and Wi-Fi you need, and how long the maker updates the software.
+
+## Check before buying
+
+1. **Look at the TV running,** not only the demo video, if you can.
+2. **Check the ports:** HDMI, USB and any audio output you need.
+3. **Check the warranty,** what it covers and who services it.
+4. **Plan for the stand or wall mount.**
+
+If a TV has sound but no picture, or the picture is dark, read [TV sound but no picture](/blog/tv-sound-but-no-picture-repair-nepal) and [no picture and backlight faults](/blog/tv-no-picture-backlight-fault-nepal), or see our [electronics repair](/electronics-repair).`,
+    faqs: [
+      { question: 'Is OLED better than LED?', answer: 'OLED has deeper blacks and strong contrast, and usually costs more. A good LED TV is a fine choice for many rooms and budgets.' },
+      { question: 'What is QLED?', answer: 'An LED TV with an added layer for colour. It still uses a backlight.' },
+      { question: 'Do I need a 4K TV?', answer: 'Not always. 4K is more useful on larger screens when you watch 4K content.' }
+    ]
+  },
+  {
+    ...common,
+    id: 'buying-guide-10',
+    title: 'Smartwatch Buying Guide: What to Check Before You Buy',
+    h1: 'Smartwatch buying guide: what to check before you buy',
+    slug: 'smartwatch-buying-guide-what-to-check-nepal',
+    cluster: 'gadgets-accessories',
+    parentClusterUrl: '/gadgets-accessories',
+    primaryQuery: 'smartwatch buying guide',
+    secondaryQueries: ['which smartwatch to buy', 'smartwatch battery life', 'is smartwatch worth it'],
+    targetAudience: 'Buyers choosing a first smartwatch or fitness band.',
+    problemSolved: 'Lists what matters in a smartwatch and the claims to treat with care.',
+    outline: ['Short answer', 'What to check', 'Health claims', 'Care'],
+    readTime: '4 min read',
+    seoTitle: 'Smartwatch Buying Guide: What to Check Before You Buy',
+    seoDescription: 'What to check when buying a smartwatch: phone compatibility, battery life, screen, water resistance and how to treat health readings.',
+    image: '/images/smartwatch-product.webp',
+    excerpt: 'Check phone compatibility, battery life and the app before you look at the extras.',
+    content: `**Short answer:** pick a smartwatch that works with your phone, lasts as long as you need on a charge and has an app you will actually use. Treat health readings as rough guides, not medical results.
+
+## What to check
+
+- **Phone compatibility:** check that it works with your phone, Android or iPhone, and with the features you want.
+- **Battery life:** claimed days of battery life depend on screen brightness and features. Look at real user reviews.
+- **Screen:** brightness outdoors and a screen that is not easily scratched.
+- **Charging:** note the charger type, since some are proprietary and hard to replace.
+- **Water resistance:** see our guide to [IP ratings](/blog/phone-ip-rating-water-resistance-explained). Swimming and hot showers are different from rain.
+- **Strap and fit:** a comfortable strap you can replace.
+- **App and updates:** a clear app and a maker that supports it.
+
+## Health readings
+
+Heart rate, sleep and step counts are useful trends. They are not medical devices unless the maker says so. Speak to a doctor about health concerns.
+
+## Care and faults
+
+Keep the charger contacts clean and dry. If it will not charge or the battery drains fast, see [smartwatch not charging](/blog/smartwatch-not-charging-battery-repair-nepal). Browse [gadgets and accessories](/gadgets-accessories).`,
+    faqs: [
+      { question: 'Does a smartwatch work with any phone?', answer: 'Not always. Check that the watch and its app support your phone and its software version.' },
+      { question: 'Are smartwatch health readings accurate?', answer: 'They are useful for trends but are not medical-grade unless stated. See a doctor for health concerns.' }
+    ]
+  },
+  {
+    ...common,
+    id: 'buying-guide-11',
+    title: 'TWS Earbuds vs Neckband vs Headphones: Which Suits You?',
+    h1: 'TWS earbuds vs neckband vs headphones: which suits you?',
+    slug: 'tws-earbuds-vs-neckband-vs-headphones-nepal',
+    cluster: 'gadgets-accessories',
+    parentClusterUrl: '/gadgets-accessories',
+    primaryQuery: 'earbuds vs neckband',
+    secondaryQueries: ['tws earbuds vs headphones', 'what is anc earbuds', 'which earphones to buy'],
+    targetAudience: 'Buyers choosing between earbuds, neckbands and headphones.',
+    problemSolved: 'Compares the three on battery, comfort and loss risk, and explains noise cancelling.',
+    outline: ['Short answer', 'Table', 'Noise cancelling', 'Care'],
+    readTime: '4 min read',
+    seoTitle: 'TWS Earbuds vs Neckband vs Headphones: Which Suits You?',
+    seoDescription: 'How wireless earbuds, neckbands and headphones compare on battery, comfort, loss risk and sound, and what ANC means.',
+    image: '/images/headphones-over-ear.webp',
+    excerpt: 'Earbuds are small, neckbands last longer and headphones are the most comfortable for long sessions.',
+    content: `**Short answer:** true wireless (TWS) earbuds are the most compact, neckbands usually last longer and are harder to lose, and headphones suit long listening best. Pick by how you listen.
+
+## Side by side
+
+| | TWS earbuds | Neckband | Over-ear headphones |
+| --- | --- | --- | --- |
+| Size | Smallest | Medium | Largest |
+| Battery | Short per charge, charging case | Often longer | Often long |
+| Easy to lose | Yes, small | Less likely | Less likely |
+| Comfort for hours | Varies by fit | Neck weight | Often best |
+| Carry | Pocket | Pocket or bag | Bag |
+
+## Noise cancelling
+
+ANC uses microphones to reduce steady noise such as a fan or a road. It helps less with sudden sounds and can use more battery. Good fit also blocks noise.
+
+## What to check
+
+Fit, battery life, microphone quality for calls, Bluetooth range and the warranty. See also [how to choose earbuds](/blog/how-to-choose-earbuds-everyday-use) and [wired vs wireless earphones](/blog/wired-vs-wireless-earphones-considerations).
+
+If one side stops working, read [earbuds with one side not working](/blog/earbuds-one-side-not-working-fix-nepal). Browse [gadgets and accessories](/gadgets-accessories).`,
+    faqs: [
+      { question: 'What does ANC mean?', answer: 'Active noise cancelling. It reduces steady background noise using microphones.' },
+      { question: 'Which lasts longer, earbuds or a neckband?', answer: 'Neckbands often have bigger batteries, but check the specifications for the exact model.' }
+    ]
   }
 ];
