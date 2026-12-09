@@ -5,12 +5,13 @@ import { blogTopics } from '@/data/blogs';
 import { products } from '@/data/products';
 import { repairServices } from '@/data/repairs';
 import { serviceLocations } from '@/data/locations';
+import { canonicalUrl } from '@/lib/seo';
 
 export const metadata = {
   title: 'Site Index | All Pages, Products and Guides',
   description:
     'A complete list of repair services, products, guides, service areas and shop pages on the Himal Product and Services website.',
-  alternates: { canonical: 'https://himalelectronics.vercel.app/sitemap' }
+  alternates: { canonical: canonicalUrl('/sitemap') }
 };
 
 const shopPages = [

@@ -1,17 +1,18 @@
 import React from 'react';
 import { products } from '@/data/products';
 import { SubcategoryView } from '@/components/SubcategoryView';
+import { canonicalUrl } from '@/lib/seo';
 
 export const metadata = {
   title: 'Smart Security Camera Nepal',
   description: 'Buy pan-tilt 2K smart CCTV cameras in Itahari. Human motion detection, night vision, two-way intercom, and local SD card recording with 1-year warranty.',
   alternates: {
-    canonical: 'https://himalelectronics.vercel.app/smart-home/smart-security'
+    canonical: canonicalUrl('/smart-home/smart-security')
   },
   openGraph: {
     title: 'Smart Security Camera Nepal',
     description: 'Pan-tilt 2K smart cameras in Itahari with human detection, night vision and local recording.',
-    url: 'https://himalelectronics.vercel.app/smart-home/smart-security',
+    url: canonicalUrl('/smart-home/smart-security'),
     type: 'website'
   }
 };

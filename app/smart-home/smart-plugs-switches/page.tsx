@@ -1,17 +1,18 @@
 import React from 'react';
 import { products } from '@/data/products';
 import { SubcategoryView } from '@/components/SubcategoryView';
+import { canonicalUrl } from '@/lib/seo';
 
 export const metadata = {
   title: 'Smart Wi-Fi Plugs Nepal Itahari',
   description: 'Heavy-duty 16A smart plugs with energy monitor in Itahari. Automate water geysers, pumps, and heaters to slash electricity bills safely.',
   alternates: {
-    canonical: 'https://himalelectronics.vercel.app/smart-home/smart-plugs-switches'
+    canonical: canonicalUrl('/smart-home/smart-plugs-switches')
   },
   openGraph: {
     title: 'Smart Wi-Fi Plugs Nepal Itahari',
     description: 'Heavy-duty 16A smart plugs with energy monitoring in Itahari.',
-    url: 'https://himalelectronics.vercel.app/smart-home/smart-plugs-switches',
+    url: canonicalUrl('/smart-home/smart-plugs-switches'),
     type: 'website'
   }
 };

@@ -1,17 +1,18 @@
 import React from 'react';
 import { products } from '@/data/products';
 import { SubcategoryView } from '@/components/SubcategoryView';
+import { canonicalUrl } from '@/lib/seo';
 
 export const metadata = {
   title: 'Smartwatch Price Nepal Itahari',
   description: 'Shop Bluetooth calling smartwatches in Itahari with AMOLED displays, health tracking and a 1-year warranty at Himal Product and Services.',
   alternates: {
-    canonical: 'https://himalelectronics.vercel.app/gadgets-accessories/smartwatches'
+    canonical: canonicalUrl('/gadgets-accessories/smartwatches')
   },
   openGraph: {
     title: 'Smartwatch Price Nepal Itahari',
     description: 'Bluetooth calling smartwatches with AMOLED displays and health tracking in Itahari.',
-    url: 'https://himalelectronics.vercel.app/gadgets-accessories/smartwatches',
+    url: canonicalUrl('/gadgets-accessories/smartwatches'),
     type: 'website'
   }
 };

@@ -1,6 +1,7 @@
 import { notFound } from 'next/navigation';
 import { gadgetRepairServices, getGadgetRepairBySlug } from '@/data/gadgetRepairs';
 import { GadgetRepairDetailView } from '@/components/GadgetRepairDetailView';
+import { canonicalUrl } from '@/lib/seo';
 
 interface Props {
   params: Promise<{ slug: string }>;
@@ -18,7 +19,7 @@ export async function generateMetadata({ params }: Props) {
 
   if (!service) return { title: 'Repair service not found' };
 
-  const url = `https://himalelectronics.vercel.app/gadget-repair/${service.slug}`;
+  const url = canonicalUrl(`/gadget-repair/${service.slug}`);
 
   return {
     title: service.seoTitle,

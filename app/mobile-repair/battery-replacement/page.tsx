@@ -2,11 +2,12 @@ import React from 'react';
 import { getRepairBySlug } from '@/data/repairs';
 import { RepairDetailView } from '@/components/RepairDetailView';
 import { notFound } from 'next/navigation';
+import { canonicalUrl } from '@/lib/seo';
 
 export const metadata = {
-  title: 'Phone Battery Replacement Near Itahari | Himal',
+  title: 'Phone Battery Replacement Near Itahari',
   description: 'Phone battery replacement near Itahari for Samsung, Xiaomi, iPhone and others. Parts, price and warranty are confirmed first.',
-  alternates: { canonical: 'https://himalelectronics.vercel.app/mobile-repair/battery-replacement' }
+  alternates: { canonical: canonicalUrl('/mobile-repair/battery-replacement') }
 };
 
 export default function BatteryReplacementPage() {

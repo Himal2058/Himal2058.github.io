@@ -4,11 +4,12 @@ import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { ContactForm } from '@/components/ContactForm';
 import { ScrollAutoplayVideo } from '@/components/ScrollAutoplayVideo';
 import { siteConfig } from '@/data/siteConfig';
+import { canonicalUrl } from '@/lib/seo';
 
 export const metadata = {
   title: 'Customer Service and Help Center',
   description: 'Get help with an order, delivery, product, payment, warranty, or phone repair from Himal Product and Services.',
-  alternates: { canonical: 'https://himalelectronics.vercel.app/customer-service' }
+  alternates: { canonical: canonicalUrl('/customer-service') }
 };
 
 const helpTopics = [

@@ -2,11 +2,12 @@ import React from 'react';
 import { getRepairBySlug } from '@/data/repairs';
 import { RepairDetailView } from '@/components/RepairDetailView';
 import { notFound } from 'next/navigation';
+import { canonicalUrl } from '@/lib/seo';
 
 export const metadata = {
   title: 'Phone Software Repair Itahari',
   description: 'Phone software repair near Itahari for boot loops, update failures and crashes. We discuss data-loss risk before work. Back up your data first.',
-  alternates: { canonical: 'https://himalelectronics.vercel.app/mobile-repair/software-repair' }
+  alternates: { canonical: canonicalUrl('/mobile-repair/software-repair') }
 };
 
 export default function SoftwareRepairPage() {

@@ -1,17 +1,18 @@
 import React from 'react';
 import { products } from '@/data/products';
 import { SubcategoryView } from '@/components/SubcategoryView';
+import { canonicalUrl } from '@/lib/seo';
 
 export const metadata = {
   title: 'Android Phones Itahari Nepal',
   description: 'Buy official Android smartphones in Itahari, Nepal. Best prices on Samsung Galaxy and Xiaomi Redmi with 1-year brand warranty and MDMS registration.',
   alternates: {
-    canonical: 'https://himalelectronics.vercel.app/mobile-phones/android'
+    canonical: canonicalUrl('/mobile-phones/android')
   },
   openGraph: {
     title: 'Android Phones Itahari Nepal',
     description: 'Official Android smartphones in Itahari with MDMS registration, brand warranty and local pickup.',
-    url: 'https://himalelectronics.vercel.app/mobile-phones/android',
+    url: canonicalUrl('/mobile-phones/android'),
     type: 'website'
   }
 };

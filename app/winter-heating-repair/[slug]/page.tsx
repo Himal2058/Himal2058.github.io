@@ -1,6 +1,7 @@
 import { notFound } from 'next/navigation';
 import { GadgetRepairDetailView } from '@/components/GadgetRepairDetailView';
 import { winterRepairServices, getWinterRepairBySlug } from '@/data/winterRepairs';
+import { canonicalUrl } from '@/lib/seo';
 
 interface Props {
   params: Promise<{ slug: string }>;
@@ -18,7 +19,7 @@ export async function generateMetadata({ params }: Props) {
 
   if (!service) return { title: 'Heating repair service not found' };
 
-  const url = `https://himalelectronics.vercel.app/winter-heating-repair/${service.slug}`;
+  const url = canonicalUrl(`/winter-heating-repair/${service.slug}`);
 
   return {
     title: service.seoTitle,

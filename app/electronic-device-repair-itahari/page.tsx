@@ -9,7 +9,7 @@ import { RepairQuickStart } from '@/components/RepairQuickStart';
 import { ScrollAutoplayVideo } from '@/components/ScrollAutoplayVideo';
 
 export const metadata = {
-  title: 'Electronic Repair Near Itahari | Himal Electronics',
+  title: 'Electronic Repair Near Itahari',
   description: 'Looking for electronic repair near Itahari? Himal assesses phones, speakers, TVs, toys and gadgets in Sundarharaincha, Morang. Ask for an estimate.',
   alternates: { canonical: `${siteConfig.siteUrl}/electronic-device-repair-itahari` }
 };

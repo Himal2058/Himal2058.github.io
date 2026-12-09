@@ -6,12 +6,13 @@ import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { CtaBand } from '@/components/CtaBand';
 import { JsonLd } from '@/components/JsonLd';
 import { ScrollAutoplayVideo } from '@/components/ScrollAutoplayVideo';
+import { canonicalUrl } from '@/lib/seo';
 
 export const metadata = {
   title: 'Store Location | Sundarharaincha, Morang',
   description:
     'Find the shop at Sundarharaincha-4, Morang, ten minutes east of Itahari Chowk on the highway. Directions, hours and parking.',
-  alternates: { canonical: 'https://himalelectronics.vercel.app/store-location' }
+  alternates: { canonical: canonicalUrl('/store-location') }
 };
 
 const directions = [

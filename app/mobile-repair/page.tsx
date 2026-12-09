@@ -17,12 +17,13 @@ import { CtaBand } from '@/components/CtaBand';
 import { JsonLd, getServiceSchema } from '@/components/JsonLd';
 import { ScrollAutoplayVideo } from '@/components/ScrollAutoplayVideo';
 import { HeroVideo } from '@/components/HeroVideo';
+import { canonicalUrl } from '@/lib/seo';
 
 export const metadata = {
-  title: 'Mobile Phone Repair in Itahari & Morang | Himal',
+  title: 'Mobile Phone Repair in Itahari & Morang',
   description:
     'Mobile phone repair near Itahari: screen, battery, charging-port and water-damage checks in Sundarharaincha, Morang. Ask about courier.',
-  alternates: { canonical: 'https://himalelectronics.vercel.app/mobile-repair' }
+  alternates: { canonical: canonicalUrl('/mobile-repair') }
 };
 
 const process = [

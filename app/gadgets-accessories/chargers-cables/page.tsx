@@ -1,17 +1,18 @@
 import React from 'react';
 import { products } from '@/data/products';
 import { SubcategoryView } from '@/components/SubcategoryView';
+import { canonicalUrl } from '@/lib/seo';
 
 export const metadata = {
   title: 'Fast Chargers & Cables in Nepal | 65W GaN',
   description: 'Shop Gallium Nitride (GaN) fast wall adapters and durable braided USB-C cables in Itahari. 1-year replacement warranty at Himal Product and Services.',
   alternates: {
-    canonical: 'https://himalelectronics.vercel.app/gadgets-accessories/chargers-cables'
+    canonical: canonicalUrl('/gadgets-accessories/chargers-cables')
   },
   openGraph: {
     title: 'Fast Chargers & Cables in Nepal | 65W GaN',
     description: 'GaN fast wall adapters and braided USB-C cables in Itahari with replacement warranty.',
-    url: 'https://himalelectronics.vercel.app/gadgets-accessories/chargers-cables',
+    url: canonicalUrl('/gadgets-accessories/chargers-cables'),
     type: 'website'
   }
 };

@@ -11,6 +11,7 @@ import { CtaBand } from '@/components/CtaBand';
 import { JsonLd, getProductSchema } from '@/components/JsonLd';
 import { FAQAccordion } from '@/components/FAQAccordion';
 import { getProductContent } from '@/data/productContent';
+import { canonicalUrl } from '@/lib/seo';
 
 interface Props {
   params: Promise<{ 'brand-model': string }>;
@@ -60,7 +61,7 @@ export async function generateMetadata({ params }: Props) {
     return { title: 'Product not found' };
   }
 
-  const url = `https://himalelectronics.vercel.app/products/${product.slug}`;
+  const url = canonicalUrl(`/products/${product.slug}`);
 
   return {
     title: product.seoTitle,

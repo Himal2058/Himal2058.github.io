@@ -1,17 +1,18 @@
 import React from 'react';
 import { products } from '@/data/products';
 import { SubcategoryView } from '@/components/SubcategoryView';
+import { canonicalUrl } from '@/lib/seo';
 
 export const metadata = {
   title: 'iPhone Itahari Nepal Official',
   description: 'Buy official Apple iPhones in Itahari with genuine VAT bills and NTA MDMS registration. iPhone 13, 14, and 15 at Himal Product and Services.',
   alternates: {
-    canonical: 'https://himalelectronics.vercel.app/mobile-phones/iphone'
+    canonical: canonicalUrl('/mobile-phones/iphone')
   },
   openGraph: {
     title: 'iPhone Itahari Nepal Official',
     description: 'Official Apple iPhones in Itahari with VAT bills, NTA MDMS registration and authorized warranty.',
-    url: 'https://himalelectronics.vercel.app/mobile-phones/iphone',
+    url: canonicalUrl('/mobile-phones/iphone'),
     type: 'website'
   }
 };

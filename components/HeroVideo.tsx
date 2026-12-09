@@ -24,6 +24,11 @@ export function HeroVideo({ src, poster, className = '' }: HeroVideoProps) {
 
   useEffect(() => {
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    // Phones and data-saver visitors keep the poster image: the hero video is
+    // several MB, which costs mobile data and slows the page on phones.
+    if (window.matchMedia('(max-width: 767px)').matches) return;
+    const connection = (navigator as Navigator & { connection?: { saveData?: boolean } }).connection;
+    if (connection?.saveData) return;
 
     const start = () => setReady(true);
     if (typeof window.requestIdleCallback === 'function') {

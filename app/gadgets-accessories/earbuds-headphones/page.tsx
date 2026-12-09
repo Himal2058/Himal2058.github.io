@@ -1,17 +1,18 @@
 import React from 'react';
 import { products } from '@/data/products';
 import { SubcategoryView } from '@/components/SubcategoryView';
+import { canonicalUrl } from '@/lib/seo';
 
 export const metadata = {
   title: 'Wireless Earbuds in Nepal | ANC & Calling',
   description: 'Buy Active Noise Cancelling (ANC) true wireless earbuds in Itahari, Sunsari. 36-hour battery life, low-latency gaming mode, and 6-month warranty.',
   alternates: {
-    canonical: 'https://himalelectronics.vercel.app/gadgets-accessories/earbuds-headphones'
+    canonical: canonicalUrl('/gadgets-accessories/earbuds-headphones')
   },
   openGraph: {
     title: 'Wireless Earbuds in Nepal | ANC & Calling',
     description: 'ANC true wireless earbuds in Itahari with clear calls and up to 36 hours of playtime.',
-    url: 'https://himalelectronics.vercel.app/gadgets-accessories/earbuds-headphones',
+    url: canonicalUrl('/gadgets-accessories/earbuds-headphones'),
     type: 'website'
   }
 };

@@ -6,9 +6,8 @@ import { siteConfig } from '@/data/siteConfig';
 import { canonicalMetadata } from '@/lib/seo';
 
 export const metadata = {
-  title: 'Customer Feedback and Reviews | Himal Electronics',
+  title: 'Customer Feedback and Reviews',
   description: 'Rate your repair, purchase, delivery or support experience with Himal Product and Services in Morang, Nepal.',
-  robots: { index: false, follow: true },
   ...canonicalMetadata('/feedback'),
 };
 

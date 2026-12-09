@@ -20,6 +20,7 @@ import { JsonLd, getArticleSchema, getFAQSchema } from '@/components/JsonLd';
 import { contextualInternalLinks } from '@/data/internalLinks';
 import { renderMarkdownLite } from '@/lib/markdown';
 import { ListenToGuide, TranslateToNepaliButton } from '@/components/LanguageTools';
+import { canonicalUrl } from '@/lib/seo';
 
 interface Props {
   params: Promise<{ slug: string }>;
@@ -52,7 +53,7 @@ export async function generateMetadata({ params }: Props) {
     title: post.seoTitle ?? post.title,
     description: post.seoDescription ?? post.excerpt,
     alternates: {
-      canonical: `https://himalelectronics.vercel.app/blog/${post.slug}`,
+      canonical: canonicalUrl(`/blog/${post.slug}`),
     },
     openGraph: {
       title: post.seoTitle ?? post.title,

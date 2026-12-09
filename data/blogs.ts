@@ -3476,7 +3476,7 @@ Call a repair shop if the breaker trips, the water is discoloured, the unit leak
     isPillar: false,
     readTime: "4 min read",
     publishedDate: "2026-12-09",
-    seoTitle: "Winter Electronics Checklist Itahari | Himal",
+    seoTitle: "Winter Electronics Checklist Itahari",
     seoDescription: "Pre-winter electronics checklist for Itahari and Morang: geysers, room heaters, cords and dust checks, plus what to send when asking for a repair.",
     image: "/images/room-heater-repair.webp",
     excerpt: "Ten minutes of checks now can prevent a cold morning scramble or an unsafe appliance.",
