@@ -355,11 +355,6 @@ That is the reason customers bring devices to us after being told elsewhere that
     ],
     image: '/images/pc-board-teardown.webp',
     gallery: [
-{ src: '/images/shop/nikon-camera-repair-enquiry.webp', alt: "Nikon bridge camera brought in for repair assessment", caption: "From our bench: a Nikon camera brought in for assessment" },
-{ src: '/images/shop/nikon-camera-body-inspection.webp', alt: "Nikon camera body inspected from the side", caption: "From our bench: inspecting a camera body before opening it" },
-{ src: '/images/shop/gimbal-stabilizer-opened-boards.webp', alt: "Camera gimbal stabilizer opened with its boards exposed", caption: "From our bench: a gimbal stabilizer opened to check its boards" },
-{ src: '/images/shop/gimbal-stabilizer-ribbon-cables.webp', alt: "Gimbal stabilizer internals showing the ribbon cables between boards", caption: "From our bench: checking the ribbon cables inside a gimbal" },
-{ src: '/images/shop/electronic-circuit-board-repair.webp', alt: "Small electronic circuit board on the repair bench", caption: "From our bench: a small circuit board under inspection" },
 
       { src: '/images/pc-board-teardown.webp', alt: 'Computer motherboard and components laid out for repair', caption: 'A board-level teardown — the kind of work we assess for many small electronic devices.' },
       { src: '/images/shop-gadgets-display.webp', alt: 'Range of small gadgets and accessories in the shop', caption: 'Everyday gadgets and accessories from the shop range.' },

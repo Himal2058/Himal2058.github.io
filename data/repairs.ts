@@ -127,7 +127,6 @@ export const repairServices: RepairService[] = [
     media: {
       photos: [
 { src: '/images/shop/iphone-14-battery-replacement-opened.webp', alt: "iPhone 14 opened with its battery exposed during a battery replacement", caption: "From our bench: an iPhone opened for a battery replacement" },
-{ src: '/images/shop/iphone-opened-battery-inspection.webp', alt: "iPhone opened on the repair bench with the battery in view", caption: "From our bench: checking the battery and connectors before fitting a new cell" },
 { src: '/images/shop/realme-phone-replacement-battery.webp', alt: "Realme replacement battery held in a technician's hand", caption: "From our bench: a Realme battery before fitting" },
 
         {
@@ -291,8 +290,6 @@ export const repairServices: RepairService[] = [
     image: "/images/repair 6.jpg",
     media: {
       photos: [
-{ src: '/images/shop/iphone-opened-internal-board.webp', alt: "iPhone opened showing the battery, camera and logic board", caption: "From our bench: an iPhone opened for internal repair" },
-{ src: '/images/shop/iphone-teardown-housing-parts.webp', alt: "iPhone housing with internal parts removed during repair", caption: "From our bench: parts removed and organised during an iPhone repair" },
 
         {
           src: '/images/phone-screen-suction-cup-replacement.webp',
