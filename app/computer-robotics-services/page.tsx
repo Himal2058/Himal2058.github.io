@@ -1,5 +1,14 @@
 import { RelatedGuides } from '@/components/RelatedGuides';
 import { guidesForPath } from '@/data/relatedGuides';
+import { BenchMedia } from '@/components/BenchMedia';
+
+const benchPhotos = [
+  { src: '/images/bench/laptop-motherboard-cooling-fan.webp', alt: 'Laptop opened showing the motherboard and cooling fan during repair', caption: 'Laptop opened to clean the fan and check the board' },
+  { src: '/images/bench/laptop-base-opened-for-repair.webp', alt: 'Laptop with the bottom cover removed on the repair bench', caption: 'Base cover off for a laptop inspection' },
+  { src: '/images/bench/desktop-pc-motherboard-check.webp', alt: 'Desktop PC motherboard being checked inside the case', caption: 'Desktop PC motherboard check' },
+  { src: '/images/bench/desktop-pc-power-cable-check.webp', alt: 'Desktop PC power supply cables checked during repair', caption: 'Power supply and cable checks' },
+  { src: '/images/bench/arduino-motor-driver-shield-project.webp', alt: 'Arduino board with a motor driver shield for a student robotics project', caption: 'Arduino motor driver build for a student project' },
+];
 import Link from 'next/link';
 import Image from 'next/image';
 import { ArrowRight, Bot, Code2, Laptop, MapPin, MessageSquare, ShieldCheck, Wrench } from 'lucide-react';
@@ -64,7 +73,7 @@ export default function ComputerRoboticsServicesPage() {
       <aside className="rounded-card border border-line bg-white p-5 sm:p-6"><p className="eyebrow">Privacy and expectations</p><h2 className="mt-2 text-xl font-semibold text-ink">Keep your accounts and data safe</h2><p className="mt-3 text-sm leading-6 text-muted">Back up important files before computer repair. Avoid sending passwords, payment details or private keys in chat. For project support, share only the code and materials needed for the agreed task. Confirm any parts, timeline and fees with the shop first.</p><a className="btn-primary mt-5 w-full" target="_blank" rel="noopener noreferrer" href={getWhatsAppLink(message)}>Send a project enquiry <ArrowRight className="size-4" aria-hidden="true" /></a><p className="mt-3 text-xs text-muted">Workshop location: {siteConfig.address.street}, Morang. Call to confirm a visit.</p></aside>
     </div></div></section>
 
-    <section className="section"><div className="container-page"><div className="mx-auto max-w-3xl"><p className="eyebrow">Common questions</p><h2 className="display-2 mt-2">Before booking computer or robotics help</h2><div className="mt-5"><FAQAccordion faqs={faqs} /></div><div className="mt-6 flex flex-wrap gap-4"><Link href="/electronics-repair" className="link-arrow">Other electronics repair <ArrowRight className="size-4" aria-hidden="true" /></Link><Link href="/contact" className="link-arrow">Website enquiry form <ArrowRight className="size-4" aria-hidden="true" /></Link></div></div></div></section><div className="pb-10"><RelatedGuides slugs={guidesForPath('/computer-robotics-services')} heading="Laptop and computer guides" className="container-page" /></div>
+    <section className="section"><div className="container-page"><div className="mx-auto max-w-3xl"><p className="eyebrow">Common questions</p><h2 className="display-2 mt-2">Before booking computer or robotics help</h2><div className="mt-5"><FAQAccordion faqs={faqs} /></div><div className="mt-6 flex flex-wrap gap-4"><Link href="/electronics-repair" className="link-arrow">Other electronics repair <ArrowRight className="size-4" aria-hidden="true" /></Link><Link href="/contact" className="link-arrow">Website enquiry form <ArrowRight className="size-4" aria-hidden="true" /></Link></div></div></div></section><div className="container-page pb-4"><BenchMedia heading="Laptop, PC and Arduino work from our bench" intro="Real photos of computer repair and robotics project work at Himal Electronics in Sundarharaincha." photos={benchPhotos} /></div><div className="pb-10"><RelatedGuides slugs={guidesForPath('/computer-robotics-services')} heading="Laptop and computer guides" className="container-page" /></div>
       
   </div>;
 }

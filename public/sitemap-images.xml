@@ -780,6 +780,26 @@
       <image:loc>https://himalelectronics.vercel.app/images/laptop-motherboard-repair.webp</image:loc>
       <image:title>Laptop motherboard being inspected at the workbench</image:title>
     </image:image>
+    <image:image>
+      <image:loc>https://himalelectronics.vercel.app/images/bench/laptop-motherboard-cooling-fan.webp</image:loc>
+      <image:title>laptop and computer repair</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://himalelectronics.vercel.app/images/bench/laptop-base-opened-for-repair.webp</image:loc>
+      <image:title>laptop and computer repair</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://himalelectronics.vercel.app/images/bench/desktop-pc-motherboard-check.webp</image:loc>
+      <image:title>laptop and computer repair</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://himalelectronics.vercel.app/images/bench/desktop-pc-power-cable-check.webp</image:loc>
+      <image:title>laptop and computer repair</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://himalelectronics.vercel.app/images/bench/arduino-motor-driver-shield-project.webp</image:loc>
+      <image:title>laptop and computer repair</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://himalelectronics.vercel.app/mobile-repair</loc>
@@ -804,6 +824,14 @@
     <image:image>
       <image:loc>https://himalelectronics.vercel.app/images/himal-cracked-screen-repair-poster.webp</image:loc>
       <image:title>Illustrative cracked phone screen repair</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://himalelectronics.vercel.app/images/bench/iphone-screen-replacement-bench.webp</image:loc>
+      <image:title>phone screen replacement</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://himalelectronics.vercel.app/images/bench/iphone-display-test-after-screen-repair.webp</image:loc>
+      <image:title>phone screen replacement</image:title>
     </image:image>
   </url>
   <url>

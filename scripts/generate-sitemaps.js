@@ -92,7 +92,7 @@ function generateImageSitemap() {
     },
     {
       loc: '/computer-robotics-services',
-      images: ['/images/laptop-motherboard-repair.webp'],
+      images: ['/images/laptop-motherboard-repair.webp', '/images/bench/laptop-motherboard-cooling-fan.webp', '/images/bench/laptop-base-opened-for-repair.webp', '/images/bench/desktop-pc-motherboard-check.webp', '/images/bench/desktop-pc-power-cable-check.webp', '/images/bench/arduino-motor-driver-shield-project.webp'],
       title: 'laptop and computer repair'
     },
     {
@@ -110,7 +110,7 @@ function generateImageSitemap() {
     },
     {
       loc: '/mobile-repair/screen-replacement',
-      images: ['/images/himal-cracked-screen-repair-poster.webp'],
+      images: ['/images/himal-cracked-screen-repair-poster.webp', '/images/bench/iphone-screen-replacement-bench.webp', '/images/bench/iphone-display-test-after-screen-repair.webp'],
       title: 'phone screen replacement'
     },
     {
