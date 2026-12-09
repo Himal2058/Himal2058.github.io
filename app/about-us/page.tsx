@@ -1,7 +1,7 @@
 import Image from 'next/image';
 import React from 'react';
 import Link from 'next/link';
-import { MapPin, ArrowRight, Video, MessageCircle } from 'lucide-react';
+import { MapPin, ArrowRight, Video, MessageCircle, Camera } from 'lucide-react';
 import { siteConfig } from '@/data/siteConfig';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { CtaBand } from '@/components/CtaBand';
@@ -162,6 +162,23 @@ export default function AboutUsPage() {
                 <span className="block text-sm font-medium text-ink">Find us on Reddit</span>
                 <span className="mt-0.5 block text-xs leading-5 text-muted">
                   Our Reddit profile for questions, updates and customer conversations.
+                </span>
+              </span>
+              <ArrowRight className="ml-auto mt-0.5 size-4 shrink-0 text-muted" aria-hidden="true" />
+            </a>
+
+            <a
+              href={siteConfig.social.instagram}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Visit Himal Product and Services on Instagram"
+              className="flex min-h-16 items-start gap-3 rounded-card border border-line bg-surface p-4 hover:border-line-strong"
+            >
+              <Camera className="mt-0.5 size-5 shrink-0 text-brand-700" aria-hidden="true" />
+              <span>
+                <span className="block text-sm font-medium text-ink">Find us on Instagram</span>
+                <span className="mt-0.5 block text-xs leading-5 text-muted">
+                  Shop photos, new arrivals and short repair updates from the team.
                 </span>
               </span>
               <ArrowRight className="ml-auto mt-0.5 size-4 shrink-0 text-muted" aria-hidden="true" />

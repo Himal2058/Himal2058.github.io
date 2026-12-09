@@ -90,6 +90,7 @@ export function getOrganizationSchema() {
       siteConfig.social.hamrobazaar,
       siteConfig.social.youtube,
       siteConfig.social.reddit,
+      siteConfig.social.instagram,
       siteConfig.googleMapsUrl
     ],
     "currenciesAccepted": "NPR"

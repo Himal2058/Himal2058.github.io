@@ -200,6 +200,14 @@ export function Footer() {
             >
               Reddit
             </a>
+            <a
+              href={siteConfig.social.instagram}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex min-h-11 items-center hover:text-ink hover:underline hover:underline-offset-2"
+            >
+              Instagram
+            </a>
           </div>
         </div>
 

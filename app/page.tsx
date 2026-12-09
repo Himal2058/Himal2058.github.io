@@ -481,6 +481,7 @@ export default async function Home() {
               <a href={siteConfig.googleMapsUrl} target="_blank" rel="noopener noreferrer" className="btn-outline">Google Business Profile</a>
               <a href={siteConfig.social.facebook} target="_blank" rel="noopener noreferrer" className="btn-outline">Facebook page</a>
               <a href={siteConfig.social.reddit} target="_blank" rel="noopener noreferrer" className="btn-outline">Reddit page</a>
+              <a href={siteConfig.social.instagram} target="_blank" rel="noopener noreferrer" className="btn-outline">Instagram</a>
               <a href={siteConfig.social.hamrobazaar} target="_blank" rel="noopener noreferrer" className="btn-outline">Shop on Hamrobazaar</a>
               <Link href="/store-location" className="btn-outline">More visit details</Link>
             </div>

@@ -34,6 +34,7 @@ export interface SiteConfig {
     youtube: string;
     youtubeChannelId: string;
     reddit: string;
+    instagram: string;
     googleBusinessProfile: string;
   };
   policies: {
@@ -82,6 +83,7 @@ export const siteConfig: SiteConfig = {
     youtube: "https://www.youtube.com/channel/UC6Qddn_Avta58J1qGoAv48Q",
     youtubeChannelId: "UC6Qddn_Avta58J1qGoAv48Q",
     reddit: "https://www.reddit.com/user/Himalelectronics/",
+    instagram: "https://www.instagram.com/himalelectronic/",
     googleBusinessProfile: "https://maps.app.goo.gl/rmAFNjCPzSJfZRxi8"
   },
   policies: {
