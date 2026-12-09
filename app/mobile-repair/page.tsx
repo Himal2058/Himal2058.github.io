@@ -23,7 +23,10 @@ export const metadata = {
   title: 'Mobile Phone Repair in Itahari & Morang',
   description:
     'Mobile phone repair near Itahari: screen, battery, charging-port and water-damage checks in Sundarharaincha, Morang. Ask about courier.',
-  alternates: { canonical: canonicalUrl('/mobile-repair') }
+  alternates: {
+    canonical: canonicalUrl('/mobile-repair'),
+    languages: { en: canonicalUrl('/mobile-repair'), ne: canonicalUrl('/ne/mobile-repair'), 'x-default': canonicalUrl('/mobile-repair') }
+  }
 };
 
 const process = [

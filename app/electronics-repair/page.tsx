@@ -6,7 +6,7 @@ import { ArrowRight, BatteryCharging, Headphones, Lightbulb, MapPin, MessageSqua
 import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { CtaBand } from '@/components/CtaBand';
 import { siteConfig, getWhatsAppLink } from '@/data/siteConfig';
-import { canonicalMetadata } from '@/lib/seo';
+import { canonicalMetadata, canonicalUrl } from '@/lib/seo';
 import { JsonLd, getOrganizationSchema } from '@/components/JsonLd';
 import { ScrollAutoplayVideo } from '@/components/ScrollAutoplayVideo';
 import { FAQAccordion } from '@/components/FAQAccordion';
@@ -15,6 +15,10 @@ export const metadata = {
   title: 'Electronics Repair Near Itahari, Nepal',
   description: 'Looking for an electronics repair shop near Itahari? Ask Himal in Sundarharaincha, Morang about phone, speaker, TV, toy, gadget and laptop faults.',
   ...canonicalMetadata('/electronics-repair'),
+  alternates: {
+    canonical: canonicalUrl('/electronics-repair'),
+    languages: { en: canonicalUrl('/electronics-repair'), ne: canonicalUrl('/ne/electronics-repair'), 'x-default': canonicalUrl('/electronics-repair') }
+  },
 };
 
 const groups = [

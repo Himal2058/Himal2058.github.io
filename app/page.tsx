@@ -31,7 +31,7 @@ import { RepairQuickStart } from '@/components/RepairQuickStart';
 import { GoogleReviews } from '@/components/GoogleReviews';
 import { getGoogleBusinessData } from '@/lib/google-business-profile';
 import { manualGoogleReviews } from '@/data/google-reviews';
-import { canonicalMetadata } from '@/lib/seo';
+import { canonicalMetadata, canonicalUrl } from '@/lib/seo';
 import { ScrollAutoplayVideo } from '@/components/ScrollAutoplayVideo';
 import { SiteSearch } from '@/components/SiteSearch';
 import { HeroVideo } from '@/components/HeroVideo';
@@ -45,6 +45,10 @@ export const metadata = {
   description:
     'Himal Product & Services in Sundarharaincha, Morang offers phone and electronics repair, smartphones and gadgets. Ask about the fault, stock and price.',
   ...canonicalMetadata('/'),
+  alternates: {
+    canonical: canonicalUrl('/'),
+    languages: { en: canonicalUrl('/'), ne: canonicalUrl('/ne'), 'x-default': canonicalUrl('/') }
+  },
 };
 
 /* Workshop and repair photos used across the site. */
