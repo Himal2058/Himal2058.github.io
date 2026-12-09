@@ -9,41 +9,43 @@ declare global {
 }
 
 const GTM_ID = 'GTM-TZ9NVH4P';
-const EVENTS = ['pointerdown', 'keydown', 'scroll', 'touchstart'] as const;
 
 /**
- * Loads Google Tag Manager only when a visitor interacts, or after a long idle
- * fallback. Keeping a 180 KiB third-party script off the first render removes
- * most of the mobile main-thread blocking while still tracking real visits.
+ * Loads Google Tag Manager as soon as React hydrates. An earlier version waited
+ * for the first pointer/scroll/key interaction (or 10 seconds), so visitors who
+ * bounced quickly were never counted as page views and WhatsApp/call clicks
+ * were missing from Analytics. Speed still matters, so Clarity and Vercel
+ * Speed Insights stay independent and GTM is async.
  */
 export function AnalyticsLoader() {
   useEffect(() => {
-    let loaded = false;
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push({ 'gtm.start': Date.now(), event: 'gtm.js' });
 
-    const load = () => {
-      if (loaded) return;
-      loaded = true;
+    const script = document.createElement('script');
+    script.async = true;
+    script.src = `https://www.googletagmanager.com/gtm.js?id=${GTM_ID}`;
+    document.head.appendChild(script);
 
-      window.dataLayer = window.dataLayer || [];
-      window.dataLayer.push({ 'gtm.start': Date.now(), event: 'gtm.js' });
+    function trackContactClick(event: MouseEvent) {
+      const target = event.target as HTMLElement | null;
+      const link = target?.closest('a');
+      if (!link) return;
+      const href = link.getAttribute('href') || '';
+      const method = href.startsWith('tel:') ? 'phone' : href.startsWith('https://wa.me') ? 'whatsapp' : null;
+      if (method) window.dataLayer?.push({ event: 'contact_click', contact_method: method });
+    }
 
-      const script = document.createElement('script');
-      script.async = true;
-      script.src = `https://www.googletagmanager.com/gtm.js?id=${GTM_ID}`;
-      document.head.appendChild(script);
+    function trackSubmit() {
+      window.dataLayer?.push({ event: 'generate_lead' });
+    }
 
-      EVENTS.forEach(event => window.removeEventListener(event, load));
-      window.clearTimeout(timer);
-    };
-
-    const timer = window.setTimeout(load, 10000);
-    EVENTS.forEach(event =>
-      window.addEventListener(event, load, { once: true, passive: true })
-    );
+    document.addEventListener('click', trackContactClick, true);
+    document.addEventListener('submit', trackSubmit, true);
 
     return () => {
-      window.clearTimeout(timer);
-      EVENTS.forEach(event => window.removeEventListener(event, load));
+      document.removeEventListener('click', trackContactClick, true);
+      document.removeEventListener('submit', trackSubmit, true);
     };
   }, []);
 
