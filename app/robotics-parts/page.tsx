@@ -30,7 +30,7 @@ const faqs = [
   { question: 'Which robotics parts can I get from you?', answer: 'We provide robotics materials for projects. The categories on this page show the usual range; message the exact parts you need and we confirm what is available and what we can arrange.' },
   { question: 'What are the prices?', answer: 'Prices depend on the part and the brand, so we confirm them when you ask. Send a list on WhatsApp and we reply with availability and price before you travel.' },
   { question: 'Can you recommend parts for my project?', answer: 'Yes. Tell us the project, for example a line-following robot or an LCD display project, and we suggest a parts list that works together.' },
-  { question: 'Can parts be sent outside Itahari?', answer: 'Ask first. Courier options depend on the item and the destination, and we confirm before anything is sent.' },
+  { question: 'Can I order parts for pickup or courier?', answer: 'Yes. Students and makers can order parts for pickup at the shop in Sundarharaincha or for courier to other towns. Message the parts list and your town first, and we confirm availability, price and how it will reach you.' },
 ];
 
 export default function RoboticsPartsPage() {

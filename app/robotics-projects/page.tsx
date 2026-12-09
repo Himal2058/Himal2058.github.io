@@ -29,7 +29,7 @@ const examples = [
 
 const faqs = [
   { question: 'What project services do you offer?', answer: 'Arduino projects, ESP32 and ESP8266 projects, CNC making, 3D printing, robotics, automation and smart home projects, and more. We help with planning, wiring, testing and fault finding, and with the parts. Share your project goal, board, components and deadline, and we confirm what we can do before any work starts.' },
-  { question: 'Do you supply robotics parts?', answer: 'Yes, we provide robotics materials. See the robotics parts page for the categories, and message us the parts you need so we can confirm availability before you travel.' },
+  { question: 'Do you supply robotics parts?', answer: 'Yes, we provide robotics materials, and you can order them for pickup at the shop or for courier. See the robotics parts page for the categories, and message us the parts you need so we can confirm availability.' },
   { question: 'How is the price decided?', answer: 'We agree the scope, parts and estimate with you first. Work starts only after you accept the plan.' },
   { question: 'Can you help a student from Biratnagar, Dharan or another town?', answer: 'Ask first. Send the project details on WhatsApp and we will tell you what can be done in person, by courier or by message.' },
   { question: 'Will you do my assignment for me?', answer: 'We focus on helping you build and understand your project, so you can explain it. Agree the exact support with us before you start.' },
