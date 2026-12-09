@@ -25,4 +25,39 @@ import type { GoogleBusinessReview } from '@/lib/google-business-profile';
  *     date: '2026-11-18',
  *   },
  */
-export const manualGoogleReviews: GoogleBusinessReview[] = [];
+/** Pasted from the Google Business Profile dashboard on 2026-12-09. Wording is unchanged. */
+export const manualGoogleReviews: GoogleBusinessReview[] = [
+  {
+    author_name: "tulasi bhattarai",
+    rating: 5,
+    text: "Best place to electronic repair service in itahari. Fast and relaiable and transparent service",
+    relative_time_description: "3 weeks ago",
+  },
+  {
+    author_name: "Smarika Kafle",
+    rating: 5,
+    text: "best service for electronic repair and high quality product",
+    relative_time_description: "13 weeks ago",
+  },
+  {
+    author_name: "udaya rajghimire",
+    rating: 5,
+    text: "ps4 repair in under 3 hours",
+    relative_time_description: "2 weeks ago",
+  },
+  {
+    author_name: "Saujan Dhakal",
+    rating: 5,
+    text: "Best electronic shop in itahari",
+    relative_time_description: "3 weeks ago",
+  },
+  {
+    author_name: "Suman “suman” Bhattarai",
+    rating: 5,
+    text: "Best place to repair electronics",
+    relative_time_description: "3 weeks ago",
+  },
+];
+
+/** Profile totals shown in the dashboard on 2026-12-09 (7 reviews, 4.7 average). Update when it changes. */
+export const manualGoogleAggregate = { rating: 4.7, count: 7 };

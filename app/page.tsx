@@ -30,7 +30,7 @@ import { RelatedGuides } from '@/components/RelatedGuides';
 import { RepairQuickStart } from '@/components/RepairQuickStart';
 import { GoogleReviews } from '@/components/GoogleReviews';
 import { getGoogleBusinessData } from '@/lib/google-business-profile';
-import { manualGoogleReviews } from '@/data/google-reviews';
+import { manualGoogleReviews, manualGoogleAggregate } from '@/data/google-reviews';
 import { canonicalMetadata, canonicalUrl } from '@/lib/seo';
 import { ScrollAutoplayVideo } from '@/components/ScrollAutoplayVideo';
 import { SiteSearch } from '@/components/SiteSearch';
@@ -559,8 +559,8 @@ export default async function Home() {
         googleBusinessProfileUrl={siteConfig.social.googleBusinessProfile}
         business_name={siteConfig.name}
         reviews={reviews}
-        aggregate_rating={googleBusiness && googleBusiness.totalReviewCount > 0 ? googleBusiness.averageRating : undefined}
-        aggregate_rating_count={googleBusiness && googleBusiness.totalReviewCount > 0 ? googleBusiness.totalReviewCount : undefined}
+        aggregate_rating={googleBusiness && googleBusiness.totalReviewCount > 0 ? googleBusiness.averageRating : manualGoogleAggregate.rating}
+        aggregate_rating_count={googleBusiness && googleBusiness.totalReviewCount > 0 ? googleBusiness.totalReviewCount : manualGoogleAggregate.count}
       />
 
       {/* Feedback */}
