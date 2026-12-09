@@ -401,7 +401,7 @@ export default async function Home() {
           <div className="mt-8 grid grid-flow-dense auto-rows-[11rem] grid-cols-2 gap-3 sm:auto-rows-[12rem] sm:grid-cols-4 sm:gap-4">
             {benchPhotos.map(photo => (
               <figure key={photo.image} className={`mosaic-tile reveal bg-canvas ${photo.className}`}>
-                <Image src={photo.image} alt={photo.alt} fill quality={70} sizes="(min-width: 1024px) 30vw, 50vw" className="object-cover" />
+                <Image src={photo.image} alt={photo.alt} fill quality={75} sizes="(min-width: 1024px) 30vw, 50vw" className="object-cover" />
                 <figcaption>{photo.caption}</figcaption>
               </figure>
             ))}
@@ -657,7 +657,7 @@ export default async function Home() {
                     { image: '/images/jbl-earbuds-repair.webp', alt: 'JBL wireless earbuds opened for battery and driver repair at the shop' }
                   ].map(item => (
                     <figure key={item.image} className="mosaic-tile aspect-square bg-canvas">
-                      <Image src={item.image} alt={item.alt} fill quality={70} sizes="(min-width: 1024px) 22vw, (min-width: 640px) 33vw, 50vw" className="object-cover" />
+                      <Image src={item.image} alt={item.alt} fill quality={75} sizes="(min-width: 1024px) 22vw, (min-width: 640px) 33vw, 50vw" className="object-cover" />
                     </figure>
                   ))}
                 </div>
