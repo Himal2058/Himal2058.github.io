@@ -3,6 +3,7 @@ import { localRepairPosts } from './blogs-local-repair';
 import { broadTopicPosts } from './blogs-broad-topics';
 import { searchQueryPosts } from './blogs-search-queries';
 import { projectGuidePosts } from './blogs-projects';
+import { buyingGuidePosts } from './blogs-buying-guides';
 
 export interface BlogPost {
   id: string;
@@ -3539,7 +3540,8 @@ Send the appliance type, brand, model, symptom, your town and one clear photo of
   ...localRepairPosts,
   ...broadTopicPosts,
   ...searchQueryPosts,
-  ...projectGuidePosts
+  ...projectGuidePosts,
+  ...buyingGuidePosts
 ];
 export function getBlogBySlug(slug: string): BlogPost | undefined {
   return blogTopics.find(b => b.slug === slug);

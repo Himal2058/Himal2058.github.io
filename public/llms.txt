@@ -48,6 +48,13 @@
 
 ## Guides
 
+- [iPhone vs Android](https://himalelectronics.vercel.app/blog/iphone-vs-android-which-to-buy-nepal): how the two compare on choice, updates, repairs and what to check when buying in Nepal.
+- [AMOLED vs LCD screens](https://himalelectronics.vercel.app/blog/amoled-vs-lcd-phone-screen-explained): differences in blacks, battery and repair cost.
+- [60, 90 and 120Hz refresh rate](https://himalelectronics.vercel.app/blog/phone-refresh-rate-60-90-120hz-explained): what refresh rate changes and what it costs in battery.
+- [IP67 and IP68 water resistance](https://himalelectronics.vercel.app/blog/phone-ip-rating-water-resistance-explained): what the ratings mean and their limits.
+- [Fast charging explained](https://himalelectronics.vercel.app/blog/fast-charging-watts-heat-battery-health-explained): watts, heat and battery health.
+- [Phone processor explained](https://himalelectronics.vercel.app/blog/phone-processor-chipset-explained-nepal): what the chipset affects and how to compare.
+- [4G vs 5G phones](https://himalelectronics.vercel.app/blog/4g-vs-5g-phone-do-you-need-5g-nepal): whether a 5G phone is worth it.
 - [Repair and product guides](https://himalelectronics.vercel.app/blog): practical articles about phone faults, batteries, charging, screens and buying electronics.
 - [Geyser not heating water](https://himalelectronics.vercel.app/blog/geyser-not-heating-water-nepal): power, thermostat, element and limescale checks for Nepal's winter.
 - [Room heater not working](https://himalelectronics.vercel.app/blog/room-heater-not-working-nepal): cold air, burning smell, fan and thermostat checks.
