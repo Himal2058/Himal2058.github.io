@@ -44,6 +44,22 @@ const faqs = [
     question: 'Which devices do you repair?',
     answer: 'Phones, tablets, laptops, TVs, Bluetooth speakers, game consoles, power banks, geysers and room heaters, and small gadgets. Send the model number and we will confirm.',
   },
+  {
+    question: "How can I pay, and do I need an appointment?",
+    answer: "No appointment is needed; walk in during opening hours. We accept cash, credit cards, cheques and NFC mobile payments.",
+  },
+  {
+    question: "Is there parking and Wi-Fi at the shop?",
+    answer: "Yes. There is free on-site parking and free Wi-Fi for customers.",
+  },
+  {
+    question: "Do you take old electronics, bulbs and batteries for recycling?",
+    answer: "Yes. We take electronics, light bulbs and batteries for recycling. Do not throw swollen or damaged batteries in the bin; bring them to us.",
+  },
+  {
+    question: "What else do you sell besides repairs?",
+    answer: "Smartphones, chargers, cables, adapters, electronic components, LED products, selected home appliances, and Himal Smart Home products with home automation solutions.",
+  },
 ];
 
 export default function FaqPage() {

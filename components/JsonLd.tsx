@@ -41,6 +41,8 @@ export function getOrganizationSchema() {
     "areaServed": [
       { "@type": "City", "name": "Itahari" },
       { "@type": "City", "name": "Sundarharaincha" },
+      { "@type": "City", "name": "Sundar Dulari" },
+      { "@type": "City", "name": "Biratchowk" },
       { "@type": "City", "name": "Dharan" },
       { "@type": "City", "name": "Biratnagar" },
       { "@type": "AdministrativeArea", "name": "Morang" },
@@ -72,7 +74,13 @@ export function getOrganizationSchema() {
         { "@type": "City", "name": "Biratnagar" }
       ]
     }],
-    "foundingDate": "2022",
+    "foundingDate": "2022-05-27",
+    "paymentAccepted": "Cash, Credit card, Cheque, NFC mobile payment",
+    "amenityFeature": [
+      { "@type": "LocationFeatureSpecification", "name": "Free Wi-Fi", "value": true },
+      { "@type": "LocationFeatureSpecification", "name": "On-site free parking", "value": true },
+      { "@type": "LocationFeatureSpecification", "name": "Appointment not required", "value": true }
+    ],
     "address": {
       "@type": "PostalAddress",
       "streetAddress": siteConfig.address.street,
@@ -99,6 +107,8 @@ export function getOrganizationSchema() {
       siteConfig.social.facebook,
       siteConfig.social.hamrobazaar,
       siteConfig.social.youtube,
+      "https://www.youtube.com/@Himalproductandservices",
+      "https://www.facebook.com/people/Himal-Products-Services/61559803791585/",
       siteConfig.social.reddit,
       siteConfig.social.instagram,
       siteConfig.googleMapsUrl
