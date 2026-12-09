@@ -36,7 +36,7 @@
 
 ## Projects and robotics
 - [Robotics and project services](https://himalelectronics.vercel.app/robotics-projects): Arduino and ESP projects, CNC making, 3D printing, robotics, automation and smart home projects near Itahari. Scope and estimate are agreed before work starts.
-- [Robotics parts](https://himalelectronics.vercel.app/robotics-parts): robotics materials by category for student and maker projects; availability confirmed on request.
+- [Robotics parts](https://himalelectronics.vercel.app/robotics-parts): robotics parts by category for students and hobbyists; little is kept in stock, and parts are sourced from other suppliers on request.
 
 ## Products
 

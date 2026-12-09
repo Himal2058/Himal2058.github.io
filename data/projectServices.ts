@@ -33,7 +33,7 @@ export const projectServices: ProjectService[] = [
     faqs: [
       { question: 'Do you help with Arduino projects?', answer: 'Yes. Arduino projects are one of the services we offer. Send the goal, board and what is not working, and we confirm the scope and estimate before starting.' },
       { question: 'Can you help if my Arduino code will not upload?', answer: 'Send a photo of the board and cable, the board model and the exact error message. Many upload problems come from the wrong board or port setting, a charge-only cable or a missing driver.' },
-      { question: 'Can I buy the parts from you too?', answer: 'We provide robotics materials. See the robotics parts page and message the list so we can confirm availability.' }
+      { question: 'Can I buy the parts from you too?', answer: 'We keep little in stock but can source robotics parts from other suppliers. See the robotics parts page and message the list so we can confirm what we can get.' }
     ],
     guideSlugs: ['arduino-i2c-lcd-wiring-guide-nepal', 'line-following-robot-parts-and-logic-nepal']
   },
@@ -100,7 +100,7 @@ export const projectServices: ProjectService[] = [
     send: ['The robot goal or assignment', 'Controller board, sensors, motors and driver you have', 'Wiring photo and code', 'What happens when it fails', 'Your deadline'],
     faqs: [
       { question: 'Do you help with robotics projects?', answer: 'Yes. Robotics is one of the services we offer. Send the goal and the parts you have, and we confirm the scope and estimate first.' },
-      { question: 'Can I get robotics parts from you?', answer: 'We provide robotics materials. See the robotics parts page and message the list for availability.' },
+      { question: 'Can I get robotics parts from you?', answer: 'We keep little in stock but can source robotics parts from other suppliers. See the robotics parts page and message the list.' },
       { question: 'My robot moves but does not follow the line. What should I check?', answer: 'Check sensor height, sensor sensitivity, battery voltage and speed. Our line-following guide covers each one.' }
     ],
     guideSlugs: ['line-following-robot-parts-and-logic-nepal', 'motor-driver-basics-arduino-nepal']

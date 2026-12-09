@@ -29,7 +29,7 @@ const examples = [
 
 const faqs = [
   { question: 'What project services do you offer?', answer: 'Arduino projects, ESP32 and ESP8266 projects, CNC making, 3D printing, robotics, automation and smart home projects, and more. We help with planning, wiring, testing and fault finding, and with the parts. Share your project goal, board, components and deadline, and we confirm what we can do before any work starts.' },
-  { question: 'Do you supply robotics parts?', answer: 'Yes, we provide robotics materials, and you can order them for pickup at the shop or for courier. See the robotics parts page for the categories, and message us the parts you need so we can confirm availability.' },
+  { question: 'Do you supply robotics parts?', answer: 'We keep little in stock, but we can source robotics parts from other suppliers for students and hobbyists, for pickup at the shop or courier. See the robotics parts page for the categories, and message us the parts you need so we can confirm availability.' },
   { question: 'How is the price decided?', answer: 'We agree the scope, parts and estimate with you first. Work starts only after you accept the plan.' },
   { question: 'Can you help a student from Biratnagar, Dharan or another town?', answer: 'Ask first. Send the project details on WhatsApp and we will tell you what can be done in person, by courier or by message.' },
   { question: 'Will you do my assignment for me?', answer: 'We focus on helping you build and understand your project, so you can explain it. Agree the exact support with us before you start.' },
@@ -51,7 +51,7 @@ export default function RoboticsProjectsPage() {
           <div className="hero-content max-w-3xl">
             <p className="eyebrow">Robotics and projects · Itahari, Morang and Sunsari</p>
             <h1 className="display-1 mt-3">Robotics and electronics projects in Itahari</h1>
-            <p className="lede mt-4">We take on Arduino and ESP projects, CNC making, 3D printing, robotics, automation and smart home projects, and provide robotics materials. Send your idea or your stuck build, and we agree the scope and estimate first.</p>
+            <p className="lede mt-4">We take on Arduino and ESP projects, CNC making, 3D printing, robotics, automation and smart home projects, and can source robotics parts for students and hobbyists. Send your idea or your stuck build, and we agree the scope and estimate first.</p>
             <div className="mt-6 flex flex-col gap-3 sm:flex-row">
               <a href={getWhatsAppLink(message)} target="_blank" rel="noopener noreferrer" className="btn-accent">
                 <MessageSquare className="size-4" aria-hidden="true" /> Send your project
