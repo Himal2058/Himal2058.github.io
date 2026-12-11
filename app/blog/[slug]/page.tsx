@@ -43,6 +43,15 @@ export async function generateStaticParams() {
 
 export const dynamicParams = false;
 
+// Generic buying guides for products we neither sell nor repair. They pull
+// visitors from outside our service area, so keep them out of search results
+// (the pages still work for anyone who has the link).
+const offTopicGuides = new Set([
+  'led-vs-oled-vs-qled-tv-buying-guide-nepal',
+  'laptop-buying-guide-ram-ssd-processor-nepal',
+  'wifi-router-buying-guide-home-nepal'
+]);
+
 export async function generateMetadata({ params }: Props) {
   const { slug } = await params;
   const post = getBlogBySlug(slug);
@@ -52,6 +61,7 @@ export async function generateMetadata({ params }: Props) {
   }
 
   return {
+    robots: offTopicGuides.has(post.slug) ? { index: false, follow: true } : undefined,
     title: post.seoTitle ?? post.title,
     description: post.seoDescription ?? post.excerpt,
     alternates: {

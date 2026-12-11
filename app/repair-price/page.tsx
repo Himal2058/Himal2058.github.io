@@ -9,9 +9,9 @@ import { JsonLd, getServiceSchema } from '@/components/JsonLd';
 import { canonicalMetadata } from '@/lib/seo';
 
 export const metadata = {
-  title: 'Repair Prices Nepal: Screen, Battery & Display Cost',
+  title: 'Phone Repair Price in Nepal: Screen & Battery Cost',
   description:
-    'Phone repair prices in Itahari and Nepal: screen, battery, charging port and water damage. Free check, price agreed before work starts.',
+    'What does phone repair cost in Nepal? See what changes the price of screen, battery and charging-port repair, then get a quote on WhatsApp. Free check, no work before you agree.',
   ...canonicalMetadata('/repair-price'),
 };
 

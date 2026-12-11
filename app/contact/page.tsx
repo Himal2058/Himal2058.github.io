@@ -8,9 +8,9 @@ import { JsonLd } from '@/components/JsonLd';
 import { canonicalMetadata } from '@/lib/seo';
 
 export const metadata = {
-  title: 'Contact Himal Electronics Itahari',
+  title: 'Contact Himal Electronics: Call, WhatsApp, Directions',
   description:
-    'Call the shop, send a WhatsApp message or use the contact form for repairs, products and delivery questions in Itahari and Morang.',
+    'Call or WhatsApp the shop in Sundarharaincha, Morang, 10 minutes from Itahari Chowk. Open daily; send your phone model and fault for a quick reply.',
   ...canonicalMetadata('/contact'),
 };
 

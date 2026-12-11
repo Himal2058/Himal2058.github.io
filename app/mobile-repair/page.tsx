@@ -20,9 +20,9 @@ import { HeroVideo } from '@/components/HeroVideo';
 import { canonicalUrl } from '@/lib/seo';
 
 export const metadata = {
-  title: 'Mobile Phone Repair in Itahari & Morang',
+  title: 'Mobile Phone Repair Itahari: Screen, Battery, Same Day',
   description:
-    'Mobile phone repair near Itahari: screen, battery, charging-port and water-damage checks in Sundarharaincha, Morang. Ask about courier.',
+    'Cracked screen, weak battery or charging fault? Message the model on WhatsApp for a price first. Most screen and battery repairs take 45–90 minutes near Itahari.',
   alternates: {
     canonical: canonicalUrl('/mobile-repair'),
     languages: { en: canonicalUrl('/mobile-repair'), ne: canonicalUrl('/ne/mobile-repair'), 'x-default': canonicalUrl('/mobile-repair') }

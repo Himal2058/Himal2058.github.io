@@ -100,8 +100,8 @@ export const serviceLocations: ServiceLocation[] = [
     distanceFromHub: "18 km north of Itahari",
     travelTime: "Next day delivery",
     heroTitle: "Repairs and delivery for Dharan",
-    seoTitle: "Phone Repair in Dharan | Pickup & Delivery",
-    seoDescription: "Phone and gadget repair for Dharan customers. Message the model and fault first, then visit our Sundarharaincha workshop or ask about courier and delivery.",
+    seoTitle: "Phone Repair Dharan: Screen, Battery, Courier",
+    seoDescription: "Dharan phone repair without the guesswork: WhatsApp the model and fault, get a price first, then visit our Sundarharaincha workshop or send it by courier.",
     description:
       "Dharan is up the Koshi Highway from Itahari. We deliver there next day, and you can send a phone in for board work through the local transport counter if you do not want to drive down.",
     localLandmarks: ["Bhanu Chowk", "BPKIHS campus", "Purwanchal Campus", "Chhatachowk and Putali Line"],
@@ -129,8 +129,8 @@ export const serviceLocations: ServiceLocation[] = [
     distanceFromHub: "22 km south of Itahari",
     travelTime: "4 to 6 hours",
     heroTitle: "Repairs and electronics for Biratnagar",
-    seoTitle: "Phone Repair in Biratnagar | Screen & Battery",
-    seoDescription: "Electronics and phone repair for Biratnagar. Screen, battery and charging work, MDMS phones, and courier arranged after confirmation.",
+    seoTitle: "Phone Repair Biratnagar: Screen & Battery Price",
+    seoDescription: "Biratnagar phone repair: screen, battery and charging work. Get a price on WhatsApp first, then visit us in Sundarharaincha or send it by courier.",
     description:
       "Biratnagar is the commercial centre of Koshi. We deliver there twice a day and take in iPhone and flagship Android work that smaller counters send on to us.",
     localLandmarks: ["Traffic Chowk", "Hospital Chowk", "Tinkuna and Rani", "Airport Road"],

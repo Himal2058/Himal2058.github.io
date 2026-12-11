@@ -5,8 +5,8 @@ import { notFound } from 'next/navigation';
 import { canonicalUrl } from '@/lib/seo';
 
 export const metadata = {
-  title: 'Phone Screen Repair Near Itahari',
-  description: 'Phone screen repair near Itahari for cracked displays, lines or dead touch. Part options, estimate, timing and warranty confirmed first.',
+  title: 'Phone Screen Repair Itahari: Cracked Display Fix',
+  description: 'Cracked display, lines or dead touch? Send the model on WhatsApp for part options and a price first. Most screens done in 45–90 minutes near Itahari.',
   alternates: { canonical: canonicalUrl('/mobile-repair/screen-replacement') }
 };
 

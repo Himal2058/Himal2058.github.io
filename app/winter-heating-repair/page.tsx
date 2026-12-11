@@ -11,8 +11,8 @@ import { winterRepairServices } from '@/data/winterRepairs';
 import { guidesForPath } from '@/data/relatedGuides';
 
 export const metadata = {
-  title: 'Winter Heating Repair in Itahari | Geyser & Heater',
-  description: 'Geyser, room heater and heating appliance repair enquiries in Itahari, Morang and Sunsari. Ask Himal Electronics in Sundarharaincha for an estimate before you visit.',
+  title: 'Geyser & Room Heater Repair Itahari | Winter Service',
+  description: 'Geyser not heating? Room heater, blower, blanket or inverter not working? Send the model and fault on WhatsApp for an estimate before you travel. Itahari, Morang, Sunsari.',
   ...canonicalMetadata('/winter-heating-repair')
 };
 

@@ -10,9 +10,9 @@ import { RelatedGuides } from '@/components/RelatedGuides';
 import { guidesForPath } from '@/data/relatedGuides';
 
 export const metadata = {
-  title: 'Service Areas | Itahari, Dharan, Biratnagar',
+  title: 'Phone Repair Near You: Itahari, Dharan, Biratnagar',
   description:
-    'Repair and delivery coverage in Itahari, Sundarharaincha, Dharan and Biratnagar.',
+    'Phone and electronics repair for Itahari, Dharan, Biratnagar, Inaruwa, Duhabi and more. Visit our Sundarharaincha workshop or ask about courier. See your town.',
   ...canonicalMetadata('/service-areas'),
 };
 
