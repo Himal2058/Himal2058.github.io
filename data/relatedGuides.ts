@@ -127,6 +127,14 @@ const guideMap: Record<string, string[]> = {
     'electric-water-heater-safety-nepal',
     'room-heater-not-working-nepal'
   ],
+  '/winter-heating-repair/blower-fan-heater-repair': [
+    'room-heater-not-working-nepal',
+    'winter-electronics-repair-checklist-itahari'
+  ],
+  '/winter-heating-repair/inverter-ups-battery-repair': [
+    'winter-electronics-repair-checklist-itahari',
+    'monsoon-electronics-care-eastern-nepal'
+  ],
   '/products': [
     'choose-smartphone-everyday-use-nepal',
     'how-to-choose-power-bank-nepal',

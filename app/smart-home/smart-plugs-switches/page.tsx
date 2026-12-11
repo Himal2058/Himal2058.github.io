@@ -2,6 +2,7 @@ import React from 'react';
 import { products } from '@/data/products';
 import { SubcategoryView } from '@/components/SubcategoryView';
 import { canonicalUrl } from '@/lib/seo';
+import { shareImage } from '@/lib/seo';
 
 export const metadata = {
   title: 'Smart Wi-Fi Plugs Nepal Itahari',
@@ -9,7 +10,7 @@ export const metadata = {
   alternates: {
     canonical: canonicalUrl('/smart-home/smart-plugs-switches')
   },
-  openGraph: {
+  openGraph: { images: [shareImage],
     title: 'Smart Wi-Fi Plugs Nepal Itahari',
     description: 'Heavy-duty 16A smart plugs with energy monitoring in Itahari.',
     url: canonicalUrl('/smart-home/smart-plugs-switches'),

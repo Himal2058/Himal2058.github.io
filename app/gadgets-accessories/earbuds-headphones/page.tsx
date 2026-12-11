@@ -2,14 +2,15 @@ import React from 'react';
 import { products } from '@/data/products';
 import { SubcategoryView } from '@/components/SubcategoryView';
 import { canonicalUrl } from '@/lib/seo';
+import { shareImage } from '@/lib/seo';
 
 export const metadata = {
   title: 'Wireless Earbuds in Nepal | ANC & Calling',
-  description: 'Buy Active Noise Cancelling (ANC) true wireless earbuds in Itahari, Sunsari. 36-hour battery life, low-latency gaming mode, and 6-month warranty.',
+  description: 'Buy Active Noise Cancelling (ANC) true wireless earbuds near Itahari, Nepal. 36-hour battery life, low-latency gaming mode, and 6-month warranty.',
   alternates: {
     canonical: canonicalUrl('/gadgets-accessories/earbuds-headphones')
   },
-  openGraph: {
+  openGraph: { images: [shareImage],
     title: 'Wireless Earbuds in Nepal | ANC & Calling',
     description: 'ANC true wireless earbuds in Itahari with clear calls and up to 36 hours of playtime.',
     url: canonicalUrl('/gadgets-accessories/earbuds-headphones'),

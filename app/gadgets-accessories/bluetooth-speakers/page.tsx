@@ -2,6 +2,7 @@ import React from 'react';
 import { products } from '@/data/products';
 import { SubcategoryView } from '@/components/SubcategoryView';
 import { canonicalUrl } from '@/lib/seo';
+import { shareImage } from '@/lib/seo';
 
 export const metadata = {
   title: 'Bluetooth Speakers Nepal Itahari',
@@ -9,7 +10,7 @@ export const metadata = {
   alternates: {
     canonical: canonicalUrl('/gadgets-accessories/bluetooth-speakers')
   },
-  openGraph: {
+  openGraph: { images: [shareImage],
     title: 'Bluetooth Speakers Nepal Itahari',
     description: 'Portable IPX7 Bluetooth speakers in Itahari with deep bass and 20-hour battery life.',
     url: canonicalUrl('/gadgets-accessories/bluetooth-speakers'),

@@ -17,7 +17,7 @@ import { FAQAccordion } from '@/components/FAQAccordion';
 import { GuideCard } from '@/components/GuideCard';
 import { LandingLinks } from '@/components/LandingLinks';
 import { CtaBand } from '@/components/CtaBand';
-import { JsonLd, getArticleSchema, getFAQSchema } from '@/components/JsonLd';
+import { JsonLd, getArticleSchema } from '@/components/JsonLd';
 import { contextualInternalLinks } from '@/data/internalLinks';
 import { renderMarkdownLite } from '@/lib/markdown';
 import { ListenToGuide, TranslateToNepaliButton } from '@/components/LanguageTools';
@@ -117,7 +117,6 @@ export default async function BlogPostPage({ params }: Props) {
           image: post.image
         })}
       />
-      {post.faqs && post.faqs.length > 0 && <JsonLd data={getFAQSchema(post.faqs)} />}
 
       <div className="container-page pt-6">
         <Breadcrumbs

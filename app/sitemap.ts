@@ -14,7 +14,7 @@ export const dynamic = 'force-static';
 // Real content revision date used for pages that are updated as a group. It is
 // intentionally fixed rather than `new Date()` so the sitemap does not claim
 // every URL changed on every deploy.
-const CONTENT_UPDATED = new Date('2026-12-09');
+const CONTENT_UPDATED = new Date('2026-12-11');
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = siteConfig.siteUrl;

@@ -34,7 +34,7 @@ export function getOrganizationSchema() {
     "description": siteConfig.tagline,
     "url": siteConfig.siteUrl,
     "logo": `${siteConfig.siteUrl}/logo.jpg`,
-    "image": `${siteConfig.siteUrl}/logo.jpg`,
+    "image": `${siteConfig.siteUrl}/himal-workshop-repair-bench.webp`,
     "telephone": siteConfig.phone,
     "email": siteConfig.email,
     "priceRange": "रू 300 - रू 24000",
@@ -107,13 +107,29 @@ export function getOrganizationSchema() {
       siteConfig.social.facebook,
       siteConfig.social.hamrobazaar,
       siteConfig.social.youtube,
-      "https://www.youtube.com/@Himalproductandservices",
-      "https://www.facebook.com/people/Himal-Products-Services/61559803791585/",
       siteConfig.social.reddit,
       siteConfig.social.instagram,
-      siteConfig.googleMapsUrl
+      siteConfig.social.googleBusinessProfile
     ],
     "currenciesAccepted": "NPR"
+  };
+}
+
+/** Points at the site-wide business entity emitted by the root layout. */
+export function getBusinessReference() {
+  return {
+    "@type": "ElectronicsStore",
+    "@id": `${siteConfig.siteUrl}/#organization`,
+    "name": siteConfig.name,
+    "telephone": siteConfig.phone,
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": siteConfig.address.street,
+      "addressLocality": siteConfig.address.city,
+      "addressRegion": siteConfig.address.province,
+      "postalCode": siteConfig.address.postalCode,
+      "addressCountry": "NP"
+    }
   };
 }
 
@@ -152,35 +168,37 @@ export function getServiceSchema(service: {
   providerName?: string;
   priceRange?: string;
 }) {
+  // Only publish an offer when the page shows a real rupee range.
+  const amounts = service.priceRange?.includes('रू')
+    ? (service.priceRange.match(/\d[\d,]*/g) ?? []).map(n => Number(n.replace(/,/g, '')))
+    : [];
+
   return {
     "@context": "https://schema.org",
     "@type": "Service",
     "name": service.title,
     "description": service.description,
     "url": `${siteConfig.siteUrl}${service.url}`,
-    "provider": {
-      "@type": "LocalBusiness",
-      "name": siteConfig.name,
-      "telephone": siteConfig.phone,
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": siteConfig.address.street,
-        "addressLocality": siteConfig.address.city,
-        "addressRegion": siteConfig.address.province,
-        "addressCountry": "NP"
-      }
-    },
+    "provider": getBusinessReference(),
     "areaServed": [
       { "@type": "City", "name": "Itahari" },
       { "@type": "City", "name": "Sundarharaincha" },
       { "@type": "City", "name": "Dharan" },
-      { "@type": "City", "name": "Biratnagar" }
+      { "@type": "City", "name": "Biratnagar" },
+      { "@type": "AdministrativeArea", "name": "Morang" },
+      { "@type": "AdministrativeArea", "name": "Sunsari" }
     ],
-    "offers": {
-      "@type": "Offer",
-      "priceCurrency": "NPR",
-      "price": service.priceRange || "Contact for Quote"
-    }
+    "offers": amounts.length >= 2
+      ? {
+          "@type": "Offer",
+          "priceSpecification": {
+            "@type": "PriceSpecification",
+            "priceCurrency": "NPR",
+            "minPrice": Math.min(...amounts),
+            "maxPrice": Math.max(...amounts)
+          }
+        }
+      : undefined
   };
 }
 

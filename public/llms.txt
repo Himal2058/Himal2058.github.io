@@ -6,7 +6,7 @@
 
 - Address: Sundarharaincha-4, Morang, Koshi Province, Nepal (Itahari corridor)
 - Phone and WhatsApp: +977 9807391472
-- Email: himalbh2058@gmail.com
+- Email: himalhb2058@gmail.com
 - Opening hours: Sunday to Saturday, 8:00 AM - 7:00 PM NPT
 - Established: 2022
 - Google Business Profile: https://maps.app.goo.gl/rmAFNjCPzSJfZRxi8
@@ -23,6 +23,11 @@
 - [Winter heating repair](https://himalelectronics.vercel.app/winter-heating-repair): winter hub for geyser, room heater and other heating appliance repair enquiries in Itahari, Morang and Sunsari. Ask for an online estimate before visiting.
 - [Geyser repair](https://himalelectronics.vercel.app/winter-heating-repair/geyser-repair): electric water heaters that do not heat, leak, trip the breaker or have thermostat and element faults.
 - [Room heater repair](https://himalelectronics.vercel.app/winter-heating-repair/room-heater-repair): fan, rod and blower heaters with no heat, weak heat, burning smell, fan or thermostat faults.
+- [Blower and fan heater repair](https://himalelectronics.vercel.app/winter-heating-repair/blower-fan-heater-repair): fan runs but air is cold, motor will not spin, tripping or burning smell.
+- [Inverter and UPS battery checks](https://himalelectronics.vercel.app/winter-heating-repair/inverter-ups-battery-repair): basic checks and battery testing only; inverter circuit boards are not repaired.
+- [iPhone repair](https://himalelectronics.vercel.app/mobile-repair/iphone-repair): iPhone repair enquiries.
+- [Android repair](https://himalelectronics.vercel.app/mobile-repair/android-repair): Android phone repair enquiries.
+- [Repair FAQ](https://himalelectronics.vercel.app/faq): price, warranty, turnaround, data safety and sending a device.
 - [Other heating appliance repair](https://himalelectronics.vercel.app/winter-heating-repair/other-heating-appliance-repair): immersion rods, kettles, heating pads and other plug-in heating appliances.
 - [Electronics repair](https://himalelectronics.vercel.app/electronics-repair): electronics repair shop near Itahari in Sundarharaincha, Morang. Phones, audio devices, small gadgets, TVs and home electronics. Customers can get an online estimate on WhatsApp before visiting; price is confirmed after bench inspection and before paid work starts.
 - [Mobile repair](https://himalelectronics.vercel.app/mobile-repair): phone repair services and what to expect at the workshop.
@@ -91,6 +96,20 @@
 - [Arduino and robotics project help](https://himalelectronics.vercel.app/blog/arduino-robotics-school-project-help-nepal): first projects, parts and common mistakes.
 - [Repair or replace electronics](https://himalelectronics.vercel.app/blog/repair-or-replace-electronics-not-worth-it-nepal): when fixing is not worth it.
 - [Phone camera blurry or black](https://himalelectronics.vercel.app/blog/phone-camera-blurry-black-not-opening-fix-nepal): lens, software and module faults.
+
+## Service area pages
+
+The workshop is in Morang; these are areas it takes enquiries from, not branches.
+
+- [Itahari](https://himalelectronics.vercel.app/service-areas/itahari)
+- [Sundarharaincha](https://himalelectronics.vercel.app/service-areas/sundarharaincha-morang)
+- [Dharan](https://himalelectronics.vercel.app/service-areas/dharan)
+- [Biratnagar](https://himalelectronics.vercel.app/service-areas/biratnagar)
+- [Inaruwa](https://himalelectronics.vercel.app/service-areas/inaruwa)
+- [Duhabi](https://himalelectronics.vercel.app/service-areas/duhabi)
+- [Urlabari](https://himalelectronics.vercel.app/service-areas/urlabari)
+- [Damak](https://himalelectronics.vercel.app/service-areas/damak)
+- [Birtamod](https://himalelectronics.vercel.app/service-areas/birtamod)
 
 ## How a repair works
 

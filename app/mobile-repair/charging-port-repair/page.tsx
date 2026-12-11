@@ -2,11 +2,12 @@ import React from 'react';
 import { getRepairBySlug } from '@/data/repairs';
 import { RepairDetailView } from '@/components/RepairDetailView';
 import { notFound } from 'next/navigation';
-import { canonicalUrl } from '@/lib/seo';
+import { canonicalUrl, socialMetadata } from '@/lib/seo';
 
 export const metadata = {
   title: 'Phone Charging Port Repair Near Itahari',
   description: 'Charging-port repair near Itahari for loose USB-C or Lightning ports, charging faults and mic issues. Price and timing confirmed first.',
+  ...socialMetadata('/mobile-repair/charging-port-repair', 'Phone Charging Port Repair Near Itahari', 'Charging-port repair near Itahari for loose USB-C or Lightning ports, charging faults and mic issues. Price and timing confirmed first.'),
   alternates: { canonical: canonicalUrl('/mobile-repair/charging-port-repair') }
 };
 

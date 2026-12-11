@@ -24,6 +24,23 @@ export function canonicalUrl(pathname: string, customUrl?: string): string {
   return target.toString();
 }
 
+/** Default social share image (1920x1072 file in public/). */
+export const shareImage = {
+  url: '/himal-workshop-repair-bench.webp',
+  width: 1920,
+  height: 1072,
+  alt: 'Himal Electronics repair workshop bench'
+};
+
+/** Open Graph tags for a page that sets its own title and description. */
+export function socialMetadata(pathname: string, title: string, description: string) {
+  const url = canonicalUrl(pathname);
+  return {
+    openGraph: { type: 'website' as const, url, title, description, images: [shareImage] },
+    twitter: { card: 'summary_large_image' as const, title, description, images: [shareImage.url] }
+  };
+}
+
 /**
  * Self-referencing canonical plus complete, page-specific social tags. Without
  * this, pages that only set a canonical inherit one shared Open Graph/Twitter
@@ -46,12 +63,14 @@ export function canonicalMetadata(pathname: string, customUrl?: string) {
     openGraph: {
       url: canonical,
       title: socialTitle,
-      description: socialDescription
+      description: socialDescription,
+      images: [shareImage]
     },
     twitter: {
       card: 'summary_large_image' as const,
       title: socialTitle,
-      description: socialDescription
+      description: socialDescription,
+      images: [shareImage.url]
     }
   };
 }

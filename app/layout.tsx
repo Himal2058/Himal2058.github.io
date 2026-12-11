@@ -9,7 +9,7 @@ import { AnalyticsLoader } from '@/components/AnalyticsLoader';
 import { JsonLd, getOrganizationSchema } from '@/components/JsonLd';
 import { siteConfig, siteAsset } from '@/data/siteConfig';
 import { buildSearchIndex } from '@/data/search-builder';
-import { canonicalUrl } from '@/lib/seo';
+import { canonicalUrl, shareImage } from '@/lib/seo';
 
 // Shared tiny index so header search and on-page search stay in sync.
 const searchIndex = buildSearchIndex();
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
     default: `${siteConfig.name} | Mobile Repair & Electronics Store Itahari`,
     template: `%s | Himal`
   },
-  description: 'Electronics shop and mobile repair workshop in Itahari, Sunsari. Screen and battery repairs, smartphones, accessories, smart home devices and power banks.',
+  description: 'Electronics shop and mobile repair workshop in Sundarharaincha, Morang near Itahari. Screen and battery repairs, smartphones, accessories, smart home devices and power banks.',
   alternates: { canonical: canonicalUrl('/') },
   keywords: [
     'mobile repair Itahari',
@@ -46,21 +46,14 @@ export const metadata: Metadata = {
     url: siteConfig.siteUrl,
     siteName: siteConfig.name,
     title: `${siteConfig.name} | Trusted Mobile Repair in Itahari`,
-    description: 'Trusted phone repair, screen replacement and electronics products in Itahari, Sunsari. Get a quick quote on WhatsApp or visit our workshop.',
-    images: [
-      {
-        url: `${siteConfig.siteUrl}/logo.jpg`,
-        width: 800,
-        height: 800,
-        alt: `${siteConfig.name} Logo`
-      }
-    ]
+    description: 'Trusted phone repair, screen replacement and electronics products in Sundarharaincha, Morang near Itahari. Get a quick quote on WhatsApp or visit our workshop.',
+    images: [shareImage]
   },
   twitter: {
     card: 'summary_large_image',
     title: `${siteConfig.name} | Trusted Mobile Repair in Itahari`,
-    description: 'Screen, battery and charging repairs plus genuine electronics products for Itahari, Sunsari and eastern Nepal.',
-    images: [`${siteConfig.siteUrl}/logo.jpg`]
+    description: 'Screen, battery and charging repairs plus genuine electronics products for Itahari, Morang, Sunsari and eastern Nepal.',
+    images: [shareImage.url]
   },
   robots: {
     index: true,

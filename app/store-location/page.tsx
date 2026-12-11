@@ -4,7 +4,6 @@ import { MapPin, Phone, Navigation, ArrowRight, Video } from 'lucide-react';
 import { siteConfig } from '@/data/siteConfig';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { CtaBand } from '@/components/CtaBand';
-import { JsonLd } from '@/components/JsonLd';
 import { ScrollAutoplayVideo } from '@/components/ScrollAutoplayVideo';
 import { canonicalUrl } from '@/lib/seo';
 
@@ -46,31 +45,8 @@ const landmarks = [
 const nearby = ['Itahari', 'Sundarharaincha', 'Dharan', 'Biratnagar', 'Inaruwa', 'Belbari'];
 
 export default function StoreLocationPage() {
-  const storeSchema = {
-    '@context': 'https://schema.org',
-    '@type': 'ElectronicsStore',
-    name: siteConfig.name,
-    hasMap: siteConfig.googleMapsUrl,
-    geo: {
-      '@type': 'GeoCoordinates',
-      latitude: siteConfig.geo.latitude,
-      longitude: siteConfig.geo.longitude
-    },
-    address: {
-      '@type': 'PostalAddress',
-      streetAddress: siteConfig.address.street,
-      addressLocality: siteConfig.address.city,
-      addressRegion: siteConfig.address.province,
-      postalCode: siteConfig.address.postalCode,
-      addressCountry: 'NP'
-    },
-    telephone: siteConfig.phone
-  };
-
   return (
     <div className="pb-12 md:pb-16">
-      <JsonLd data={storeSchema} />
-
       <div className="container-page pt-6">
         <Breadcrumbs items={[{ name: 'Store location', url: '/store-location' }]} />
       </div>

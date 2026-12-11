@@ -2,6 +2,7 @@ import React from 'react';
 import { products } from '@/data/products';
 import { SubcategoryView } from '@/components/SubcategoryView';
 import { canonicalUrl } from '@/lib/seo';
+import { shareImage } from '@/lib/seo';
 
 export const metadata = {
   title: 'Smart Security Camera Nepal',
@@ -9,7 +10,7 @@ export const metadata = {
   alternates: {
     canonical: canonicalUrl('/smart-home/smart-security')
   },
-  openGraph: {
+  openGraph: { images: [shareImage],
     title: 'Smart Security Camera Nepal',
     description: 'Pan-tilt 2K smart cameras in Itahari with human detection, night vision and local recording.',
     url: canonicalUrl('/smart-home/smart-security'),

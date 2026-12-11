@@ -57,8 +57,8 @@ export const siteConfig: SiteConfig = {
   email: "himalhb2058@gmail.com",
   address: {
     street: "Sundarharaincha-4",
-    city: "Sundarharaincha / Itahari Corridor",
-    district: "Morang & Sunsari",
+    city: "Sundarharaincha",
+    district: "Morang",
     province: "Koshi Province",
     country: "Nepal",
     postalCode: "56705",

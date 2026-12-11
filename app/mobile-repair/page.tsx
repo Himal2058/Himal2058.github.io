@@ -17,12 +17,14 @@ import { CtaBand } from '@/components/CtaBand';
 import { JsonLd, getServiceSchema } from '@/components/JsonLd';
 import { ScrollAutoplayVideo } from '@/components/ScrollAutoplayVideo';
 import { HeroVideo } from '@/components/HeroVideo';
-import { canonicalUrl } from '@/lib/seo';
+import { canonicalUrl, socialMetadata } from '@/lib/seo';
+import { RelatedRepairs } from '@/components/RelatedRepairs';
 
 export const metadata = {
   title: 'Mobile Phone Repair Itahari: Screen, Battery, Same Day',
   description:
     'Cracked screen, weak battery or charging fault? Message the model on WhatsApp for a price first. Most screen and battery repairs take 45–90 minutes near Itahari.',
+  ...socialMetadata('/mobile-repair', 'Mobile Phone Repair Itahari: Screen, Battery, Same Day', 'Cracked screen, weak battery or charging fault? Message the model on WhatsApp for a price first. Most screen and battery repairs take 45–90 minutes near Itahari.'),
   alternates: {
     canonical: canonicalUrl('/mobile-repair'),
     languages: { en: canonicalUrl('/mobile-repair'), ne: canonicalUrl('/ne/mobile-repair'), 'x-default': canonicalUrl('/mobile-repair') }
@@ -254,6 +256,8 @@ export default function MobileRepairPage() {
           </p>
         </div>
       </section>
+
+      <RelatedRepairs className="container-page pt-10" />
 
       {/* Guides */}
       <section className="container-page pt-10">

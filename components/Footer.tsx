@@ -79,7 +79,7 @@ export function Footer() {
               </span>
               <span className="flex flex-col leading-none">
                 <span className="font-[family-name:var(--font-display)] text-lg font-bold tracking-tight text-white">{siteConfig.shortName}</span>
-                <span className="mt-1 text-xs text-white/65">Itahari, Sunsari</span>
+                <span className="mt-1 text-xs text-white/65">{siteConfig.address.city}, {siteConfig.address.district}</span>
               </span>
             </Link>
 

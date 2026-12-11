@@ -4,6 +4,7 @@ import { AlertCircle } from 'lucide-react';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { RepairEstimator } from '@/components/RepairEstimator';
 import { FAQAccordion } from '@/components/FAQAccordion';
+import { RelatedRepairs } from '@/components/RelatedRepairs';
 import { CtaBand } from '@/components/CtaBand';
 import { JsonLd, getServiceSchema } from '@/components/JsonLd';
 import { canonicalMetadata } from '@/lib/seo';
@@ -278,6 +279,8 @@ export default function RepairPricePage() {
           <span className="text-muted">Most repairs finish the same day.</span>
         </p>
       </section>
+
+      <RelatedRepairs className="container-page pt-10" />
 
       {/* FAQs */}
       <section className="container-page pt-10">

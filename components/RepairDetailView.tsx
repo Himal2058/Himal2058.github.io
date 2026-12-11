@@ -1,7 +1,8 @@
 import React from 'react';
 import Link from 'next/link';
 import { MessageSquare, Phone, ArrowLeft, ArrowRight } from 'lucide-react';
-import { RepairService } from '@/data/repairs';
+import { RepairService, repairServices } from '@/data/repairs';
+import { RelatedRepairs } from '@/components/RelatedRepairs';
 import { siteConfig, getWhatsAppLink } from '@/data/siteConfig';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { FAQAccordion } from '@/components/FAQAccordion';
@@ -52,6 +53,10 @@ When can I bring the phone in?`;
         <div className="container-page py-8 md:py-10">
           <h1 className="display-1">{service.h1}</h1>
           <p className="lede mt-3 max-w-2xl">{service.fullDescription}</p>
+          <p className="mt-3 max-w-2xl text-sm leading-6 text-ink-soft">
+            We do {service.title.toLowerCase()} at our workshop in {siteConfig.address.street}, {siteConfig.address.district}, near Itahari.
+            Send the phone model on WhatsApp for a price first; typical time is {service.turnaroundTime}.
+          </p>
 
           <dl className="mt-5 flex flex-wrap gap-x-8 gap-y-2 text-sm">
             <div>
@@ -175,6 +180,12 @@ When can I bring the phone in?`;
             </div>
           </section>
         )}
+
+        <RelatedRepairs
+          services={repairServices
+            .filter(item => item.slug !== service.slug)
+            .map(item => ({ href: `/mobile-repair/${item.slug}`, label: item.title }))}
+        />
 
         <RelatedGuides
           slugs={guidesForPath(`/mobile-repair/${service.slug}`)}

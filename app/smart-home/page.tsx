@@ -4,7 +4,7 @@ import { canonicalUrl } from '@/lib/seo';
 
 export const metadata: Metadata = {
   title: 'Smart Home Devices Nepal',
-  description: 'Buy smart home automation devices in Itahari, Sunsari. Wi-Fi bulbs, 16A smart plugs, 2K security cameras with 1-year warranty. No hub required.',
+  description: 'Buy smart home automation devices near Itahari, Nepal. Wi-Fi bulbs, 16A smart plugs, 2K security cameras with 1-year warranty. No hub required.',
   alternates: { canonical: canonicalUrl('/smart-home') },
 };
 

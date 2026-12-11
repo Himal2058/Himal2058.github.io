@@ -2,7 +2,6 @@ import Link from 'next/link';
 import { MessageSquare, Phone, ArrowRight, Check } from 'lucide-react';
 import { siteConfig, getWhatsAppLink } from '@/data/siteConfig';
 import { FAQAccordion } from '@/components/FAQAccordion';
-import { JsonLd, getFAQSchema } from '@/components/JsonLd';
 
 export interface NepaliSection {
   heading: string;
@@ -30,7 +29,6 @@ interface Props {
 export function NepaliLanding({ eyebrow, h1, intro, sections, faqs, whatsappText, englishHref, englishLabel }: Props) {
   return (
     <div lang="ne">
-      <JsonLd data={getFAQSchema(faqs)} />
       <section className="premium-hero repair-hero mt-4 border-y border-line">
         <div className="container-page py-10 md:py-16">
           <div className="hero-content max-w-3xl">

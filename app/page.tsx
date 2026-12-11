@@ -35,7 +35,6 @@ import { canonicalMetadata, canonicalUrl } from '@/lib/seo';
 import { ScrollAutoplayVideo } from '@/components/ScrollAutoplayVideo';
 import { SiteSearch } from '@/components/SiteSearch';
 import { HeroVideo } from '@/components/HeroVideo';
-import { JsonLd, getFAQSchema } from '@/components/JsonLd';
 import { buildSearchIndex } from '@/data/search-builder';
 
 export const revalidate = 86400;
@@ -145,7 +144,6 @@ export default async function Home() {
 
   return (
     <div>
-      <JsonLd data={getFAQSchema(homeFaqs)} />
 
       {/* Hero */}
       <section className="premium-hero home-hero">

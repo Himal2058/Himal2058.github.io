@@ -2,7 +2,6 @@ import Link from 'next/link';
 import { ArrowRight, MessageSquare } from 'lucide-react';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { FAQAccordion } from '@/components/FAQAccordion';
-import { JsonLd, getFAQSchema, getBreadcrumbSchema } from '@/components/JsonLd';
 import { RelatedGuides } from '@/components/RelatedGuides';
 import { guidesForPath } from '@/data/relatedGuides';
 import { siteConfig, getWhatsAppLink } from '@/data/siteConfig';
@@ -38,8 +37,6 @@ export default function RoboticsPartsPage() {
 
   return (
     <div className="pb-16">
-      <JsonLd data={getFAQSchema(faqs)} />
-      <JsonLd data={getBreadcrumbSchema([{ name: 'Home', url: '/' }, { name: 'Robotics parts', url: '/robotics-parts' }])} />
       <div className="container-page pt-6">
         <Breadcrumbs items={[{ name: 'Robotics parts', url: '/robotics-parts' }]} />
       </div>

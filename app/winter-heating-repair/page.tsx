@@ -3,8 +3,9 @@ import Link from 'next/link';
 import { ArrowRight, Flame, MapPin, MessageSquare, ShieldCheck } from 'lucide-react';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { CtaBand } from '@/components/CtaBand';
+import { FAQAccordion } from '@/components/FAQAccordion';
+import { RelatedRepairs } from '@/components/RelatedRepairs';
 import { RelatedGuides } from '@/components/RelatedGuides';
-import { JsonLd, getOrganizationSchema } from '@/components/JsonLd';
 import { canonicalMetadata } from '@/lib/seo';
 import { siteConfig, getWhatsAppLink } from '@/data/siteConfig';
 import { winterRepairServices } from '@/data/winterRepairs';
@@ -16,10 +17,24 @@ export const metadata = {
   ...canonicalMetadata('/winter-heating-repair')
 };
 
+const winterFaqs = [
+  {
+    question: 'Which heating appliances can I ask about?',
+    answer: 'Geysers and water heaters, room heaters, blower and fan heaters, immersion rods, kettles and heating pads. For inverters and UPS units we only do basic checks and battery testing.'
+  },
+  {
+    question: 'Where do I bring a heater or geyser enquiry?',
+    answer: `Our workshop is at ${siteConfig.address.street}, ${siteConfig.address.district}, near Itahari. Message the brand, model and fault on WhatsApp (${siteConfig.whatsapp}) before you travel.`
+  },
+  {
+    question: 'Will I know the price before the repair?',
+    answer: 'Yes. We check the appliance, explain the fault and the estimate, and start paid work only after you approve it.'
+  }
+];
+
 export default function WinterHeatingRepairPage() {
   return (
     <div className="pb-12 md:pb-16">
-      <JsonLd data={getOrganizationSchema()} />
       <div className="container-page pt-6">
         <Breadcrumbs items={[{ name: 'Winter heating repair', url: '/winter-heating-repair' }]} />
       </div>
@@ -98,6 +113,15 @@ export default function WinterHeatingRepairPage() {
               </article>
             ))}
           </div>
+
+          <div className="mt-10 max-w-3xl">
+            <h2 className="heading-3">Winter repair questions</h2>
+            <div className="mt-3">
+              <FAQAccordion faqs={winterFaqs} />
+            </div>
+          </div>
+
+          <RelatedRepairs />
 
           <RelatedGuides
             slugs={guidesForPath('/winter-heating-repair')}

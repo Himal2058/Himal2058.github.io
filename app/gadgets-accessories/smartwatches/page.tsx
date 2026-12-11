@@ -2,6 +2,7 @@ import React from 'react';
 import { products } from '@/data/products';
 import { SubcategoryView } from '@/components/SubcategoryView';
 import { canonicalUrl } from '@/lib/seo';
+import { shareImage } from '@/lib/seo';
 
 export const metadata = {
   title: 'Smartwatch Price Nepal Itahari',
@@ -9,7 +10,7 @@ export const metadata = {
   alternates: {
     canonical: canonicalUrl('/gadgets-accessories/smartwatches')
   },
-  openGraph: {
+  openGraph: { images: [shareImage],
     title: 'Smartwatch Price Nepal Itahari',
     description: 'Bluetooth calling smartwatches with AMOLED displays and health tracking in Itahari.',
     url: canonicalUrl('/gadgets-accessories/smartwatches'),

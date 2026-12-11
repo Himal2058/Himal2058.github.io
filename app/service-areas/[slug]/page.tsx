@@ -8,7 +8,9 @@ import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { FAQAccordion } from '@/components/FAQAccordion';
 import { FitImage } from '@/components/FitImage';
 import { CtaBand } from '@/components/CtaBand';
-import { JsonLd } from '@/components/JsonLd';
+import { JsonLd, getBusinessReference } from '@/components/JsonLd';
+import { canonicalUrl, socialMetadata } from '@/lib/seo';
+import { repairHubLinks } from '@/data/repairLinks';
 import { RelatedGuides } from '@/components/RelatedGuides';
 import { guidesForPath } from '@/data/relatedGuides';
 
@@ -42,7 +44,11 @@ export async function generateMetadata({ params }: Props) {
     return { title: 'Location not found' };
   }
 
+  const title = location.seoTitle ?? location.heroTitle;
+  const description = location.seoDescription ?? location.description;
+
   return {
+    ...socialMetadata(`/service-areas/${slug}`, title, description),
     title: location.seoTitle ?? location.heroTitle,
     description: location.seoDescription ?? location.description,
     alternates: { canonical: `${siteConfig.siteUrl}/service-areas/${slug}` }
@@ -59,20 +65,12 @@ export default async function ServiceLocationDetailPage({ params }: Props) {
 
   const localSchema = {
     '@context': 'https://schema.org',
-    '@type': 'LocalBusiness',
-    name: `${siteConfig.name} - ${location.name}`,
+    '@type': 'Service',
+    name: `Repair service for customers from ${location.name}`,
     description: location.description,
-    telephone: siteConfig.phone,
-    address: {
-      '@type': 'PostalAddress',
-      addressLocality: location.name,
-      addressRegion: location.district,
-      addressCountry: 'NP'
-    },
-    areaServed: {
-      '@type': 'City',
-      name: location.name
-    }
+    url: canonicalUrl(`/service-areas/${location.slug}`),
+    provider: getBusinessReference(),
+    areaServed: { '@type': 'City', name: location.name }
   };
 
   const whatsappMessage = `Hello Himal Product & Services, I am in ${location.name} and would like to ask about a repair or an order.`;
@@ -101,6 +99,11 @@ export default async function ServiceLocationDetailPage({ params }: Props) {
 
           <h1 className="display-1 mt-2">{location.heroTitle}</h1>
           <p className="lede mt-3 max-w-2xl">{location.description}</p>
+          <p className="mt-3 max-w-2xl text-sm leading-6 text-ink-soft">
+            {siteConfig.shortName} repairs phones, electronics, gadgets, consoles and heaters at its
+            workshop in {siteConfig.address.street}, {siteConfig.address.district}, and takes enquiries from {location.name}.
+            Send the model and fault on WhatsApp first; paid work starts only after you approve the estimate.
+          </p>
 
           <p className="mt-3 text-sm text-muted">
             {location.travelTime} · {location.distanceFromHub}
@@ -141,12 +144,15 @@ export default async function ServiceLocationDetailPage({ params }: Props) {
                 </li>
               ))}
             </ul>
-            <Link
-              href="/mobile-repair"
-              className="mt-3 inline-block text-sm text-brand-700 hover:underline hover:underline-offset-2"
-            >
-              Full repair list
-            </Link>
+            <ul className="mt-3 flex flex-wrap gap-x-4 gap-y-1">
+              {repairHubLinks.map(link => (
+                <li key={link.href}>
+                  <Link href={link.href} className="text-sm text-brand-700 hover:underline hover:underline-offset-2">
+                    {link.label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
           </div>
 
           <div>

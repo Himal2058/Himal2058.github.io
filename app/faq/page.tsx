@@ -1,6 +1,6 @@
+import { JsonLd, getBreadcrumbSchema } from '@/components/JsonLd';
 import Link from 'next/link';
 import { FAQAccordion } from '@/components/FAQAccordion';
-import { JsonLd, getFAQSchema } from '@/components/JsonLd';
 import { siteConfig } from '@/data/siteConfig';
 import { canonicalMetadata } from '@/lib/seo';
 
@@ -65,7 +65,7 @@ const faqs = [
 export default function FaqPage() {
   return (
     <>
-      <JsonLd data={getFAQSchema(faqs)} />
+      <JsonLd data={getBreadcrumbSchema([{ name: 'Home', url: '/' }, { name: 'Repair FAQ', url: '/faq' }])} />
       <section className="container-page pt-8 md:pt-12">
         <p className="eyebrow">Common questions</p>
         <h1 className="display-1 mt-3">Repair questions, answered</h1>
@@ -74,7 +74,7 @@ export default function FaqPage() {
           <FAQAccordion faqs={faqs} />
         </div>
         <div className="mt-10 flex flex-wrap gap-2 pb-12">
-          {[['/repair-price', 'Repair prices'], ['/warranty', 'Warranty'], ['/repair-policy', 'Repair policy'], ['/service-areas', 'Areas we serve'], ['/contact', 'Contact'], ['/ne', 'नेपालीमा']].map(([href, label]) => (
+          {[['/mobile-repair', 'Mobile repair'], ['/electronics-repair', 'Electronics repair'], ['/gadget-repair', 'Gadget repair'], ['/winter-heating-repair', 'Heater repair'], ['/repair-price', 'Repair prices'], ['/warranty', 'Warranty'], ['/repair-policy', 'Repair policy'], ['/service-areas', 'Areas we serve'], ['/contact', 'Contact'], ['/ne', 'नेपालीमा']].map(([href, label]) => (
             <Link key={href} href={href} className="rounded-full border border-line bg-white px-4 py-2 text-sm text-brand-700 hover:border-brand-500">{label}</Link>
           ))}
         </div>

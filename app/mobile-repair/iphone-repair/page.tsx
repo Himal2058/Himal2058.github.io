@@ -2,11 +2,12 @@ import React from 'react';
 import { getRepairBySlug } from '@/data/repairs';
 import { RepairDetailView } from '@/components/RepairDetailView';
 import { notFound } from 'next/navigation';
-import { canonicalUrl } from '@/lib/seo';
+import { canonicalUrl, socialMetadata } from '@/lib/seo';
 
 export const metadata = {
   title: 'iPhone Repair Near Itahari | Screen & Battery Checks',
   description: 'iPhone repair near Itahari: screen, battery, charging and camera faults. Options, parts and timing confirmed after inspection.',
+  ...socialMetadata('/mobile-repair/iphone-repair', 'iPhone Repair Near Itahari | Screen & Battery Checks', 'iPhone repair near Itahari: screen, battery, charging and camera faults. Options, parts and timing confirmed after inspection.'),
   alternates: { canonical: canonicalUrl('/mobile-repair/iphone-repair') }
 };
 

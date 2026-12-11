@@ -7,6 +7,7 @@ import { gadgetRepairServices } from '@/data/gadgetRepairs';
 import { siteConfig, getWhatsAppLink } from '@/data/siteConfig';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { FAQAccordion } from '@/components/FAQAccordion';
+import { RelatedRepairs } from '@/components/RelatedRepairs';
 import { CtaBand } from '@/components/CtaBand';
 import { canonicalMetadata } from '@/lib/seo';
 
@@ -144,6 +145,8 @@ export default function GadgetRepairHubPage() {
           <FAQAccordion faqs={hubFaqs} />
         </div>
       </section>
+
+      <RelatedRepairs className="container-page pt-10" />
 
       {/* Related */}
       <section className="container-page pt-10">

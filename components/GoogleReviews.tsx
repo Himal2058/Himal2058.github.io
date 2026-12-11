@@ -1,5 +1,6 @@
 import React from 'react';
 import { ArrowRight, Star } from 'lucide-react';
+import { siteConfig } from '@/data/siteConfig';
 
 interface GoogleReview {
   author_name: string;
@@ -106,19 +107,11 @@ export function GoogleReviews({
           dangerouslySetInnerHTML={{
             __html: JSON.stringify({
               '@context': 'https://schema.org',
-              '@type': 'LocalBusiness',
-              '@id': 'https://himalelectronics.vercel.app#localbusiness',
+              '@type': 'ElectronicsStore',
+              '@id': `${siteConfig.siteUrl}/#organization`,
               name: business_name,
-              image: 'https://himalelectronics.vercel.app/logo.jpg',
-              url: 'https://himalelectronics.vercel.app',
-              telephone: '+9779807391472',
-              address: {
-                '@type': 'PostalAddress',
-                streetAddress: 'Sundarharaincha-4',
-                addressLocality: 'Morang',
-                addressRegion: 'Koshi',
-                addressCountry: 'NP',
-              },
+              url: siteConfig.siteUrl,
+              telephone: siteConfig.phone,
               aggregateRating: {
                 '@type': 'AggregateRating',
                 ratingValue: aggregate_rating.toString(),
@@ -126,7 +119,6 @@ export function GoogleReviews({
                 bestRating: '5',
                 worstRating: '1',
               },
-              sameAs: [googleBusinessProfileUrl],
               review: reviews.map((review) => ({
                 '@type': 'Review',
                 author: { '@type': 'Person', name: review.author_name },
@@ -137,7 +129,7 @@ export function GoogleReviews({
                   worstRating: '1',
                 },
                 reviewBody: review.text,
-                datePublished: review.date ?? new Date().toISOString().split('T')[0],
+                datePublished: review.date,
               })),
             }),
           }}

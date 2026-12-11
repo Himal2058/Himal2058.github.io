@@ -7,9 +7,9 @@ import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { CtaBand } from '@/components/CtaBand';
 import { siteConfig, getWhatsAppLink } from '@/data/siteConfig';
 import { canonicalMetadata, canonicalUrl } from '@/lib/seo';
-import { JsonLd, getOrganizationSchema } from '@/components/JsonLd';
 import { ScrollAutoplayVideo } from '@/components/ScrollAutoplayVideo';
 import { FAQAccordion } from '@/components/FAQAccordion';
+import { RelatedRepairs } from '@/components/RelatedRepairs';
 
 export const metadata = {
   title: 'Electronics Repair Near Itahari, Nepal',
@@ -48,7 +48,6 @@ const faqs = [
 export default function ElectronicsRepairPage() {
   return (
     <div className="pb-12 md:pb-16">
-      <JsonLd data={getOrganizationSchema()} />
       <div className="container-page pt-6"><Breadcrumbs items={[{ name: 'Electronics repair', url: '/electronics-repair' }]} /></div>
 
       <section className="premium-hero border-b border-line">
@@ -209,6 +208,8 @@ export default function ElectronicsRepairPage() {
           <div className="mt-6 max-w-3xl"><FAQAccordion faqs={faqs} /></div>
         </div>
       </section>
+
+      <RelatedRepairs className="container-page pb-10" />
 
       <div className="container-page -mb-4 flex justify-center"><Link href="/feedback" className="btn-outline">Already received a service? Leave feedback <ArrowRight className="size-4" aria-hidden="true" /></Link></div>
       <div className="pb-10"><RelatedGuides slugs={guidesForPath('/electronics-repair')} heading="Electronics repair guides from the workshop" className="container-page" /></div>

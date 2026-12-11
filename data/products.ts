@@ -109,7 +109,7 @@ export const products: Product[] = [
     compatibility: "Official factory unlocked; full MDMS registered for Nepal",
     description: "iPhone 15 with Dynamic Island, a 48MP main camera, USB-C charging, and the A16 chip.",
     seoTitle: "Buy Apple iPhone 15 in Itahari Nepal",
-    seoDescription: "Official Apple iPhone 15 in Itahari, Sunsari. Genuine MDMS unit with VAT bill and authorized warranty."
+    seoDescription: "Official Apple iPhone 15 near Itahari, Nepal. Genuine MDMS unit with VAT bill and authorized warranty."
   },
 
   // Gadgets & Accessories

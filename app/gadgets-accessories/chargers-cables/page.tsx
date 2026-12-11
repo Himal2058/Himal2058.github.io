@@ -2,6 +2,7 @@ import React from 'react';
 import { products } from '@/data/products';
 import { SubcategoryView } from '@/components/SubcategoryView';
 import { canonicalUrl } from '@/lib/seo';
+import { shareImage } from '@/lib/seo';
 
 export const metadata = {
   title: 'Fast Chargers & Cables in Nepal | 65W GaN',
@@ -9,7 +10,7 @@ export const metadata = {
   alternates: {
     canonical: canonicalUrl('/gadgets-accessories/chargers-cables')
   },
-  openGraph: {
+  openGraph: { images: [shareImage],
     title: 'Fast Chargers & Cables in Nepal | 65W GaN',
     description: 'GaN fast wall adapters and braided USB-C cables in Itahari with replacement warranty.',
     url: canonicalUrl('/gadgets-accessories/chargers-cables'),

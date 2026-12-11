@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import { NepaliLanding } from '@/components/NepaliLanding';
 import { canonicalUrl } from '@/lib/seo';
+import { shareImage } from '@/lib/seo';
 
 const path = "/ne/electronics-repair";
 
@@ -11,7 +12,7 @@ export const metadata: Metadata = {
     canonical: canonicalUrl(path),
     languages: { ne: canonicalUrl(path), en: canonicalUrl("/electronics-repair"), 'x-default': canonicalUrl("/electronics-repair") }
   },
-  openGraph: { url: canonicalUrl(path), title: "इटहरी नजिक इलेक्ट्रोनिक्स मर्मत | टिभी, ल्यापटप", description: "इटहरी, विराटनगर र धरानका लागि टिभी, ल्यापटप, स्पिकर, कन्सोल, पावर बैंक र गिजर मर्मत। फोटो पठाउनुहोस्, मर्मत सार्थक छ कि छैन इमानदारीसँग बताउँछौं।", locale: 'ne_NP' }
+  openGraph: { images: [shareImage], url: canonicalUrl(path), title: "इटहरी नजिक इलेक्ट्रोनिक्स मर्मत | टिभी, ल्यापटप", description: "इटहरी, विराटनगर र धरानका लागि टिभी, ल्यापटप, स्पिकर, कन्सोल, पावर बैंक र गिजर मर्मत। फोटो पठाउनुहोस्, मर्मत सार्थक छ कि छैन इमानदारीसँग बताउँछौं।", locale: 'ne_NP' }
 };
 
 const faqs = [

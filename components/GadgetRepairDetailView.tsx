@@ -1,13 +1,14 @@
 import React from 'react';
 import Link from 'next/link';
 import { MessageSquare, Phone, ArrowLeft, ArrowRight, MapPin, ShieldCheck } from 'lucide-react';
-import { GadgetRepairService } from '@/data/gadgetRepairs';
-import { WinterRepairService } from '@/data/winterRepairs';
+import { GadgetRepairService, gadgetRepairServices } from '@/data/gadgetRepairs';
+import { WinterRepairService, winterRepairServices } from '@/data/winterRepairs';
+import { RelatedRepairs } from '@/components/RelatedRepairs';
 import { siteConfig, getWhatsAppLink } from '@/data/siteConfig';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { FAQAccordion } from '@/components/FAQAccordion';
 import { CtaBand } from '@/components/CtaBand';
-import { JsonLd, getFAQSchema, getServiceSchema } from '@/components/JsonLd';
+import { JsonLd, getServiceSchema } from '@/components/JsonLd';
 import { RelatedGuides } from '@/components/RelatedGuides';
 import { FitImage } from '@/components/FitImage';
 import { BenchMedia } from '@/components/BenchMedia';
@@ -42,7 +43,6 @@ Please confirm whether you can assess it and the estimated cost.`;
           priceRange: service.estimatedPriceRange
         })}
       />
-      {service.faqs.length > 0 && <JsonLd data={getFAQSchema(service.faqs)} />}
 
       <div className="container-page pt-6">
         <Breadcrumbs
@@ -66,6 +66,10 @@ Please confirm whether you can assess it and the estimated cost.`;
           <p className="eyebrow">{eyebrow}</p>
           <h1 className="display-1 mt-2">{service.h1}</h1>
           <p className="lede mt-3">{service.shortDescription}</p>
+          <p className="mt-3 text-sm leading-6 text-ink-soft">
+            Message the model and fault on WhatsApp, then bring the device to our workshop in {siteConfig.address.street}, {siteConfig.address.district}.
+            Paid work starts only after you approve the estimate. Estimate: {service.estimatedPriceRange}. Timing: {service.turnaroundTime}.
+          </p>
           <p className="mt-3 flex flex-wrap items-center gap-x-5 gap-y-2 text-sm text-muted">
             <span className="inline-flex items-center gap-1.5">
               <MapPin className="size-4 text-brand-700" aria-hidden="true" />
@@ -178,6 +182,12 @@ Please confirm whether you can assess it and the estimated cost.`;
             </div>
           </section>
         )}
+
+        <RelatedRepairs
+          services={(hubHref === '/winter-heating-repair' ? winterRepairServices : gadgetRepairServices)
+            .filter(item => item.slug !== service.slug)
+            .map(item => ({ href: `${hubHref}/${item.slug}`, label: item.title.split(' in ')[0] }))}
+        />
 
         <RelatedGuides
           slugs={guidesForPath(`${hubHref}/${service.slug}`)}

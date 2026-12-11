@@ -4,7 +4,7 @@ import { ArrowRight, Check, MessageSquare } from 'lucide-react';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { FAQAccordion } from '@/components/FAQAccordion';
 import { FitImage } from '@/components/FitImage';
-import { JsonLd, getFAQSchema, getServiceSchema, getBreadcrumbSchema } from '@/components/JsonLd';
+import { JsonLd, getServiceSchema } from '@/components/JsonLd';
 import { RelatedGuides } from '@/components/RelatedGuides';
 import { projectServices, getProjectServiceBySlug } from '@/data/projectServices';
 import { siteConfig, getWhatsAppLink } from '@/data/siteConfig';
@@ -43,8 +43,6 @@ export default async function ProjectServicePage({ params }: Props) {
   return (
     <div className="pb-16">
       <JsonLd data={getServiceSchema({ title: service.title, description: service.description, url: path })} />
-      <JsonLd data={getFAQSchema(service.faqs)} />
-      <JsonLd data={getBreadcrumbSchema([{ name: 'Home', url: '/' }, { name: 'Projects', url: '/robotics-projects' }, { name: service.title, url: path }])} />
       <div className="container-page pt-6">
         <Breadcrumbs items={[{ name: 'Projects', url: '/robotics-projects' }, { name: service.title, url: path }]} />
       </div>

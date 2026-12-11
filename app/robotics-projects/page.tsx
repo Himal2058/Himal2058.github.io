@@ -3,7 +3,7 @@ import { ArrowRight, MessageSquare } from 'lucide-react';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { FAQAccordion } from '@/components/FAQAccordion';
 import { FitImage } from '@/components/FitImage';
-import { JsonLd, getFAQSchema, getServiceSchema, getBreadcrumbSchema } from '@/components/JsonLd';
+import { JsonLd, getServiceSchema } from '@/components/JsonLd';
 import { RelatedGuides } from '@/components/RelatedGuides';
 import { guidesForPath } from '@/data/relatedGuides';
 import { projectServices } from '@/data/projectServices';
@@ -41,8 +41,6 @@ export default function RoboticsProjectsPage() {
   return (
     <div className="pb-16">
       <JsonLd data={getServiceSchema({ title: 'Robotics and electronics project help', description: metadata.description, url: '/robotics-projects' })} />
-      <JsonLd data={getFAQSchema(faqs)} />
-      <JsonLd data={getBreadcrumbSchema([{ name: 'Home', url: '/' }, { name: 'Robotics projects', url: '/robotics-projects' }])} />
       <div className="container-page pt-6">
         <Breadcrumbs items={[{ name: 'Robotics projects', url: '/robotics-projects' }]} />
       </div>

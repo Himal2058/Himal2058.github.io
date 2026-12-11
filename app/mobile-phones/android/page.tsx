@@ -2,6 +2,7 @@ import React from 'react';
 import { products } from '@/data/products';
 import { SubcategoryView } from '@/components/SubcategoryView';
 import { canonicalUrl } from '@/lib/seo';
+import { shareImage } from '@/lib/seo';
 
 export const metadata = {
   title: 'Android Phones Itahari Nepal',
@@ -9,7 +10,7 @@ export const metadata = {
   alternates: {
     canonical: canonicalUrl('/mobile-phones/android')
   },
-  openGraph: {
+  openGraph: { images: [shareImage],
     title: 'Android Phones Itahari Nepal',
     description: 'Official Android smartphones in Itahari with MDMS registration, brand warranty and local pickup.',
     url: canonicalUrl('/mobile-phones/android'),

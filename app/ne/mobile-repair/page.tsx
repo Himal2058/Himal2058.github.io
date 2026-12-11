@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import { NepaliLanding } from '@/components/NepaliLanding';
 import { canonicalUrl } from '@/lib/seo';
+import { shareImage } from '@/lib/seo';
 
 const path = "/ne/mobile-repair";
 
@@ -11,7 +12,7 @@ export const metadata: Metadata = {
     canonical: canonicalUrl(path),
     languages: { ne: canonicalUrl(path), en: canonicalUrl("/mobile-repair"), 'x-default': canonicalUrl("/mobile-repair") }
   },
-  openGraph: { url: canonicalUrl(path), title: "इटहरीमा मोबाइल मर्मत | स्क्रिन, ब्याट्री, पोर्ट", description: "इटहरी, मोरङ र सुनसरीमा मोबाइल स्क्रिन फेर्ने, ब्याट्री, चार्जिङ पोर्ट, पानी परेको र सफ्टवेयर मर्मत। मूल्य पहिले, पहिलो जाँच निःशुल्क।", locale: 'ne_NP' }
+  openGraph: { images: [shareImage], url: canonicalUrl(path), title: "इटहरीमा मोबाइल मर्मत | स्क्रिन, ब्याट्री, पोर्ट", description: "इटहरी, मोरङ र सुनसरीमा मोबाइल स्क्रिन फेर्ने, ब्याट्री, चार्जिङ पोर्ट, पानी परेको र सफ्टवेयर मर्मत। मूल्य पहिले, पहिलो जाँच निःशुल्क।", locale: 'ne_NP' }
 };
 
 const faqs = [
