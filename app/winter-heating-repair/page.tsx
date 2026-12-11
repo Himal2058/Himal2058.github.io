@@ -12,7 +12,7 @@ import { guidesForPath } from '@/data/relatedGuides';
 
 export const metadata = {
   title: 'Geyser & Room Heater Repair Itahari | Winter Service',
-  description: 'Geyser not heating? Room heater, blower, blanket or inverter not working? Send the model and fault on WhatsApp for an estimate before you travel. Itahari, Morang, Sunsari.',
+  description: 'Geyser not heating? Room heater, blower or blanket not working? Inverter battery checks too. Send the model and fault on WhatsApp for an estimate before you travel. Itahari, Morang, Sunsari.',
   ...canonicalMetadata('/winter-heating-repair')
 };
 

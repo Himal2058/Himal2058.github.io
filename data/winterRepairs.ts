@@ -221,40 +221,38 @@ We check the cord and plug first, then the element, fan motor, switch and thermo
   {
     id: 'winter-inverter-ups',
     slug: 'inverter-ups-battery-repair',
-    title: 'Inverter and UPS Battery Repair in Itahari',
-    h1: 'Inverter and UPS battery repair in Itahari and Morang',
-    seoTitle: 'Inverter & UPS Repair Itahari | Power Backup',
-    seoDescription: 'Inverter or UPS not charging, beeping or giving short backup? Himal Electronics checks power backup units in Sundarharaincha near Itahari. Ask on WhatsApp first.',
-    shortDescription: 'Inverters, UPS units and backup batteries: charging, beeping and short backup faults.',
-    fullDescription: `Cold weather is hard on backup batteries, and winter evenings are when you need power backup most. Customers around Itahari and Morang ask us about inverters and UPS units that will not charge, beep constantly, switch to backup too late, or only last a few minutes.
+    title: 'Inverter and UPS Battery Checks in Itahari',
+    h1: 'Inverter and UPS battery checks in Itahari and Morang',
+    seoTitle: 'Inverter & UPS Battery Check Itahari | Winter',
+    seoDescription: 'Inverter or UPS giving short backup? Himal Electronics does basic checks and battery testing in Sundarharaincha near Itahari. Ask on WhatsApp first.',
+    shortDescription: 'Basic checks and battery testing for inverters and UPS units. We do not repair inverter circuit boards.',
+    fullDescription: `Winter evenings are when power backup matters most, and cold weather is hard on backup batteries. We do basic checks and battery testing on home inverters and UPS units: input supply, plug and fuse, battery voltage and backup time under load.
 
-We check the input supply, charging circuit, fuses and battery condition. Often the unit is fine and the battery is the weak part, and we say so. Message the brand, model and fault on WhatsApp. We confirm what is realistic and the price before any paid work starts.`,
-    estimatedPriceRange: 'Quoted after a check, before any paid work',
-    turnaroundTime: 'Confirmed on WhatsApp once we know the fault and parts',
+We are not inverter specialists. If the fault is inside the inverter board or needs larger work, we tell you honestly that it needs a specialist instead of guessing. Message the brand, model and fault on WhatsApp and we will say what we can check before you travel.`,
+    estimatedPriceRange: 'Basic check quoted before any paid work',
+    turnaroundTime: 'Confirmed on WhatsApp once we know the fault',
     commonSymptoms: [
-      'Unit does not charge the battery',
-      'Constant beeping or fault light',
       'Backup lasts only a few minutes',
-      'Does not switch over when power goes',
-      'Unit is hot, noisy or smells burnt'
+      'Unit does not seem to charge the battery',
+      'Constant beeping or fault light',
+      'Does not switch over when power goes'
     ],
     diagnosticProcess: [
       'Check the input supply, plug and fuse',
-      'Measure battery voltage and condition under load',
-      'Test the charging and changeover circuit',
-      'Explain whether the battery or the unit needs work',
-      'Test backup before handover'
+      'Measure battery voltage and backup time under load',
+      'Explain whether the battery looks weak or the unit needs a specialist',
+      'Leave larger faults to a specialist rather than attempt them'
     ],
-    warrantyDetails: 'Depends on the part replaced and the appliance condition. Stated on the handover slip.',
-    supportedModels: ['Home UPS units', 'Small inverters', 'Router and CCTV backup units', 'Backup batteries'],
+    warrantyDetails: 'Basic checks carry no repair warranty. Any part we replace is covered as stated on the handover slip.',
+    supportedModels: ['Home UPS units', 'Small inverters', 'Backup batteries (testing)'],
     faqs: [
       {
-        question: 'Is it the battery or the inverter?',
-        answer: 'Weak battery is the most common cause of short backup. We test the battery under load before suggesting any other repair.'
+        question: 'Do you repair inverter circuit boards?',
+        answer: 'No. We do basic checks and battery testing. Larger faults need an inverter specialist.'
       },
       {
-        question: 'Do you repair large solar inverters?',
-        answer: 'Message the model and fault first. We tell you honestly if a unit is beyond what we can service at the workshop.'
+        question: 'Is it the battery or the inverter?',
+        answer: 'A weak battery is a common cause of short backup. We test the battery under load first and tell you what we find.'
       }
     ],
     image: '/images/multimeter-power-board-testing.webp'
