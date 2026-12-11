@@ -5,7 +5,8 @@ import { Volume2, VolumeX } from 'lucide-react';
 
 interface HeroVideoProps {
   src: string;
-  poster: string;
+  /** Omit when a still image already sits behind the video. */
+  poster?: string;
   className?: string;
 }
 

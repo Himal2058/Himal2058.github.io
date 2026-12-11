@@ -147,10 +147,9 @@ export default async function Home() {
 
       {/* Hero */}
       <section className="premium-hero home-hero">
-        <Image src="/himal-electronics-store.webp" alt="Himal Electronics shop display with phones, speakers and smart devices" fill priority quality={75} fetchPriority="high" sizes="100vw" className="pointer-events-none object-cover object-[62%_center]" />
+        <Image src="/himal-electronics-store.webp" alt="Himal Electronics shop display with phones, speakers and smart devices" fill priority quality={60} fetchPriority="high" sizes="100vw" className="pointer-events-none object-cover object-[62%_center]" />
         <HeroVideo
           src="/himal-welcome-video.mp4"
-          poster="/himal-electronics-store.webp"
           className="home-hero-video pointer-events-none absolute inset-0 size-full object-cover"
         />
         <div aria-hidden="true" className="home-hero-overlay pointer-events-none absolute inset-0" />

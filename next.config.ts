@@ -58,6 +58,7 @@ const nextConfig: NextConfig = {
     // Keep generated srcsets at 2560px or below. Larger widths return 400 for
     // smaller source images and were flagged by the crawl.
     deviceSizes: [640, 750, 828, 1080, 1200, 1920, 2560],
+    qualities: [60, 75],
     remotePatterns: [
       {
         protocol: "https",
