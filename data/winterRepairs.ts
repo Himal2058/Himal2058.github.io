@@ -176,6 +176,88 @@ Message us the appliance type, brand and fault on WhatsApp. We will tell you whe
       { src: '/images/room-heater-repair.webp', alt: 'Small electric heating appliance', caption: 'Illustrative image of a small portable heating appliance.' },
       { src: '/images/geyser-repair-service.webp', alt: 'Technician repairing a heating appliance', caption: 'Heating appliances are checked for cord, element and thermostat faults.' }
     ]
+  },
+  {
+    id: 'winter-blower-fan-heater',
+    slug: 'blower-fan-heater-repair',
+    title: 'Blower and Fan Heater Repair in Itahari',
+    h1: 'Blower and fan heater repair in Itahari and Morang',
+    seoTitle: 'Blower & Fan Heater Repair Itahari | Winter',
+    seoDescription: 'Blower heater blowing cold air, not starting or tripping? Himal Electronics checks fan heaters in Sundarharaincha near Itahari. WhatsApp the model first.',
+    shortDescription: 'Fan heaters and blowers: element, motor, switch and thermostat faults.',
+    fullDescription: `Blower and fan heaters are among the most used winter appliances around Itahari and Morang. They fail in a few predictable ways: the fan runs but the air stays cold, the motor hums and will not spin, the heater trips the supply, or it smells of burning dust.
+
+We check the cord and plug first, then the element, fan motor, switch and thermostat. Message the brand, model and fault on WhatsApp. We tell you whether it can be assessed safely, what the likely fix is, and confirm the price before paid work starts.`,
+    estimatedPriceRange: 'Quoted after a check, before any paid work',
+    turnaroundTime: 'Confirmed on WhatsApp once we know the fault and parts',
+    commonSymptoms: [
+      'Fan runs but air stays cold',
+      'Motor hums, rattles or will not spin',
+      'Heater trips the switch or fuse',
+      'Burning or dusty smell when switched on',
+      'Heater switches off after a few minutes'
+    ],
+    diagnosticProcess: [
+      'Inspect the cord, plug and earthing before powering on',
+      'Test the element and thermostat with a meter',
+      'Check the fan motor, bearings and dust build-up',
+      'Explain whether repair or replacement is safer',
+      'Run the repaired heater briefly before handover'
+    ],
+    warrantyDetails: 'Depends on the part replaced and the appliance condition. Stated on the handover slip.',
+    supportedModels: ['Blower heaters', 'Fan heaters', 'Ceramic fan heaters', 'Oil-filled and convection heaters'],
+    faqs: [
+      {
+        question: 'Is a burning smell normal when I first switch on in winter?',
+        answer: 'A little dust burning off is common after months in storage. A strong or lasting smell, smoke or sparks is not. Switch it off, unplug it and message us.'
+      },
+      {
+        question: 'Can you repair imported heaters?',
+        answer: 'Send the voltage rating and a photo first. We only assess appliances suitable for safe use on Nepal mains power.'
+      }
+    ],
+    image: '/images/heater-repair-service.webp'
+  },
+  {
+    id: 'winter-inverter-ups',
+    slug: 'inverter-ups-battery-repair',
+    title: 'Inverter and UPS Battery Repair in Itahari',
+    h1: 'Inverter and UPS battery repair in Itahari and Morang',
+    seoTitle: 'Inverter & UPS Repair Itahari | Power Backup',
+    seoDescription: 'Inverter or UPS not charging, beeping or giving short backup? Himal Electronics checks power backup units in Sundarharaincha near Itahari. Ask on WhatsApp first.',
+    shortDescription: 'Inverters, UPS units and backup batteries: charging, beeping and short backup faults.',
+    fullDescription: `Cold weather is hard on backup batteries, and winter evenings are when you need power backup most. Customers around Itahari and Morang ask us about inverters and UPS units that will not charge, beep constantly, switch to backup too late, or only last a few minutes.
+
+We check the input supply, charging circuit, fuses and battery condition. Often the unit is fine and the battery is the weak part, and we say so. Message the brand, model and fault on WhatsApp. We confirm what is realistic and the price before any paid work starts.`,
+    estimatedPriceRange: 'Quoted after a check, before any paid work',
+    turnaroundTime: 'Confirmed on WhatsApp once we know the fault and parts',
+    commonSymptoms: [
+      'Unit does not charge the battery',
+      'Constant beeping or fault light',
+      'Backup lasts only a few minutes',
+      'Does not switch over when power goes',
+      'Unit is hot, noisy or smells burnt'
+    ],
+    diagnosticProcess: [
+      'Check the input supply, plug and fuse',
+      'Measure battery voltage and condition under load',
+      'Test the charging and changeover circuit',
+      'Explain whether the battery or the unit needs work',
+      'Test backup before handover'
+    ],
+    warrantyDetails: 'Depends on the part replaced and the appliance condition. Stated on the handover slip.',
+    supportedModels: ['Home UPS units', 'Small inverters', 'Router and CCTV backup units', 'Backup batteries'],
+    faqs: [
+      {
+        question: 'Is it the battery or the inverter?',
+        answer: 'Weak battery is the most common cause of short backup. We test the battery under load before suggesting any other repair.'
+      },
+      {
+        question: 'Do you repair large solar inverters?',
+        answer: 'Message the model and fault first. We tell you honestly if a unit is beyond what we can service at the workshop.'
+      }
+    ],
+    image: '/images/multimeter-power-board-testing.webp'
   }
 ];
 

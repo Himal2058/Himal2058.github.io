@@ -112,7 +112,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
   }));
 
   // 5. Published blog articles
-  const blogRoutes = blogTopics.map(blog => ({
+  // Keep in step with offTopicGuides in app/blog/[slug]/page.tsx: noindexed
+  // pages should not be advertised in the sitemap.
+  const noindexedSlugs = new Set([
+    'led-vs-oled-vs-qled-tv-buying-guide-nepal',
+    'laptop-buying-guide-ram-ssd-processor-nepal',
+    'wifi-router-buying-guide-home-nepal'
+  ]);
+  const blogRoutes = blogTopics.filter(blog => !noindexedSlugs.has(blog.slug)).map(blog => ({
     url: `${baseUrl}/blog/${blog.slug}`,
     lastModified: new Date(blog.updatedDate ?? blog.publishedDate),
     changeFrequency: 'monthly' as const,
