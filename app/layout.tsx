@@ -79,6 +79,16 @@ export default function RootLayout({
         <link rel="icon" href={siteAsset("/logo.jpg")} />
         <link rel="preconnect" href="https://www.googletagmanager.com" />
         <link rel="preconnect" href="https://www.clarity.ms" />
+        <Script id="ga4-direct-events" strategy="beforeInteractive">{`
+          window.dataLayer = window.dataLayer || [];
+          window.gtag = function(){ window.dataLayer.push(arguments); };
+          window.gtag('js', new Date());
+          window.gtag('config', 'G-GS3WL9VVFJ', { send_page_view: false });
+          var s = document.createElement('script');
+          s.async = true;
+          s.src = 'https://www.googletagmanager.com/gtag/js?id=G-GS3WL9VVFJ';
+          document.head.appendChild(s);
+        `}</Script>
       </head>
       <body className="flex min-h-screen flex-col bg-canvas text-ink antialiased pb-24 sm:pb-0">
         <SpeedInsights />

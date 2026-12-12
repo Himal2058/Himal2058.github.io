@@ -5,6 +5,7 @@ import { useEffect } from 'react';
 declare global {
   interface Window {
     dataLayer?: unknown[];
+    gtag?: (...args: unknown[]) => void;
   }
 }
 
@@ -31,17 +32,28 @@ export function AnalyticsLoader() {
     script.src = `https://www.googletagmanager.com/gtm.js?id=${GTM_ID}`;
     document.head.appendChild(script);
 
+    // The direct gtag tag in the root layout handles these events. GTM is left
+    // in place for page views and any other marketing tags, but it has no
+    // triggers for these names, so there is no duplicate counting.
+    function sendEvent(name: string, params: Record<string, unknown> = {}) {
+      if (typeof window.gtag === 'function') {
+        window.gtag('event', name, params);
+      } else {
+        window.dataLayer?.push(['event', name, params]);
+      }
+    }
+
     function trackContactClick(event: MouseEvent) {
       const target = event.target as HTMLElement | null;
       const link = target?.closest('a');
       if (!link) return;
       const href = link.getAttribute('href') || '';
       const method = href.startsWith('tel:') ? 'phone' : href.startsWith('https://wa.me') ? 'whatsapp' : null;
-      if (method) window.dataLayer?.push({ event: 'contact_click', contact_method: method });
+      if (method) sendEvent('contact_click', { contact_method: method });
     }
 
     function trackSubmit() {
-      window.dataLayer?.push({ event: 'generate_lead' });
+      sendEvent('generate_lead');
     }
 
     document.addEventListener('click', trackContactClick, true);
