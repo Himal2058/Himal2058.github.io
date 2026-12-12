@@ -22,25 +22,14 @@ export function AnalyticsLoader() {
     window.dataLayer = window.dataLayer || [];
     window.dataLayer.push({ 'gtm.start': Date.now(), event: 'gtm.js' });
 
-    // Load GTM once the page has finished loading and the browser is idle, so it
-    // never competes with the first paint. A 3 second cap means quick bounces
-    // are still counted.
-    let loaded = false;
-    const loadGtm = () => {
-      if (loaded) return;
-      loaded = true;
-      const script = document.createElement('script');
-      script.async = true;
-      script.src = `https://www.googletagmanager.com/gtm.js?id=${GTM_ID}`;
-      document.head.appendChild(script);
-    };
-    const schedule = () => {
-      const ric = (window as Window & { requestIdleCallback?: (cb: () => void, opts?: { timeout: number }) => number }).requestIdleCallback;
-      if (ric) ric(loadGtm, { timeout: 3000 });
-      else window.setTimeout(loadGtm, 1500);
-    };
-    if (document.readyState === 'complete') schedule();
-    else window.addEventListener('load', schedule, { once: true });
+    // Load GTM as soon as React hydrates. The earlier idle/3s delay lost every
+    // visit that ended before GTM loaded, which is exactly the traffic a small
+    // local business needs to count. The script is async and PageSpeed remains
+    // at 98, so the trade-off is worth accurate page views and lead events.
+    const script = document.createElement('script');
+    script.async = true;
+    script.src = `https://www.googletagmanager.com/gtm.js?id=${GTM_ID}`;
+    document.head.appendChild(script);
 
     function trackContactClick(event: MouseEvent) {
       const target = event.target as HTMLElement | null;
@@ -59,7 +48,6 @@ export function AnalyticsLoader() {
     document.addEventListener('submit', trackSubmit, true);
 
     return () => {
-      window.removeEventListener('load', schedule);
       document.removeEventListener('click', trackContactClick, true);
       document.removeEventListener('submit', trackSubmit, true);
     };

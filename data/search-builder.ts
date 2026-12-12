@@ -48,7 +48,7 @@ export function buildSearchIndex(): SearchItem[] {
         service.title,
         service.slug,
         service.shortDescription,
-        service.fullDescription.slice(0, 500),
+        service.fullDescription.slice(0, 220),
         service.commonSymptoms.join(' '),
         service.diagnosticProcess.join(' '),
         service.supportedBrands.join(' ')
@@ -63,7 +63,7 @@ export function buildSearchIndex(): SearchItem[] {
         service.title,
         service.slug,
         service.shortDescription,
-        service.fullDescription.slice(0, 500),
+        service.fullDescription.slice(0, 220),
         service.commonSymptoms.join(' '),
         service.supportedModels.join(' ')
       ].join(' ').toLowerCase()
@@ -77,7 +77,7 @@ export function buildSearchIndex(): SearchItem[] {
         service.title,
         service.slug,
         service.shortDescription,
-        service.fullDescription.slice(0, 500),
+        service.fullDescription.slice(0, 220),
         service.commonSymptoms.join(' '),
         service.supportedModels.join(' ')
       ].join(' ').toLowerCase()
@@ -109,8 +109,8 @@ export function buildSearchIndex(): SearchItem[] {
         blog.secondaryQueries.join(' '),
         blog.excerpt,
         blog.problemSolved,
-        blog.outline.join(' '),
-        (blog.content || '').slice(0, 700)
+        blog.outline.slice(0, 5).join(' '),
+        (blog.content || '').slice(0, 250)
       ].join(' ').toLowerCase()
     }))
   ];
