@@ -43,14 +43,10 @@ When can I bring the phone in?`;
         />
       </div>
 
-      {/* Hero image */}
-      <section className="mt-6 overflow-hidden rounded-card border border-line">
-        <FitImage src={service.image} alt={service.title} priority />
-      </section>
-
       {/* Intro */}
       <section className="border-b border-line bg-surface">
-        <div className="container-page py-8 md:py-10">
+        <div className="container-page grid items-center gap-8 py-8 md:py-12 lg:grid-cols-[1.15fr_0.85fr] lg:gap-12">
+          <div>
           <h1 className="display-1">{service.h1}</h1>
           <p className="lede mt-3 max-w-2xl">{service.fullDescription}</p>
           <p className="mt-3 max-w-2xl text-sm leading-6 text-ink-soft">
@@ -87,6 +83,10 @@ When can I bring the phone in?`;
               <Phone className="size-4" aria-hidden="true" />
               <span>{siteConfig.phone}</span>
             </a>
+          </div>
+          </div>
+          <div className="overflow-hidden rounded-card border border-line">
+            <FitImage src={service.image} alt={service.title} priority aspect="aspect-[4/3]" sizes="(min-width: 1024px) 40vw, 100vw" />
           </div>
         </div>
       </section>

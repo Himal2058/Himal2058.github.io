@@ -125,7 +125,7 @@ export default function MobileRepairPage() {
       </section>
 
       {/* Hero video: a real look at the shop, technicians and product display */}
-      <section className="relative mt-6 aspect-[16/9] overflow-hidden rounded-card border border-line bg-ink">
+      <section className="relative mx-auto mt-6 aspect-[16/9] w-[calc(100%-2rem)] max-w-[75rem] overflow-hidden rounded-card border border-line lg:aspect-[21/9] bg-ink">
         <HeroVideo
           src="/himal-electronics-store-tour.mp4"
           poster="/images/himal-electronics-store-tour-poster.webp"

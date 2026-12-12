@@ -76,6 +76,12 @@ export async function generateMetadata({ params }: Props) {
       type: 'website',
       images: [{ url: product.image }],
     },
+    twitter: {
+      card: 'summary_large_image',
+      title: product.seoTitle,
+      description: product.seoDescription,
+      images: [product.image],
+    },
   };
 }
 

@@ -64,7 +64,7 @@ export default function AboutUsPage() {
       </section>
 
       {/* Hero image */}
-      <section className="relative mt-6 aspect-[16/9] overflow-hidden rounded-card border border-line bg-white">
+      <section className="relative mx-auto mt-6 aspect-[16/9] w-[calc(100%-2rem)] max-w-[75rem] overflow-hidden rounded-card border border-line lg:aspect-[21/9] bg-white">
         <Image
           src="/images/shop-interior.webp"
           alt="Himal Product and Services repair workshop bench"

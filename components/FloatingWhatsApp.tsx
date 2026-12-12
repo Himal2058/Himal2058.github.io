@@ -77,7 +77,7 @@ export function FloatingWhatsApp() {
             </div>
 
             {notice && <p role="status" className="rounded-lg bg-brand-50 p-2.5 text-xs leading-5 text-brand-900">{notice}</p>}
-            <button type="submit" className="btn-primary w-full"><Send className="size-4" aria-hidden="true" /><span>Open WhatsApp chat</span><ArrowUpRight className="ml-auto size-4" aria-hidden="true" /></button>
+            <button type="submit" className="btn-whatsapp w-full"><Send className="size-4" aria-hidden="true" /><span>Open WhatsApp chat</span><ArrowUpRight className="ml-auto size-4" aria-hidden="true" /></button>
             <p className="text-center text-xs leading-5 text-muted">Your message goes to the shop on WhatsApp. This website does not store it.</p>
           </form>
         </section>

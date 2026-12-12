@@ -64,7 +64,7 @@ Please confirm the final price, warranty, and next step.`;
           target="_blank"
           rel="noopener noreferrer"
           aria-label={`${product.inStock ? 'Order on WhatsApp' : 'Check availability'}: ${product.name}`}
-          className="btn-primary mt-3 w-full"
+          className="btn-whatsapp mt-3 w-full"
         >
           <MessageSquare className="size-4" aria-hidden="true" />
           <span>{product.inStock ? 'Order on WhatsApp' : 'Check availability'}</span>

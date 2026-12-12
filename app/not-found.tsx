@@ -18,7 +18,7 @@ export default function NotFound() {
           <p className="font-display text-6xl font-semibold tracking-tight text-brand-200 sm:text-7xl">
             404
           </p>
-          <h1 className="display-2 mt-4">This page has moved</h1>
+          <h1 className="display-2 mt-4">Page not found</h1>
           <p className="lede mt-3">
             The page or product link you requested may have been renamed. Use one of the shortcuts
             below, or ask us directly.

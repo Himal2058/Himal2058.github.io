@@ -7,7 +7,7 @@ import type { BlogPost } from './blogs';
  */
 export const gadgetRepairPosts: BlogPost[] = [
   {
-    id: "gadget-topic-1",
+    id: "gadget-repair-topic-1",
     title: "PS4 or PS5 No Display? HDMI Port and Picture Faults Explained",
     h1: "PS4 or PS5 turns on but shows no picture? What to check",
     slug: "ps4-ps5-no-display-hdmi-repair-nepal",
@@ -83,7 +83,7 @@ Send us the model (PS4, PS4 Slim, PS4 Pro, PS5 disc or digital), what the light 
     ]
   },
   {
-    id: "gadget-topic-2",
+    id: "gadget-repair-topic-2",
     title: "Xbox Won't Turn On? Checks for Series S, Series X and Xbox One",
     h1: "Xbox won't turn on: what to check before a repair",
     slug: "xbox-wont-turn-on-fix-nepal",
@@ -154,7 +154,7 @@ Send the model, what happens when you press the power button, and whether there 
     ]
   },
   {
-    id: "gadget-topic-3",
+    id: "gadget-repair-topic-3",
     title: "Bluetooth Speaker Not Charging or No Sound? JBL and Marshall Fixes",
     h1: "Bluetooth speaker not charging or no sound: causes and repair",
     slug: "bluetooth-speaker-not-charging-repair-nepal",
@@ -221,7 +221,7 @@ For a good-quality speaker, a port or battery repair is usually far cheaper than
     ]
   },
   {
-    id: "gadget-topic-4",
+    id: "gadget-repair-topic-4",
     title: "Laptop Not Charging or Not Turning On? A Practical Guide for Nepal",
     h1: "Laptop not charging or not turning on: what to check",
     slug: "laptop-not-charging-or-turning-on-nepal",
@@ -288,7 +288,7 @@ Send the brand, model, what happens when you press power, and whether the adapte
     ]
   },
   {
-    id: "gadget-topic-5",
+    id: "gadget-repair-topic-5",
     title: "TV Has Sound But No Picture? Backlight and Board Faults Explained",
     h1: "TV has sound but no picture: causes and repair options",
     slug: "tv-sound-but-no-picture-repair-nepal",
@@ -351,7 +351,7 @@ Send the brand, screen size, model number from the label on the back, and a shor
     ]
   },
   {
-    id: "gadget-topic-6",
+    id: "gadget-repair-topic-6",
     title: "Electronic Toy Stopped Working? Battery, Switch and Motor Fixes",
     h1: "Electronic toy or RC car not working: simple checks and repairs",
     slug: "electronic-toy-rc-car-repair-nepal",

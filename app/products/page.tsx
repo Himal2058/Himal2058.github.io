@@ -39,7 +39,7 @@ export default function ProductsPage() {
       </section>
 
       {/* Decorative banner */}
-      <section className="relative mt-6 h-36 sm:h-48 overflow-hidden rounded-card border border-line bg-ink">
+      <section className="relative mx-auto mt-6 h-36 w-[calc(100%-2rem)] max-w-[75rem] sm:h-48 overflow-hidden rounded-card border border-line bg-ink">
         <Image
           src="/images/hero-chip-circuit.webp"
           alt="Glowing circuit board representing the electronics we stock"

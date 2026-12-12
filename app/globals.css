@@ -8,8 +8,8 @@
   --color-brand-300: #8eadff;
   --color-brand-400: #5b84ff;
   --color-brand-500: #3461ff;
-  --color-brand-600: #1f47f0;
-  --color-brand-700: #1a38c9;
+  --color-brand-600: #1f4fd8;
+  --color-brand-700: #1a3fb0;
   --color-brand-800: #1b31a0;
   --color-brand-900: #1c2f7e;
   --color-brand-950: #121b4a;
@@ -20,24 +20,24 @@
   --color-accent-200: #fdd5a4;
   --color-accent-300: #fbb46b;
   --color-accent-400: #f59135;
-  --color-accent-500: #e57412;
-  --color-accent-600: #b45309;
+  --color-accent-500: #d05f2f;
+  --color-accent-600: #b94a1d;
   --color-accent-700: #9a450e;
 
   /* Neutrals: cool, crisp, slightly blue like a clean bench mat. */
-  --color-ink: #0a1020;
-  --color-ink-soft: #2b3550;
-  --color-canvas: #f4f6fb;
+  --color-ink: #0b1a2e;
+  --color-ink-soft: #33425a;
+  --color-canvas: #f7f6f2;
   --color-surface: #ffffff;
-  --color-line: #e3e8f2;
-  --color-line-strong: #c9d2e3;
-  --color-muted: #56617a;
+  --color-line: #e4e2da;
+  --color-line-strong: #cfccc0;
+  --color-muted: #4e5b6e;
   --color-midnight: #060b18;
   --color-whatsapp: #1f6b52;
 
   /* Standard system fonts everywhere: fastest load, familiar look. */
-  --font-display: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-display: var(--font-jakarta), ui-sans-serif, system-ui, "Segoe UI", Arial, sans-serif;
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, "Segoe UI", Arial, sans-serif;
 
   --radius-card: 1.25rem;
   --shadow-card: 0 1px 2px rgba(10, 16, 32, 0.04), 0 8px 24px -16px rgba(10, 16, 32, 0.18);
@@ -91,7 +91,7 @@ h4,
 h5,
 h6 {
   font-family: var(--font-display);
-  font-weight: 600;
+  font-weight: 700;
   letter-spacing: -0.02em;
   line-height: 1.2;
   text-wrap: balance;
@@ -241,18 +241,9 @@ svg {
   -webkit-backdrop-filter: blur(14px);
 }
 
-.premium-hero::after {
-  content: '';
-  position: absolute;
-  top: -30%;
-  bottom: -30%;
-  left: 8%;
-  width: 16%;
-  pointer-events: none;
-  z-index: -1;
-  background: linear-gradient(90deg, transparent, rgba(37,99,235,0.08), transparent);
-  filter: blur(10px);
-  animation: himal-gloss 9s ease-in-out infinite;
+@media (prefers-reduced-motion: reduce) {
+  .home-hero-video,
+  .home-hero-video + button { display: none; }
 }
 
 .hero-kicker {
@@ -629,12 +620,8 @@ svg {
   }
 }
 
-/* Phones: keep the hero flat and fast — no 3D tilt, no gloss sweep. */
+/* Phones: keep the hero flat and fast — no 3D tilt. */
 @media (max-width: 767px) {
-  .premium-hero::after {
-    display: none;
-  }
-
   .premium-hero.home-hero,
   .premium-hero.repair-hero {
     background-position: center;
@@ -682,8 +669,7 @@ svg {
   }
 
   .hero-content,
-  .hero-media,
-  .premium-hero::after {
+  .hero-media {
     animation: none !important;
   }
 }
@@ -1046,4 +1032,104 @@ svg {
   main > section,
   main > div > section { content-visibility: auto; contain-intrinsic-size: auto 720px; }
   .premium-hero, .home-hero { content-visibility: visible !important; }
+}
+
+/* ------------------------------------------------------------------ */
+/* DESIGN.md pass: calm, flat, precise. Loaded last so it wins.        */
+/* ------------------------------------------------------------------ */
+.btn,
+.btn-primary,
+.btn-accent,
+.btn-dark,
+.btn-outline,
+.btn-ghost,
+.btn-on-dark,
+.btn-whatsapp {
+  border-radius: 0.75rem;
+  box-shadow: none;
+  transform: none !important;
+}
+.btn-primary,
+.btn-accent { background: var(--color-accent-600); color: #fff; min-height: 3rem; padding-inline: 1.5rem; }
+.btn-primary:hover,
+.btn-accent:hover { background: var(--color-accent-700); }
+.btn-primary::after,
+.btn-accent::after { display: none; }
+.btn-outline:hover { border-color: var(--color-brand-700); background: var(--color-surface); }
+.btn:focus-visible,
+.btn-primary:focus-visible,
+.btn-accent:focus-visible,
+.btn-whatsapp:focus-visible { outline: 3px solid var(--color-brand-600); outline-offset: 3px; }
+
+.card,
+.panel { box-shadow: none; }
+.card-hover:hover { transform: none; box-shadow: none; border-color: var(--color-brand-600); }
+
+.display-1 { font-weight: 800; letter-spacing: -0.03em; }
+.display-2 { font-weight: 700; letter-spacing: -0.02em; }
+
+.icon-tile { background: var(--color-brand-50); background-image: none; transform: none !important; }
+
+.site-header-glass,
+.support-glass {
+  background: var(--color-surface);
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  box-shadow: 0 1px 0 var(--color-line);
+}
+.site-header-glass { border-bottom-color: var(--color-line); }
+
+[class*='backdrop-blur'] { backdrop-filter: none !important; -webkit-backdrop-filter: none !important; }
+
+.section-dark { background: var(--color-ink); }
+.section-dark::before,
+.section-dark::after { display: none; }
+.tile-dark,
+.tile-dark:hover {
+  background: rgba(255, 255, 255, 0.05);
+  box-shadow: none;
+  transform: none;
+}
+.tile-dark:hover { border-color: rgba(255, 255, 255, 0.35); }
+.glow-card,
+.glow-card:hover { box-shadow: none; transform: none; }
+.glow-card::after { display: none; }
+.glow-card:hover { border-color: var(--color-brand-600); }
+.group:hover .icon-tile,
+.glow-card:hover .icon-tile { transform: none; }
+
+.step-rail > li::before { background: var(--color-ink); box-shadow: none; }
+.step-rail > li:not(:last-child)::after { background: var(--color-line-strong); }
+
+/* ------------------------------------------------------------------ */
+/* Subtle motion. Off for reduced motion; content shows without it.    */
+/* ------------------------------------------------------------------ */
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    /* Everything after the first section of a page eases in as it enters. */
+    main section ~ section,
+    main section ~ div > section,
+    .reveal {
+      animation: himal-soft-reveal linear both;
+      animation-timeline: view();
+      animation-range: entry 0px entry 180px;
+    }
+  }
+
+  main .card,
+  main a.group,
+  main .rounded-card > img { transition: translate 250ms ease, border-color 250ms ease; }
+  main a svg.lucide-arrow-right,
+  main .btn-outline svg { transition: translate 200ms ease; }
+
+  @media (hover: hover) {
+    main .card:hover,
+    main a.group:hover { translate: 0 -3px; border-color: var(--color-brand-600); }
+    main a:hover svg.lucide-arrow-right { translate: 3px 0; }
+  }
+}
+
+@keyframes himal-soft-reveal {
+  from { opacity: 0; translate: 0 18px; }
+  to { opacity: 1; translate: 0 0; }
 }

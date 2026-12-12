@@ -18,24 +18,20 @@ import {
   Flame,
   MessageSquare,
   Recycle,
-  Star
 } from 'lucide-react';
-import { siteConfig, getWhatsAppLink, siteAsset } from '@/data/siteConfig';
+import { siteConfig, getWhatsAppLink } from '@/data/siteConfig';
 import { products } from '@/data/products';
 import { ProductCard } from '@/components/ProductCard';
 import { RepairEstimator } from '@/components/RepairEstimator';
 import { FAQAccordion } from '@/components/FAQAccordion';
 import { CtaBand } from '@/components/CtaBand';
 import { RelatedGuides } from '@/components/RelatedGuides';
-import { RepairQuickStart } from '@/components/RepairQuickStart';
 import { GoogleReviews } from '@/components/GoogleReviews';
 import { getGoogleBusinessData } from '@/lib/google-business-profile';
 import { manualGoogleReviews, manualGoogleAggregate } from '@/data/google-reviews';
 import { canonicalMetadata, canonicalUrl } from '@/lib/seo';
 import { ScrollAutoplayVideo } from '@/components/ScrollAutoplayVideo';
-import { SiteSearch } from '@/components/SiteSearch';
 import { HeroVideo } from '@/components/HeroVideo';
-import { buildSearchIndex } from '@/data/search-builder';
 
 export const revalidate = 86400;
 
@@ -135,7 +131,6 @@ const commonFaults = [
 ];
 
 export default async function Home() {
-  const searchIndex = buildSearchIndex();
   const googleBusiness = await getGoogleBusinessData();
   const reviews = googleBusiness?.reviews.length ? googleBusiness.reviews : manualGoogleReviews;
   const googlePhotos = googleBusiness?.photos ?? [];
@@ -155,27 +150,17 @@ export default async function Home() {
         <div aria-hidden="true" className="home-hero-overlay pointer-events-none absolute inset-0" />
         <div aria-hidden="true" className="pointer-events-none absolute inset-x-0 bottom-0 h-40 bg-gradient-to-t from-midnight/80 to-transparent" />
         <div className="container-page relative z-10 py-14 md:py-24">
-          <div className="grid items-center gap-10 lg:grid-cols-[1.15fr_0.85fr] lg:gap-14">
+          <div className="grid items-center gap-10">
             <div className="hero-content hero-stagger">
-              <div className="mb-5 inline-flex items-center gap-3 rounded-full border border-white/20 bg-white/10 py-1.5 pl-1.5 pr-4 backdrop-blur-md">
-                <Image
-                  src={siteAsset('/logo.jpg')}
-                  alt="Himal Product and Services logo"
-                  width={36}
-                  height={36}
-                  className="size-8 rounded-full bg-white object-cover"
-                />
-                <span className="text-xs font-semibold tracking-wide text-white">Himal Product &amp; Services</span>
-                <span className="hidden text-xs text-white/70 sm:inline">· Sundarharaincha, Morang</span>
-              </div>
+              <p className="mb-4 text-sm font-semibold text-white/80">Himal Product &amp; Services · Sundarharaincha, Morang</p>
               <h1 className="display-1 max-w-2xl">
-                Phone repair and electronics shop <span className="text-gradient">near Itahari</span>
+                Phone repair and electronics shop near Itahari
               </h1>
               <p className="lede mt-5 max-w-xl text-[1.05rem]">
-                Tell us what stopped working. Get an online estimate on WhatsApp before you visit. We confirm the price before work starts.
+                Tell us what stopped working and get an estimate on WhatsApp before you visit.
               </p>
 
-              <div className="mt-6 flex flex-wrap items-center gap-3">
+              <div className="mt-6 flex flex-wrap items-center gap-x-6 gap-y-3">
                 <a
                   href={getWhatsAppLink('Namaste Himal, I would like an online repair estimate. Device: __. Model: __. Fault: __.')}
                   target="_blank"
@@ -183,44 +168,19 @@ export default async function Home() {
                   className="btn-accent min-h-12 px-6 text-base"
                 >
                   <MessageSquare className="size-4" aria-hidden="true" />
-                  <span>Get a free estimate</span>
+                  <span>Get a repair estimate on WhatsApp</span>
                 </a>
-                <Link href="/products" className="btn-outline min-h-12 px-6 text-base">
+                <Link href="/products" className="inline-flex min-h-12 items-center gap-1 font-semibold text-white underline underline-offset-4 hover:text-white/80">
                   <span>Browse products</span>
                   <ArrowRight className="size-4" aria-hidden="true" />
                 </Link>
               </div>
 
-              <div className="hero-proof-row mt-7">
-                <div className="hero-proof-item"><ShieldCheck className="size-4" aria-hidden="true" /><span>Estimate before work</span></div>
-                <span className="hero-proof-separator" aria-hidden="true" />
-                <div className="hero-proof-item"><Clock className="size-4" aria-hidden="true" /><span>Time confirmed after diagnosis</span></div>
-                <span className="hero-proof-separator" aria-hidden="true" />
-                <div className="hero-proof-item"><Star className="size-4" aria-hidden="true" /><span>Serving Morang &amp; Sunsari since {siteConfig.establishedYear}</span></div>
-              </div>
-              <div className="mt-4 flex flex-wrap items-center gap-x-3 gap-y-2 text-sm text-white/85">
-                <MapPin className="size-4 text-accent-300" aria-hidden="true" />
-                <span>{siteConfig.address.street}, {siteConfig.address.city}</span>
-                <span className="text-white/40" aria-hidden="true">·</span>
-                <a href={siteConfig.googleMapsUrl} target="_blank" rel="noopener noreferrer" className="font-semibold text-white underline-offset-4 hover:underline">Get directions</a>
-                <span className="text-white/40" aria-hidden="true">·</span>
-                <a href={`tel:${siteConfig.phoneRaw}`} className="inline-flex min-h-11 items-center font-semibold text-white underline-offset-4 hover:underline">Call {siteConfig.phone}</a>
-              </div>
-            </div>
-
-            {/* Quick repair request + search, framed as a glass console */}
-            <div className="hero-content hero-console rounded-[1.75rem] border border-white/15 bg-white/10 p-4 shadow-[0_40px_80px_-40px_rgba(0,0,0,0.8)] backdrop-blur-xl sm:p-5">
-              <p className="flex items-center gap-2 px-1 text-xs font-semibold uppercase tracking-[0.14em] text-white/80">
-                <span className="pulse-dot" aria-hidden="true" /> Start a repair in 30 seconds
-              </p>
-              <RepairQuickStart />
-              <div className="mt-4 rounded-card bg-white/95 p-3">
-                <p className="mb-2 px-1 text-xs font-semibold uppercase tracking-wide text-ink-soft">Or search the site</p>
-                <SiteSearch index={searchIndex} />
-              </div>
-              <Link href="/electronics-repair" className="mt-3 inline-flex min-h-11 items-center gap-1 px-1 text-sm font-semibold text-white underline-offset-4 hover:underline">
-                See Itahari repair services <ArrowRight className="size-4" aria-hidden="true" />
-              </Link>
+              <ul className="mt-8 flex flex-wrap gap-x-8 gap-y-3 text-sm text-white/90">
+                <li className="flex items-center gap-2"><ShieldCheck className="size-4" aria-hidden="true" /><span>Price confirmed before work</span></li>
+                <li className="flex items-center gap-2"><Clock className="size-4" aria-hidden="true" /><span>{siteConfig.openingHours.days}, {siteConfig.openingHours.hours}</span></li>
+                <li className="flex items-center gap-2"><MapPin className="size-4" aria-hidden="true" /><span>Serving Morang &amp; Sunsari since {siteConfig.establishedYear}</span></li>
+              </ul>
             </div>
           </div>
         </div>
@@ -487,7 +447,7 @@ export default async function Home() {
       {/* Battery repair and sustainability */}
       <section className="section-dark">
         <div className="container-page grid gap-8 py-14 md:grid-cols-[auto_1fr] md:items-center md:gap-12 md:py-20">
-          <span className="flex size-16 items-center justify-center rounded-2xl bg-gradient-to-br from-emerald-400/30 to-brand-500/20 text-emerald-300 ring-1 ring-white/15">
+          <span className="flex size-16 items-center justify-center rounded-2xl bg-white/10 text-emerald-300 ring-1 ring-white/15">
             <Recycle className="size-8" aria-hidden="true" />
           </span>
           <div className="max-w-3xl">
@@ -522,7 +482,7 @@ export default async function Home() {
               <span className="pulse-dot" aria-hidden="true" /> {siteConfig.openingHours.days} · {siteConfig.openingHours.hours}
             </p>
             <div className="mt-5 flex flex-wrap gap-2">
-              <a href={siteConfig.googleMapsUrl} target="_blank" rel="noopener noreferrer" className="btn-primary">
+              <a href={siteConfig.googleMapsUrl} target="_blank" rel="noopener noreferrer" className="btn-outline">
                 <MapPin className="size-4" aria-hidden="true" />
                 <span>Get directions</span>
               </a>
@@ -563,13 +523,13 @@ export default async function Home() {
       {/* Feedback */}
       <section className="section-tight">
         <div className="container-page">
-          <div className="glow-card flex flex-col gap-5 bg-gradient-to-br from-brand-50 to-white p-6 sm:flex-row sm:items-center sm:justify-between sm:p-8">
+          <div className="glow-card flex flex-col gap-5 bg-brand-50 p-6 sm:flex-row sm:items-center sm:justify-between sm:p-8">
             <div className="max-w-2xl">
               <p className="eyebrow">Customer feedback</p>
               <h2 className="display-2 mt-3 ">Share feedback</h2>
               <p className="mt-2 text-sm leading-6 text-ink-soft">Post a service review or send private feedback to the shop through WhatsApp. Tell us what went well and what we could improve.</p>
             </div>
-            <Link href="/feedback" className="btn-primary shrink-0">Leave feedback <ArrowRight className="size-4" aria-hidden="true" /></Link>
+            <Link href="/feedback" className="btn-outline shrink-0">Leave feedback <ArrowRight className="size-4" aria-hidden="true" /></Link>
           </div>
         </div>
       </section>

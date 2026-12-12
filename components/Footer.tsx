@@ -54,7 +54,7 @@ export function Footer() {
   return (
     <footer className="section-dark">
       <div className="container-page py-12 md:py-16">
-        <div className="mb-12 flex flex-col gap-6 rounded-[1.75rem] border border-white/10 bg-gradient-to-br from-brand-700/40 via-white/[0.04] to-accent-600/20 p-6 sm:p-8 md:flex-row md:items-center md:justify-between">
+        <div className="mb-12 flex flex-col gap-6 rounded-[1.75rem] border border-white/10 bg-white/5 p-6 sm:p-8 md:flex-row md:items-center md:justify-between">
           <div className="max-w-xl">
             <p className="eyebrow">Free online estimate</p>
             <p className="mt-2 font-[family-name:var(--font-display)] text-2xl font-bold tracking-tight text-white sm:text-3xl">Something stopped working? Send us a photo.</p>

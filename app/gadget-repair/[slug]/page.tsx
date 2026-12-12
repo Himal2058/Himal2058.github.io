@@ -31,6 +31,12 @@ export async function generateMetadata({ params }: Props) {
       url,
       type: 'website',
       images: [{ url: service.image }]
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title: service.seoTitle,
+      description: service.seoDescription,
+      images: [service.image]
     }
   };
 }

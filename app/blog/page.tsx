@@ -20,8 +20,10 @@ export default function BlogHubPage() {
           <Breadcrumbs items={[{ name: 'Guides', url: '/blog' }]} />
         </div>
 
+        <BlogHub />
+
         {/* Repair bench banner */}
-        <section className="relative mt-6 aspect-[16/9] overflow-hidden rounded-card border border-line bg-ink">
+        <section className="relative mx-auto mt-6 aspect-[16/9] w-[calc(100%-2rem)] max-w-[75rem] overflow-hidden rounded-card border border-line lg:aspect-[21/9] bg-ink">
           <Image
             src="/images/himal-repair-bench-tools-poster.webp"
             alt="Phone and tools on a repair bench, representing the repair and buying guides below"
@@ -31,8 +33,6 @@ export default function BlogHubPage() {
             className="object-cover"
           />
         </section>
-
-        <BlogHub />
 
         <div className="mt-8">
           <CtaBand

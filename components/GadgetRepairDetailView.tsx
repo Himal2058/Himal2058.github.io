@@ -54,15 +54,10 @@ Please confirm whether you can assess it and the estimated cost.`;
         />
       </div>
 
-      {/* Hero image */}
-      <section className="relative mt-6 aspect-[16/9] overflow-hidden rounded-card border border-line bg-ink">
-        <FitImage src={service.image} alt={service.title} priority className="h-full w-full" aspect="" />
-        <div className="absolute inset-0 bg-gradient-to-t from-ink/85 via-ink/20 to-transparent" />
-      </section>
-
       {/* Intro */}
-      <section className="container-page pt-8">
-        <div className="max-w-3xl">
+      <section className="border-b border-line bg-surface">
+        <div className="container-page grid items-center gap-8 py-8 md:py-12 lg:grid-cols-[1.15fr_0.85fr] lg:gap-12">
+        <div>
           <p className="eyebrow">{eyebrow}</p>
           <h1 className="display-1 mt-2">{service.h1}</h1>
           <p className="lede mt-3">{service.shortDescription}</p>
@@ -91,6 +86,10 @@ Please confirm whether you can assess it and the estimated cost.`;
             <ShieldCheck className="mt-0.5 size-4 shrink-0 text-brand-700" aria-hidden="true" />
             We give an estimate before paid work starts, and we test the device before you collect it.
           </p>
+        </div>
+        <div className="overflow-hidden rounded-card border border-line">
+          <FitImage src={service.image} alt={service.title} priority aspect="aspect-[4/3]" sizes="(min-width: 1024px) 40vw, 100vw" />
+        </div>
         </div>
       </section>
 

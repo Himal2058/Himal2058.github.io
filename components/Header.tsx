@@ -171,7 +171,7 @@ export function Header({ searchIndex }: { searchIndex: SearchItem[] }) {
       </div>
 
       <header className="site-header-glass sticky top-0 z-50 border-b border-line bg-white">
-        <div aria-hidden="true" className="pointer-events-none absolute inset-x-0 bottom-0 h-px bg-gradient-to-r from-transparent via-brand-400/60 to-transparent" />
+        <div aria-hidden="true" className="pointer-events-none absolute inset-x-0 bottom-0 h-px bg-line" />
         <div className="container-page flex h-[4.5rem] items-center justify-between gap-4">
           {/* Brand */}
           <Link href="/" className="flex shrink-0 items-center gap-3">
@@ -320,7 +320,7 @@ export function Header({ searchIndex }: { searchIndex: SearchItem[] }) {
               )}
               target="_blank"
               rel="noopener noreferrer"
-              className="btn-primary"
+              className="btn-outline"
             >
               <MessageSquare className="size-4" aria-hidden="true" />
               <span className="whitespace-nowrap">Ask about a repair</span>

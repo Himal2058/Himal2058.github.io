@@ -118,7 +118,7 @@ export default function ElectronicsRepairPage() {
                   and almost any small electronic device. Bench check first, price agreed before work starts.
                 </p>
               </div>
-              <Link href="/gadget-repair" className="btn-primary shrink-0">
+              <Link href="/gadget-repair" className="btn-outline shrink-0">
                 See gadget and console repair <ArrowRight className="size-4" aria-hidden="true" />
               </Link>
             </div>
