@@ -94,7 +94,6 @@ export default function HtmlSitemapPage() {
               items={[
                 { href: '/mobile-repair', label: 'Phone repair' },
                 { href: '/electronics-repair', label: 'Electronics repair' },
-                { href: '/electronic-device-repair-itahari', label: 'Repair service in Itahari' },
                 ...repairServices.map(service => ({
                   href: `/mobile-repair/${service.slug}`,
                   label: service.title
