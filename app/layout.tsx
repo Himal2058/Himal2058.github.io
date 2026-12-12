@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import Script from 'next/script';
-import { Plus_Jakarta_Sans, Inter } from 'next/font/google';
+import localFont from 'next/font/local';
 import { SpeedInsights } from '@vercel/speed-insights/next';
 import './globals.css';
 import { Header } from '@/components/Header';
@@ -12,8 +12,9 @@ import { siteConfig, siteAsset } from '@/data/siteConfig';
 import { buildSearchIndex } from '@/data/search-builder';
 import { canonicalUrl, shareImage } from '@/lib/seo';
 
-const jakarta = Plus_Jakarta_Sans({ subsets: ['latin'], weight: ['700', '800'], variable: '--font-jakarta', display: 'swap' });
-const inter = Inter({ subsets: ['latin'], weight: ['400', '500', '600'], variable: '--font-inter', display: 'swap' });
+// Fonts are bundled with the site so a build never depends on Google Fonts.
+const jakarta = localFont({ src: './fonts/plus-jakarta-sans-latin.woff2', weight: '200 800', variable: '--font-jakarta', display: 'swap' });
+const inter = localFont({ src: './fonts/inter-latin.woff2', weight: '100 900', variable: '--font-inter', display: 'swap' });
 
 // Shared tiny index so header search and on-page search stay in sync.
 const searchIndex = buildSearchIndex();
