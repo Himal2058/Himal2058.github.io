@@ -77,7 +77,7 @@ export function RepairQuickStart() {
       </div>
 
       <div className="mt-3 flex flex-col gap-2 sm:flex-row">
-        <button type="submit" className="btn-primary min-h-11 w-full sm:w-auto">
+        <button type="submit" className="btn-whatsapp min-h-11 w-full sm:w-auto">
           <MessageSquare className="size-4" aria-hidden="true" />
           Send enquiry on WhatsApp
         </button>

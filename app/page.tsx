@@ -21,6 +21,7 @@ import {
 } from 'lucide-react';
 import { siteConfig, getWhatsAppLink } from '@/data/siteConfig';
 import { products } from '@/data/products';
+import { RepairQuickStart } from '@/components/RepairQuickStart';
 import { ProductCard } from '@/components/ProductCard';
 import { RepairEstimator } from '@/components/RepairEstimator';
 import { FAQAccordion } from '@/components/FAQAccordion';
@@ -183,6 +184,15 @@ export default async function Home() {
               </ul>
             </div>
           </div>
+        </div>
+      </section>
+
+      {/* Send a fault */}
+      <section id="send-issue" className="border-b border-line bg-canvas">
+        <div className="container-page max-w-3xl py-10 md:py-14">
+          <h2 className="display-2">Send us your problem</h2>
+          <p className="lede mt-2">Pick the device, describe the fault and send it to the workshop on WhatsApp.</p>
+          <RepairQuickStart />
         </div>
       </section>
 
