@@ -67,7 +67,15 @@ export async function generateMetadata({ params }: Props) {
     alternates: {
       canonical: canonicalUrl(`/blog/${post.slug}`),
     },
+    twitter: {
+      card: 'summary_large_image',
+      title: post.seoTitle ?? post.title,
+      description: post.seoDescription ?? post.excerpt,
+      images: [post.image],
+    },
     openGraph: {
+      type: 'article',
+      url: canonicalUrl(`/blog/${post.slug}`),
       title: post.seoTitle ?? post.title,
       description: post.seoDescription ?? post.excerpt,
       images: [{ url: post.image }],

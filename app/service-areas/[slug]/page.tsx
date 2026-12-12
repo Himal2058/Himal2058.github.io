@@ -51,7 +51,7 @@ export async function generateMetadata({ params }: Props) {
     ...socialMetadata(`/service-areas/${slug}`, title, description),
     title: location.seoTitle ?? location.heroTitle,
     description: location.seoDescription ?? location.description,
-    alternates: { canonical: `${siteConfig.siteUrl}/service-areas/${slug}` }
+    alternates: { canonical: canonicalUrl(`/service-areas/${slug}`) }
   };
 }
 
@@ -70,11 +70,33 @@ export default async function ServiceLocationDetailPage({ params }: Props) {
     description: location.description,
     url: canonicalUrl(`/service-areas/${location.slug}`),
     provider: getBusinessReference(),
+    serviceType: 'Phone and electronics repair',
     areaServed: { '@type': 'City', name: location.name }
   };
 
+  // Questions every area page can answer truthfully from site-wide policy
+  // (free first check, price agreed before work) plus this area's own data.
+  const areaFaqs = [
+    ...location.localFaqs,
+    {
+      question: `Can I get a repair price before I travel from ${location.name}?`,
+      answer: `Yes. Send the brand, model and fault on WhatsApp or call ${siteConfig.phone}. We confirm whether the part is in stock and give an estimate first. The first bench check is free and no paid work starts until you agree to the price. ${location.travelTime}.`
+    },
+    {
+      question: `Which repairs do you do for customers in ${location.name}?`,
+      answer: `Screen, battery, charging port, water damage and software repair for phones, plus laptops, TVs, consoles, speakers, power banks and heaters. See the screen replacement, battery replacement and repair price pages for details.`
+    }
+  ];
+
   const whatsappMessage = `Hello Himal Product & Services, I am in ${location.name} and would like to ask about a repair or an order.`;
   const otherLocations = serviceLocations.filter(item => item.slug !== location.slug).slice(0, 2);
+  const nearbyAreas = serviceLocations.filter(item => item.slug !== location.slug);
+  const serviceLinks = [
+    { href: '/mobile-repair/screen-replacement', label: `Phone screen replacement for ${location.name}` },
+    { href: '/mobile-repair/battery-replacement', label: 'Phone battery replacement' },
+    { href: '/mobile-repair/charging-port-repair', label: 'Charging port repair' },
+    { href: '/mobile-repair/water-damage', label: 'Water damage repair' }
+  ];
 
   return (
     <div className="pb-12 md:pb-16">
@@ -210,14 +232,26 @@ export default async function ServiceLocationDetailPage({ params }: Props) {
       </section>
 
       {/* FAQs */}
-      {location.localFaqs.length > 0 && (
-        <section className="container-page pt-10">
-          <h2 className="heading-3">{location.name} questions</h2>
-          <div className="mt-3 max-w-3xl">
-            <FAQAccordion faqs={location.localFaqs} />
-          </div>
-        </section>
-      )}
+      <section className="container-page pt-10">
+        <h2 className="heading-3">{location.name} repair questions</h2>
+        <div className="mt-3 max-w-3xl">
+          <FAQAccordion faqs={areaFaqs} />
+        </div>
+      </section>
+
+      {/* Common repairs, linked with descriptive anchors */}
+      <section className="container-page pt-10">
+        <h2 className="heading-3">Popular repairs from {location.name}</h2>
+        <ul className="mt-2 flex flex-wrap gap-x-4 gap-y-1">
+          {serviceLinks.map(link => (
+            <li key={link.href}>
+              <Link href={link.href} className="text-sm text-brand-700 hover:underline hover:underline-offset-2">
+                {link.label}
+              </Link>
+            </li>
+          ))}
+        </ul>
+      </section>
 
       {/* Other locations */}
       {otherLocations.length > 0 && (
@@ -238,6 +272,19 @@ export default async function ServiceLocationDetailPage({ params }: Props) {
               </Link>
             ))}
           </div>
+
+          <p className="mt-3 text-sm text-muted">
+            Also serving:{' '}
+            {nearbyAreas.map((item, index) => (
+              <React.Fragment key={item.slug}>
+                {index > 0 && ', '}
+                <Link href={`/service-areas/${item.slug}`} className="text-brand-700 hover:underline hover:underline-offset-2">
+                  Phone repair in {item.name}
+                </Link>
+              </React.Fragment>
+            ))}
+            .
+          </p>
 
           <Link
             href="/service-areas"

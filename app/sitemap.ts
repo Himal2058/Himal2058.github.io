@@ -16,6 +16,10 @@ export const dynamic = 'force-static';
 // every URL changed on every deploy.
 const CONTENT_UPDATED = new Date('2026-12-11');
 
+// Service-area pages were revised (titles, FAQs, links) on this date. Bump a
+// group's date only when its content really changes.
+const LOCATIONS_UPDATED = new Date('2026-12-12');
+
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = siteConfig.siteUrl;
 
@@ -137,7 +141,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // 6. Local Service Areas
   const locationRoutes = serviceLocations.map(loc => ({
     url: `${baseUrl}/service-areas/${loc.slug}`,
-    lastModified: CONTENT_UPDATED,
+    lastModified: LOCATIONS_UPDATED,
     changeFrequency: 'monthly' as const,
     priority: 0.75
   }));

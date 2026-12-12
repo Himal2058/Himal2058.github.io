@@ -187,7 +187,7 @@ export const serviceLocations: ServiceLocation[] = [
     distanceFromHub: "Between Itahari and Biratnagar",
     travelTime: "Short drive to our workshop",
     heroTitle: "Repairs and electronics for Duhabi",
-    seoTitle: "Phone Repair in Duhabi",
+    seoTitle: "Phone & TV Repair in Duhabi | Price First",
     seoDescription: "Phone, TV and gadget repair for Duhabi and Duhabi-Bhaluwa. Price agreed first, WhatsApp updates, and courier options from our Sundarharaincha workshop.",
     description:
       "Duhabi sits along the highway between Itahari and Biratnagar, so many customers pass our workshop on their way. Message first, we confirm the likely cause and the price, then you visit or send the device.",
@@ -216,7 +216,7 @@ export const serviceLocations: ServiceLocation[] = [
     distanceFromHub: "North-east of Biratnagar in Morang",
     travelTime: "Courier or visit",
     heroTitle: "Phone and electronics repair for Urlabari",
-    seoTitle: "Phone Repair in Urlabari",
+    seoTitle: "Phone & Electronics Repair in Urlabari",
     seoDescription: "Electronics and phone repair for Urlabari customers. Estimate on WhatsApp first, then visit Sundarharaincha or send the device by courier.",
     description:
       "Urlabari is a growing town in Morang. Customers message us the model and fault, we reply with a price range, and the device can be brought in or sent by transport.",
