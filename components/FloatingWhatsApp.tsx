@@ -2,9 +2,9 @@
 
 import React, { useRef, useState } from 'react';
 import Link from 'next/link';
-import { ArrowUpRight, ImagePlus, MessageCircle, Send, X } from 'lucide-react';
+import { ArrowUpRight, ImagePlus, MessageCircle, Phone, Send, X } from 'lucide-react';
 import { usePathname } from 'next/navigation';
-import { getWhatsAppLink } from '@/data/siteConfig';
+import { getWhatsAppLink, siteConfig } from '@/data/siteConfig';
 
 export function FloatingWhatsApp() {
   const pathname = usePathname();
@@ -87,6 +87,10 @@ export function FloatingWhatsApp() {
           {open ? <X className="size-5" aria-hidden="true" /> : <ImagePlus className="size-5 text-brand-700" aria-hidden="true" />}
           <span>{open ? 'Close form' : 'Send photo'}</span>
         </button>
+        <a href={`tel:${siteConfig.phoneRaw}`} aria-label="Call Himal Electronics" className="flex min-h-12 items-center gap-2 rounded-full bg-brand-700 px-4 text-sm font-semibold text-white shadow-[var(--shadow-pop)] transition hover:-translate-y-0.5 hover:bg-brand-800 focus-visible:outline-offset-4">
+          <Phone className="size-5" aria-hidden="true" />
+          <span className="hidden min-[400px]:inline">Call</span>
+        </a>
         <a href={getWhatsAppLink('Hello Himal Product & Services, I need customer help.')} target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" className="flex min-h-12 items-center gap-2 rounded-full bg-whatsapp px-4 text-sm font-semibold text-white shadow-[var(--shadow-pop)] transition hover:-translate-y-0.5 hover:brightness-110 focus-visible:outline-offset-4">
           <MessageCircle className="size-5" aria-hidden="true" />
           <span className="hidden min-[400px]:inline">WhatsApp</span>
