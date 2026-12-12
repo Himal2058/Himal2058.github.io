@@ -68,7 +68,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // 2. Repair Service Sub-Pages
   const repairRoutes = repairServices.map(service => ({
     url: `${baseUrl}/mobile-repair/${service.slug}`,
-    lastModified: CONTENT_UPDATED,
+    lastModified: service.slug === 'screen-replacement' ? new Date('2026-12-12') : CONTENT_UPDATED,
     changeFrequency: 'weekly' as const,
     priority: 0.8
   }));

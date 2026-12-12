@@ -96,7 +96,7 @@ We test the phone on a USB power meter to see the actual voltage and current. A 
   {
     id: "repair-topic-2",
     title: "Cracked Phone Screen Repair Nepal: Glass vs Display Cost",
-    h1: "Cracked phone screen: glass or full display replacement?",
+    h1: "Mobile display crack: repair cost in Nepal",
     slug: "phone-screen-damage-repair-guide",
     cluster: "mobile-repair",
     primaryQuery: "cracked phone screen repair Nepal",
@@ -117,12 +117,14 @@ We test the phone on a USB power meter to see the actual voltage and current. A 
     isPillar: true,
     readTime: "8 min read",
     publishedDate: "2026-03-12",
-    updatedDate: "2026-12-04",
-    seoTitle: "Display Crack Repair Nepal: Glass vs Panel Cost",
-    seoDescription: "Cracked display or dead touch? Learn how to tell glass damage from a broken panel, what a display change costs in Nepal, and when a repair is worth it.",
+    updatedDate: "2026-12-12",
+    seoTitle: "Mobile Display Crack Repair Cost in Nepal",
+    seoDescription: "Cracked mobile display? Screen replacement at our Morang workshop is about रू 1,800 to 14,500. See when new glass is enough and when the panel must change.",
     image: "/images/screen-replacement.jpg",
     excerpt: "A cracked screen is not always a full replacement. Here is how to tell whether it is the glass or the panel, what a display change costs in Nepal, and when repairing is worth it.",
     content: `
+A cracked mobile display costs about रू 1,800 to रू 14,500 to replace at our workshop, depending on the phone model and the panel you choose. Most common models take 45 to 90 minutes if the part is in stock.
+
 A cracked screen is the most common repair we do. What matters for the price is not how big the crack looks, but which layer broke.
 
 ### What the screen is made of
@@ -244,6 +246,14 @@ On iPhone, go to Settings > Battery > Battery Health. On Android, the path varie
 A new battery costs रू 1,200 to 4,500 depending on the model. It is worth it if the rest of the phone is in good shape.
     `,
     faqs: [
+      {
+        question: "Is 8GB RAM enough for a phone?",
+        answer: "Yes for most people. 8GB is the safe choice if you keep many apps open, play games, or want the phone to still feel quick in three years. 12GB and above matters only if you edit video on the phone."
+      },
+      {
+        question: "Is 128GB of storage enough?",
+        answer: "128GB is the practical minimum for most people. Choose 256GB if you record a lot of video or keep films offline."
+      },
       {
         question: "Does more RAM improve battery life?",
         answer: "Adequate RAM prevents the operating system from constantly killing and restarting apps from scratch, which actually saves battery power compared to an under-equipped 4GB device."
@@ -640,6 +650,8 @@ Screen or battery repair on a phone under three years old: repair it. Motherboar
   {
     id: "phone-topic-1",
     title: "How Much RAM and Storage a Phone Actually Needs",
+    seoTitle: "How Much RAM and Storage Does a Phone Need?",
+    seoDescription: "6GB or 8GB RAM? Is 128GB enough? Plain advice on phone RAM, storage and virtual RAM for buyers in Nepal, before you pay for numbers you do not need.",
     h1: "How much RAM and storage do you need?",
     slug: "smartphone-ram-storage-guide",
     cluster: "mobile-phones",
@@ -660,6 +672,7 @@ Screen or battery repair on a phone under three years old: repair it. Motherboar
     isPillar: true,
     readTime: "6 min read",
     publishedDate: "2026-03-14",
+    updatedDate: "2026-12-12",
     image: "/images/redmi-note-13.jpg",
     excerpt: "Phones are sold on memory numbers, but most of the confusion is between RAM and storage. Here is how much of each you actually need.",
     content: `
