@@ -16,6 +16,14 @@ const videos = [
     duration: 8
   },
   {
+    page: '/',
+    file: 'himal-technician-repairing-smartphone.mp4',
+    title: 'Phone repair work at Himal Electronics',
+    description: 'A short view of smartphone repair work at the Himal Electronics bench near Itahari.',
+    thumb: '/himal-workshop-repair-bench.webp',
+    duration: 8
+  },
+  {
     page: '/mobile-repair',
     file: 'himal-technician-repairing-smartphone.mp4',
     title: 'Smartphone repair at the Himal Electronics bench',
@@ -37,14 +45,6 @@ const videos = [
     title: 'Phone screen and board repair in Itahari',
     description: 'Bench work on a phone display and internal board at Himal Electronics, near Itahari in Morang, Nepal.',
     thumb: '/images/screen-replacement.jpg',
-    duration: 8
-  },
-  {
-    page: '/electronic-device-repair-itahari',
-    file: 'himal-itahari-phone-repair-demo.mp4',
-    title: 'Itahari phone repair demonstration',
-    description: 'A short demonstration of phone diagnostics and repair from the Himal Electronics workshop serving Itahari, Morang and Sunsari.',
-    thumb: '/himal-workshop-repair-bench.webp',
     duration: 8
   },
   {

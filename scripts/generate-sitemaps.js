@@ -13,7 +13,22 @@ function readEntries(file) {
 }
 
 const products = readEntries('data/products.ts');
-const blogPosts = [...readEntries('data/blogs.ts'), ...readEntries('data/blogs-gadget-repair.ts'), ...readEntries('data/blogs-local-repair.ts'), ...readEntries('data/blogs-broad-topics.ts')];
+const blogPosts = [...readEntries('data/blogs.ts'), ...readEntries('data/blogs-gadget-repair.ts'), ...readEntries('data/blogs-local-repair.ts'), ...readEntries('data/blogs-broad-topics.ts'), ...readEntries('data/blogs-search-queries.ts'), ...readEntries('data/blogs-projects.ts'), ...readEntries('data/blogs-buying-guides.ts')];
+
+// Guides marked noindex in app/blog/[slug]/page.tsx must not be advertised.
+const noindexed = new Set([
+  'led-vs-oled-vs-qled-tv-buying-guide-nepal',
+  'laptop-buying-guide-ram-ssd-processor-nepal',
+  'wifi-router-buying-guide-home-nepal'
+]);
+
+// Phone repair service pages and the area pages' hero photos.
+// These pages do not display their data image, so it is not listed for them.
+const hiddenImage = new Set(['battery-replacement', 'charging-port-repair', 'software-repair', 'iphone-repair']);
+const repairPages = readEntries('data/repairs.ts').filter(r => !hiddenImage.has(r.slug));
+const areaSource = fs.readFileSync(path.join(root, 'app/service-areas/[slug]/page.tsx'), 'utf8');
+const areaMap = (areaSource.match(/const cityImages[^{]*\{([\s\S]*?)\n\};/) || [])[1] || '';
+const areaPages = [...areaMap.matchAll(/^\s*'?([a-z-]+)'?:\s*'([^']+)'/gm)].map(m => ({ slug: m[1], image: m[2] }));
 
 // Gadget/console repair pages and their workshop photo galleries. Each block
 // is one service, with the primary image plus optional gallery images.
@@ -72,7 +87,9 @@ function generateImageSitemap() {
 
   const entries = [
     ...products.map((p) => ({ loc: `/products/${p.slug}`, images: [p.image], title: p.slug.replace(/-/g, ' ') })),
-    ...blogPosts.map((b) => ({ loc: `/blog/${b.slug}`, images: [b.image], title: b.slug.replace(/-/g, ' ') })),
+    ...repairPages.map((r) => ({ loc: `/mobile-repair/${r.slug}`, images: [r.image], title: r.slug.replace(/-/g, ' ') })),
+    ...areaPages.map((a) => ({ loc: `/service-areas/${a.slug}`, images: [a.image], title: `Himal workshop serving ${a.slug.replace(/-/g, ' ')}` })),
+    ...blogPosts.filter((b) => !noindexed.has(b.slug)).map((b) => ({ loc: `/blog/${b.slug}`, images: [b.image], title: b.slug.replace(/-/g, ' ') })),
     ...gadgetServices.map((g) => ({
       loc: `/gadget-repair/${g.slug}`,
       images: [g.image, ...g.gallery.map(p => p.src)],
@@ -117,7 +134,6 @@ function generateImageSitemap() {
       loc: '/winter-heating-repair',
       images: [
         '/images/geyser-repair-himal.webp',
-        '/images/geyser-repair-service.webp',
         '/images/heater-repair-service.webp',
         '/images/room-heater-repair.webp'
       ],
@@ -144,7 +160,14 @@ function generateImageSitemap() {
   let count = 0;
   const missing = [];
 
+  const byPage = new Map();
   for (const entry of entries) {
+    const seen = byPage.get(entry.loc);
+    if (seen) seen.images.push(...entry.images);
+    else byPage.set(entry.loc, { ...entry, images: [...entry.images] });
+  }
+
+  for (const entry of byPage.values()) {
     const validImages = [...new Set(entry.images)].filter(imageExists);
     if (validImages.length === 0) {
       missing.push(...entry.images.filter((image) => !imageExists(image)));
