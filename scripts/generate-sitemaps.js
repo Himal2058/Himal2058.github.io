@@ -15,18 +15,15 @@ function readEntries(file) {
 const products = readEntries('data/products.ts');
 const blogPosts = [...readEntries('data/blogs.ts'), ...readEntries('data/blogs-gadget-repair.ts'), ...readEntries('data/blogs-local-repair.ts'), ...readEntries('data/blogs-broad-topics.ts'), ...readEntries('data/blogs-search-queries.ts'), ...readEntries('data/blogs-projects.ts'), ...readEntries('data/blogs-buying-guides.ts')];
 
-// Guides marked noindex in app/blog/[slug]/page.tsx must not be advertised.
-const noindexed = new Set([
-  'led-vs-oled-vs-qled-tv-buying-guide-nepal',
-  'laptop-buying-guide-ram-ssd-processor-nepal',
-  'wifi-router-buying-guide-home-nepal'
-]);
+// NOTE: the live sitemap is app/sitemap.ts. These generated files are no longer
+// linked from robots.txt (a page should only appear in one sitemap).
+const noindexed = new Set([]);
 
 // Phone repair service pages and the area pages' hero photos.
 // These pages do not display their data image, so it is not listed for them.
 const hiddenImage = new Set(['battery-replacement', 'charging-port-repair', 'software-repair', 'iphone-repair']);
 const repairPages = readEntries('data/repairs.ts').filter(r => !hiddenImage.has(r.slug));
-const areaSource = fs.readFileSync(path.join(root, 'app/service-areas/[slug]/page.tsx'), 'utf8');
+const areaSource = fs.readFileSync(path.join(root, 'app/(site)/service-areas/[slug]/page.tsx'), 'utf8');
 const areaMap = (areaSource.match(/const cityImages[^{]*\{([\s\S]*?)\n\};/) || [])[1] || '';
 const areaPages = [...areaMap.matchAll(/^\s*'?([a-z-]+)'?:\s*'([^']+)'/gm)].map(m => ({ slug: m[1], image: m[2] }));
 

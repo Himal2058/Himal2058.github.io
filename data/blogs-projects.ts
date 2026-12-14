@@ -59,7 +59,31 @@ The code reads both sensors in a loop and sets the left and right motor speeds t
 - **It slows down as the battery drains.** Motors need a healthy battery. Recharge or replace it.
 - **It spins in circles.** A motor is wired backwards. Swap its two wires.
 
-Want help planning or fixing a robot? See our [robotics project help](/robotics-projects/robotics), or ask about [robotics parts](/robotics-parts).`,
+Want help planning or fixing a robot? See our [robotics project help](/robotics-projects/robotics), or ask about [robotics parts](/robotics-parts).
+
+## Planning the build
+
+Start with a simple, stable chassis. Put the sensors at the front, close to the floor and a little ahead of the wheels, so the robot reacts before it leaves the line. Keep the heavy battery low and near the drive wheels, because a robot that tips or drags a wheel will not follow a line well.
+
+## Choosing sensors
+
+- **Two sensors** are enough for a first robot on a wide, smooth line.
+- **Three or five sensors** let the robot sense how far it has drifted, so it can turn gently instead of sharply.
+- **Line width and colour matter.** A black line of electrical tape on a white board is the usual practice track. Test your sensors on the actual surface you will use.
+
+## Smoother turns
+
+A basic robot turns hard left or right, which makes it wobble. A smoother way is to slow one wheel a little when the line drifts to that side, and slow it more as the drift grows. This is the idea behind proportional control, and you can add it step by step after the basic version works.
+
+## Test in steps
+
+1. Check each sensor alone and note its reading over the line and over the floor.
+2. Run the motors with the wheels lifted to confirm direction.
+3. Place the robot on a straight line at low speed.
+4. Add curves, then raise the speed a little at a time.
+5. Mark any junctions or gaps so you can decide how the robot should handle them.
+
+If you are building for a school or college project and want help choosing parts, see our [robotics parts](/robotics-parts) page or [project help](/robotics-projects).`,
     faqs: [
       { question: 'How many sensors does a line-following robot need?', answer: 'Two is enough for a simple robot. More sensors let the robot follow sharper curves and handle junctions more smoothly.' },
       { question: 'Why does my line follower leave the line?', answer: 'The usual causes are sensor height and sensitivity, speed that is too high, uneven lighting and a weak battery.' }
@@ -165,7 +189,27 @@ These rules prevent most problems:
 - **Motor runs one way only.** Check both direction pins in your code.
 - **Arduino resets when the motor starts.** The motors are sharing a weak supply with the board. Use a separate battery for the motors.
 
-See our [robotics project help](/robotics-projects/robotics) for builds, and [robotics parts](/robotics-parts) for motors and drivers.`,
+See our [robotics project help](/robotics-projects/robotics) for builds, and [robotics parts](/robotics-parts) for motors and drivers.
+
+## Common driver modules
+
+- **L298N:** a low-cost module that drives two DC motors. It is easy to find and good for learning, but it loses some voltage as heat, so it suits small robots rather than high-power builds.
+- **L293D:** a small chip for lighter motors, often found on simple motor shields.
+- **TB6612 and similar modules:** more efficient than the L298N, which helps when battery life matters.
+
+Check the voltage and current rating of both the driver and your motors before you connect anything.
+
+## Basic wiring idea
+
+For a two-motor module, each motor has two direction inputs and one enable or speed input. Connect the direction inputs to digital pins and the enable pin to a PWM pin. Connect the motor wires to the module's output terminals, the battery to its power terminals, and join the grounds of the battery, driver and Arduino.
+
+## Setting direction and speed in code
+
+To turn a motor forward, set one direction input high and the other low. Swap them to reverse, and set both low to stop. Then write a PWM value to the enable pin: zero is stopped and the maximum value is full speed. Start at a low value, confirm the direction, and raise the speed a little at a time.
+
+## Choosing a driver for your project
+
+Match the driver to the motor. A small toy-sized gear motor runs happily on an L298N or L293D. A motor that draws several amps when it stalls needs a driver with a higher current rating and a heat sink. If you are unsure of the motor's current, check its label or ask us; a stalled motor can draw much more than it does when running freely.`,
     faqs: [
       { question: 'Can I connect a motor straight to an Arduino pin?', answer: 'No. A pin cannot supply enough current and the motor can damage the board. Use a motor driver.' },
       { question: 'How do I control motor speed?', answer: 'Send a PWM signal to the driver\'s enable pin. A higher duty cycle gives a faster motor.' },
@@ -213,7 +257,28 @@ Check the exact board you have, since pin names and numbers differ between board
 
 If your board keeps restarting or loses Wi-Fi, check the power first. A weak USB cable or port is a common cause. Relays and motors on the same supply can also cause resets. Give them a separate supply and join the grounds.
 
-Need help choosing or building? See our [ESP32 and ESP8266 project help](/robotics-projects/esp32-esp8266-projects), and for controlling mains devices, read [relay and home automation safety](/blog/relay-home-automation-safety-basics-nepal).`,
+Need help choosing or building? See our [ESP32 and ESP8266 project help](/robotics-projects/esp32-esp8266-projects), and for controlling mains devices, read [relay and home automation safety](/blog/relay-home-automation-safety-basics-nepal).
+
+## Pins, memory and voltage
+
+An ESP8266 board such as a NodeMCU has fewer usable pins, and some of them affect how the board starts, so a pin that works in one project can cause a boot problem in another. An ESP32 has more pins and more memory, which helps when you add several sensors or a display. Both boards use **3.3 V logic**. Do not connect a 5 V signal straight to a pin, and use a level shifter or a voltage divider where you need to.
+
+## Programming and libraries
+
+Both boards work with the Arduino IDE after you add the board package, and many libraries support both. Install the board package for your exact board, choose the right board name and port, and use the example sketches to confirm that it connects to Wi-Fi before you build the rest of the project.
+
+## Typical projects
+
+- **Wi-Fi relay or smart plug controller:** an ESP8266 is often enough.
+- **Temperature and humidity logger:** either board works, and the ESP32 gives you room to add more sensors.
+- **A small web page or dashboard on the local network:** both can do it, and the ESP32 copes better with more connections.
+- **Bluetooth features or many inputs:** choose the ESP32.
+
+## Safety with mains devices
+
+If your project switches a light or an appliance on mains power, use a properly rated relay module, keep the high-voltage side enclosed and separate from the low-voltage side, and do not work on it while it is plugged in. Read our guide to [relay and home automation safety](/blog/relay-home-automation-safety-basics-nepal) before you connect any mains device, and ask for help if you are not sure.
+
+When you are ready to build, see our [ESP32 and ESP8266 project help](/robotics-projects/esp32-esp8266-projects) or browse [robotics parts](/robotics-parts).`,
     faqs: [
       { question: 'Can I program an ESP8266 or ESP32 with the Arduino IDE?', answer: 'Yes. Install the board package for your board in the Arduino IDE.' },
       { question: 'Does the ESP8266 have Bluetooth?', answer: 'No. The ESP32 has Bluetooth as well as Wi-Fi.' }

@@ -7,6 +7,9 @@ import { subcategoryContent } from '@/data/subcategoryContent';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { ProductCard } from '@/components/ProductCard';
 import { FAQAccordion, FAQItem } from '@/components/FAQAccordion';
+import { JsonLd, getItemListSchema } from '@/components/JsonLd';
+import { RelatedGuides } from '@/components/RelatedGuides';
+import { guidesForPath } from '@/data/relatedGuides';
 
 interface SubcategoryViewProps {
   title: string;
@@ -47,6 +50,7 @@ export function SubcategoryView({
 
   return (
     <div className="pb-12 md:pb-16">
+      <JsonLd data={getItemListSchema(title, items.map(item => ({ name: item.name, url: `/products/${item.slug}` })))} />
       <div className="container-page pt-6">
         <Breadcrumbs
           items={[
@@ -172,6 +176,9 @@ export function SubcategoryView({
           <Truck className="size-4" aria-hidden="true" />
           Delivery in Itahari, Dharan and Biratnagar
         </p>
+      </div>
+      <div className="container-page">
+        <RelatedGuides slugs={guidesForPath(currentUrl)} heading="Guides before you buy" />
       </div>
     </div>
   );

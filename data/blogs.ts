@@ -1154,7 +1154,7 @@ If you routinely finish the day below 20%, carry a small power bank instead of b
     isPillar: false,
     readTime: "5 min read",
     publishedDate: "2026-02-14",
-    image: "/images/screen-replacement.jfif",
+    image: "/images/screen-replacement.jpg",
     excerpt: "Why does a 48MP camera often beat a 108MP camera? Understand sensor size, OIS, and low-light optics before you buy.",
     content: `
 Megapixels are the most misunderstood camera spec. Here is what actually affects photo quality.

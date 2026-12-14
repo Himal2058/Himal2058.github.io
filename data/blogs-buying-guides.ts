@@ -345,7 +345,24 @@ Browse phones on our [smartphones page](/mobile-phones).`,
 - **No 5G service where you live and a tight budget:** a good 4G phone is sensible.
 - **You keep phones for several years:** a 5G phone may be a safer choice.
 
-Compare more features in our guide to [important specifications](/blog/important-specifications-compare-buying-phone), and see [budget phone features](/blog/what-to-consider-budget-smartphone-nepal).`,
+Compare more features in our guide to [important specifications](/blog/important-specifications-compare-buying-phone), and see [budget phone features](/blog/what-to-consider-budget-smartphone-nepal).
+
+## What you notice in daily use
+
+For messaging, calls, maps, music and most video, a good 4G connection is already enough. 5G helps most when many people share one cell, when you download large files, or when you use a phone as a hotspot for a laptop. If your usual tasks are light, you may never notice a difference.
+
+## Cost, battery and the phone itself
+
+A 5G phone often costs more than a similar 4G model, and the extra price can come at the expense of other parts of the phone, such as the screen, camera or battery size. Compare the whole phone, not only the network label. On a weak 5G signal a phone may also use more battery, and many phones let you switch 5G off in the network settings.
+
+## Check these at the shop
+
+- Ask the shop to confirm the exact model and variant, since the 5G bands can differ between versions of the same phone.
+- Ask for the official bill and check the warranty and MDMS status before you pay.
+- Insert your own SIM if possible, and check the signal indicator where you live and work.
+- Check the storage, battery and screen, not only the network type.
+
+If you keep a phone for four or five years, choosing 5G now can make sense, because networks usually grow during that time. If you replace phones every year or two and your area has no 5G today, a well-built 4G phone is a perfectly reasonable choice. Browse our [mobile phones](/mobile-phones) or ask the shop on WhatsApp which models suit your budget.`,
     faqs: [
       { question: 'Does a 5G phone work on 4G?', answer: 'Yes. A 5G phone also connects to 4G networks.' },
       { question: 'Do I need 5G?', answer: 'Only if 5G service is available where you use the phone and your plan supports it. Ask your network provider.' }
@@ -580,7 +597,24 @@ A charging pad creates a magnetic field. A coil in the phone picks it up and tur
 3. Use a good adapter. A weak one slows the pad.
 4. Take off thick or metal cases, and keep cards and magnets off the pad.
 
-If the phone charges slowly or heats up, read [phone overheating](/blog/phone-overheating-causes-solutions) and [phone stops charging](/blog/phone-stops-charging-reasons-fixes). Browse [accessories](/gadgets-accessories).`,
+If the phone charges slowly or heats up, read [phone overheating](/blog/phone-overheating-causes-solutions) and [phone stops charging](/blog/phone-stops-charging-reasons-fixes). Browse [accessories](/gadgets-accessories).
+
+## Who benefits most
+
+Wireless charging suits a bedside table or office desk, where the phone sits in the same place for hours. It is less useful if you often need a quick top-up, because a cable with a suitable adapter is usually faster. It also helps people whose charging port is worn, since a pad avoids plugging in and unplugging many times a day.
+
+## Heat, battery wear and cases
+
+All charging makes some heat, and wireless charging wastes more of the energy as heat than a cable does. Warmth over long periods can age a battery faster, so avoid charging under a pillow or in direct sun. Remove thick, metal or magnetic-ring cases if the phone does not charge properly, and never place cards with magnetic strips or metal objects between the phone and the pad.
+
+## Safe use at home
+
+- Use a charger and adapter from a known brand, and check that it fits your phone's rating.
+- Do not use a pad that is cracked, swollen or very hot to the touch.
+- Keep the pad on a hard, flat surface with air around it.
+- If the phone keeps starting and stopping, move it a little to line up the coils, or try another cable and adapter.
+
+If a phone becomes unusually hot, charges very slowly or the battery drains quickly, a battery check at the workshop can tell you whether the battery or the charger is at fault. See our [phone battery replacement](/mobile-repair/battery-replacement) page for how that works.`,
     faqs: [
       { question: 'Is wireless charging slower than wired?', answer: 'Usually yes. It also makes more heat than a good cable.' },
       { question: 'Does wireless charging damage the battery?', answer: 'Not by itself. Heat is what wears a battery, so avoid charging a hot phone and remove thick cases.' }
@@ -709,7 +743,26 @@ Browse [smart home](/smart-home) devices that work with your Wi-Fi.`,
 4. **Bluetooth delay:** some Bluetooth connections delay sound slightly with video. A cable avoids that.
 5. **Warranty and service.**
 
-Read [how to choose a Bluetooth speaker](/blog/how-to-choose-bluetooth-speaker-nepal). If a speaker will not charge, see [Bluetooth speaker not charging](/blog/bluetooth-speaker-not-charging-repair-nepal). Browse [accessories](/gadgets-accessories).`,
+Read [how to choose a Bluetooth speaker](/blog/how-to-choose-bluetooth-speaker-nepal). If a speaker will not charge, see [Bluetooth speaker not charging](/blog/bluetooth-speaker-not-charging-repair-nepal). Browse [accessories](/gadgets-accessories).
+
+## Sound and room size
+
+A single portable speaker fills a small room well, but it cannot separate left and right the way a soundbar can. A soundbar is built to sit under a TV and make dialogue clearer than the built-in TV speakers. If you want a large, cinema-like sound with deep bass, you will usually need a soundbar with a separate subwoofer or a home theatre system, which costs more and needs space.
+
+## Connecting to a TV
+
+Many soundbars connect through HDMI ARC or an optical cable, and some also use Bluetooth. Look at the back of your TV before you shop. If your TV has no HDMI ARC or optical port, a Bluetooth speaker or a soundbar with an analogue input may be the simpler match. When a Bluetooth speaker plays TV sound, a small delay between picture and voice is possible, so test it with a video before you decide.
+
+## Using it every day
+
+- **Power:** a speaker needs charging, and a soundbar needs a wall socket.
+- **Moving it:** a speaker can go to the terrace, a picnic or another room, while a soundbar stays in place.
+- **Water and dust:** if you use a speaker outdoors, look for a water-resistance rating, and do not rely on "splash proof" for rain.
+- **Charging care:** use the right cable and adapter, and do not leave a swollen or very hot speaker charging.
+
+## Which should you buy?
+
+Choose the speaker if most of your listening is music on a phone and you want to carry it. Choose the soundbar if your main goal is clearer TV and movie sound. If you want both, a small speaker for travel and a soundbar for the living room can work together. Compare [Bluetooth speakers](/gadgets-accessories/bluetooth-speakers) in the shop, and if one already has a fault, ask about our [speaker repair](/gadget-repair/speaker-repair).`,
     faqs: [
       { question: 'Can a Bluetooth speaker replace a soundbar?', answer: 'It can work for small rooms, but a soundbar connects to a TV more directly and is made for dialogue and movies.' },
       { question: 'Why is my Bluetooth speaker out of sync with the TV?', answer: 'Bluetooth can add delay. Use a cable or an optical or HDMI connection if your devices allow it.' }

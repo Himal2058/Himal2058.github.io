@@ -187,7 +187,11 @@ Message us the appliance type, brand and fault on WhatsApp. We will tell you whe
     shortDescription: 'Fan heaters and blowers: element, motor, switch and thermostat faults.',
     fullDescription: `Blower and fan heaters are among the most used winter appliances around Itahari and Morang. They fail in a few predictable ways: the fan runs but the air stays cold, the motor hums and will not spin, the heater trips the supply, or it smells of burning dust.
 
-We check the cord and plug first, then the element, fan motor, switch and thermostat. Message the brand, model and fault on WhatsApp. We tell you whether it can be assessed safely, what the likely fix is, and confirm the price before paid work starts.`,
+We check the cord and plug first, then the element, fan motor, switch and thermostat. Message the brand, model and fault on WhatsApp. We tell you whether it can be assessed safely, what the likely fix is, and confirm the price before paid work starts.
+
+A blower heater has two jobs: it heats an element, and a fan pushes the warm air into the room. When only one of the two works, the cause is usually different. A fan that runs with cold air points to the element, the thermostat or a thermal cut-out that has tripped. A heater that glows but does not blow points to the motor, a seized bearing or dust packed around the fan. Dust is the most common cause in eastern Nepal, because heaters sit unused for months and collect it before the first cold nights.
+
+Between uses you can reduce faults by unplugging the heater, letting it cool, and keeping the air inlet and outlet free of dust and fluff. Do not cover a running heater, do not dry clothes on it, and do not use a damaged cord or an overloaded extension board. If a heater smells strongly of burning, smokes, sparks or trips the supply every time, stop using it and message us instead of trying again.`,
     estimatedPriceRange: 'Quoted after a check, before any paid work',
     turnaroundTime: 'Confirmed on WhatsApp once we know the fault and parts',
     commonSymptoms: [
@@ -214,6 +218,18 @@ We check the cord and plug first, then the element, fan motor, switch and thermo
       {
         question: 'Can you repair imported heaters?',
         answer: 'Send the voltage rating and a photo first. We only assess appliances suitable for safe use on Nepal mains power.'
+      },
+      {
+        question: 'Why does my blower heater blow cold air?',
+        answer: 'The element may have failed, a thermostat or thermal cut-out may have tripped, or a switch may not be passing power to the heating coil. The fan can keep running while the heat is off, so we test the element and thermostat with a meter.'
+      },
+      {
+        question: 'Is it worth repairing a cheap blower heater?',
+        answer: 'Sometimes a new switch or a cleaned fan is a small job, and sometimes the cost is close to a new heater. We tell you honestly after the check, and we do not start paid work until you agree.'
+      },
+      {
+        question: 'How can I keep a blower heater working through winter?',
+        answer: 'Clean the dust from the inlet and outlet before the first use, keep it on a hard, flat surface, do not cover it, and plug it into a socket that can carry the load rather than a long overloaded extension.'
       }
     ],
     image: '/images/heater-repair-service.webp'

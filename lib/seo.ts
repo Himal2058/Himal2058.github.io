@@ -24,19 +24,67 @@ export function canonicalUrl(pathname: string, customUrl?: string): string {
   return target.toString();
 }
 
-/** Default social share image (1920x1072 file in public/). */
+/** Absolute, URL-safe address for a file in public/ (encodes spaces etc.). */
+export function absoluteAsset(path: string): string {
+  if (/^https?:\/\//.test(path)) return path;
+  return new URL(encodeURI(path.startsWith('/') ? path : `/${path}`), siteConfig.siteUrl).toString();
+}
+
+/**
+ * Keeps a meta description inside the 120-160 character range search tools
+ * expect: long text is cut at a sentence or word boundary, short text gets a
+ * short factual location line added.
+ */
+export function fitDescription(text: string, min = 120, max = 160): string {
+  let out = text.replace(/\s+/g, ' ').trim();
+  if (out.length > max) {
+    const slice = out.slice(0, max);
+    const sentence = Math.max(slice.lastIndexOf('. '), slice.lastIndexOf('? '), slice.lastIndexOf('! '));
+    if (sentence >= min - 1) {
+      out = slice.slice(0, sentence + 1);
+    } else {
+      const space = slice.lastIndexOf(' ');
+      out = slice.slice(0, space > min ? space : max).replace(/[\s,;:–-]+$/, '');
+      if (!/[.!?]$/.test(out)) out += '.';
+    }
+    return out;
+  }
+  const extras = [
+    ' Himal Product and Services, Sundarharaincha near Itahari.',
+    ' Himal Product and Services, Morang.',
+    ' Himal, Morang near Itahari.'
+  ];
+  for (const extra of extras) {
+    if (out.length >= min) break;
+    if (out.length + extra.length <= max) out += extra;
+  }
+  return out;
+}
+
+/** Default social share image (1200x630 file in public/). */
 export const shareImage = {
-  url: '/himal-workshop-repair-bench.webp',
-  width: 1920,
-  height: 1072,
-  alt: 'Himal Electronics repair workshop bench'
+  url: '/himal-share-image.jpg',
+  width: 1200,
+  height: 630,
+  alt: 'Himal Product and Services shop with a technician repairing a phone and four service cards'
 };
+
+/**
+ * Self-referencing canonical plus complete Open Graph and Twitter tags that
+ * use the page's own title and description. og:url always equals the canonical.
+ */
+export function pageMetadata(pathname: string, title: string, description: string) {
+  return {
+    alternates: { canonical: canonicalUrl(pathname) },
+    ...socialMetadata(pathname, title, description)
+  };
+}
 
 /** Open Graph tags for a page that sets its own title and description. */
 export function socialMetadata(pathname: string, title: string, description: string) {
   const url = canonicalUrl(pathname);
   return {
-    openGraph: { type: 'website' as const, url, title, description, images: [shareImage] },
+    openGraph: { type: 'website' as const, url, siteName: siteConfig.name, title, description, images: [shareImage] },
     twitter: { card: 'summary_large_image' as const, title, description, images: [shareImage.url] }
   };
 }

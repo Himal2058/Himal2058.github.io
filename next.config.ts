@@ -4,6 +4,8 @@ const nextConfig: NextConfig = {
   // Pin file tracing to this repo so a stray lockfile in a parent folder
   // (e.g. the Windows home directory) is not mistaken for the workspace root.
   outputFileTracingRoot: process.cwd(),
+  // Needed for app/global-not-found.tsx (the app has two root layouts).
+  experimental: { globalNotFound: true },
   async redirects() {
     return [
       {
@@ -21,6 +23,21 @@ const nextConfig: NextConfig = {
       {
         source: '/images/iphone-15.jfif',
         destination: '/images/iphone-15.jpg',
+        permanent: true,
+      },
+      {
+        source: '/images/redmi-note-13.jfif',
+        destination: '/images/redmi-note-13.jpg',
+        permanent: true,
+      },
+      {
+        source: '/images/screen-replacement.jfif',
+        destination: '/images/screen-replacement.jpg',
+        permanent: true,
+      },
+      {
+        source: '/images/screen-repair.jfif',
+        destination: '/images/screen-repair.webp',
         permanent: true,
       },
       {

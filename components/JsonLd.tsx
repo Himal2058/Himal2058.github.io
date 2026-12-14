@@ -1,5 +1,6 @@
 import React from 'react';
 import { siteConfig } from '@/data/siteConfig';
+import { absoluteAsset } from '@/lib/seo';
 
 /** JSON-serializable schema.org data (objects, arrays, and primitives). */
 export type JsonLdValue =
@@ -27,13 +28,20 @@ export function JsonLd({ data }: JsonLdProps) {
 export function getOrganizationSchema() {
   return {
     "@context": "https://schema.org",
-    "@type": "ElectronicsStore",
+    "@type": ["Organization", "ElectronicsStore"],
     "@id": `${siteConfig.siteUrl}/#organization`,
     "name": siteConfig.name,
+    "legalName": siteConfig.name,
     "alternateName": siteConfig.shortName,
     "description": siteConfig.tagline,
     "url": siteConfig.siteUrl,
-    "logo": `${siteConfig.siteUrl}/logo.jpg`,
+    "logo": {
+      "@type": "ImageObject",
+      "@id": `${siteConfig.siteUrl}/#logo`,
+      "url": `${siteConfig.siteUrl}/logo.jpg`,
+      "contentUrl": `${siteConfig.siteUrl}/logo.jpg`,
+      "caption": siteConfig.name
+    },
     "image": `${siteConfig.siteUrl}/himal-workshop-repair-bench.webp`,
     "telephone": siteConfig.phone,
     "email": siteConfig.email,
@@ -215,10 +223,13 @@ export function getArticleSchema(article: {
     "@type": "BlogPosting",
     "headline": article.title,
     "description": article.description,
-    "image": article.image,
+    "image": absoluteAsset(article.image),
     "datePublished": article.publishedDate,
     "dateModified": article.updatedDate ?? article.publishedDate,
-    "mainEntityOfPage": `${siteConfig.siteUrl}/blog/${article.slug}`,
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": `${siteConfig.siteUrl}/blog/${article.slug}`
+    },
     "author": {
       "@type": "Organization",
       "name": siteConfig.name,
@@ -232,6 +243,22 @@ export function getArticleSchema(article: {
         "url": `${siteConfig.siteUrl}/logo.jpg`
       }
     }
+  };
+}
+
+/** ItemList for category and listing pages. `url` values are site paths. */
+export function getItemListSchema(name: string, items: { name: string; url: string }[]) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    "name": name,
+    "numberOfItems": items.length,
+    "itemListElement": items.map((item, index) => ({
+      "@type": "ListItem",
+      "position": index + 1,
+      "name": item.name,
+      "url": `${siteConfig.siteUrl}${item.url}`
+    }))
   };
 }
 
@@ -253,7 +280,7 @@ export function getProductSchema(product: {
     "@context": "https://schema.org",
     "@type": "Product",
     "name": product.name,
-    "image": `${siteConfig.siteUrl}${product.image}`,
+    "image": absoluteAsset(product.image),
     "description": product.description,
     "url": url,
     "sku": product.sku || product.slug,

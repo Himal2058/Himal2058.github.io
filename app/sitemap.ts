@@ -8,6 +8,8 @@ import { winterRepairServices } from '@/data/winterRepairs';
 import { blogTopics } from '@/data/blogs';
 import { serviceLocations } from '@/data/locations';
 import { projectServices } from '@/data/projectServices';
+import { sitemapVideos } from '@/data/videos';
+import { absoluteAsset } from '@/lib/seo';
 
 export const dynamic = 'force-static';
 
@@ -19,6 +21,30 @@ const CONTENT_UPDATED = new Date('2026-12-11');
 // Service-area pages were revised (titles, FAQs, links) on this date. Bump a
 // group's date only when its content really changes.
 const LOCATIONS_UPDATED = new Date('2026-12-12');
+
+/**
+ * The one sitemap for the site. Images and videos are listed inside each
+ * entry, so no separate image or video sitemap file is needed (and no page
+ * appears in more than one sitemap).
+ */
+// Next.js writes sitemap values into the XML as they are, so escape text here.
+function escapeXml(value: string) {
+  return value.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+}
+
+function videosFor(url: string, baseUrl: string) {
+  const videos = sitemapVideos
+    .filter(video => url === `${baseUrl}${video.page === '/' ? '' : video.page}`)
+    .map(video => ({
+      title: escapeXml(video.title),
+      thumbnail_loc: absoluteAsset(video.thumb),
+      description: escapeXml(video.description),
+      content_loc: absoluteAsset(video.file),
+      duration: video.duration,
+      family_friendly: 'yes' as const
+    }));
+  return videos.length ? { videos } : {};
+}
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = siteConfig.siteUrl;
@@ -68,6 +94,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // 2. Repair Service Sub-Pages
   const repairRoutes = repairServices.map(service => ({
     url: `${baseUrl}/mobile-repair/${service.slug}`,
+    images: [absoluteAsset(service.image)],
     lastModified: service.slug === 'screen-replacement' ? new Date('2026-12-12') : CONTENT_UPDATED,
     changeFrequency: 'weekly' as const,
     priority: 0.8
@@ -76,6 +103,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // 2b. Gadget and console repair services
   const gadgetRoutes = gadgetRepairServices.map(service => ({
     url: `${baseUrl}/gadget-repair/${service.slug}`,
+    images: [absoluteAsset(service.image)],
     lastModified: CONTENT_UPDATED,
     changeFrequency: 'weekly' as const,
     priority: 0.85
@@ -84,6 +112,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // 2c. Winter heating repair services
   const winterRoutes = winterRepairServices.map(service => ({
     url: `${baseUrl}/winter-heating-repair/${service.slug}`,
+    images: [absoluteAsset(service.image)],
     lastModified: CONTENT_UPDATED,
     changeFrequency: 'weekly' as const,
     priority: 0.85
@@ -110,21 +139,16 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // 4. Dynamic Products
   const productRoutes = products.map(product => ({
     url: `${baseUrl}/products/${product.slug}`,
+    images: [absoluteAsset(product.image)],
     lastModified: new Date(getProductContent(product.slug)?.updatedDate ?? CONTENT_UPDATED),
     changeFrequency: 'weekly' as const,
     priority: 0.85
   }));
 
   // 5. Published blog articles
-  // Keep in step with offTopicGuides in app/blog/[slug]/page.tsx: noindexed
-  // pages should not be advertised in the sitemap.
-  const noindexedSlugs = new Set([
-    'led-vs-oled-vs-qled-tv-buying-guide-nepal',
-    'laptop-buying-guide-ram-ssd-processor-nepal',
-    'wifi-router-buying-guide-home-nepal'
-  ]);
-  const blogRoutes = blogTopics.filter(blog => !noindexedSlugs.has(blog.slug)).map(blog => ({
+  const blogRoutes = blogTopics.map(blog => ({
     url: `${baseUrl}/blog/${blog.slug}`,
+    images: [absoluteAsset(blog.image)],
     lastModified: new Date(blog.updatedDate ?? blog.publishedDate),
     changeFrequency: 'monthly' as const,
     priority: blog.isPillar ? 0.8 : 0.6
@@ -146,7 +170,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.75
   }));
 
-  return [
+  const entries: MetadataRoute.Sitemap = [
     ...staticRoutes,
     ...repairRoutes,
     ...gadgetRoutes,
@@ -157,4 +181,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...locationRoutes,
     ...projectRoutes
   ];
+
+  return entries.map(entry => ({ ...entry, ...videosFor(entry.url, baseUrl) }));
 }

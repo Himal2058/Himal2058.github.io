@@ -5,7 +5,7 @@ export const dynamic = 'force-static';
 
 /**
  * Crawl policy: let every search engine and AI/LLM crawler read the public
- * site, keep private app routes out, and advertise both sitemaps.
+ * site, keep private app routes out, and advertise the single sitemap (app/sitemap.ts).
  *
  * `/_next/` is deliberately NOT blocked. Googlebot needs the CSS and JS from
  * that path to render pages correctly; blocking it can hurt indexing.
@@ -54,10 +54,6 @@ export default function robots(): MetadataRoute.Robots {
       allow: '/',
       disallow: ['/api/', '/admin/']
     },
-    sitemap: [
-      `${siteConfig.siteUrl}/sitemap.xml`,
-      `${siteConfig.siteUrl}/sitemap-images.xml`,
-      `${siteConfig.siteUrl}/sitemap-videos.xml`
-    ]
+    sitemap: `${siteConfig.siteUrl}/sitemap.xml`
   };
 }

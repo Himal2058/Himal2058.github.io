@@ -135,6 +135,36 @@ const guideMap: Record<string, string[]> = {
     'winter-electronics-repair-checklist-itahari',
     'monsoon-electronics-care-eastern-nepal'
   ],
+  '/mobile-phones': [
+    '4g-vs-5g-phone-do-you-need-5g-nepal',
+    'choose-smartphone-everyday-use-nepal',
+    'check-phone-warranty-mdms-authenticity-nepal'
+  ],
+  '/mobile-phones/android': [
+    '4g-vs-5g-phone-do-you-need-5g-nepal',
+    'check-phone-warranty-mdms-authenticity-nepal'
+  ],
+  '/mobile-phones/iphone': [
+    '4g-vs-5g-phone-do-you-need-5g-nepal',
+    'iphone-warranty-check-nepal'
+  ],
+  '/gadgets-accessories': [
+    'wireless-charging-explained-is-it-worth-it-nepal',
+    'bluetooth-speaker-vs-soundbar-which-to-buy-nepal',
+    'how-to-choose-earbuds-everyday-use'
+  ],
+  '/gadgets-accessories/chargers-cables': [
+    'wireless-charging-explained-is-it-worth-it-nepal',
+    'usbc-cable-types-fast-charging-compatibility'
+  ],
+  '/gadgets-accessories/bluetooth-speakers': [
+    'bluetooth-speaker-vs-soundbar-which-to-buy-nepal',
+    'how-to-choose-bluetooth-speaker-nepal'
+  ],
+  '/power-banks': [
+    'wireless-charging-explained-is-it-worth-it-nepal',
+    'how-to-choose-power-bank-nepal'
+  ],
   '/products': [
     'choose-smartphone-everyday-use-nepal',
     'how-to-choose-power-bank-nepal',
