@@ -19,6 +19,7 @@ const repairLinks = [
   { href: '/computer-robotics-services', label: 'PC and laptop support' },
   { href: '/robotics-projects', label: 'Robotics and projects' },
   { href: '/robotics-parts', label: 'Robotics parts' },
+  { href: '/laptop-computer-accessories', label: 'Laptop accessories' },
   { href: '/mobile-repair', label: 'All repairs' },
   { href: '/mobile-repair/screen-replacement', label: 'Screen replacement' },
   { href: '/mobile-repair/battery-replacement', label: 'Battery replacement' },

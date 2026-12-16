@@ -28,7 +28,8 @@ const shopPages = [
   { href: '/smart-home/smart-bulbs', label: 'Smart bulbs' },
   { href: '/smart-home/smart-plugs-switches', label: 'Smart plugs and switches' },
   { href: '/smart-home/smart-security', label: 'Smart security cameras' },
-  { href: '/power-banks', label: 'Power banks' }
+  { href: '/power-banks', label: 'Power banks' },
+  { href: '/laptop-computer-accessories', label: 'Laptop and computer accessories' }
 ];
 
 const infoPages = [

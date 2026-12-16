@@ -57,6 +57,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/faq',
     '/robotics-projects',
     '/robotics-parts',
+    '/laptop-computer-accessories',
     '/ne',
     '/ne/mobile-repair',
     '/ne/electronics-repair',

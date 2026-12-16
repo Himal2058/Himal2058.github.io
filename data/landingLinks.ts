@@ -24,6 +24,7 @@ const repairLandingPages: Record<string, LandingLink> = {
   '/service-areas': { href: '/service-areas', title: 'Areas we serve', text: 'Itahari, Biratnagar, Dharan, Inaruwa, Duhabi, Urlabari, Damak and Birtamod.' },
   '/electronics-repair': { href: '/electronics-repair', title: 'Electronics repair near Itahari', text: 'Phones, TVs, laptops, speakers and home electronics assessed at one workshop.' },
   '/computer-robotics-services': { href: '/computer-robotics-services', title: 'Laptop, PC and robotics help', text: 'Laptop repair and cleaning, PC setup and school project support.' },
+  '/laptop-computer-accessories': { href: '/laptop-computer-accessories', title: 'Laptop and computer accessories', text: 'Chargers, batteries, SSD and RAM, keyboards, bags, printers, ink and routers.' },
   '/winter-heating-repair': { href: '/winter-heating-repair', title: 'Geyser and heater repair', text: 'Water heaters and room heaters checked before and during winter.' },
   '/mobile-phones': { href: '/mobile-phones', title: 'Smartphones in Itahari', text: 'New phones with VAT bill and MDMS registration, confirmed before you order.' },
   '/gadgets-accessories': { href: '/gadgets-accessories', title: 'Gadgets and accessories', text: 'Earbuds, chargers, cables, cases and everyday accessories from the shop.' },

@@ -105,6 +105,12 @@ const guideMap: Record<string, string[]> = {
     'arduino-i2c-lcd-wiring-guide-nepal',
     'arduino-robotics-school-project-help-nepal'
   ],
+  '/laptop-computer-accessories': [
+    'how-to-choose-laptop-charger-adapter-nepal',
+    'ssd-vs-hdd-ram-upgrade-guide-nepal',
+    'how-to-choose-laptop-bag-cooling-pad-keyboard-mouse-nepal',
+    'printer-ink-and-wifi-router-buying-basics-nepal'
+  ],
   '/computer-robotics-services': [
     'arduino-robotics-school-project-help-nepal',
     'line-following-robot-parts-and-logic-nepal',

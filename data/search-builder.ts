@@ -22,6 +22,7 @@ const sitePages: SearchItem[] = [
   { title: 'Store location', href: '/store-location', meta: 'Visit us', keywords: 'store location address directions map Sundarharaincha Itahari highway parking' },
   { title: 'Service areas', href: '/service-areas', meta: 'Coverage', keywords: 'service areas Itahari Sundarharaincha Dharan Biratnagar Morang Sunsari courier delivery' },
   { title: 'Computer and robotics services', href: '/computer-robotics-services', meta: 'PC support', keywords: 'laptop computer repair coding robotics project setup' },
+  { title: 'Laptop and computer accessories', href: '/laptop-computer-accessories', meta: 'Accessories', keywords: 'laptop charger battery ssd ram keyboard mouse cable usb hub webcam headset bag cooling pad printer ink router lan' },
   { title: 'About us', href: '/about-us', meta: 'Our shop', keywords: 'about us shop workshop since 2022 MDMS VAT bill warranty trust' },
   { title: 'Contact', href: '/contact', meta: 'Get in touch', keywords: 'contact call WhatsApp email address message online estimate' },
   { title: 'Customer service', href: '/customer-service', meta: 'Help centre', keywords: 'customer service help support orders delivery payment handover counter video warranty returns' },
