@@ -133,8 +133,8 @@ Replacement cost depends on the screen type and the model. AMOLED panels general
     problemSolved: 'Explains refresh rate in plain terms, what it changes and what it costs in battery.',
     outline: ['Short answer', 'What refresh rate is', 'What you notice', 'Battery', 'Which to choose'],
     readTime: '4 min read',
-    seoTitle: '60Hz vs 90Hz vs 120Hz: Does Refresh Rate Matter?',
-    seoDescription: 'What phone refresh rate means, what 60, 90 and 120Hz screens feel like, and how they affect battery life.',
+    seoTitle: '60Hz vs 90Hz vs 120Hz: Which Refresh Rate Is Better?',
+    seoDescription: '60Hz vs 90Hz vs 120Hz compared: how each screen feels, what it does to battery life and whether a 90Hz phone is good enough for you.',
     image: '/images/phone-lineup.jpg',
     excerpt: 'A higher refresh rate makes scrolling smoother. It also uses more power, so it is a trade-off.',
     content: `**Short answer:** refresh rate is how many times per second the screen updates. A higher number feels smoother when you scroll and swipe. 90Hz is a clear step up from 60Hz for many people, and 120Hz is smoother again, but the gain gets smaller each time and it costs some battery.

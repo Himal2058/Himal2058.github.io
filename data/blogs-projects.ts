@@ -118,7 +118,7 @@ On an Arduino Uno or Nano:
 - **SDA** to A4
 - **SCL** to A5
 
-On an Arduino Mega, SDA is pin 20 and SCL is pin 21. Other boards use their own I2C pins, so check the board's pinout.
+On an Arduino Mega, SDA is pin 20 and SCL is pin 21. ESP32 boards default to GPIO 21 (SDA) and GPIO 22 (SCL). The full table for every common board is in our [SDA and SCL pin guide](/blog/arduino-sda-scl-pins-uno-nano-mega-esp32).
 
 ## Library and address
 
@@ -157,8 +157,8 @@ For more help with Arduino builds, see our [Arduino project help](/robotics-proj
     relatedClusterSlugs: [],
     outline: ['Why a driver', 'Direction and speed', 'Power and ground'],
     readTime: '5 min read',
-    seoTitle: 'Motor Driver Basics for Arduino Projects',
-    seoDescription: 'Why Arduino needs a motor driver, how direction and speed work, and the power and ground rules for L298N-type modules.',
+    seoTitle: 'Motor Driver for Arduino: How It Works (L298N, L293D)',
+    seoDescription: 'What a motor driver does, how direction and speed work and the power and ground rules for L298N and L293D modules. Motor drivers available in Itahari.',
     image: '/images/multimeter-power-board-testing.webp',
     excerpt: 'An Arduino pin cannot run a motor. A driver module does the heavy lifting, and the wiring rules matter.',
     content: `Motors draw far more current than an Arduino pin can supply. A motor driver sits between the controller and the motor to handle that current.
@@ -209,7 +209,11 @@ To turn a motor forward, set one direction input high and the other low. Swap th
 
 ## Choosing a driver for your project
 
-Match the driver to the motor. A small toy-sized gear motor runs happily on an L298N or L293D. A motor that draws several amps when it stalls needs a driver with a higher current rating and a heat sink. If you are unsure of the motor's current, check its label or ask us; a stalled motor can draw much more than it does when running freely.`,
+Match the driver to the motor. A small toy-sized gear motor runs happily on an L298N or L293D. A motor that draws several amps when it stalls needs a driver with a higher current rating and a heat sink. If you are unsure of the motor's current, check its label or ask us; a stalled motor can draw much more than it does when running freely.
+
+## More driver guides
+
+Compare the L298N, L293D, TB6612 and BTS7960 in [how to choose a motor driver](/blog/how-to-choose-motor-driver-nepal). If your project uses a stepper motor, read the [stepper motor driver guide](/blog/stepper-motor-driver-guide-a4988-drv8825-tb6600-nepal). Himal Electronics supplies motor drivers, stepper motor drivers and other electronic components on request, so message us the motor details and we confirm availability and price.`,
     faqs: [
       { question: 'Can I connect a motor straight to an Arduino pin?', answer: 'No. A pin cannot supply enough current and the motor can damage the board. Use a motor driver.' },
       { question: 'How do I control motor speed?', answer: 'Send a PWM signal to the driver\'s enable pin. A higher duty cycle gives a faster motor.' },

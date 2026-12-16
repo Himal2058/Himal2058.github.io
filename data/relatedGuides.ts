@@ -4,6 +4,7 @@
  */
 const guideMap: Record<string, string[]> = {
   '/mobile-repair/screen-replacement': [
+    'cracked-phone-display-keep-using-or-repair-nepal',
     'original-vs-aftermarket-phone-screen-nepal',
     'phone-screen-damage-repair-guide',
     'how-long-does-phone-repair-take-nepal'
@@ -86,6 +87,7 @@ const guideMap: Record<string, string[]> = {
     'monsoon-electronics-care-eastern-nepal'
   ],
   '/robotics-projects': [
+    'electronic-project-ideas-nepal-students',
     'line-following-robot-parts-and-logic-nepal',
     'arduino-i2c-lcd-wiring-guide-nepal',
     'esp8266-vs-esp32-which-board-nepal',
@@ -94,6 +96,10 @@ const guideMap: Record<string, string[]> = {
     'cnc-making-basics-for-projects-nepal'
   ],
   '/robotics-parts': [
+    'how-to-choose-motor-driver-nepal',
+    'stepper-motor-driver-guide-a4988-drv8825-tb6600-nepal',
+    'arduino-sda-scl-pins-uno-nano-mega-esp32',
+    'electronic-project-ideas-nepal-students',
     'motor-driver-basics-arduino-nepal',
     'line-following-robot-parts-and-logic-nepal',
     'arduino-i2c-lcd-wiring-guide-nepal',
@@ -136,6 +142,7 @@ const guideMap: Record<string, string[]> = {
     'monsoon-electronics-care-eastern-nepal'
   ],
   '/mobile-phones': [
+    'what-is-mah-phone-battery-higher-mah-better',
     '4g-vs-5g-phone-do-you-need-5g-nepal',
     'choose-smartphone-everyday-use-nepal',
     'check-phone-warranty-mdms-authenticity-nepal'

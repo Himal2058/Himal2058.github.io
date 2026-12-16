@@ -4,6 +4,7 @@ import { broadTopicPosts } from './blogs-broad-topics';
 import { searchQueryPosts } from './blogs-search-queries';
 import { projectGuidePosts } from './blogs-projects';
 import { buyingGuidePosts } from './blogs-buying-guides';
+import { searchDemandPosts } from './blogs-search-demand';
 
 export interface BlogPost {
   id: string;
@@ -1005,11 +1006,11 @@ Make a call, connect to Wi-Fi, test the camera, charge the phone, and check the 
     publishedDate: "2026-02-18",
     updatedDate: "2026-12-04",
     seoTitle: "Average Phone Battery Capacity in Nepal (mAh)",
-    seoDescription: "Most phones in Nepal ship with about 5,000mAh, but mAh alone does not decide screen time. See real-world battery life before you buy.",
+    seoDescription: "Average phone battery capacity in mAh by tier, from 4,000 to 6,500mAh, with a table of real screen-on time. Learn how many mAh you need before you buy.",
     image: "/images/power-bank-compact.webp",
     excerpt: "Most new phones ship with around 5,000mAh, yet a 4,500mAh flagship can outlast a 5,500mAh budget model. Here is what the number means and how much capacity you actually need.",
     content: `
-The average smartphone sold in 2026 has a battery between 4,800mAh and 5,200mAh. Budget and mid-range phones often go higher, at 5,000mAh to 6,000mAh, while thin flagships stay around 4,000mAh to 5,000mAh. A bigger number helps, but the processor, screen and software decide how long those milliamp-hours actually last.
+The average smartphone sold in 2026 has a battery between 4,800mAh and 5,200mAh. Budget and mid-range phones often go higher, at 5,000mAh to 6,000mAh, while thin flagships stay around 4,000mAh to 5,000mAh. A bigger number helps, but the processor, screen and software decide how long those milliamp-hours actually last. New to the term? Start with [what mAh means and whether a higher mAh battery is better](/blog/what-is-mah-phone-battery-higher-mah-better).
 
 ### What is the average smartphone battery capacity in 2026?
 
@@ -3554,7 +3555,8 @@ Send the appliance type, brand, model, symptom, your town and one clear photo of
   ...broadTopicPosts,
   ...searchQueryPosts,
   ...projectGuidePosts,
-  ...buyingGuidePosts
+  ...buyingGuidePosts,
+  ...searchDemandPosts
 ];
 export function getBlogBySlug(slug: string): BlogPost | undefined {
   return blogTopics.find(b => b.slug === slug);

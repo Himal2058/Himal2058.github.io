@@ -33,7 +33,7 @@ const repairLandingPages: Record<string, LandingLink> = {
 
 const projectLandingPages: Record<string, LandingLink> = {
   '/robotics-projects': { href: '/robotics-projects', title: 'Robotics and project services', text: 'Arduino, ESP, CNC making, 3D printing, robotics, automation and smart home projects.' },
-  '/robotics-parts': { href: '/robotics-parts', title: 'Robotics parts', text: 'Boards, sensors, motors, drivers, displays and wiring for student and maker projects.' },
+  '/robotics-parts': { href: '/robotics-parts', title: 'Motor drivers and electronic components', text: 'Motor drivers, stepper motor drivers, boards, sensors, motors, displays and wiring for student and maker projects.' },
   '/robotics-projects/arduino-projects': { href: '/robotics-projects/arduino-projects', title: 'Arduino project help', text: 'Wiring, code, sensors and displays for Arduino builds.' },
   '/robotics-projects/esp32-esp8266-projects': { href: '/robotics-projects/esp32-esp8266-projects', title: 'ESP32 and ESP8266 projects', text: 'Wi-Fi switches, sensors and monitoring with ESP boards.' },
   '/robotics-projects/cnc-making': { href: '/robotics-projects/cnc-making', title: 'CNC making', text: 'Panels, enclosures and prototypes cut from your design.' },

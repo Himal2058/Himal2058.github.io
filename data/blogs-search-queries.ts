@@ -146,8 +146,8 @@ We repair phones at Sundarharaincha-4, close to Itahari, and customers also come
     relatedClusterSlugs: ['screen-replacement'],
     outline: ['The short answer', 'Glass crack or display damage', 'LCD, OLED and original screens', 'Is it worth repairing', 'How to get a fair price'],
     readTime: '6 min read',
-    seoTitle: 'Cracked Phone Screen Repair Cost in Nepal',
-    seoDescription: 'What a cracked or broken phone screen costs to repair in Nepal, why prices vary from LCD to OLED, and how to tell glass damage from display damage.',
+    seoTitle: 'Mobile Display Repair Cost in Nepal: Display Change Price',
+    seoDescription: 'Mobile display repair cost and display change price in Nepal: why a cracked screen costs more on OLED than LCD, and how to tell glass from display damage.',
     image: '/images/phone-screen-suction-cup-replacement.webp',
     excerpt: 'Screen repair prices range from affordable to expensive. This explains why, and how to avoid overpaying.',
     content: `A cracked screen can cost a little or a lot. The reason is that "screen" means different parts on different phones.
