@@ -128,7 +128,7 @@ export function GoogleReviews({
                   bestRating: '5',
                   worstRating: '1',
                 },
-                reviewBody: review.text,
+                ...(review.text?.trim() ? { reviewBody: review.text } : {}),
                 datePublished: review.date,
               })),
             }),
@@ -238,9 +238,11 @@ export function GoogleReviews({
                   <GoogleMark className="mt-0.5 size-4 shrink-0" />
                 </div>
 
-                <p className="mt-3 whitespace-pre-line break-words text-sm leading-6 text-ink-soft">
-                  {review.text}
-                </p>
+                {review.text?.trim() && (
+                  <p className="mt-3 whitespace-pre-line break-words text-sm leading-6 text-ink-soft">
+                    {review.text}
+                  </p>
+                )}
               </article>
             ))}
           </div>

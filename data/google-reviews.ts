@@ -28,6 +28,24 @@ import type { GoogleBusinessReview } from '@/lib/google-business-profile';
 /** Pasted from the Google Business Profile dashboard on 2026-12-09. Wording is unchanged. */
 export const manualGoogleReviews: GoogleBusinessReview[] = [
   {
+    author_name: "Sypthic yt",
+    rating: 5,
+    text: "Got everything i wanted and great service",
+    relative_time_description: "2 days ago",
+  },
+  {
+    author_name: "Nikesh SW",
+    rating: 5,
+    text: "",
+    relative_time_description: "2 weeks ago",
+  },
+  {
+    author_name: "Yubaraj Bhujel",
+    rating: 5,
+    text: "",
+    relative_time_description: "2 weeks ago",
+  },
+  {
     author_name: "tulasi bhattarai",
     rating: 5,
     text: "Best place to electronic repair service in itahari. Fast and relaiable and transparent service",
@@ -59,5 +77,5 @@ export const manualGoogleReviews: GoogleBusinessReview[] = [
   },
 ];
 
-/** Profile totals shown in the dashboard on 2026-12-09 (7 reviews, 5.0 average). Update when it changes. */
-export const manualGoogleAggregate = { rating: 5, count: 7 };
+/** Profile totals shown on Google on 2026-12-18 (9 reviews, 4.3 average). Update when it changes. */
+export const manualGoogleAggregate = { rating: 4.3, count: 9 };
