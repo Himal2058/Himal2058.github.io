@@ -106,7 +106,7 @@ Send us the model (PS4, PS4 Slim, PS4 Pro, PS5 disc or digital), what the light 
     isPillar: false,
     readTime: "6 min read",
     publishedDate: "2026-12-09",
-    seoTitle: "Xbox Won't Turn On? Fix Guide Nepal",
+    seoTitle: "Xbox Won't Turn On? Troubleshooting Guide Nepal",
     seoDescription: "Xbox Series S, Series X or Xbox One not turning on? Try a power cycle, socket and cable checks, then see when an Xbox power supply repair is needed in Nepal.",
     image: "/images/console-board-repair.webp",
     excerpt: "A silent Xbox is not always a dead Xbox. A full power cycle, a different socket and a look at the cable solve more cases than you would expect.",

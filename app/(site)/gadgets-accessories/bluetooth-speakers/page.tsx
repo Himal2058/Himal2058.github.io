@@ -5,13 +5,13 @@ import { canonicalUrl } from '@/lib/seo';
 import { shareImage } from '@/lib/seo';
 
 export const metadata = {
-  title: 'Bluetooth Speakers Nepal Itahari',
-  description: 'Buy portable wireless speakers in Itahari. IPX7 waterproof, 20-hour battery life, and deep bass radiators for outdoor picnics and gatherings.',
+  title: 'Bluetooth Speakers for Sale in Itahari, Nepal',
+  description: 'Buy portable wireless speakers in Itahari. IPX7 waterproof, 20-hour battery life, and deep bass radiators for outdoor picnics and gatherings. Ask Himal.',
   alternates: {
     canonical: canonicalUrl('/gadgets-accessories/bluetooth-speakers')
   },
   openGraph: { images: [shareImage],
-    title: 'Bluetooth Speakers Nepal Itahari',
+    title: 'Bluetooth Speakers for Sale in Itahari, Nepal',
     description: 'Portable IPX7 Bluetooth speakers in Itahari with deep bass and 20-hour battery life.',
     url: canonicalUrl('/gadgets-accessories/bluetooth-speakers'),
     type: 'website'

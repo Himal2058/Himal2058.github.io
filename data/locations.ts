@@ -67,7 +67,7 @@ export const serviceLocations: ServiceLocation[] = [
     travelTime: "Walk in",
     heroTitle: "The shop in Sundarharaincha-4",
     seoTitle: "Electronics Shop in Sundarharaincha, Morang",
-    seoDescription: "Visit our electronics shop and repair workshop in Sundarharaincha-4, Morang. Phones, batteries, gadgets and smart home devices, with highway parking.",
+    seoDescription: "Visit our electronics shop and repair workshop in Sundarharaincha-4, Morang. Phones, batteries, gadgets and smart home devices, with highway parking nearby.",
     description:
       "This is the actual storefront and workshop. Opened in 2022, it has the repair bench at the back and the product shelves at the front. Walk in during shop hours.",
     localLandmarks: [
@@ -130,7 +130,7 @@ export const serviceLocations: ServiceLocation[] = [
     travelTime: "4 to 6 hours",
     heroTitle: "Repairs and electronics for Biratnagar",
     seoTitle: "Phone Repair Biratnagar: Screen & Battery Price",
-    seoDescription: "Biratnagar phone repair: screen, battery and charging work. Get a price on WhatsApp first, then visit us in Sundarharaincha or send it by courier.",
+    seoDescription: "Biratnagar phone repair: screen, battery and charging work. Get a price on WhatsApp first, then visit us in Sundarharaincha, Morang or send it by courier.",
     description:
       "Biratnagar is the commercial centre of Koshi. We deliver there twice a day and take in iPhone and flagship Android work that smaller counters send on to us.",
     localLandmarks: ["Traffic Chowk", "Hospital Chowk", "Tinkuna and Rani", "Airport Road"],
@@ -303,7 +303,7 @@ export const serviceLocations: ServiceLocation[] = [
     distanceFromHub: "Far west of our Sundarharaincha workshop",
     travelTime: "Courier only, agreed on WhatsApp first",
     heroTitle: "Phone and electronics repair by courier for Kathmandu",
-    seoTitle: "Phone Repair by Courier from Kathmandu | Himal",
+    seoTitle: "Phone Repair by Courier from Kathmandu",
     seoDescription: "Kathmandu customers can send a phone or gadget to our Sundarharaincha workshop near Itahari. Get an estimate on WhatsApp first, then agree courier and price.",
     description:
       "We do not have a branch in Kathmandu. Our workshop is in Sundarharaincha-4, Morang, so repairs from Kathmandu are by courier only. Message the model and fault first, agree the estimate, then send the device once we confirm it can be assessed this way.",
@@ -336,7 +336,7 @@ export const serviceLocations: ServiceLocation[] = [
     distanceFromHub: "West of Itahari along the east-west highway",
     travelTime: "Courier only, agreed on WhatsApp first",
     heroTitle: "Phone and electronics repair by courier for Janakpur",
-    seoTitle: "Phone Repair by Courier from Janakpur | Himal",
+    seoTitle: "Phone Repair by Courier from Janakpur",
     seoDescription: "Janakpur customers can send a phone or gadget to our Sundarharaincha workshop near Itahari. Estimate on WhatsApp first, then courier and price agreed in advance.",
     description:
       "We do not have a branch in Janakpur. Repairs from Janakpur and Dhanusha are by courier to our workshop in Sundarharaincha-4, Morang. Message the model and fault first, and we tell you whether a courier repair makes sense.",

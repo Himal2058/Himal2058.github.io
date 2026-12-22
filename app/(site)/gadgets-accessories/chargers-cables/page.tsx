@@ -6,7 +6,7 @@ import { shareImage } from '@/lib/seo';
 
 export const metadata = {
   title: 'Fast Chargers & Cables in Nepal | 65W GaN',
-  description: 'Shop Gallium Nitride (GaN) fast wall adapters and durable braided USB-C cables in Itahari. 1-year replacement warranty at Himal Product and Services.',
+  description: 'Shop Gallium Nitride (GaN) fast wall adapters and durable braided USB-C cables in Itahari. 1-year replacement warranty at Himal Product and Services, Morang.',
   alternates: {
     canonical: canonicalUrl('/gadgets-accessories/chargers-cables')
   },

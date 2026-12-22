@@ -5,7 +5,7 @@ export const metadata = nepaliMetadata(
   '/ne/playstation-xbox-repair',
   '/gadget-repair/playstation-repair',
   'PlayStation र Xbox मर्मत इटहरी | PS4, PS5',
-  'इटहरी, मोरङ र सुनसरीमा PS4, PS5 र Xbox मर्मत। डिस्प्ले नआउने, अन नहुने, तातो हुने र कन्ट्रोलर समस्या। बेन्च जाँचपछि मात्र मूल्य।'
+  'इटहरी, मोरङ र सुनसरीमा PS4, PS5 र Xbox मर्मत। डिस्प्ले नआउने, अन नहुने, तातो हुने र कन्ट्रोलर समस्या। बेन्च जाँचपछि मात्र मूल्य। सुन्दरहरैंचामा सोध्नुहोस्।'
 );
 
 const faqs = [

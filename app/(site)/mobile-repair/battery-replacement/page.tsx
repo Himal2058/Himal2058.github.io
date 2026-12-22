@@ -6,8 +6,8 @@ import { canonicalUrl, socialMetadata } from '@/lib/seo';
 
 export const metadata = {
   title: 'Phone Battery Replacement Near Itahari',
-  description: 'Phone battery replacement near Itahari for Samsung, Xiaomi, iPhone and others. Parts, price and warranty are confirmed first.',
-  ...socialMetadata('/mobile-repair/battery-replacement', 'Phone Battery Replacement Near Itahari', 'Phone battery replacement near Itahari for Samsung, Xiaomi, iPhone and others. Parts, price and warranty are confirmed first.'),
+  description: 'Phone battery replacement near Itahari for Samsung, Xiaomi, iPhone and others. Message Himal on WhatsApp; parts, price and warranty are confirmed first.',
+  ...socialMetadata('/mobile-repair/battery-replacement', 'Phone Battery Replacement Near Itahari', 'Phone battery replacement near Itahari for Samsung, Xiaomi, iPhone and others. Message Himal on WhatsApp; parts, price and warranty are confirmed first.'),
   alternates: { canonical: canonicalUrl('/mobile-repair/battery-replacement') }
 };
 

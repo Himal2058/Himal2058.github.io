@@ -8,8 +8,8 @@ import { guidesForPath } from '@/data/relatedGuides';
 
 export const metadata: Metadata = {
   title: 'Electronic Gadgets & Accessories in Itahari',
-  description: 'Buy electronic accessories near Itahari, Nepal. ANC earbuds, GaN chargers, USB-C cables, smartwatches, Bluetooth speakers with 1-year warranty.',
-  ...pageMetadata('/gadgets-accessories', 'Electronic Gadgets & Accessories in Itahari', 'Buy electronic accessories near Itahari, Nepal. ANC earbuds, GaN chargers, USB-C cables, smartwatches, Bluetooth speakers with 1-year warranty.'),
+  description: 'Buy electronic accessories near Itahari, Nepal. ANC earbuds, GaN chargers, USB-C cables, smartwatches and Bluetooth speakers with 1-year warranty at Himal.',
+  ...pageMetadata('/gadgets-accessories', 'Electronic Gadgets & Accessories in Itahari', 'Buy electronic accessories near Itahari, Nepal. ANC earbuds, GaN chargers, USB-C cables, smartwatches and Bluetooth speakers with 1-year warranty at Himal.'),
 };
 
 export default function GadgetsAccessoriesPage() {

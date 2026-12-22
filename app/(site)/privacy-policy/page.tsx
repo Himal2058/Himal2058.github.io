@@ -4,7 +4,7 @@ import { siteConfig } from '@/data/siteConfig';
 import { canonicalMetadata } from '@/lib/seo';
 
 export const metadata = {
-  title: 'Privacy Policy Itahari Nepal',
+  title: 'Privacy Policy: How We Use Your Information',
   description:
     'What information Himal Product and Services collects from this website and from repair work, why it is needed, and how it is used. We do not sell your details.',
   ...canonicalMetadata('/privacy-policy'),

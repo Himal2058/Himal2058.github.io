@@ -10,8 +10,8 @@ import { pageMetadata } from '@/lib/seo';
 export const metadata = {
   title: 'Store Location | Sundarharaincha, Morang',
   description:
-    'Find the shop at Sundarharaincha-4, Morang, ten minutes east of Itahari Chowk on the highway. Directions, hours and parking.',
-  ...pageMetadata('/store-location', 'Store Location | Sundarharaincha, Morang', 'Find the shop at Sundarharaincha-4, Morang, ten minutes east of Itahari Chowk on the highway. Directions, hours and parking.')
+    'Find Himal Product and Services at Sundarharaincha-4, Morang, ten minutes east of Itahari Chowk on the highway. Get directions, opening hours and parking info.',
+  ...pageMetadata('/store-location', 'Store Location | Sundarharaincha, Morang', 'Find Himal Product and Services at Sundarharaincha-4, Morang, ten minutes east of Itahari Chowk on the highway. Get directions, opening hours and parking info.')
 };
 
 const directions = [

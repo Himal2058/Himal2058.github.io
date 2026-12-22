@@ -12,7 +12,7 @@ import { canonicalMetadata } from '@/lib/seo';
 export const metadata = {
   title: 'Laptop & Computer Accessories in Itahari',
   description:
-    'Laptop chargers, batteries, SSD and RAM, keyboards, mice, bags, printers, ink and routers near Itahari. Ask for price and availability on WhatsApp.',
+    'Laptop chargers, batteries, SSD and RAM, keyboards, mice, bags, printers, ink and routers near Itahari. Ask Himal for price and availability on WhatsApp.',
   ...canonicalMetadata('/laptop-computer-accessories'),
 };
 

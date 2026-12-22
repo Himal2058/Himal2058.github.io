@@ -13,7 +13,7 @@ import { RelatedRepairs } from '@/components/RelatedRepairs';
 
 export const metadata = {
   title: 'Electronics Repair Near Itahari, Nepal',
-  description: 'Looking for an electronics repair shop near Itahari? Ask Himal in Sundarharaincha, Morang about phone, speaker, TV, toy, gadget and laptop faults.',
+  description: 'Looking for an electronics repair shop near Itahari? Ask Himal in Sundarharaincha, Morang about phone, speaker, TV, toy, gadget and laptop faults first.',
   ...canonicalMetadata('/electronics-repair'),
   alternates: {
     canonical: canonicalUrl('/electronics-repair'),

@@ -239,7 +239,7 @@ Not every repair suits courier. Water damage is better handled quickly, and some
     relatedClusterSlugs: [],
     outline: ['Check what is using the CPU', 'Heat and dust', 'Fan noise', 'Storage and memory', 'Battery swelling warning', 'When a service helps'],
     readTime: '6 min read',
-    seoTitle: 'Laptop Slow or Overheating? Fixes',
+    seoTitle: 'Laptop Slow or Overheating? Causes and Fixes',
     seoDescription: 'Why laptops run hot or slow: dust, fans, thermal paste, storage and software. What to check at home and when to book a laptop service in Itahari.',
     image: '/images/laptop-motherboard-repair.webp',
     excerpt: 'Most hot, slow laptops need a clean-out and a check of the storage, not a new machine.',

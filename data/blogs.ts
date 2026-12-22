@@ -206,7 +206,7 @@ A screen for most common models takes 45 to 90 minutes if the part is in stock.
   },
   {
     id: "repair-topic-3",
-    title: "Why a Phone Battery Drains Fast",
+    title: "Why a Phone Battery Drains Fast: Causes and Fixes",
     h1: "Why your phone battery drains fast",
     slug: "phone-battery-drains-quickly-causes-fixes",
     cluster: "mobile-repair",
@@ -266,7 +266,7 @@ A new battery costs रू 1,200 to 4,500 depending on the model. It is worth it
   {
     id: "repair-topic-4",
     title: "Phone Overheating: Common Causes and Practical Solutions",
-    seoTitle: "Phone Overheating Fixes Nepal",
+    seoTitle: "Phone Overheating: Causes and Fixes in Nepal",
     h1: "Why Does Your Phone Get Hot? Causes, Risks, and Cooling Tips",
     slug: "phone-overheating-causes-solutions",
     cluster: "mobile-repair",
@@ -545,7 +545,7 @@ If your phone used to fast charge and now only trickle-charges, the port or its 
   {
     id: "repair-topic-9",
     title: "Phone Speaker and Earpiece Problems: Causes and Solutions",
-    seoTitle: "Phone Speaker Problems Nepal",
+    seoTitle: "Phone Speaker Problems: Causes and Solutions",
     h1: "Low Phone Volume or Crackling Sound? Audio Troubleshooting Guide",
     slug: "phone-speaker-problems-causes-solutions",
     cluster: "mobile-repair",
@@ -596,7 +596,7 @@ Plug in earphones. If callers sound clear through earphones but not through the 
   {
     id: "repair-topic-10",
     title: "When Should You Repair a Phone Instead of Replacing It?",
-    seoTitle: "Repair or Replace Phone Nepal",
+    seoTitle: "Repair or Replace Your Smartphone? A Nepal Guide",
     h1: "Repair vs Replace: The Smart Financial Choice for Your Smartphone",
     slug: "repair-vs-replace-smartphone-guide",
     cluster: "mobile-repair",
@@ -725,7 +725,7 @@ The type of storage matters too. UFS 3.1 is noticeably faster than UFS 2.2, and 
   {
     id: "phone-topic-2",
     title: "How to Choose a Smartphone in Nepal: 2026 Buying Guide",
-    seoTitle: "Choose a Smartphone in Nepal 2026",
+    seoTitle: "How to Choose a Smartphone in Nepal in 2026",
     seoDescription: "A practical guide to choosing a phone in Nepal: which specs matter, how much to spend, and the checks to make before you pay at the counter.",
     h1: "Everyday Smartphone Buying Guide: Best Balance of Specs & Price",
     slug: "choose-smartphone-everyday-use-nepal",
@@ -778,7 +778,7 @@ A phone with a metal or sturdy plastic frame survives drops better than a thin g
   {
     id: "phone-topic-3",
     title: "What to Consider Before Buying a Budget Smartphone in Nepal",
-    seoTitle: "Budget Smartphone Nepal Guide",
+    seoTitle: "What to Consider Buying a Budget Smartphone",
     h1: "Budget Smartphone Guide: How to Get Maximum Value Under रू 25,000",
     slug: "what-to-consider-budget-smartphone-nepal",
     cluster: "mobile-phones",
@@ -1188,7 +1188,7 @@ More megapixels let you crop into a photo without losing detail. For everyday so
   {
     id: "phone-topic-9",
     title: "10 Questions to Ask Before Buying a Smartphone in Nepal",
-    seoTitle: "Smartphone Buying Questions Nepal",
+    seoTitle: "Questions to Ask Before Buying a Smartphone",
     h1: "10 Essential Questions to Ask Your Electronics Store Before Purchase",
     slug: "questions-to-ask-before-buying-smartphone-nepal",
     cluster: "mobile-phones",
@@ -1332,7 +1332,7 @@ Buying an unregistered phone means risking sudden network blockage. A quick MDMS
   // CLUSTER 3: Electronic Gadgets and Accessories (10 Topics)
   {
     id: "gadget-topic-1",
-    title: "USB-C Cables: Why Some Charge Slowly",
+    title: "USB-C Cable Types: Why Some Charge Slowly",
     h1: "USB-C cables: why some charge slowly",
     slug: "usbc-cable-types-fast-charging-compatibility",
     cluster: "gadgets-accessories",
@@ -1400,7 +1400,7 @@ A higher-rated cable will not damage a phone that charges slowly. The phone asks
   {
     id: "gadget-topic-2",
     title: "How to Choose Earbuds for Everyday Use: Sound, Fit, and Calling",
-    seoTitle: "How to Choose Earbuds for Daily Use",
+    seoTitle: "How to Choose Earbuds for Daily Use in Nepal",
     h1: "TWS Earbuds Buying Guide: Finding the Right Sound and Fit in Nepal",
     slug: "how-to-choose-earbuds-everyday-use",
     cluster: "gadgets-accessories",
@@ -1455,7 +1455,7 @@ Budget earbuds often sound fine for music but terrible for calls. Read reviews s
   {
     id: "gadget-topic-3",
     title: "Wired vs Wireless Earphones: What Should You Consider?",
-    seoTitle: "Wired vs Wireless Earphones",
+    seoTitle: "Wired vs Wireless Earphones: What to Consider",
     h1: "Wired vs Wireless Earphones: Audio Quality, Latency, and Convenience",
     slug: "wired-vs-wireless-earphones-considerations",
     cluster: "gadgets-accessories",
@@ -1510,7 +1510,7 @@ Buy wired earphones for home and gaming. Buy wireless earbuds for travel and exe
   {
     id: "gadget-topic-4",
     title: "How to Choose a Bluetooth Speaker: Power, Bass, and Portability",
-    seoTitle: "How to Choose a Bluetooth Speaker",
+    seoTitle: "How to Choose a Bluetooth Speaker in Nepal",
     h1: "Portable Bluetooth Speaker Guide: Wattage, Bass, and Battery",
     slug: "how-to-choose-bluetooth-speaker-nepal",
     cluster: "gadgets-accessories",
@@ -1565,7 +1565,7 @@ Some speakers let you pair two units for left-right stereo. This is worth it if 
   {
     id: "gadget-topic-5",
     title: "How to Select the Right Charging Adapter for Your Phone",
-    seoTitle: "Charging Adapter Guide Nepal",
+    seoTitle: "How to Select the Right Charging Adapter",
     h1: "Fast Wall Adapters: GaN vs Silicon, Wattage, and Safety",
     slug: "how-to-select-right-charging-adapter",
     cluster: "gadgets-accessories",
@@ -1620,7 +1620,7 @@ Buy from a known brand with over-voltage and short-circuit protection. Avoid unb
   {
     id: "gadget-topic-6",
     title: "How to Choose a Phone Case That Truly Protects Your Device",
-    seoTitle: "Phone Case Guide: Protect Your Phone",
+    seoTitle: "Phone Case Guide: How to Protect Your Phone",
     h1: "Phone Cases Compared: Shock Absorption, Grip, and Heat Dissipation",
     slug: "choose-phone-case-that-protects-device",
     cluster: "gadgets-accessories",
@@ -1671,7 +1671,7 @@ Thick, rugged cases trap heat. If you game or fast-charge while using the phone,
   {
     id: "gadget-topic-7",
     title: "Common Reasons Phone Accessories Fail Prematurely in Nepal",
-    seoTitle: "Why Phone Accessories Fail Nepal",
+    seoTitle: "Why Phone Accessories Fail Prematurely in Nepal",
     h1: "Why Cheap Phone Accessories Die Quickly and How to Make Them Last",
     slug: "reasons-phone-accessories-fail-prematurely",
     cluster: "gadgets-accessories",
@@ -1780,7 +1780,7 @@ The product listing usually says which models it works with. If your phone model
   {
     id: "gadget-topic-9",
     title: "What to Consider When Buying a Screen Protector for Your Phone",
-    seoTitle: "Phone Screen Protector Guide",
+    seoTitle: "Phone Screen Protector Guide: What to Consider",
     h1: "Tempered Glass vs Hydrogel vs UV Glue Screen Protectors Compared",
     slug: "what-to-consider-buying-screen-protector",
     cluster: "gadgets-accessories",
@@ -1835,7 +1835,7 @@ For most phones, a good 9H tempered glass from a known brand is the best balance
   {
     id: "gadget-topic-10",
     title: "10 Essential Smartphone Accessories for Everyday Use in Nepal",
-    seoTitle: "Smartphone Accessories in Nepal",
+    seoTitle: "Essential Smartphone Accessories in Nepal",
     h1: "10 Must-Have Mobile Accessories Every Smartphone Owner Needs",
     slug: "essential-smartphone-accessories-everyday-use",
     cluster: "gadgets-accessories",
@@ -1972,7 +1972,7 @@ Nepal's grid has voltage spikes. Use a surge protector for your smart devices, e
   {
     id: "smart-topic-2",
     title: "Smart Bulbs vs Regular LED Bulbs: Is the Upgrade Worth It?",
-    seoTitle: "Smart Bulbs vs LED Bulbs Nepal",
+    seoTitle: "Smart Bulbs vs Regular LED Bulbs in Nepal",
     h1: "Smart Bulbs vs Standard LED Bulbs: Features, Energy, and Lifespan",
     slug: "smart-bulbs-vs-regular-led-bulbs",
     cluster: "smart-home",
@@ -2130,7 +2130,7 @@ Use the Tuya Smart or Smart Life app for most budget devices. Make sure your pho
   {
     id: "smart-topic-5",
     title: "Smart-Home Compatibility: Google Home vs Alexa vs Apple Home",
-    seoTitle: "Smart Home Compatibility Nepal",
+    seoTitle: "Smart Home Compatibility and Ecosystems in Nepal",
     h1: "Smart Home Ecosystems Compared: Choosing Google Home or Alexa in Nepal",
     slug: "smart-home-compatibility-ecosystems-nepal",
     cluster: "smart-home",
@@ -2181,7 +2181,7 @@ Do not buy devices from five different brands with five different apps. Start wi
   {
     id: "smart-topic-6",
     title: "Smart Switches vs Smart Bulbs: Which One Should You Install?",
-    seoTitle: "Smart Switches vs Bulbs Nepal",
+    seoTitle: "Smart Switches vs Smart Bulbs: Which to Choose?",
     h1: "Smart Switches vs Smart Bulbs: Comparing Rewiring, Cost, and Usability",
     slug: "smart-switches-vs-smart-bulbs-comparison",
     cluster: "smart-home",
@@ -2287,7 +2287,7 @@ Timing your geyser to run only when needed can save रू 500–1,200 per month
   {
     id: "smart-topic-8",
     title: "Smart Cameras: Features to Compare Before Buying in Nepal",
-    seoTitle: "Smart Camera Buying Guide Nepal",
+    seoTitle: "Smart Cameras: Features to Compare Before Buying",
     h1: "Smart Security Cameras: Resolution, Storage, Night Vision & Privacy",
     slug: "smart-cameras-features-compare-before-buying",
     cluster: "smart-home",
@@ -2347,7 +2347,7 @@ Point cameras away from bedrooms and bathrooms. Use a physical shutter or turn t
   {
     id: "smart-topic-9",
     title: "Common Smart-Home Connectivity Problems and Troubleshooting",
-    seoTitle: "Smart Home Wi-Fi Problems Nepal",
+    seoTitle: "Smart Home Connectivity Problems and Fixes",
     h1: "Fix Smart Home Offline and Connectivity Errors",
     slug: "smart-home-connectivity-problems-troubleshooting",
     cluster: "smart-home",
@@ -2519,7 +2519,7 @@ Nepal domestic airlines and international carriers allow power banks under 100Wh
   {
     id: "power-topic-2",
     title: "Power Bank Capacity Explained: mAh and Real-World Use",
-    seoTitle: "Power Bank mAh Capacity Guide",
+    seoTitle: "Power Bank mAh Capacity: Real-World Use Guide",
     h1: "Power Bank mAh Explained: Why 10,000mAh Doesn't Equal 2 Full Charges",
     slug: "power-bank-capacity-mah-real-world-use",
     cluster: "power-banks",
@@ -2628,7 +2628,7 @@ A power bank with a digital percentage display is much more useful than one with
   {
     id: "power-topic-4",
     title: "Fast Charging Protocols Explained for Power Bank Buyers",
-    seoTitle: "Fast Charging for Power Banks",
+    seoTitle: "Fast Charging Protocols for Power Bank Buyers",
     h1: "Power Bank Fast Charging: PD, QC, VOOC and SuperCharge",
     slug: "fast-charging-protocols-power-bank-buyers",
     cluster: "power-banks",
@@ -2683,7 +2683,7 @@ Check your phone's fast-charging standard before buying. A 65W PD bank will not 
   {
     id: "power-topic-5",
     title: "How to Compare Power Bank Output Ratings (Watts, Volts, Amperes)",
-    seoTitle: "Power Bank Output Ratings Explained",
+    seoTitle: "How to Compare Power Bank Output Ratings",
     h1: "Power Bank Output Ratings: Understanding Watts, Volts, and Amps",
     slug: "how-to-compare-power-bank-output-ratings",
     cluster: "power-banks",
@@ -2841,7 +2841,7 @@ Cheap power banks with no temperature control can overheat. Stick to known brand
   {
     id: "power-topic-8",
     title: "Important Safety Considerations When Using a Power Bank",
-    seoTitle: "Power Bank Safety Tips Nepal",
+    seoTitle: "Safety Tips for Using a Power Bank in Nepal",
     h1: "Power Bank Safety: Preventing Swelling, Punctures, and Overheating",
     slug: "important-safety-considerations-using-power-bank",
     cluster: "power-banks",
@@ -2896,7 +2896,7 @@ Do not throw a depleted power bank in the trash. Take it to an electronics waste
   {
     id: "power-topic-9",
     title: "What to Check Before Buying a High-Capacity Power Bank",
-    seoTitle: "High-Capacity Power Bank Guide",
+    seoTitle: "What to Check Buying a High-Capacity Power Bank",
     h1: "20,000 to 30,000mAh Power Banks: Weight and Charging Time",
     slug: "what-to-check-buying-high-capacity-power-bank",
     cluster: "power-banks",
@@ -2951,7 +2951,7 @@ If you only charge one phone once a day, a 10,000mAh slim bank is enough. Get 20
   {
     id: "power-topic-10",
     title: "How to Maintain and Store a Power Bank Safely for Long Lifespan",
-    seoTitle: "How to Store a Power Bank Safely",
+    seoTitle: "How to Maintain and Store a Power Bank Safely",
     h1: "How to Prolong Your Power Bank's Lifespan: Storage, Cycles, and Care",
     slug: "how-to-maintain-store-power-bank-safely",
     cluster: "power-banks",
@@ -3200,7 +3200,7 @@ If you are selling a phone, a registered IMEI makes the handset easier to sell a
   {
     id: "samsung-warranty-check-nepal",
     title: "Samsung Warranty Check Nepal: Verify Your Phone Warranty",
-    seoTitle: "Samsung Warranty Check Nepal",
+    seoTitle: "Samsung Warranty Check in Nepal: Verify Yours",
     h1: "Samsung Warranty Check Nepal: Verify Genuine Samsung Warranty",
     slug: "samsung-warranty-check-nepal",
     cluster: "mobile-phones",
@@ -3271,7 +3271,7 @@ Before purchasing a used Samsung phone in Nepal, always verify the warranty stat
   {
     id: "iphone-warranty-check-nepal",
     title: "iPhone Warranty Check Nepal: Verify Genuine iPhone Warranty",
-    seoTitle: "iPhone Warranty Check Nepal",
+    seoTitle: "iPhone Warranty Check in Nepal: Verify Yours",
     h1: "iPhone Warranty Check Nepal: Verify Genuine iPhone Warranty Status",
     slug: "iphone-warranty-check-nepal",
     cluster: "mobile-phones",
@@ -3368,7 +3368,7 @@ AppleCare+ extends coverage beyond the standard one-year warranty and includes a
     isPillar: true,
     readTime: "6 min read",
     publishedDate: "2026-12-09",
-    seoTitle: "Geyser Not Heating? Fixes in Nepal",
+    seoTitle: "Geyser Not Heating Water? Fixes in Nepal Homes",
     seoDescription: "Geyser not heating water in Nepal? Check power, thermostat, element and limescale before calling a repair shop. A practical guide for Itahari and Morang.",
     image: "/images/geyser-repair-service.webp",
     excerpt: "A cold shower on a winter morning usually has a simple explanation. Here is what to check before you pay for a repair.",
@@ -3523,7 +3523,7 @@ Call a repair shop if the breaker trips, the water is discoloured, the unit leak
     isPillar: false,
     readTime: "4 min read",
     publishedDate: "2026-12-09",
-    seoTitle: "Winter Electronics Checklist Itahari",
+    seoTitle: "Winter Electronics Repair Checklist for Itahari",
     seoDescription: "Pre-winter electronics checklist for Itahari and Morang: geysers, room heaters, cords and dust checks, plus what to send when asking for a repair.",
     image: "/images/room-heater-repair.webp",
     excerpt: "Ten minutes of checks now can prevent a cold morning scramble or an unsafe appliance.",

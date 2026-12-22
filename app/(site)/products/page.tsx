@@ -12,9 +12,9 @@ import { JsonLd, getItemListSchema } from '@/components/JsonLd';
 import { products } from '@/data/products';
 
 export const metadata = {
-  title: 'Electronics Shop Itahari Nepal',
+  title: 'Electronics Shop Near Itahari: Phones and Chargers',
   description:
-    'Shop electronics and mobile accessories near Itahari: smartphones, earbuds, chargers, smart-home devices and power banks. Confirm stock and price.',
+    'Shop electronics and mobile accessories near Itahari: smartphones, earbuds, chargers, smart-home devices and power banks. Confirm stock and price with Himal.',
   ...canonicalMetadata('/products')
 };
 

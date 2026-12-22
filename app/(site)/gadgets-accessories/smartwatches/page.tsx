@@ -5,13 +5,13 @@ import { canonicalUrl } from '@/lib/seo';
 import { shareImage } from '@/lib/seo';
 
 export const metadata = {
-  title: 'Smartwatch Price Nepal Itahari',
-  description: 'Shop Bluetooth calling smartwatches in Itahari with AMOLED displays, health tracking and a 1-year warranty at Himal Product and Services.',
+  title: 'Smartwatch Price in Nepal: Buy in Itahari',
+  description: 'Shop Bluetooth calling smartwatches in Itahari with AMOLED displays, health tracking and a 1-year warranty at Himal Product and Services in Sundarharaincha.',
   alternates: {
     canonical: canonicalUrl('/gadgets-accessories/smartwatches')
   },
   openGraph: { images: [shareImage],
-    title: 'Smartwatch Price Nepal Itahari',
+    title: 'Smartwatch Price in Nepal: Buy in Itahari',
     description: 'Bluetooth calling smartwatches with AMOLED displays and health tracking in Itahari.',
     url: canonicalUrl('/gadgets-accessories/smartwatches'),
     type: 'website'

@@ -5,13 +5,13 @@ import { canonicalUrl } from '@/lib/seo';
 import { shareImage } from '@/lib/seo';
 
 export const metadata = {
-  title: 'Android Phones Itahari Nepal',
-  description: 'Buy official Android smartphones in Itahari, Nepal. Best prices on Samsung Galaxy and Xiaomi Redmi with 1-year brand warranty and MDMS registration.',
+  title: 'Android Phones in Itahari, Nepal: Samsung, Redmi',
+  description: 'Buy official Android smartphones in Itahari, Nepal. Best prices on Samsung Galaxy and Xiaomi Redmi with 1-year brand warranty and MDMS registration at Himal.',
   alternates: {
     canonical: canonicalUrl('/mobile-phones/android')
   },
   openGraph: { images: [shareImage],
-    title: 'Android Phones Itahari Nepal',
+    title: 'Android Phones in Itahari, Nepal: Samsung, Redmi',
     description: 'Official Android smartphones in Itahari with MDMS registration, brand warranty and local pickup.',
     url: canonicalUrl('/mobile-phones/android'),
     type: 'website'

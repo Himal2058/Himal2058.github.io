@@ -7,9 +7,9 @@ import { RelatedGuides } from '@/components/RelatedGuides';
 import { guidesForPath } from '@/data/relatedGuides';
 
 export const metadata: Metadata = {
-  title: 'Smart Home Devices Nepal',
-  description: 'Buy smart home automation devices near Itahari, Nepal. Wi-Fi bulbs, 16A smart plugs, 2K security cameras with 1-year warranty. No hub required.',
-  ...pageMetadata('/smart-home', 'Smart Home Devices Nepal', 'Buy smart home automation devices near Itahari, Nepal. Wi-Fi bulbs, 16A smart plugs, 2K security cameras with 1-year warranty. No hub required.'),
+  title: 'Smart Home Devices in Nepal: Bulbs, Plugs, Cameras',
+  description: 'Buy smart home automation devices near Itahari, Nepal. Wi-Fi bulbs, 16A smart plugs, 2K security cameras with 1-year warranty at Himal. No hub required.',
+  ...pageMetadata('/smart-home', 'Smart Home Devices in Nepal: Bulbs, Plugs, Cameras', 'Buy smart home automation devices near Itahari, Nepal. Wi-Fi bulbs, 16A smart plugs, 2K security cameras with 1-year warranty at Himal. No hub required.'),
 };
 
 export default function SmartHomePage() {

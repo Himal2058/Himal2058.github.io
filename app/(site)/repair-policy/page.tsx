@@ -3,7 +3,7 @@ import { LegalPage } from '@/components/LegalPage';
 import { canonicalMetadata } from '@/lib/seo';
 
 export const metadata = {
-  title: 'Repair Policy Itahari Nepal',
+  title: 'Repair Policy: Free Check, Data and Warranty',
   description:
     'What happens when you leave a phone with us: the free check, how we treat your data, and what the warranty covers. Read this before you hand over a device.',
   ...canonicalMetadata('/repair-policy'),

@@ -10,7 +10,7 @@ import { canonicalMetadata } from '@/lib/seo';
 export const metadata = {
   title: 'Contact Himal Electronics: Call, WhatsApp, Directions',
   description:
-    'Call or WhatsApp the shop in Sundarharaincha, Morang, 10 minutes from Itahari Chowk. Open daily; send your phone model and fault for a quick reply.',
+    'Call or WhatsApp the shop in Sundarharaincha, Morang, 10 minutes from Itahari Chowk. Open daily; send your phone model and fault for a quick reply from Himal.',
   ...canonicalMetadata('/contact'),
 };
 

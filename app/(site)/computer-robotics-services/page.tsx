@@ -16,8 +16,8 @@ import { siteConfig, getWhatsAppLink } from '@/data/siteConfig';
 import { canonicalMetadata } from '@/lib/seo';
 
 export const metadata = {
-  title: 'Laptop Repair Morang Nepal',
-  description: 'Laptop and computer repair near Itahari: faults, setup, coding and robotics projects in Sundarharaincha, Morang. Confirm availability first.',
+  title: 'Laptop and Computer Repair in Morang, Nepal',
+  description: 'Laptop and computer repair near Itahari: faults, setup, coding and robotics projects in Sundarharaincha, Morang. Confirm availability on WhatsApp first.',
   ...canonicalMetadata('/computer-robotics-services')
 };
 

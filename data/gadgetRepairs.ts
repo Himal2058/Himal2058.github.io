@@ -94,7 +94,7 @@ We do not promise that every console can be revived. What we do promise is an ho
     title: 'PlayStation Repair in Itahari, Morang & Sunsari',
     h1: 'PlayStation repair in Itahari, Morang and Sunsari',
     seoTitle: 'PlayStation Repair in Itahari | PS4 & PS5, Morang',
-    seoDescription: 'PS4 and PS5 repair enquiries in Itahari, Morang and Sunsari. HDMI, power, disc drive, overheating and controller faults assessed at Sundarharaincha.',
+    seoDescription: 'PS4 and PS5 repair enquiries in Itahari, Morang and Sunsari. HDMI, power, disc drive, overheating and controller faults assessed at our Sundarharaincha shop.',
     shortDescription: 'PS4 and PS5 enquiries: no display, power faults, disc drive problems, overheating and controller drift.',
     fullDescription: `PlayStation owners around Itahari, Morang and Sunsari have called and messaged us about console problems, especially PS4 and PS5 units. We take enquiries at our repair workshop in Sundarharaincha-4 and explain what we can assess before you bring the console in.
 
@@ -208,7 +208,7 @@ We test audio at the counter before handover so you know the repair actually wor
     title: 'Power Bank Repair in Itahari',
     h1: 'Power bank repair and diagnostics in Itahari',
     seoTitle: 'Power Bank Repair in Itahari | Fault Diagnostics',
-    seoDescription: 'Power bank repair enquiries in Itahari and Morang. Not charging, weak output, swollen cells and port faults checked at our Sundarharaincha workshop.',
+    seoDescription: 'Power bank repair enquiries in Itahari, Morang and Sunsari. Not charging, weak output, swollen cells and port faults checked at our Sundarharaincha workshop.',
     shortDescription: 'Power banks that will not charge, hold little capacity or have damaged ports and swollen cells.',
     fullDescription: `Power banks are carried every day in Itahari, Morang and Sunsari, and they fail in predictable ways. We take enquiries about units that will not charge, hold only a fraction of their rated capacity, have loose USB ports, or show a swollen or hot case.
 
@@ -311,7 +311,7 @@ Every repaired toy is tested before you collect it, and we explain what was done
     slug: 'almost-anything-electronic-repair',
     title: 'Almost Any Electronic Device Repair',
     h1: 'Almost any electronic device repair in Itahari',
-    seoTitle: 'Electronic Device Repair Itahari',
+    seoTitle: 'Electronic Device Repair in Itahari, Morang Nepal',
     seoDescription: 'Not sure it can be fixed? Himal Electronics in Sundarharaincha assesses small electronic devices. Send the model and fault for an honest answer.',
     shortDescription: 'Not sure if your device can be fixed? Send the model and fault — we assess almost any small electronic device honestly.',
     fullDescription: `People in Itahari, Morang and Sunsari often ask us the same question: "can you fix this?" Our answer is usually yes for small electronic devices, because most faults come down to power, connections, switches, batteries or a damaged board — all things a workshop can test.

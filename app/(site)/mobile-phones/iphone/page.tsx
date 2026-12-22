@@ -5,13 +5,13 @@ import { canonicalUrl } from '@/lib/seo';
 import { shareImage } from '@/lib/seo';
 
 export const metadata = {
-  title: 'iPhone Itahari Nepal Official',
-  description: 'Buy official Apple iPhones in Itahari with genuine VAT bills and NTA MDMS registration. iPhone 13, 14, and 15 at Himal Product and Services.',
+  title: 'Official Apple iPhones in Itahari, Nepal',
+  description: 'Buy official Apple iPhones in Itahari, Nepal with genuine VAT bills and NTA MDMS registration. iPhone 13, 14, and 15 at Himal Product and Services, Morang.',
   alternates: {
     canonical: canonicalUrl('/mobile-phones/iphone')
   },
   openGraph: { images: [shareImage],
-    title: 'iPhone Itahari Nepal Official',
+    title: 'Official Apple iPhones in Itahari, Nepal',
     description: 'Official Apple iPhones in Itahari with VAT bills, NTA MDMS registration and authorized warranty.',
     url: canonicalUrl('/mobile-phones/iphone'),
     type: 'website'

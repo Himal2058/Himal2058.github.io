@@ -4,7 +4,7 @@ import { siteConfig } from '@/data/siteConfig';
 import { canonicalMetadata } from '@/lib/seo';
 
 export const metadata = {
-  title: 'Terms and Conditions Nepal',
+  title: 'Terms and Conditions for Sales and Repairs',
   description:
     'Terms for sales, repairs and delivery at Himal Product and Services in Sundarharaincha, Morang near Itahari. Read them before you order or leave a device.',
   ...canonicalMetadata('/terms-and-conditions'),

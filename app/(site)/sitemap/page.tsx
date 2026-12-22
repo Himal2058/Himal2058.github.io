@@ -10,8 +10,8 @@ import { pageMetadata } from '@/lib/seo';
 export const metadata = {
   title: 'Site Index | All Pages, Products and Guides',
   description:
-    'A complete list of repair services, products, guides, service areas and shop pages on the Himal Product and Services website.',
-  ...pageMetadata('/sitemap', 'Site Index | All Pages, Products and Guides', 'A complete list of repair services, products, guides, service areas and shop pages on the Himal Product and Services website.')
+    'A complete list of repair services, products, guides, service areas and shop pages on the Himal Product and Services website in Sundarharaincha, Morang, Nepal.',
+  ...pageMetadata('/sitemap', 'Site Index | All Pages, Products and Guides', 'A complete list of repair services, products, guides, service areas and shop pages on the Himal Product and Services website in Sundarharaincha, Morang, Nepal.')
 };
 
 const shopPages = [

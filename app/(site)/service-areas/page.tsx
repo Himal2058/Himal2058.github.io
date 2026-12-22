@@ -13,7 +13,7 @@ import { guidesForPath } from '@/data/relatedGuides';
 export const metadata = {
   title: 'Phone Repair Near You: Itahari, Dharan, Biratnagar',
   description:
-    'Phone and electronics repair for Itahari, Dharan, Biratnagar, Damak and more. Kathmandu and Janakpur by courier only. Visit our Sundarharaincha workshop. See your town.',
+    'Phone and electronics repair for Itahari, Dharan, Biratnagar, Damak and more. Kathmandu and Janakpur by courier only. Visit our Sundarharaincha workshop.',
   ...canonicalMetadata('/service-areas'),
   alternates: englishAlternates('/service-areas', '/ne/service-areas'),
 };

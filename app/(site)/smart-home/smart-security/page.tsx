@@ -5,13 +5,13 @@ import { canonicalUrl } from '@/lib/seo';
 import { shareImage } from '@/lib/seo';
 
 export const metadata = {
-  title: 'Smart Security Camera Nepal',
+  title: 'Smart Security Cameras in Nepal: Buy in Itahari',
   description: 'Buy pan-tilt 2K smart CCTV cameras in Itahari. Human motion detection, night vision, two-way intercom, and local SD card recording with 1-year warranty.',
   alternates: {
     canonical: canonicalUrl('/smart-home/smart-security')
   },
   openGraph: { images: [shareImage],
-    title: 'Smart Security Camera Nepal',
+    title: 'Smart Security Cameras in Nepal: Buy in Itahari',
     description: 'Pan-tilt 2K smart cameras in Itahari with human detection, night vision and local recording.',
     url: canonicalUrl('/smart-home/smart-security'),
     type: 'website'

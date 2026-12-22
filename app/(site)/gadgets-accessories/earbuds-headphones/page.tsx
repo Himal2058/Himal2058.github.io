@@ -6,7 +6,7 @@ import { shareImage } from '@/lib/seo';
 
 export const metadata = {
   title: 'Wireless Earbuds in Nepal | ANC & Calling',
-  description: 'Buy Active Noise Cancelling (ANC) true wireless earbuds near Itahari, Nepal. 36-hour battery life, low-latency gaming mode, and 6-month warranty.',
+  description: 'Buy Active Noise Cancelling (ANC) true wireless earbuds near Itahari, Nepal. 36-hour battery life, low-latency gaming mode, and 6-month warranty at Himal.',
   alternates: {
     canonical: canonicalUrl('/gadgets-accessories/earbuds-headphones')
   },

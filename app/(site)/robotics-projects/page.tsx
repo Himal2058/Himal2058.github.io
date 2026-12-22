@@ -13,7 +13,7 @@ import { canonicalMetadata } from '@/lib/seo';
 export const metadata = {
   title: 'Robotics, Arduino and Project Services in Itahari',
   description:
-    'Arduino, ESP, CNC, 3D printing, robotics and smart home projects near Itahari, plus robotics parts. Share your project and get the scope first.',
+    'Arduino, ESP, CNC, 3D printing, robotics and smart home projects near Itahari, plus robotics parts. Share your project and get the scope and estimate first.',
   ...canonicalMetadata('/robotics-projects'),
 };
 

@@ -31,11 +31,24 @@ export function absoluteAsset(path: string): string {
 }
 
 /**
- * Keeps a meta description inside the 120-160 character range search tools
+ * Keeps a meta description inside the 150-160 character range search tools
  * expect: long text is cut at a sentence or word boundary, short text gets a
- * short factual location line added.
+ * short factual line added. Only facts true for every page are used (business
+ * name and location), and the shortest line that reaches the minimum length
+ * is chosen so text is never padded more than needed.
  */
-export function fitDescription(text: string, min = 120, max = 160): string {
+const descriptionExtras = [
+  ' By Himal.',
+  ' Himal, Morang.',
+  ' Ask Himal on WhatsApp.',
+  ' Himal, Morang near Itahari.',
+  ' Visit Himal near Itahari, Morang.',
+  ' Himal Product and Services, Morang.',
+  ' Ask Himal, Sundarharaincha-4 near Itahari.',
+  ' Himal Product and Services, Sundarharaincha near Itahari.'
+];
+
+export function fitDescription(text: string, min = 150, max = 160): string {
   let out = text.replace(/\s+/g, ' ').trim();
   if (out.length > max) {
     const slice = out.slice(0, max);
@@ -49,14 +62,15 @@ export function fitDescription(text: string, min = 120, max = 160): string {
     }
     return out;
   }
-  const extras = [
-    ' Himal Product and Services, Sundarharaincha near Itahari.',
-    ' Himal Product and Services, Morang.',
-    ' Himal, Morang near Itahari.'
-  ];
-  for (const extra of extras) {
-    if (out.length >= min) break;
-    if (out.length + extra.length <= max) out += extra;
+  if (out.length >= min) return out;
+  const fits = (extra: string) => out.length + extra.length >= min && out.length + extra.length <= max;
+  const single = descriptionExtras.find(fits);
+  if (single) return out + single;
+  // Two short lines together, for text that needs 60+ more characters.
+  for (const first of descriptionExtras) {
+    for (const second of descriptionExtras) {
+      if (first !== second && fits(first + second)) return out + first + second;
+    }
   }
   return out;
 }

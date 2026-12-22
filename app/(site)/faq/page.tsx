@@ -7,7 +7,7 @@ import { canonicalMetadata } from '@/lib/seo';
 export const metadata = {
   title: 'Repair FAQ: Price, Warranty and Turnaround Near Itahari',
   description:
-    'Answers about repair price, warranty, turnaround time, data safety and sending a device from Biratnagar, Dharan or elsewhere in eastern Nepal.',
+    'Answers about repair price, warranty, turnaround time, data safety and sending a device from Biratnagar, Dharan or elsewhere in eastern Nepal. Ask Himal.',
   ...canonicalMetadata('/faq'),
 };
 

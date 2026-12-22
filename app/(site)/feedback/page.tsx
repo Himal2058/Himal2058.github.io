@@ -6,7 +6,7 @@ import { siteConfig } from '@/data/siteConfig';
 import { canonicalMetadata } from '@/lib/seo';
 
 export const metadata = {
-  title: 'Customer Feedback and Reviews',
+  title: 'Customer Feedback on Repairs, Orders and Delivery',
   description: 'Rate your repair, purchase, delivery or support experience with Himal Product and Services in Morang, Nepal. Your feedback helps us fix problems and improve.',
   ...canonicalMetadata('/feedback'),
 };

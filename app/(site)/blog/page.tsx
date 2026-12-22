@@ -6,7 +6,7 @@ import { CtaBand } from '@/components/CtaBand';
 import { canonicalMetadata } from '@/lib/seo';
 
 export const metadata = {
-  title: 'Electronics Repair Guides Nepal',
+  title: 'Electronics Repair Guides and Tips for Nepal',
   description:
     'Find practical answers about phone and electronics repair, product care, accessories and smart-home setup from Himal Product and Services in Morang, Nepal.',
   ...canonicalMetadata('/blog')

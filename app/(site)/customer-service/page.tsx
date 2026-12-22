@@ -7,9 +7,9 @@ import { siteConfig } from '@/data/siteConfig';
 import { pageMetadata } from '@/lib/seo';
 
 export const metadata = {
-  title: 'Customer Service and Help Center',
-  description: 'Get help with an order, delivery, product, payment, warranty or phone repair from Himal Product and Services in Sundarharaincha, Morang near Itahari.',
-  ...pageMetadata('/customer-service', 'Customer Service and Help Center', 'Get help with an order, delivery, product, payment, warranty or phone repair from Himal Product and Services in Sundarharaincha, Morang near Itahari.')
+  title: 'Customer Service and Help Center in Itahari',
+  description: 'Get help with an order, delivery, product, payment, warranty or phone repair from the Himal Product and Services team in Sundarharaincha, Morang near Itahari.',
+  ...pageMetadata('/customer-service', 'Customer Service and Help Center in Itahari', 'Get help with an order, delivery, product, payment, warranty or phone repair from the Himal Product and Services team in Sundarharaincha, Morang near Itahari.')
 };
 
 const helpTopics = [

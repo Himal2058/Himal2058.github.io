@@ -132,7 +132,7 @@ Bring the model and a short note of what happens, or message us on WhatsApp firs
     title: 'Other Heating Appliance Repair in Itahari',
     h1: 'Other heating appliance repair in Itahari and Morang',
     seoTitle: 'Heating Appliance Repair Itahari Nepal | Winter',
-    seoDescription: 'Immersion rods, electric kettles, heating pads and other heating appliances checked in Sundarharaincha, Morang near Itahari. Ask before you visit.',
+    seoDescription: 'Immersion rods, electric kettles, heating pads and other heating appliances checked in Sundarharaincha, Morang near Itahari. Ask Himal before you visit.',
     shortDescription: 'Immersion rods, kettles, heating pads and other small heating appliances: power, element, thermostat and cord faults.',
     fullDescription: `Not every winter heating problem is a geyser or a room heater. Customers around Itahari and Morang also ask us about immersion rods, electric kettles, heating pads, small convection heaters and other plug-in heating appliances.
 
@@ -240,7 +240,7 @@ Between uses you can reduce faults by unplugging the heater, letting it cool, an
     title: 'Inverter and UPS Battery Checks in Itahari',
     h1: 'Inverter and UPS battery checks in Itahari and Morang',
     seoTitle: 'Inverter & UPS Battery Check Itahari | Winter',
-    seoDescription: 'Inverter or UPS giving short backup? Himal Electronics does basic checks and battery testing in Sundarharaincha near Itahari. Ask on WhatsApp first.',
+    seoDescription: 'Inverter or UPS giving short backup? Himal Electronics does basic checks and battery testing in Sundarharaincha near Itahari, Morang. Ask on WhatsApp first.',
     shortDescription: 'Basic checks and battery testing for inverters and UPS units. We do not repair inverter circuit boards.',
     fullDescription: `Winter evenings are when power backup matters most, and cold weather is hard on backup batteries. We do basic checks and battery testing on home inverters and UPS units: input supply, plug and fuse, battery voltage and backup time under load.
 

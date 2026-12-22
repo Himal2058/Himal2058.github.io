@@ -6,8 +6,8 @@ import { canonicalUrl, socialMetadata } from '@/lib/seo';
 
 export const metadata = {
   title: 'iPhone Repair Near Itahari | Screen & Battery Checks',
-  description: 'iPhone repair near Itahari: screen, battery, charging and camera faults. Options, parts and timing confirmed after inspection.',
-  ...socialMetadata('/mobile-repair/iphone-repair', 'iPhone Repair Near Itahari | Screen & Battery Checks', 'iPhone repair near Itahari: screen, battery, charging and camera faults. Options, parts and timing confirmed after inspection.'),
+  description: 'iPhone repair near Itahari: screen, battery, charging and camera faults. Options, parts and timing confirmed after inspection at our Sundarharaincha workshop.',
+  ...socialMetadata('/mobile-repair/iphone-repair', 'iPhone Repair Near Itahari | Screen & Battery Checks', 'iPhone repair near Itahari: screen, battery, charging and camera faults. Options, parts and timing confirmed after inspection at our Sundarharaincha workshop.'),
   alternates: { canonical: canonicalUrl('/mobile-repair/iphone-repair') }
 };
 

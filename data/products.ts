@@ -48,7 +48,7 @@ export const products: Product[] = [
     ],
     compatibility: "All Nepal Telecom (NTC, Ncell, Smart Cell) 4G networks",
     description: "The Redmi Note 13 has an AMOLED screen, a 108MP camera, and a 5000mAh battery with 33W charging. A good pick for students and daily commuters in Sunsari and Morang.",
-    seoTitle: "Redmi Note 13 Price in Itahari Nepal",
+    seoTitle: "Redmi Note 13 8GB/256GB Price in Itahari Nepal",
     seoDescription: "Buy Redmi Note 13 (8GB/256GB) in Itahari with 1-year warranty and free local delivery across Sunsari and Morang."
   },
   {
@@ -108,7 +108,7 @@ export const products: Product[] = [
     ],
     compatibility: "Official factory unlocked; full MDMS registered for Nepal",
     description: "iPhone 15 with Dynamic Island, a 48MP main camera, USB-C charging, and the A16 chip.",
-    seoTitle: "Buy Apple iPhone 15 in Itahari Nepal",
+    seoTitle: "Buy Apple iPhone 15 128GB in Itahari, Nepal",
     seoDescription: "Official Apple iPhone 15 near Itahari, Nepal. Genuine MDMS unit with VAT bill and authorized warranty."
   },
 
@@ -324,7 +324,7 @@ export const products: Product[] = [
     ],
     compatibility: "Fits standard 16A power sockets used in Nepali homes",
     description: "Heavy-duty 16A smart plug for geysers, ACs, room heaters and water pumps, with live power monitoring.",
-    seoTitle: "16A Smart Wi-Fi Plug Nepal",
+    seoTitle: "16A Smart Wi-Fi Plug with Energy Monitor, Nepal",
     seoDescription: "Automate geysers and appliances with heavy-duty 16A smart plugs in Itahari. Live energy meter and 1-year warranty."
   },
   {
@@ -649,7 +649,7 @@ export const products: Product[] = [
     ],
     compatibility: "Works with phones, earbuds, watches and other USB-charged devices",
     description: "Black power bank with USB-C and two USB-A ports that charges up to three devices at once, with up to 15W total output.",
-    seoTitle: "3-Port 15W Power Bank Price in Nepal",
+    seoTitle: "3-Port 15W Power Bank Price in Nepal, Itahari",
     seoDescription: "Buy a 3-port USB-C and dual USB-A power bank in Itahari, Nepal. Charge three devices at once with replacement warranty."
   },
   {

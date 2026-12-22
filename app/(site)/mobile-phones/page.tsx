@@ -8,8 +8,8 @@ import { guidesForPath } from '@/data/relatedGuides';
 
 export const metadata: Metadata = {
   title: 'Mobile Phones in Itahari | Samsung, Redmi, iPhone',
-  description: 'Shop smartphones in Itahari: Android phones and iPhones. Ask Himal to confirm model, price, VAT bill, MDMS status, warranty and stock.',
-  ...pageMetadata('/mobile-phones', 'Mobile Phones in Itahari | Samsung, Redmi, iPhone', 'Shop smartphones in Itahari: Android phones and iPhones. Ask Himal to confirm model, price, VAT bill, MDMS status, warranty and stock.'),
+  description: 'Shop smartphones in Itahari: Android phones and iPhones from Himal Product and Services. Ask to confirm model, price, VAT bill, MDMS status, warranty and stock.',
+  ...pageMetadata('/mobile-phones', 'Mobile Phones in Itahari | Samsung, Redmi, iPhone', 'Shop smartphones in Itahari: Android phones and iPhones from Himal Product and Services. Ask to confirm model, price, VAT bill, MDMS status, warranty and stock.'),
 };
 
 export default function MobilePhonesPage() {

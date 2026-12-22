@@ -5,13 +5,13 @@ import { canonicalUrl } from '@/lib/seo';
 import { shareImage } from '@/lib/seo';
 
 export const metadata = {
-  title: 'Smart Wi-Fi Bulbs Nepal',
-  description: 'Shop 9W Smart RGB Wi-Fi bulbs near Itahari, Nepal. 16 million colors, scheduled wake-up timers, and Google Assistant voice control without a hub.',
+  title: 'Smart Wi-Fi Bulbs in Nepal, Buy Near Itahari',
+  description: 'Shop 9W Smart RGB Wi-Fi bulbs near Itahari, Nepal. 16 million colors, scheduled wake-up timers, and Google Assistant voice control without a hub. Ask Himal.',
   alternates: {
     canonical: canonicalUrl('/smart-home/smart-bulbs')
   },
   openGraph: { images: [shareImage],
-    title: 'Smart Wi-Fi Bulbs Nepal',
+    title: 'Smart Wi-Fi Bulbs in Nepal, Buy Near Itahari',
     description: '9W smart RGB Wi-Fi bulbs in Itahari with no hub required and voice control.',
     url: canonicalUrl('/smart-home/smart-bulbs'),
     type: 'website'
