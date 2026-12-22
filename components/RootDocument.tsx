@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import Script from 'next/script';
 import localFont from 'next/font/local';
+import { Analytics } from '@vercel/analytics/next';
 import { SpeedInsights } from '@vercel/speed-insights/next';
 import '@/app/(site)/globals.css';
 import { Header } from '@/components/Header';
@@ -99,6 +100,7 @@ export function RootDocument({
         `}</Script>
       </head>
       <body className="flex min-h-screen flex-col bg-canvas text-ink antialiased pb-24 sm:pb-0">
+        <Analytics />
         <SpeedInsights />
         <Script id="microsoft-clarity" strategy="afterInteractive">{`
           (function(c,l,a,r,i,t,y){
