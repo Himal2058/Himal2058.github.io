@@ -49,7 +49,7 @@ export const siteMetadata: Metadata = {
   },
   openGraph: {
     type: 'website',
-    locale: 'en_US',
+    locale: 'en_NP',
     url: canonicalUrl('/'),
     siteName: siteConfig.name,
     title: `${siteConfig.name} | Trusted Mobile Repair in Itahari`,
@@ -61,6 +61,12 @@ export const siteMetadata: Metadata = {
     title: `${siteConfig.name} | Trusted Mobile Repair in Itahari`,
     description: 'Screen, battery and charging repairs plus genuine electronics products for Itahari, Morang, Sunsari and eastern Nepal.',
     images: [shareImage.url]
+  },
+  other: {
+    'geo.region': 'NP-P1',
+    'geo.placename': 'Sundarharaincha, Itahari, Morang, Nepal',
+    'geo.position': `${siteConfig.geo.latitude};${siteConfig.geo.longitude}`,
+    ICBM: `${siteConfig.geo.latitude}, ${siteConfig.geo.longitude}`
   },
   robots: {
     index: true,

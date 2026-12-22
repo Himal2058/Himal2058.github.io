@@ -84,7 +84,7 @@ export function pageMetadata(pathname: string, title: string, description: strin
 export function socialMetadata(pathname: string, title: string, description: string) {
   const url = canonicalUrl(pathname);
   return {
-    openGraph: { type: 'website' as const, url, siteName: siteConfig.name, title, description, images: [shareImage] },
+    openGraph: { type: 'website' as const, locale: 'en_NP', url, siteName: siteConfig.name, title, description, images: [shareImage] },
     twitter: { card: 'summary_large_image' as const, title, description, images: [shareImage.url] }
   };
 }
@@ -109,6 +109,7 @@ export function canonicalMetadata(pathname: string, customUrl?: string) {
       canonical
     },
     openGraph: {
+      locale: 'en_NP',
       url: canonical,
       title: socialTitle,
       description: socialDescription,

@@ -27,7 +27,7 @@ export const metadata = {
   ...socialMetadata('/mobile-repair', 'Mobile Phone Repair Itahari: Screen, Battery, Same Day', 'Cracked screen, weak battery or charging fault? Message the model on WhatsApp for a price first. Most screen and battery jobs take 45–90 minutes near Itahari.'),
   alternates: {
     canonical: canonicalUrl('/mobile-repair'),
-    languages: { en: canonicalUrl('/mobile-repair'), ne: canonicalUrl('/ne/mobile-repair'), 'x-default': canonicalUrl('/mobile-repair') }
+    languages: { 'en-NP': canonicalUrl('/mobile-repair'), 'ne-NP': canonicalUrl('/ne/mobile-repair'), 'x-default': canonicalUrl('/mobile-repair') }
   }
 };
 

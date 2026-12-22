@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   description: "इटहरी, विराटनगर र धरानका लागि टिभी, ल्यापटप, स्पिकर, कन्सोल, पावर बैंक र गिजर मर्मत। फोटो पठाउनुहोस्, मर्मत सार्थक छ कि छैन इमानदारीसँग बताउँछौं।",
   alternates: {
     canonical: canonicalUrl(path),
-    languages: { ne: canonicalUrl(path), en: canonicalUrl('/electronics-repair'), 'x-default': canonicalUrl('/electronics-repair') }
+    languages: { 'ne-NP': canonicalUrl(path), 'en-NP': canonicalUrl('/electronics-repair'), 'x-default': canonicalUrl('/electronics-repair') }
   },
   openGraph: { images: [shareImage], url: canonicalUrl(path), title: "इटहरी नजिक इलेक्ट्रोनिक्स मर्मत | टिभी, ल्यापटप", description: "इटहरी, विराटनगर र धरानका लागि टिभी, ल्यापटप, स्पिकर, कन्सोल, पावर बैंक र गिजर मर्मत। फोटो पठाउनुहोस्, मर्मत सार्थक छ कि छैन इमानदारीसँग बताउँछौं।", locale: 'ne_NP', type: 'website', siteName: 'Himal Electronics' }
 };

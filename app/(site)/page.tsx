@@ -43,7 +43,7 @@ export const metadata = {
   ...canonicalMetadata('/'),
   alternates: {
     canonical: canonicalUrl('/'),
-    languages: { en: canonicalUrl('/'), ne: canonicalUrl('/ne'), 'x-default': canonicalUrl('/') }
+    languages: { 'en-NP': canonicalUrl('/'), 'ne-NP': canonicalUrl('/ne'), 'x-default': canonicalUrl('/') }
   },
 };
 

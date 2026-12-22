@@ -17,7 +17,7 @@ export const metadata = {
   ...canonicalMetadata('/electronics-repair'),
   alternates: {
     canonical: canonicalUrl('/electronics-repair'),
-    languages: { en: canonicalUrl('/electronics-repair'), ne: canonicalUrl('/ne/electronics-repair'), 'x-default': canonicalUrl('/electronics-repair') }
+    languages: { 'en-NP': canonicalUrl('/electronics-repair'), 'ne-NP': canonicalUrl('/ne/electronics-repair'), 'x-default': canonicalUrl('/electronics-repair') }
   },
 };
 

@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   description: "इटहरी, विराटनगर, धरान र पूर्वी नेपालका लागि मोबाइल, ल्यापटप, टिभी, स्पिकर र पावर बैंक मर्मत। WhatsApp मा मोडल पठाउनुहोस्, मूल्य अघि नै थाहा पाउनुहोस्।",
   alternates: {
     canonical: canonicalUrl(path),
-    languages: { ne: canonicalUrl(path), en: canonicalUrl('/'), 'x-default': canonicalUrl('/') }
+    languages: { 'ne-NP': canonicalUrl(path), 'en-NP': canonicalUrl('/'), 'x-default': canonicalUrl('/') }
   },
   openGraph: { images: [shareImage], url: canonicalUrl(path), title: "हिमाल इलेक्ट्रोनिक्स | इटहरी नजिक मोबाइल मर्मत", description: "इटहरी, विराटनगर, धरान र पूर्वी नेपालका लागि मोबाइल, ल्यापटप, टिभी, स्पिकर र पावर बैंक मर्मत। WhatsApp मा मोडल पठाउनुहोस्, मूल्य अघि नै थाहा पाउनुहोस्।", locale: 'ne_NP', type: 'website', siteName: 'Himal Electronics' }
 };

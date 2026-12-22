@@ -47,6 +47,7 @@ export function getOrganizationSchema() {
     "email": siteConfig.email,
     "priceRange": "रू 300 - रू 24000",
     "areaServed": [
+      { "@type": "Country", "name": "Nepal" },
       { "@type": "City", "name": "Itahari" },
       { "@type": "City", "name": "Sundarharaincha" },
       { "@type": "City", "name": "Sundar Dulari" },
@@ -77,6 +78,7 @@ export function getOrganizationSchema() {
       "url": `https://wa.me/${siteConfig.whatsappRaw}`,
       "availableLanguage": ["en", "ne"],
       "areaServed": [
+        { "@type": "Country", "name": "Nepal" },
         { "@type": "City", "name": "Itahari" },
         { "@type": "City", "name": "Dharan" },
         { "@type": "City", "name": "Biratnagar" }
@@ -189,6 +191,7 @@ export function getServiceSchema(service: {
     "url": `${siteConfig.siteUrl}${service.url}`,
     "provider": getBusinessReference(),
     "areaServed": [
+      { "@type": "Country", "name": "Nepal" },
       { "@type": "City", "name": "Itahari" },
       { "@type": "City", "name": "Sundarharaincha" },
       { "@type": "City", "name": "Dharan" },
