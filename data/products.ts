@@ -449,6 +449,326 @@ export const products: Product[] = [
     description: "65W, 20,000mAh power bank that powers laptops, phones and tablets, with a digital screen showing real-time status.",
     seoTitle: "65W Laptop Power Bank Price in Nepal (Itahari)",
     seoDescription: "Buy 65W laptop and smartphone power banks in Itahari. Recharges laptops on the go with 1-year warranty."
+  },
+  {
+    id: "power-4",
+    name: "MY POWER M12 10,000mAh 22.5W Fast Charging Power Bank",
+    slug: "my-power-m12-10000mah-22-5w-power-bank",
+    brand: "MY POWER",
+    category: "power-banks",
+    subcategory: "slim-portable",
+    price: 3500,
+    inStock: true,
+    warranty: "6 Months Replacement Warranty",
+    image: "/images/my-power-m12-10000mah.jpeg",
+    specs: {
+      "Model": "M12",
+      "Battery Capacity": "10,000mAh",
+      "Fast Charging": "22.5W fully compatible fast charging",
+      "Display": "LED digital battery percentage display",
+      "Body": "Textured matte black finish"
+    },
+    highlights: [
+      "22.5W fast charging",
+      "LED digital percentage display",
+      "Pocket-friendly 10,000mAh size",
+      "Flight-safe capacity"
+    ],
+    compatibility: "Works with Android phones, iPhones, earbuds and other USB-charged gadgets",
+    description: "MY POWER M12 is a 10,000mAh power bank with 22.5W fast charging and a digital LED display that shows the exact battery percentage.",
+    seoTitle: "MY POWER M12 10000mAh Power Bank Price in Nepal",
+    seoDescription: "Buy MY POWER M12 10,000mAh 22.5W fast charging power bank in Itahari, Nepal with LED display and replacement warranty."
+  },
+  {
+    id: "power-5",
+    name: "MY POWER M259fc 20,000mAh 22.5W Fast Charging Power Bank",
+    slug: "my-power-m259fc-20000mah-22-5w-power-bank",
+    brand: "MY POWER",
+    category: "power-banks",
+    subcategory: "high-capacity",
+    price: 4800,
+    inStock: true,
+    warranty: "6 Months Replacement Warranty",
+    image: "/images/my-power-m259fc-20000mah.jpeg",
+    specs: {
+      "Model": "M259fc",
+      "Battery Capacity": "20,000mAh",
+      "Fast Charging": "22.5W fast charging",
+      "Display": "LED digital battery percentage display",
+      "Body": "Black finish with glossy display panel"
+    },
+    highlights: [
+      "22.5W fast charging",
+      "20,000mAh for several phone charges",
+      "Digital percentage display",
+      "Suitable for Xiaomi and other Android phones"
+    ],
+    compatibility: "Works with Xiaomi/Redmi, Samsung, Realme, iPhones and earbuds",
+    description: "MY POWER M259fc is a 20,000mAh fast charging power bank with 22.5W output and a digital display, built for travel and load-shedding.",
+    seoTitle: "MY POWER M259fc 20000mAh Power Bank Price in Nepal",
+    seoDescription: "Buy MY POWER M259fc 20,000mAh 22.5W fast charging power bank in Itahari, Nepal with digital display and replacement warranty."
+  },
+  {
+    id: "power-6",
+    name: "MY POWER M512 50,000mAh 22.5W High Capacity Power Bank",
+    slug: "my-power-m512-50000mah-22-5w-power-bank",
+    brand: "MY POWER",
+    category: "power-banks",
+    subcategory: "extra-capacity",
+    price: 6000,
+    inStock: true,
+    warranty: "6 Months Replacement Warranty",
+    image: "/images/my-power-m512-50000mah.jpeg",
+    specs: {
+      "Model": "M512",
+      "Battery Capacity": "50,000mAh",
+      "Fast Charging": "22.5W fully compatible fast charging",
+      "Display": "LED digital battery percentage display",
+      "Extras": "Built-in carry strap, multiple output ports"
+    },
+    highlights: [
+      "50,000mAh for several days off-grid",
+      "22.5W fast charging",
+      "Carry strap for easy handling",
+      "Digital percentage display"
+    ],
+    compatibility: "Works with phones, tablets, earbuds and other USB-charged devices",
+    description: "MY POWER M512 is a 50,000mAh high capacity power bank with 22.5W fast charging, a digital display and a carry strap. Best for camping, travel and long power cuts.",
+    seoTitle: "MY POWER M512 50000mAh Power Bank Price in Nepal",
+    seoDescription: "Buy MY POWER M512 50,000mAh high capacity 22.5W power bank in Itahari, Nepal. Digital display, carry strap and replacement warranty."
+  },
+  {
+    id: "power-7",
+    name: "10,000mAh Power Bank with 4 Built-In Cables (Lightning, Type-C, Micro-USB)",
+    slug: "10000mah-power-bank-built-in-cables",
+    brand: "JIUMESS",
+    category: "power-banks",
+    subcategory: "built-in-cables",
+    price: 4200,
+    inStock: true,
+    warranty: "6 Months Replacement Warranty",
+    image: "/images/10000mah-built-in-cables-power-bank.jpeg",
+    specs: {
+      "Battery Capacity": "10,000mAh",
+      "Built-In Cables": "Lightning, Type-C and USB-style connectors stored on the back",
+      "Display": "4-level LED indicator (25 / 50 / 75 / 100%)",
+      "Body": "Slim black body with cable slots"
+    },
+    highlights: [
+      "No separate cable needed",
+      "Built-in cables for iPhone and Android",
+      "Percentage LED indicator",
+      "Slim pocket-friendly size"
+    ],
+    compatibility: "Works with iPhones (Lightning) and Android phones (Type-C / Micro-USB)",
+    description: "10,000mAh power bank with multiple built-in charging cables, so you can charge iPhone and Android without carrying a cable.",
+    seoTitle: "10000mAh Power Bank with Built-In Cables in Nepal",
+    seoDescription: "Buy a 10,000mAh power bank with built-in Lightning and Type-C cables in Itahari, Nepal. No loose cables needed."
+  },
+  {
+    id: "power-8",
+    name: "Hoco Mini 10,000mAh Power Bank with Built-In Cable",
+    slug: "hoco-mini-10000mah-power-bank",
+    brand: "Hoco",
+    category: "power-banks",
+    subcategory: "slim-portable",
+    price: 3800,
+    inStock: true,
+    warranty: "6 Months Replacement Warranty",
+    image: "/images/hoco-mini-10000mah-power-bank.jpeg",
+    specs: {
+      "Battery Capacity": "10,000mAh",
+      "Built-In Cables": "Lightning and Type-C cables with carry loop",
+      "Ports": "1x Type-C + 1x USB-A",
+      "Colours": "Black and Purple",
+      "Body": "Compact square design"
+    },
+    highlights: [
+      "Compact mini size",
+      "Built-in Lightning and Type-C cables",
+      "Type-C and USB-A ports",
+      "Available in black and purple"
+    ],
+    compatibility: "Works with iPhones and Android phones",
+    description: "Hoco mini 10,000mAh power bank with built-in Lightning and Type-C cables and a carry loop. Small enough for a pocket.",
+    seoTitle: "Hoco Mini 10000mAh Power Bank Price in Nepal",
+    seoDescription: "Buy Hoco mini 10,000mAh power bank with built-in cables in Itahari, Nepal. Compact, Type-C and USB-A ports."
+  },
+  {
+    id: "power-9",
+    name: "UGREEN Magnetic Wireless Power Bank with USB-C",
+    slug: "ugreen-magnetic-wireless-power-bank",
+    brand: "UGREEN",
+    category: "power-banks",
+    subcategory: "magnetic-wireless",
+    price: 5500,
+    inStock: true,
+    warranty: "6 Months Replacement Warranty",
+    image: "/images/ugreen-magnetic-wireless-power-bank.png",
+    specs: {
+      "Type": "Magnetic wireless (MagSafe-style) power bank",
+      "Wireless Charging": "Magnetic ring on the back for wireless charging",
+      "Wired Port": "1x USB-C",
+      "Indicator": "LED battery indicator dots",
+      "Capacity": "Ask the shop to confirm",
+      "Output Wattage": "Ask the shop to confirm"
+    },
+    highlights: [
+      "Snaps magnetically onto compatible phones",
+      "Wireless charging with no cable",
+      "USB-C port for wired charging",
+      "Slim, compact body"
+    ],
+    compatibility: "Designed for MagSafe-compatible iPhones and other phones with magnetic wireless charging",
+    description: "UGREEN magnetic wireless power bank that attaches to the back of a compatible phone and charges without a cable, with a USB-C port as well.",
+    seoTitle: "UGREEN Magnetic Wireless Power Bank Price in Nepal",
+    seoDescription: "Buy UGREEN magnetic wireless power bank with USB-C in Itahari, Nepal. MagSafe-style, compact and replacement warranty."
+  },
+  {
+    id: "power-10",
+    name: "3-Port Power Bank (USB-C + 2x USB-A, up to 15W)",
+    slug: "3-port-15w-power-bank",
+    brand: "Himal Selection",
+    category: "power-banks",
+    subcategory: "multi-port",
+    price: 3600,
+    inStock: true,
+    warranty: "6 Months Replacement Warranty",
+    image: "/images/3-port-15w-power-bank.png",
+    specs: {
+      "Ports": "1x USB-C + 2x USB-A",
+      "Total Output": "Up to 15W across 3 ports",
+      "Body": "Matte black with side power button",
+      "Capacity": "Ask the shop to confirm"
+    },
+    highlights: [
+      "Charge up to three devices at once",
+      "USB-C and dual USB-A ports",
+      "Up to 15W total charging",
+      "Simple matte black design"
+    ],
+    compatibility: "Works with phones, earbuds, watches and other USB-charged devices",
+    description: "Black power bank with USB-C and two USB-A ports that charges up to three devices at once, with up to 15W total output.",
+    seoTitle: "3-Port 15W Power Bank Price in Nepal",
+    seoDescription: "Buy a 3-port USB-C and dual USB-A power bank in Itahari, Nepal. Charge three devices at once with replacement warranty."
+  },
+  {
+    id: "power-11",
+    name: "Anker Dual USB-A Portable Power Bank",
+    slug: "anker-dual-usb-power-bank",
+    brand: "Anker",
+    category: "power-banks",
+    subcategory: "multi-port",
+    price: 4500,
+    inStock: true,
+    warranty: "6 Months Replacement Warranty",
+    image: "/images/anker-dual-usb-power-bank.png",
+    specs: {
+      "Ports": "2x USB-A output",
+      "Input": "Micro-USB",
+      "Indicator": "4 LED battery indicator dots",
+      "Body": "Compact matte black",
+      "Capacity": "Ask the shop to confirm",
+      "Output Wattage": "Ask the shop to confirm"
+    },
+    highlights: [
+      "Two USB-A ports for two devices at once",
+      "4-dot LED battery indicator",
+      "Compact pocket-friendly body",
+      "Micro-USB recharging"
+    ],
+    compatibility: "Works with phones, earbuds and other USB-A charged devices",
+    description: "Compact black Anker power bank with two USB-A output ports, a micro-USB input and a 4-dot LED battery indicator.",
+    seoTitle: "Anker Dual USB Power Bank Price in Nepal",
+    seoDescription: "Buy Anker dual USB power bank in Itahari, Nepal. Compact, two USB-A ports, LED indicator and replacement warranty."
+  },
+  {
+    id: "power-12",
+    name: "Aukey Power Bank with Built-In USB-C Cable and Digital Display",
+    slug: "aukey-built-in-usbc-cable-power-bank",
+    brand: "Aukey",
+    category: "power-banks",
+    subcategory: "built-in-cables",
+    price: 5200,
+    inStock: true,
+    warranty: "6 Months Replacement Warranty",
+    image: "/images/aukey-built-in-usbc-cable-power-bank.png",
+    specs: {
+      "Built-In Cable": "Attached USB-C cable",
+      "Display": "Small digital display",
+      "Colours": "Black and White",
+      "Capacity": "Appears to be 20,000mAh - Ask the shop to confirm",
+      "Output Wattage": "Ask the shop to confirm",
+      "Ports": "Multiple ports - Ask the shop to confirm"
+    },
+    highlights: [
+      "Built-in USB-C cable, nothing extra to carry",
+      "Digital display shows battery status",
+      "Available in black and white",
+      "Compact rounded design"
+    ],
+    compatibility: "Works with USB-C phones, tablets and other USB-charged devices",
+    description: "Aukey power bank with an attached USB-C cable and a digital display, available in black and white.",
+    seoTitle: "Aukey Power Bank with Built-In USB-C Cable Price in Nepal",
+    seoDescription: "Buy Aukey power bank with built-in USB-C cable and digital display in Itahari, Nepal with replacement warranty."
+  },
+  {
+    id: "power-13",
+    name: "Silicon Power QS58 20,000mAh Power Bank",
+    slug: "silicon-power-qs58-20000mah-power-bank",
+    brand: "Silicon Power",
+    category: "power-banks",
+    subcategory: "high-capacity",
+    price: 5000,
+    inStock: true,
+    warranty: "6 Months Replacement Warranty",
+    image: "/images/silicon-power-qs58-20000mah-power-bank.png",
+    specs: {
+      "Model": "QS58",
+      "Battery Capacity": "20,000mAh",
+      "Colours": "White and Black",
+      "Output Wattage": "Ask the shop to confirm",
+      "Ports": "Ask the shop to confirm"
+    },
+    highlights: [
+      "20,000mAh capacity",
+      "Model QS58 with fast-charging focus",
+      "Available in white and black",
+      "Slim rectangular body"
+    ],
+    compatibility: "Works with phones, tablets and USB-charged devices",
+    description: "Silicon Power QS58 is a 20,000mAh power bank in white and black, built for more power and less waiting.",
+    seoTitle: "Silicon Power QS58 20000mAh Power Bank Price in Nepal",
+    seoDescription: "Buy Silicon Power QS58 20,000mAh power bank in Itahari, Nepal with replacement warranty."
+  },
+  {
+    id: "power-14",
+    name: "Goboult Compact Power Bank with LED Display and Built-In Braided Cable",
+    slug: "goboult-compact-power-bank",
+    brand: "Goboult",
+    category: "power-banks",
+    subcategory: "built-in-cables",
+    price: 4000,
+    inStock: true,
+    warranty: "6 Months Replacement Warranty",
+    image: "/images/goboult-compact-power-bank.png",
+    specs: {
+      "Display": "LED battery percentage display",
+      "Built-In Cable": "Orange braided cable with carry loop",
+      "Body": "Compact black body",
+      "Capacity": "Ask the shop to confirm",
+      "Output Wattage": "Ask the shop to confirm"
+    },
+    highlights: [
+      "Built-in braided cable with carry loop",
+      "LED percentage display",
+      "Compact, fits in the palm",
+      "Nothing extra to carry"
+    ],
+    compatibility: "Works with phones and other USB-charged devices",
+    description: "Compact black Goboult power bank with an LED percentage display and a built-in orange braided cable with a carry loop.",
+    seoTitle: "Goboult Compact Power Bank Price in Nepal",
+    seoDescription: "Buy Goboult compact power bank with built-in braided cable and LED display in Itahari, Nepal with replacement warranty."
   }
 ];
 

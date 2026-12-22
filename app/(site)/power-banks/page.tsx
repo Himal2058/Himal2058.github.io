@@ -7,9 +7,9 @@ import { RelatedGuides } from '@/components/RelatedGuides';
 import { guidesForPath } from '@/data/relatedGuides';
 
 export const metadata: Metadata = {
-  title: 'Power Bank Price in Nepal | 10,000mAh & 20,000mAh',
-  description: 'Buy power banks near Itahari, Nepal. 10,000mAh and 20,000mAh fast charging power banks with 1-year warranty. Flight-safe capacity.',
-  ...pageMetadata('/power-banks', 'Power Bank Price in Nepal | 10,000mAh & 20,000mAh', 'Buy power banks near Itahari, Nepal. 10,000mAh and 20,000mAh fast charging power banks with 1-year warranty. Flight-safe capacity.'),
+  title: 'Power Bank Price in Nepal | 10,000 to 50,000mAh',
+  description: 'Buy power banks near Itahari, Nepal. MY POWER, Hoco and built-in cable power banks from 10,000mAh to 50,000mAh with fast charging and replacement warranty.',
+  ...pageMetadata('/power-banks', 'Power Bank Price in Nepal | 10,000 to 50,000mAh', 'Buy power banks near Itahari, Nepal. MY POWER, Hoco and built-in cable power banks from 10,000mAh to 50,000mAh with fast charging and replacement warranty.'),
 };
 
 export default function PowerBanksPage() {

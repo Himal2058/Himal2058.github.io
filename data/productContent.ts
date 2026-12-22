@@ -305,6 +305,193 @@ export const productContent: Record<string, ProductContent> = {
       }
     ],
     updatedDate: '2026-12-04'
+  },
+  'my-power-m12-10000mah-22-5w-power-bank': {
+    intro: [
+      'The MY POWER M12 is a 10,000mAh power bank for daily carry. It is rated for 22.5W fast charging and has a digital LED display that shows the exact remaining percentage, so you know when to recharge it.',
+      'Expect roughly two charges for a typical phone, less for larger phones. The wattage printed on the pack is the maximum; actual speed depends on your phone and cable.'
+    ],
+    faqs: [
+      {
+        question: 'Does the M12 support fast charging?',
+        answer: 'Yes, it is rated for 22.5W fast charging. Your phone must support a compatible fast charging protocol to reach that speed.'
+      },
+      {
+        question: 'Is it allowed on flights?',
+        answer: 'At 10,000mAh (about 37Wh) it is well under the common 100Wh cabin limit. Confirm your airline rules before flying.'
+      }
+    ],
+    updatedDate: '2026-12-22'
+  },
+  'my-power-m259fc-20000mah-22-5w-power-bank': {
+    intro: [
+      'The MY POWER M259fc packs 20,000mAh into a black body with a digital percentage display. It is rated for 22.5W fast charging, which suits most Android phones and many iPhones.',
+      'It can recharge a typical phone three to four times, which covers travel, load-shedding or a few days of light use.'
+    ],
+    faqs: [
+      {
+        question: 'How many charges will I get?',
+        answer: 'A typical 5,000mAh phone gets around three to four charges after conversion losses.'
+      },
+      {
+        question: 'Is 20,000mAh allowed on flights?',
+        answer: '20,000mAh is about 74Wh, under the common 100Wh cabin limit. Always confirm with your airline.'
+      }
+    ],
+    updatedDate: '2026-12-22'
+  },
+  'my-power-m512-50000mah-22-5w-power-bank': {
+    intro: [
+      'The MY POWER M512 is a 50,000mAh power bank for camping, long trips and extended power cuts. It supports 22.5W fast charging, has a digital percentage display and a carry strap.',
+      'At this capacity it is heavy and bulky, so it is better suited to bags and vehicles than pockets.'
+    ],
+    faqs: [
+      {
+        question: 'Can I take a 50,000mAh power bank on a plane?',
+        answer: 'No. At roughly 185Wh it is above the usual 100Wh cabin limit and most airlines do not allow it. Use it for road and home use.'
+      },
+      {
+        question: 'Can it charge several devices?',
+        answer: 'Yes, it has multiple output ports so several devices can charge together.'
+      }
+    ],
+    updatedDate: '2026-12-22'
+  },
+  '10000mah-power-bank-built-in-cables': {
+    intro: [
+      'This 10,000mAh power bank has charging cables stored in slots on the back, so you do not need to carry a separate cable. Connectors include Lightning for iPhone and Type-C for Android.',
+      'Output is up to 15W, and a four-step LED indicator (25, 50, 75, 100%) shows the remaining battery.'
+    ],
+    faqs: [
+      {
+        question: 'Do I need my own cable?',
+        answer: 'No, the cables are built in. A Type-C and a USB-A port are also available for other devices.'
+      },
+      {
+        question: 'How many charges will I get?',
+        answer: 'Around two charges for a typical phone.'
+      }
+    ],
+    updatedDate: '2026-12-22'
+  },
+  'hoco-mini-10000mah-power-bank': {
+    intro: [
+      'The Hoco mini power bank is a compact 10,000mAh pack with built-in Lightning and Type-C cables and a carry loop, plus a Type-C port and a USB-A port for other cables.',
+      'Output is up to 20W over Type-C, enough to fast-charge most phones. It comes in black and purple.'
+    ],
+    faqs: [
+      {
+        question: 'Is it fast charging?',
+        answer: 'Yes, up to 20W through the Type-C port.'
+      },
+      {
+        question: 'Does it work with iPhone?',
+        answer: 'Yes, the built-in Lightning cable works with iPhones that use Lightning. Newer iPhones with USB-C can use the Type-C cable.'
+      }
+    ],
+    updatedDate: '2026-12-22'
+  },
+  'ugreen-magnetic-wireless-power-bank': {
+    intro: [
+      'The UGREEN magnetic power bank clips onto the back of a compatible phone and charges wirelessly at up to 15W, so there is no cable to carry. A 20W USB-C port is also available for wired charging and for recharging the pack.',
+      'LED dots show the remaining battery. Magnetic wireless charging is slower than a cable, so use USB-C when you need speed.'
+    ],
+    faqs: [
+      {
+        question: 'What is the capacity?',
+        answer: '10,000mAh.'
+      },
+      {
+        question: 'Which phones work?',
+        answer: 'It suits iPhones with MagSafe-style magnets and other phones with magnetic wireless charging. A phone case without magnets may need a magnetic ring.'
+      }
+    ],
+    updatedDate: '2026-12-22'
+  },
+  '3-port-15w-power-bank': {
+    intro: [
+      'This black 5,000mAh power bank has one USB-C and two USB-A ports, so it can charge up to three devices together. Total output is up to 15W across the ports.',
+      'It is a good fit for sharing power between a phone, earbuds and a watch. The 15W is shared, so each device charges slower when all three are connected.'
+    ],
+    faqs: [
+      {
+        question: 'How many charges will I get?',
+        answer: 'Around one charge for a typical phone, which suits a day out.'
+      },
+      {
+        question: 'Is it fast charging?',
+        answer: 'Up to 15W total across all ports, which is standard charging rather than fast charging.'
+      }
+    ],
+    updatedDate: '2026-12-22'
+  },
+  'anker-dual-usb-power-bank': {
+    intro: [
+      'This compact Anker 10,000mAh power bank has two USB-A output ports, so two devices can charge together, and a micro-USB port for recharging. Four blue LED dots show the remaining battery.',
+      'It gives roughly two phone charges and is a simple, no-fuss bank for phones and earbuds.'
+    ],
+    faqs: [
+      {
+        question: 'What is the capacity?',
+        answer: '10,000mAh.'
+      },
+      {
+        question: 'How do I recharge it?',
+        answer: 'Through the micro-USB input using a standard micro-USB cable and a phone charger.'
+      }
+    ],
+    updatedDate: '2026-12-22'
+  },
+  'aukey-built-in-usbc-cable-power-bank': {
+    intro: [
+      'This Aukey 20,000mAh power bank has a USB-C cable attached to the body, so you can charge a phone without carrying a cable. A digital display shows battery status.',
+      'Output is up to 30W Power Delivery, enough to fast-charge phones and tablets. It comes in black and white.'
+    ],
+    faqs: [
+      {
+        question: 'How many charges will I get?',
+        answer: 'About three to four charges for a typical phone.'
+      },
+      {
+        question: 'Can it charge a laptop?',
+        answer: 'No. 30W suits phones and tablets; choose the 65W model for laptops.'
+      }
+    ],
+    updatedDate: '2026-12-22'
+  },
+  'silicon-power-qs58-20000mah-power-bank': {
+    intro: [
+      'The Silicon Power QS58 is a 20,000mAh power bank in white or black with 20W Power Delivery. It can recharge a typical phone three to four times.',
+      'It has a USB-C port and two USB-A ports for charging several devices.'
+    ],
+    faqs: [
+      {
+        question: 'Is it allowed on flights?',
+        answer: '20,000mAh is about 74Wh, under the common 100Wh cabin limit. Confirm with your airline.'
+      },
+      {
+        question: 'Which colour is in stock?',
+        answer: 'Ask the shop, as stock varies between white and black.'
+      }
+    ],
+    updatedDate: '2026-12-22'
+  },
+  'goboult-compact-power-bank': {
+    intro: [
+      'This compact Goboult 10,000mAh power bank has an LED display showing the exact battery percentage and a braided cable built into the body, with a loop for carrying.',
+      'Output is up to 20W, enough to fast-charge most phones, and it gives about two charges.'
+    ],
+    faqs: [
+      {
+        question: 'What is the capacity?',
+        answer: '10,000mAh.'
+      },
+      {
+        question: 'Is the cable replaceable?',
+        answer: 'The cable is built in. A Type-C and a USB-A port are also available for other cables.'
+      }
+    ],
+    updatedDate: '2026-12-22'
   }
 };
 

@@ -34,6 +34,38 @@ const capacities = [
     outcome: 'About 3–4 phone charges. Ideal for road trips and weekend travel.'
   },
   {
+    id: 'built-in-cables',
+    label: 'Built-in cables',
+    icon: BatteryCharging,
+    title: 'Power banks with built-in cables',
+    detail: 'Lightning and Type-C cables are stored in the body, so there is nothing extra to carry.',
+    outcome: 'Convenient for travel and for mixed iPhone and Android households.'
+  },
+  {
+    id: 'extra-capacity',
+    label: '50,000mAh',
+    icon: Zap,
+    title: '50,000mAh extra capacity',
+    detail: 'Large and heavy, with a carry strap. Not allowed in airline cabin luggage.',
+    outcome: 'Several days off-grid. Ideal for camping, load-shedding and road trips.'
+  },
+  {
+    id: 'magnetic-wireless',
+    label: 'Magnetic wireless',
+    icon: Zap,
+    title: 'Magnetic wireless power banks',
+    detail: 'Snap onto the back of a MagSafe-style phone and charge with no cable.',
+    outcome: 'Handy for iPhone users who want a slim top-up on the go.'
+  },
+  {
+    id: 'multi-port',
+    label: 'Multi-port',
+    icon: BatteryCharging,
+    title: 'Multi-port power banks',
+    detail: 'Two or three output ports for charging several devices at once.',
+    outcome: 'Good for sharing power between a phone, earbuds and a watch.'
+  },
+  {
     id: 'laptop-charging',
     label: '65W laptop PD',
     icon: Laptop,
@@ -89,8 +121,7 @@ export default function PowerBanksClient() {
           <div>
             <h1 className="display-1">Power banks in Itahari</h1>
             <p className="lede mt-3 max-w-2xl">
-              Pocket 10,000mAh packs, 20,000mAh fast chargers and 65W banks that will run a laptop. All
-              under 100Wh, so they are allowed in hand luggage.
+              MY POWER, Hoco and built-in cable power banks from 10,000mAh to 50,000mAh, plus 65W banks that will run a laptop. Everything except the 50,000mAh model is under 100Wh and allowed in hand luggage.
             </p>
           </div>
           <div className="relative aspect-square max-h-80 overflow-hidden rounded-2xl border border-line bg-white shadow-[var(--shadow-soft)]">
