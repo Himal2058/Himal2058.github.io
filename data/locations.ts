@@ -293,6 +293,72 @@ export const serviceLocations: ServiceLocation[] = [
           "For screens, batteries and many faults, yes. We tell you up front if a repair costs more than the device is worth."
       }
     ]
+  },
+  {
+    id: "loc-kathmandu",
+    slug: "kathmandu",
+    name: "Kathmandu",
+    district: "Kathmandu",
+    isPrimary: false,
+    distanceFromHub: "Far west of our Sundarharaincha workshop",
+    travelTime: "Courier only, agreed on WhatsApp first",
+    heroTitle: "Phone and electronics repair by courier for Kathmandu",
+    seoTitle: "Phone Repair by Courier from Kathmandu | Himal",
+    seoDescription: "Kathmandu customers can send a phone or gadget to our Sundarharaincha workshop near Itahari. Get an estimate on WhatsApp first, then agree courier and price.",
+    description:
+      "We do not have a branch in Kathmandu. Our workshop is in Sundarharaincha-4, Morang, so repairs from Kathmandu are by courier only. Message the model and fault first, agree the estimate, then send the device once we confirm it can be assessed this way.",
+    localLandmarks: ["Kathmandu valley","Lalitpur and Bhaktapur","Kageshwori-Manohara and Madhyapur Thimi","Chandragiri and Kirtipur"],
+    servicesOffered: [
+      "Estimate by photo or short video before you send anything",
+      "Phone screen, battery and charging port repair by courier",
+      "Console, laptop and speaker faults assessed on request",
+      "Return courier arranged after the repair is tested"
+    ],
+    deliveryCoverage:
+      "Courier options, who pays transport and the return route are agreed on WhatsApp before you send. Product courier to other districts is confirmed before dispatch.",
+    localFaqs: [
+      {
+            "question": "Do you have a shop in Kathmandu?",
+            "answer": "No. Our only workshop is in Sundarharaincha-4, Morang, near Itahari. Kathmandu customers use WhatsApp for the estimate and send the device by courier if the repair suits it."
+      },
+      {
+            "question": "Is it worth sending a phone from Kathmandu to Itahari?",
+            "answer": "It depends on the repair. Compare our price range on the repair price page with a local quote, including courier both ways. We tell you honestly if it is not worth the trip."
+      }
+    ]
+  },
+  {
+    id: "loc-janakpur",
+    slug: "janakpur",
+    name: "Janakpur",
+    district: "Dhanusha",
+    isPrimary: false,
+    distanceFromHub: "West of Itahari along the east-west highway",
+    travelTime: "Courier only, agreed on WhatsApp first",
+    heroTitle: "Phone and electronics repair by courier for Janakpur",
+    seoTitle: "Phone Repair by Courier from Janakpur | Himal",
+    seoDescription: "Janakpur customers can send a phone or gadget to our Sundarharaincha workshop near Itahari. Estimate on WhatsApp first, then courier and price agreed in advance.",
+    description:
+      "We do not have a branch in Janakpur. Repairs from Janakpur and Dhanusha are by courier to our workshop in Sundarharaincha-4, Morang. Message the model and fault first, and we tell you whether a courier repair makes sense.",
+    localLandmarks: ["Janakpurdham","Janaki Mandir area","Dhanusha district bazaars","East-west highway"],
+    servicesOffered: [
+      "Estimate by photo or short video before you send anything",
+      "Phone screen, battery and charging port repair by courier",
+      "Power banks, speakers and other small gadgets assessed on request",
+      "Return courier arranged after the repair is tested"
+    ],
+    deliveryCoverage:
+      "Courier options, who pays transport and the return route are agreed on WhatsApp before you send. Product courier to other districts is confirmed before dispatch.",
+    localFaqs: [
+      {
+            "question": "Do you have a shop in Janakpur?",
+            "answer": "No. Our only workshop is in Sundarharaincha-4, Morang, near Itahari. Janakpur customers use WhatsApp for the estimate and send the device by courier if the repair suits it."
+      },
+      {
+            "question": "Can I send a phone from Janakpur without visiting?",
+            "answer": "Yes for most repairs, once the estimate and the courier arrangement are agreed. Do not send a device before contacting us. Water damage should be handled quickly, so tell us if the phone got wet."
+      }
+    ]
   }
 ];
 

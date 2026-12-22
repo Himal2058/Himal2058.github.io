@@ -23,7 +23,9 @@ const cityImages: Record<string, string> = {
   duhabi: '/images/tv-power-board-repair.webp',
   urlabari: '/images/laptop-motherboard-repair.webp',
   damak: '/images/cracked-phones-screen-repair-tools.webp',
-  birtamod: '/images/oscilloscope-motherboard-testing.webp'
+  birtamod: '/images/oscilloscope-motherboard-testing.webp',
+  kathmandu: '/images/phone-screen-replacing.webp',
+  janakpur: '/images/phone-lineup.jpg'
 };
 
 interface Props {
@@ -76,10 +78,11 @@ export default async function ServiceLocationDetailPage({ params }: Props) {
 
   // Questions every area page can answer truthfully from site-wide policy
   // (free first check, price agreed before work) plus this area's own data.
+  const courierOnly = location.travelTime.startsWith('Courier only');
   const areaFaqs = [
     ...location.localFaqs,
     {
-      question: `Can I get a repair price before I travel from ${location.name}?`,
+      question: courierOnly ? `Can I get a repair price before I send a device from ${location.name}?` : `Can I get a repair price before I travel from ${location.name}?`,
       answer: `Yes. Send the brand, model and fault on WhatsApp or call ${siteConfig.phone}. We confirm whether the part is in stock and give an estimate first. The first bench check is free and no paid work starts until you agree to the price. ${location.travelTime}.`
     },
     {
@@ -194,23 +197,47 @@ export default async function ServiceLocationDetailPage({ params }: Props) {
         </div>
       </section>
 
-      {/* Planning your visit */}
-      <section className="container-page pt-10">
-        <div className="rounded-card border border-line bg-surface p-5 sm:px-6">
-          <h2 className="heading-3">Planning your visit from {location.name}</h2>
-          <p className="mt-2 text-sm leading-6 text-muted">
-            Send the device brand, model and fault on WhatsApp before you travel. The shop confirms
-            whether the part is in stock and gives an estimated price range first. Most screen and
-            battery jobs are finished in 45 to 90 minutes if the part is available, so you can wait
-            or collect the same day.
-          </p>
-          <p className="mt-2 text-sm leading-6 text-muted">
-            Bring the charger and cable you normally use, the device passcode if a screen or battery
-            test is needed, and the VAT bill if you are claiming warranty. Do not share your passcode
-            unless the technician explains why it is needed for a specific test.
-          </p>
-        </div>
-      </section>
+      {/* Planning your visit or courier */}
+      {courierOnly ? (
+        <section className="container-page pt-10">
+          <div className="rounded-card border border-line bg-surface p-5 sm:px-6">
+            <h2 className="heading-3">Sending a device from {location.name}</h2>
+            <p className="mt-2 text-sm leading-6 text-muted">
+              Our only workshop is in {siteConfig.address.street}, {siteConfig.address.district}. We have no branch in {location.name}, so repairs from here are by courier, and only after we agree it on WhatsApp.
+            </p>
+            <ol className="mt-3 list-decimal space-y-1 pl-5 text-sm leading-6 text-muted">
+              <li>Message the brand, model, the fault and a photo or short video.</li>
+              <li>We reply with the likely cause and a price range, and say if courier repair suits your device.</li>
+              <li>Agree the price, who pays transport and the return route before sending anything.</li>
+              <li>Back up your data, remove the SIM and memory card, and pack the device with padding.</li>
+              <li>We confirm arrival, check it, and no paid work starts until you approve the price.</li>
+            </ol>
+            <p className="mt-3 text-sm leading-6 text-muted">
+              Read{' '}
+              <Link href="/blog/send-phone-for-repair-courier-biratnagar-dharan-damak" className="text-brand-700 hover:underline">how to send a phone for repair by courier</Link>
+              {' '}and our <Link href="/delivery-pickup" className="text-brand-700 hover:underline">delivery and pickup</Link> page. Compare costs on the{' '}
+              <Link href="/repair-price" className="text-brand-700 hover:underline">repair price page</Link>.
+            </p>
+          </div>
+        </section>
+      ) : (
+          <section className="container-page pt-10">
+          <div className="rounded-card border border-line bg-surface p-5 sm:px-6">
+            <h2 className="heading-3">Planning your visit from {location.name}</h2>
+            <p className="mt-2 text-sm leading-6 text-muted">
+              Send the device brand, model and fault on WhatsApp before you travel. The shop confirms
+              whether the part is in stock and gives an estimated price range first. Most screen and
+              battery jobs are finished in 45 to 90 minutes if the part is available, so you can wait
+              or collect the same day.
+            </p>
+            <p className="mt-2 text-sm leading-6 text-muted">
+              Bring the charger and cable you normally use, the device passcode if a screen or battery
+              test is needed, and the VAT bill if you are claiming warranty. Do not share your passcode
+              unless the technician explains why it is needed for a specific test.
+            </p>
+          </div>
+        </section>
+      )}
 
       {/* Quick paths */}
       <section className="container-page pt-10">

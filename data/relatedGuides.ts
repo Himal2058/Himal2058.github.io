@@ -4,6 +4,7 @@
  */
 const guideMap: Record<string, string[]> = {
   '/mobile-repair/screen-replacement': [
+    'phone-touch-not-working-ghost-touch-fix-nepal',
     'cracked-phone-display-keep-using-or-repair-nepal',
     'original-vs-aftermarket-phone-screen-nepal',
     'phone-screen-damage-repair-guide',
@@ -25,6 +26,7 @@ const guideMap: Record<string, string[]> = {
     'protect-data-before-phone-repair'
   ],
   '/mobile-repair/software-repair': [
+    'phone-hanging-slow-lagging-causes-fixes-nepal',
     'protect-data-before-phone-repair',
     'what-to-check-before-giving-phone-for-repair',
     'repair-vs-replace-smartphone-guide'
@@ -33,7 +35,8 @@ const guideMap: Record<string, string[]> = {
     'phone-camera-blurry-black-not-opening-fix-nepal',
     'iphone-warranty-check-nepal',
     'check-phone-warranty-mdms-authenticity-nepal',
-    'phone-screen-damage-repair-guide'
+    'phone-screen-damage-repair-guide',
+    'sim-not-detected-no-network-signal-phone-fix-nepal'
   ],
   '/mobile-repair/android-repair': [
     'phone-camera-blurry-black-not-opening-fix-nepal',
@@ -45,9 +48,11 @@ const guideMap: Record<string, string[]> = {
     'game-controller-stick-drift-repair-nepal',
     'xbox-wont-turn-on-fix-nepal',
     'ps4-ps5-no-display-hdmi-repair-nepal',
+    'ps4-ps5-overheating-loud-fan-shutting-off-fix-nepal',
     'electronic-device-repair-itahari-visit-guide'
   ],
   '/gadget-repair/playstation-repair': [
+    'ps4-ps5-overheating-loud-fan-shutting-off-fix-nepal',
     'ps4-ps5-no-display-hdmi-repair-nepal',
     'xbox-wont-turn-on-fix-nepal',
     'electronic-device-repair-itahari-visit-guide'
@@ -59,6 +64,7 @@ const guideMap: Record<string, string[]> = {
     'how-to-choose-earbuds-everyday-use'
   ],
   '/gadget-repair/power-bank-repair': [
+    'power-bank-price-nepal-10000-20000-50000mah-compared',
     'how-to-choose-power-bank-nepal',
     'important-safety-considerations-using-power-bank',
     'power-bank-capacity-mah-real-world-use'
@@ -76,6 +82,7 @@ const guideMap: Record<string, string[]> = {
     'electronic-device-repair-itahari-visit-guide'
   ],
   '/gadget-repair': [
+    'ps4-ps5-overheating-loud-fan-shutting-off-fix-nepal',
     'ps4-ps5-no-display-hdmi-repair-nepal',
     'xbox-wont-turn-on-fix-nepal',
     'bluetooth-speaker-not-charging-repair-nepal'
@@ -167,6 +174,7 @@ const guideMap: Record<string, string[]> = {
     'how-to-choose-earbuds-everyday-use'
   ],
   '/gadgets-accessories/chargers-cables': [
+    'power-bank-price-nepal-10000-20000-50000mah-compared',
     'wireless-charging-explained-is-it-worth-it-nepal',
     'usbc-cable-types-fast-charging-compatibility'
   ],
@@ -175,15 +183,18 @@ const guideMap: Record<string, string[]> = {
     'how-to-choose-bluetooth-speaker-nepal'
   ],
   '/power-banks': [
+    'power-bank-price-nepal-10000-20000-50000mah-compared',
     'wireless-charging-explained-is-it-worth-it-nepal',
     'how-to-choose-power-bank-nepal'
   ],
   '/products': [
+    'power-bank-price-nepal-10000-20000-50000mah-compared',
     'choose-smartphone-everyday-use-nepal',
     'how-to-choose-power-bank-nepal',
     'smart-home-guide-beginners-nepal'
   ],
   '/service-areas': [
+    'sim-not-detected-no-network-signal-phone-fix-nepal',
     'send-phone-for-repair-courier-biratnagar-dharan-damak',
     'choose-phone-repair-shop-itahari-biratnagar-dharan',
     'electronic-device-repair-itahari-visit-guide'
@@ -191,6 +202,7 @@ const guideMap: Record<string, string[]> = {
 };
 
 const locationGuides = [
+  'phone-hanging-slow-lagging-causes-fixes-nepal',
   'send-phone-for-repair-courier-biratnagar-dharan-damak',
   'choose-phone-repair-shop-itahari-biratnagar-dharan',
   'mobile-repair-cost-factors-nepal'

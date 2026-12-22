@@ -6,14 +6,16 @@ import { serviceLocations } from '@/data/locations';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { CtaBand } from '@/components/CtaBand';
 import { canonicalMetadata } from '@/lib/seo';
+import { englishAlternates } from '@/lib/nepali-metadata';
 import { RelatedGuides } from '@/components/RelatedGuides';
 import { guidesForPath } from '@/data/relatedGuides';
 
 export const metadata = {
   title: 'Phone Repair Near You: Itahari, Dharan, Biratnagar',
   description:
-    'Phone and electronics repair for Itahari, Dharan, Biratnagar, Inaruwa, Duhabi and more. Visit our Sundarharaincha workshop or ask about courier. See your town.',
+    'Phone and electronics repair for Itahari, Dharan, Biratnagar, Damak and more. Kathmandu and Janakpur by courier only. Visit our Sundarharaincha workshop. See your town.',
   ...canonicalMetadata('/service-areas'),
+  alternates: englishAlternates('/service-areas', '/ne/service-areas'),
 };
 
 export default function ServiceAreasPage() {

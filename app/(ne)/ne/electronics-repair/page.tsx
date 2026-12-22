@@ -65,6 +65,8 @@ export default function Page() {
         {
           "heading": "थप पढ्नुहोस्",
           "links": [
+            { "href": "/ne/playstation-xbox-repair", "label": "PlayStation र Xbox मर्मत" },
+            { "href": "/ne/power-banks", "label": "पावर बैंक" },
             {
               "href": "/gadget-repair",
               "label": "गजेट र कन्सोल मर्मत (English)"

@@ -112,6 +112,11 @@ export default function Page() {
               "href": "/ne/electronics-repair",
               "label": "इलेक्ट्रोनिक्स मर्मत"
             },
+            { "href": "/ne/repair-price", "label": "मर्मत मूल्य" },
+            { "href": "/ne/power-banks", "label": "पावर बैंक" },
+            { "href": "/ne/playstation-xbox-repair", "label": "PlayStation र Xbox मर्मत" },
+            { "href": "/ne/mdms-check", "label": "MDMS र वारेन्टी जाँच" },
+            { "href": "/ne/service-areas", "label": "सेवा क्षेत्र" },
             {
               "href": "/blog",
               "label": "मर्मत गाइडहरू (English)"

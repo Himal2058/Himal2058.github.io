@@ -586,7 +586,9 @@ export default async function Home() {
               ['Duhabi', 'duhabi'],
               ['Urlabari', 'urlabari'],
               ['Damak', 'damak'],
-              ['Birtamod', 'birtamod']
+              ['Birtamod', 'birtamod'],
+              ['Kathmandu (courier only)', 'kathmandu'],
+              ['Janakpur (courier only)', 'janakpur']
             ].map(([name, slug], index) => (
               <React.Fragment key={slug}>
                 {index > 0 && ', '}
@@ -595,6 +597,14 @@ export default async function Home() {
             ))}
             {' '}and the rest of eastern Nepal.{' '}
             <Link href="/blog" className="text-brand-700 hover:underline hover:underline-offset-2">Read all guides</Link>
+          </p>
+          <p className="mt-3 text-sm leading-6 text-muted">
+            Popular right now:{' '}
+            <Link href="/blog/power-bank-price-nepal-10000-20000-50000mah-compared" className="text-brand-700 hover:underline hover:underline-offset-2">power bank prices by capacity</Link>,{' '}
+            <Link href="/gadget-repair/playstation-repair" className="text-brand-700 hover:underline hover:underline-offset-2">PlayStation repair</Link>,{' '}
+            <Link href="/repair-price" className="text-brand-700 hover:underline hover:underline-offset-2">phone repair prices</Link>,{' '}
+            <Link href="/blog/check-phone-warranty-mdms-authenticity-nepal" className="text-brand-700 hover:underline hover:underline-offset-2">MDMS and warranty check</Link> and{' '}
+            <Link href="/ne/power-banks" hrefLang="ne" className="text-brand-700 hover:underline hover:underline-offset-2">पावर बैंक (नेपाली)</Link>.
           </p>
           <p className="mt-3 text-sm leading-6 text-muted">
             Student or maker project? We take on Arduino and ESP projects, CNC making, 3D printing, robotics, automation and smart home projects.{' '}

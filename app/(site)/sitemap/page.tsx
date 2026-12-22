@@ -125,6 +125,21 @@ export default function HtmlSitemapPage() {
             />
           </Section>
 
+          <Section title="नेपालीमा (Nepali pages)">
+            <LinkList
+              items={[
+                { href: '/ne', label: 'हिमाल इलेक्ट्रोनिक्स' },
+                { href: '/ne/mobile-repair', label: 'मोबाइल मर्मत' },
+                { href: '/ne/electronics-repair', label: 'इलेक्ट्रोनिक्स मर्मत' },
+                { href: '/ne/repair-price', label: 'मर्मत मूल्य' },
+                { href: '/ne/power-banks', label: 'पावर बैंक' },
+                { href: '/ne/playstation-xbox-repair', label: 'PlayStation र Xbox मर्मत' },
+                { href: '/ne/mdms-check', label: 'MDMS र वारेन्टी जाँच' },
+                { href: '/ne/service-areas', label: 'सेवा क्षेत्र' }
+              ]}
+            />
+          </Section>
+
           <Section title="Service areas">
             <LinkList
               items={[

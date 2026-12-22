@@ -6,6 +6,7 @@ import { projectGuidePosts } from './blogs-projects';
 import { buyingGuidePosts } from './blogs-buying-guides';
 import { searchDemandPosts } from './blogs-search-demand';
 import { laptopAccessoryPosts } from './blogs-laptop-accessories';
+import { trafficGuidePosts } from './blogs-traffic-guides';
 
 export interface BlogPost {
   id: string;
@@ -3558,7 +3559,8 @@ Send the appliance type, brand, model, symptom, your town and one clear photo of
   ...projectGuidePosts,
   ...buyingGuidePosts,
   ...searchDemandPosts,
-  ...laptopAccessoryPosts
+  ...laptopAccessoryPosts,
+  ...trafficGuidePosts
 ];
 export function getBlogBySlug(slug: string): BlogPost | undefined {
   return blogTopics.find(b => b.slug === slug);

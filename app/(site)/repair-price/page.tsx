@@ -7,13 +7,18 @@ import { FAQAccordion } from '@/components/FAQAccordion';
 import { RelatedRepairs } from '@/components/RelatedRepairs';
 import { CtaBand } from '@/components/CtaBand';
 import { JsonLd, getServiceSchema } from '@/components/JsonLd';
-import { canonicalMetadata } from '@/lib/seo';
+import { canonicalUrl, canonicalMetadata } from '@/lib/seo';
+import { RelatedGuides } from '@/components/RelatedGuides';
 
 export const metadata = {
   title: 'Phone Repair Price in Nepal: Screen & Battery Cost',
   description:
     'What does phone repair cost in Nepal? See what changes the price of screen, battery and charging-port repair, then get a WhatsApp quote. Free check first.',
   ...canonicalMetadata('/repair-price'),
+  alternates: {
+    canonical: canonicalUrl('/repair-price'),
+    languages: { 'en-NP': canonicalUrl('/repair-price'), 'ne-NP': canonicalUrl('/ne/repair-price'), 'x-default': canonicalUrl('/repair-price') }
+  },
 };
 
 const benchmarks = [
@@ -281,6 +286,23 @@ export default function RepairPricePage() {
       </section>
 
       <RelatedRepairs className="container-page pt-10" />
+
+      <div className="container-page">
+        <RelatedGuides
+          heading="Fault guides that help you estimate the repair"
+          slugs={[
+            'phone-screen-repair-cost-nepal',
+            'phone-battery-replacement-cost-nepal',
+            'phone-touch-not-working-ghost-touch-fix-nepal',
+            'phone-microphone-earpiece-not-working-calls-fix-nepal',
+            'phone-hanging-slow-lagging-causes-fixes-nepal',
+            'send-phone-for-repair-courier-biratnagar-dharan-damak'
+          ]}
+        />
+        <p className="mt-3 text-sm text-muted">
+          <Link href="/ne/repair-price" hrefLang="ne" className="text-brand-700 hover:underline hover:underline-offset-2">मोबाइल मर्मत मूल्य (नेपालीमा)</Link>
+        </p>
+      </div>
 
       {/* FAQs */}
       <section className="container-page pt-10">

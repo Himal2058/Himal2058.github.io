@@ -18,6 +18,7 @@ import { JsonLd, getServiceSchema } from '@/components/JsonLd';
 import { ScrollAutoplayVideo } from '@/components/ScrollAutoplayVideo';
 import { HeroVideo } from '@/components/HeroVideo';
 import { canonicalUrl, socialMetadata } from '@/lib/seo';
+import { RelatedGuides } from '@/components/RelatedGuides';
 import { RelatedRepairs } from '@/components/RelatedRepairs';
 
 export const metadata = {
@@ -273,6 +274,23 @@ export default function MobileRepairPage() {
           ))}
         </div>
       </section>
+
+      <div className="container-page">
+        <RelatedGuides
+          heading="More phone fault guides"
+          slugs={[
+            'phone-touch-not-working-ghost-touch-fix-nepal',
+            'phone-hanging-slow-lagging-causes-fixes-nepal',
+            'sim-not-detected-no-network-signal-phone-fix-nepal',
+            'phone-microphone-earpiece-not-working-calls-fix-nepal'
+          ]}
+        />
+        <p className="mt-3 text-sm text-muted">
+          See <Link href="/repair-price" className="text-brand-700 hover:underline hover:underline-offset-2">phone repair prices</Link>, or send a phone from
+          {' '}<Link href="/service-areas/kathmandu" className="text-brand-700 hover:underline hover:underline-offset-2">Kathmandu</Link>
+          {' '}or <Link href="/service-areas/janakpur" className="text-brand-700 hover:underline hover:underline-offset-2">Janakpur</Link> by courier.
+        </p>
+      </div>
 
       {/* FAQ */}
       <section className="container-page pt-10">

@@ -13,6 +13,8 @@ export async function generateStaticParams() {
 
 export const dynamicParams = false;
 
+import { englishAlternates } from '@/lib/nepali-metadata';
+
 export async function generateMetadata({ params }: Props) {
   const { slug } = await params;
   const service = getGadgetRepairBySlug(slug);
@@ -24,7 +26,9 @@ export async function generateMetadata({ params }: Props) {
   return {
     title: service.seoTitle,
     description: fitDescription(service.seoDescription),
-    alternates: { canonical: url },
+    alternates: service.slug === 'playstation-repair'
+      ? englishAlternates('/gadget-repair/playstation-repair', '/ne/playstation-xbox-repair')
+      : { canonical: url },
     openGraph: {
       title: service.seoTitle,
       description: fitDescription(service.seoDescription),

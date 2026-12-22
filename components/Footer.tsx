@@ -25,6 +25,7 @@ const repairLinks = [
   { href: '/mobile-repair/battery-replacement', label: 'Battery replacement' },
   { href: '/mobile-repair/charging-port-repair', label: 'Charging port repair' },
   { href: '/repair-price', label: 'Repair prices' },
+  { href: '/gadget-repair/playstation-repair', label: 'PlayStation and Xbox repair' },
   { href: '/warranty', label: 'Warranty' }
 ];
 
@@ -48,7 +49,9 @@ const areas = [
   { href: '/service-areas/biratnagar', label: 'Biratnagar' },
   { href: '/service-areas/inaruwa', label: 'Inaruwa' },
   { href: '/service-areas/damak', label: 'Damak' },
-  { href: '/service-areas/birtamod', label: 'Birtamod' }
+  { href: '/service-areas/birtamod', label: 'Birtamod' },
+  { href: '/service-areas/kathmandu', label: 'Kathmandu (courier)' },
+  { href: '/service-areas/janakpur', label: 'Janakpur (courier)' }
 ];
 
 export function Footer() {

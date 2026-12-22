@@ -11,6 +11,12 @@ import {
   PenLine
 } from 'lucide-react';
 import { blogTopics, getBlogBySlug } from '@/data/blogs';
+import { englishAlternates } from '@/lib/nepali-metadata';
+
+// English guides that have a Nepali twin, so both pages point at each other.
+const nepaliTwins: Record<string, string> = {
+  'check-phone-warranty-mdms-authenticity-nepal': '/ne/mdms-check'
+};
 import { siteConfig } from '@/data/siteConfig';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { FAQAccordion } from '@/components/FAQAccordion';
@@ -54,9 +60,9 @@ export async function generateMetadata({ params }: Props) {
   return {
     title: post.seoTitle ?? post.title,
     description: fitDescription(post.seoDescription ?? post.excerpt),
-    alternates: {
-      canonical: canonicalUrl(`/blog/${post.slug}`),
-    },
+    alternates: nepaliTwins[post.slug]
+      ? englishAlternates(`/blog/${post.slug}`, nepaliTwins[post.slug])
+      : { canonical: canonicalUrl(`/blog/${post.slug}`) },
     twitter: {
       card: 'summary_large_image',
       title: post.seoTitle ?? post.title,

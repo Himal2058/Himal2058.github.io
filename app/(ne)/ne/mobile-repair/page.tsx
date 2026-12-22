@@ -80,6 +80,8 @@ export default function Page() {
               "href": "/mobile-repair/water-damage",
               "label": "पानी परेको मोबाइल (English)"
             },
+            { "href": "/ne/repair-price", "label": "मर्मतको मूल्य" },
+            { "href": "/ne/service-areas", "label": "सेवा क्षेत्र" },
             {
               "href": "/repair-price",
               "label": "मूल्य (English)"
