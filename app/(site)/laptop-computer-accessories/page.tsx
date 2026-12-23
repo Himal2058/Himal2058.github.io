@@ -59,6 +59,7 @@ export default function LaptopComputerAccessoriesPage() {
         <p className="eyebrow">Computer accessories · Itahari</p>
         <h1 className="display-1 mt-3">Laptop and computer accessories near Itahari</h1>
         <p className="lede mt-4 max-w-2xl">Chargers, batteries, upgrades, keyboards, bags, printers, ink and networking. Send your model and we confirm availability and price before you visit {siteConfig.address.street}.</p>
+        <p className="mt-3 max-w-2xl text-sm leading-6 text-muted">Himal Product &amp; Services is a laptop and electronics shop in Sundarharaincha near Itahari. We sell laptop chargers, batteries, SSDs, RAM, keyboards, mice, bags, printers and routers, and repair laptops.</p>
         <div className="mt-6 flex flex-col gap-3 sm:flex-row">
           <a href={ask('__')} target="_blank" rel="noopener noreferrer" className="btn-primary">
             <MessageSquare className="size-4" aria-hidden="true" /> Ask for price on WhatsApp

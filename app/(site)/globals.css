@@ -600,7 +600,7 @@ svg {
   }
 
   .prose-page table {
-    @apply w-full min-w-[30rem] border-collapse text-left text-sm;
+    @apply w-full border-collapse sm:min-w-[30rem] text-left text-sm;
   }
 
   .prose-page thead {

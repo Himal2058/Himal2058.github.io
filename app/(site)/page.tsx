@@ -599,6 +599,9 @@ export default async function Home() {
             <Link href="/blog" className="text-brand-700 hover:underline hover:underline-offset-2">Read all guides</Link>
           </p>
           <p className="mt-3 text-sm leading-6 text-muted">
+            Himal Product &amp; Services is an electronic shop and mobile shop in Sundarharaincha near Itahari. We sell phones, power banks, chargers, earbuds and laptop accessories, and repair phones, laptops and gadgets.
+          </p>
+          <p className="mt-3 text-sm leading-6 text-muted">
             Popular right now:{' '}
             <Link href="/blog/power-bank-price-nepal-10000-20000-50000mah-compared" className="text-brand-700 hover:underline hover:underline-offset-2">power bank prices by capacity</Link>,{' '}
             <Link href="/gadget-repair/playstation-repair" className="text-brand-700 hover:underline hover:underline-offset-2">PlayStation repair</Link>,{' '}

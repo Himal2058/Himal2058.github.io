@@ -24,18 +24,23 @@ export const searchDemandPosts: BlogPost[] = [
     slug: 'stepper-motor-driver-guide-a4988-drv8825-tb6600-nepal',
     cluster: 'projects',
     primaryQuery: 'stepper motor driver',
-    secondaryQueries: ['a4988 vs drv8825', 'tb6600 stepper driver', 'stepper motor driver arduino', 'nema 17 driver', 'stepper motor driver nepal', 'tmc2209 vs a4988'],
+    secondaryQueries: ['a4988 vs drv8825', 'tb6600 stepper driver', 'stepper motor driver arduino', 'nema 17 driver', 'stepper motor driver nepal', 'tmc2209 vs a4988', 'tb6600 vs tmc2209', 'motor driver', 'stepper motor driver'],
     targetAudience: 'Students and makers in Nepal building a CNC, 3D printer, camera slider or any project with a stepper motor.',
     problemSolved: 'Explains what a stepper driver does, compares the common driver modules and shows how to match one to a motor, with the wiring and current-limit steps that stop burnt drivers.',
     parentClusterUrl: '/robotics-parts',
     relatedClusterSlugs: [],
     outline: ['What a stepper driver does', 'Driver comparison', 'Match the driver to the motor', 'Wiring an Arduino', 'Mistakes that burn drivers', 'Where to get one'],
     readTime: '7 min read',
-    seoTitle: 'Stepper Motor Driver Guide: A4988, DRV8825, TB6600',
-    seoDescription: 'Compare A4988, DRV8825, TB6600 and TMC2209 stepper motor drivers, match one to your motor and wire it to Arduino. Available on request in Itahari.',
+    updatedDate: '2026-12-23',
+    seoTitle: 'Stepper Motor Driver: TB6600 vs TMC2209 vs A4988',
+    seoDescription: 'TB6600 vs TMC2209: which stepper motor driver to buy? Compare TB6600, TMC2209, A4988 and DRV8825 by current and voltage. Available on request in Itahari.',
     image: '/images/arduino-learning-board.webp',
     excerpt: 'A stepper motor cannot run from an Arduino pin. Here is how the common driver modules differ and how to pick the right one for your motor.',
     content: `A stepper motor moves in small, exact steps, which is why it is used in 3D printers, CNC machines and camera sliders. It cannot be connected straight to an Arduino. A **stepper motor driver** sits in between: the Arduino sends it two simple signals and the driver switches the motor coils with the correct current.
+
+## TB6600 vs TMC2209: which one?
+
+The **TB6600** is a larger boxed driver of about 4 A, suited to bigger motors such as NEMA 23 and small CNC routers. The **TMC2209** is a small module of about 2 A RMS that is very quiet, suited to 3D printers and NEMA 17 motors. Choose the TB6600 for current and long wires, and the TMC2209 for quiet small machines.
 
 ## What a stepper driver does
 
@@ -88,6 +93,7 @@ If you also need to run ordinary DC motors, read our [motor driver basics](/blog
 
 Himal Electronics supplies motor drivers, stepper motor drivers and other electronic components for students and makers. Stock changes, so message the driver type and the motor model or its current rating, and we confirm availability and price before you travel to Sundarharaincha near Itahari. See the full list on our [robotics parts page](/robotics-parts).`,
     faqs: [
+      { question: 'TB6600 vs TMC2209: which is better?', answer: 'The TB6600 handles more current (about 4 A) for bigger motors. The TMC2209 is smaller and much quieter at about 2 A RMS. Match the driver to your motor current.' },
       { question: 'Which stepper motor driver is best for a beginner?', answer: 'The A4988 is the usual starting point because it is simple, low cost and well documented. The DRV8825 gives a little more current and finer microstepping, and the TMC2209 is much quieter.' },
       { question: 'What is the difference between A4988 and DRV8825?', answer: 'The DRV8825 accepts a higher supply voltage, supplies more current and microsteps down to 1/32, while the A4988 stops at 1/16. They have different current-limit formulas, so do not copy the setting from one to the other.' },
       { question: 'Which driver should I use for a NEMA 23 motor?', answer: 'A NEMA 23 motor often needs several amps per phase, which is beyond the small modules. A TB6600 or another higher-current driver is the usual choice. Check the motor label first.' },
@@ -102,18 +108,23 @@ Himal Electronics supplies motor drivers, stepper motor drivers and other electr
     slug: 'how-to-choose-motor-driver-nepal',
     cluster: 'projects',
     primaryQuery: 'motor driver',
-    secondaryQueries: ['best motor driver for arduino', 'l298n vs l293d', 'tb6612 vs l298n', 'bts7960 motor driver', 'dc motor driver nepal', 'motor driver module'],
+    secondaryQueries: ['best motor driver for arduino', 'l298n vs l293d', 'tb6612 vs l298n', 'bts7960 motor driver', 'dc motor driver nepal', 'motor driver module', 'motor driver', 'what is a motor driver', 'motor driver module'],
     targetAudience: 'Students and makers choosing a motor driver for robots, cars and DIY machines.',
     problemSolved: 'Compares the common DC motor driver modules by current and voltage so the reader can match one to their motor and avoid overheating or underpowered builds.',
     parentClusterUrl: '/robotics-parts',
     relatedClusterSlugs: [],
     outline: ['Start with the motor', 'Driver comparison', 'Which driver for which project', 'Other motor types', 'Where to get one'],
     readTime: '6 min read',
-    seoTitle: 'How to Choose a Motor Driver: L298N, L293D, BTS7960',
-    seoDescription: 'Choose the right motor driver for your DC motors: compare L298N, L293D, TB6612 and BTS7960 by current and voltage. Available on request in Itahari.',
+    updatedDate: '2026-12-23',
+    seoTitle: 'Motor Driver: How to Choose L298N, L293D or BTS7960',
+    seoDescription: 'What is a motor driver and which one to choose? Compare L298N, L293D, TB6612 and BTS7960 motor driver modules by current and voltage. Available in Itahari.',
     image: '/images/electronics-learning-kit.webp',
     excerpt: 'The right motor driver depends on the motor current, not on the price. Compare the common modules and pick one that will not overheat.',
     content: `A motor driver lets a small controller run a motor that needs far more current than a pin can give. Choosing the wrong one is the most common reason a robot stutters, resets or burns a module. This guide helps you choose by looking at the motor first.
+
+## What is a motor driver?
+
+A motor driver is a module between a controller such as an Arduino and a motor. The controller gives a small signal; the driver switches the larger current the motor needs. Pick the driver by the motor's voltage and stall current.
 
 ## Start with the motor
 
@@ -157,6 +168,7 @@ Whichever driver you pick, power the motors from their own battery or supply, jo
 
 Himal Electronics supplies motor drivers, stepper motor drivers, motors and other electronic components for students and makers. Send us the motor voltage and current, or a photo of its label, and we suggest a driver that fits. We confirm availability and price before you travel to Sundarharaincha near Itahari. Browse the range on the [robotics parts page](/robotics-parts).`,
     faqs: [
+      { question: 'What is a motor driver?', answer: 'A module that lets a small controller switch the higher current a motor needs, and usually also set its direction and speed.' },
       { question: 'Which motor driver is best for Arduino?', answer: 'It depends on the motor. The L298N and TB6612 suit small robots with two motors, the L293D suits very light motors, and the BTS7960 suits large high-current motors.' },
       { question: 'Is the TB6612 better than the L298N?', answer: 'The TB6612 is smaller and wastes less power as heat, so it is better for battery robots. The L298N supports a higher voltage and a little more current but gets hot.' },
       { question: 'Can I run a motor without a driver?', answer: 'Not safely from a controller pin. A pin cannot supply the current and the motor can damage the board. Use a driver module or a suitable switch.' },
