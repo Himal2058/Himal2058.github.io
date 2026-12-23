@@ -431,7 +431,7 @@ export function Header({ searchIndex }: { searchIndex: SearchItem[] }) {
                 <Link
                   key={item.href}
                   href={item.href}
-                  className={`${item.hideOnLg ? 'hidden xl:inline-flex' : 'inline-flex'} h-12 items-center gap-1.5 whitespace-nowrap border-b-2 border-transparent px-2.5 text-sm font-medium text-ink-soft hover:text-ink`}
+                  className={`${item.hideOnLg ? 'hidden min-[1700px]:inline-flex' : 'inline-flex'} h-12 items-center gap-1.5 whitespace-nowrap border-b-2 border-transparent px-2.5 text-sm font-medium text-ink-soft hover:text-ink`}
                 >
                   <item.icon className="size-4 text-muted" aria-hidden="true" />
                   <span>{item.label}</span>
@@ -440,7 +440,7 @@ export function Header({ searchIndex }: { searchIndex: SearchItem[] }) {
 
               {/* On 1024-1279px the full nav would overflow, so the last three
                   links move into this menu instead of disappearing. */}
-              <div ref={moreRef} className="relative hidden lg:block xl:hidden">
+              <div ref={moreRef} className="relative hidden lg:block min-[1700px]:hidden">
                 <button
                   ref={moreButtonRef}
                   type="button"
