@@ -155,8 +155,8 @@ Our approach is straightforward: a bench check, a price you approve, and a teste
     slug: 'speaker-repair',
     title: 'Speaker & Audio Repair in Itahari',
     h1: 'Speaker and audio repair in Itahari and Morang',
-    seoTitle: 'Speaker Repair in Itahari | Bluetooth & Home Audio',
-    seoDescription: 'Bluetooth speaker, soundbar and home audio repair in Itahari and Morang. No power, no sound, distortion or pairing faults assessed.',
+    seoTitle: 'Speaker Repair Near Itahari | JBL & Bluetooth',
+    seoDescription: 'Bluetooth speaker repair near Itahari, including JBL and other brands, plus soundbar and home audio. No power, no sound, distortion or pairing faults assessed.',
     shortDescription: 'Bluetooth speakers, soundbars and audio systems: no power, no sound, distortion, pairing and charging faults.',
     fullDescription: `Speakers and audio gear are among the most common non-phone devices brought to our workshop in Sundarharaincha. We take enquiries about Bluetooth speakers, home audio systems, soundbars and wired speakers from Itahari, Morang, Dharan and Biratnagar.
 
@@ -207,8 +207,8 @@ We test audio at the counter before handover so you know the repair actually wor
     slug: 'power-bank-repair',
     title: 'Power Bank Repair in Itahari',
     h1: 'Power bank repair and diagnostics in Itahari',
-    seoTitle: 'Power Bank Repair in Itahari | Fault Diagnostics',
-    seoDescription: 'Power bank repair enquiries in Itahari, Morang and Sunsari. Not charging, weak output, swollen cells and port faults checked at our Sundarharaincha workshop.',
+    seoTitle: 'Power Bank Repair Near Itahari | Not Charging',
+    seoDescription: 'Power bank repair shop near Itahari, Morang and Sunsari. Not charging, weak output, swollen cells and port faults checked at our Sundarharaincha workshop.',
     shortDescription: 'Power banks that will not charge, hold little capacity or have damaged ports and swollen cells.',
     fullDescription: `Power banks are carried every day in Itahari, Morang and Sunsari, and they fail in predictable ways. We take enquiries about units that will not charge, hold only a fraction of their rated capacity, have loose USB ports, or show a swollen or hot case.
 

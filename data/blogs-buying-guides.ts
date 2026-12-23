@@ -128,16 +128,37 @@ Replacement cost depends on the screen type and the model. AMOLED panels general
     h1: '60Hz, 90Hz and 120Hz phone screens: does refresh rate matter?',
     slug: 'phone-refresh-rate-60-90-120hz-explained',
     primaryQuery: '90hz vs 120hz phone',
-    secondaryQueries: ['what is refresh rate in phone', '60hz vs 120hz', 'is 90hz good enough'],
+    secondaryQueries: ['what is refresh rate in phone', '60hz vs 120hz', 'is 90hz good enough', '60hz vs 90hz refresh rate', '60hz vs 90hz', '90hz vs 120hz', '90hz vs 120hz which is better', '60 hz meaning phone', '90 hz meaning', 'is 90hz refresh rate good for phone'],
     targetAudience: 'Phone buyers comparing screen specifications.',
     problemSolved: 'Explains refresh rate in plain terms, what it changes and what it costs in battery.',
     outline: ['Short answer', 'What refresh rate is', 'What you notice', 'Battery', 'Which to choose'],
     readTime: '4 min read',
-    seoTitle: '60Hz vs 90Hz vs 120Hz: Which Refresh Rate Is Better?',
-    seoDescription: '60Hz vs 90Hz vs 120Hz compared: how each screen feels, what it does to battery life and whether a 90Hz phone is good enough for you.',
+    updatedDate: '2026-12-23',
+    seoTitle: '60Hz vs 90Hz vs 120Hz: Is 90Hz Good for a Phone?',
+    seoDescription: '60Hz vs 90Hz vs 120Hz compared: what 90Hz means on a phone, is 90Hz good, and 90Hz vs 120Hz which is better for smoothness and battery in Nepal.',
     image: '/images/phone-lineup.jpg',
     excerpt: 'A higher refresh rate makes scrolling smoother. It also uses more power, so it is a trade-off.',
     content: `**Short answer:** refresh rate is how many times per second the screen updates. A higher number feels smoother when you scroll and swipe. 90Hz is a clear step up from 60Hz for many people, and 120Hz is smoother again, but the gain gets smaller each time and it costs some battery.
+
+## Is 90Hz refresh rate good for a phone?
+
+Yes. For most people a 90Hz screen is good: scrolling and swiping are clearly smoother than 60Hz, and the battery cost is small. You only notice 120Hz if you compare side by side or game a lot.
+
+## 60Hz vs 90Hz: what is the difference?
+
+| | 60Hz | 90Hz | 120Hz |
+| --- | --- | --- | --- |
+| Redraws per second | 60 | 90 | 120 |
+| Smoothness | Standard | Clearly smoother | Smoothest |
+| Battery use | Lowest | Slightly higher | Highest |
+
+## 90Hz vs 120Hz: which is better?
+
+120Hz is smoother, but the gain over 90Hz is small and it uses more battery. Pick 120Hz if you game or scroll a lot, and 90Hz if you want a good balance with battery life.
+
+## What does 60Hz or 90Hz mean on a phone?
+
+60Hz or 90Hz is the refresh rate: how many times per second the screen redraws the picture. 60Hz means 60 times a second, 90Hz means 90 times.
 
 ## What refresh rate is
 
@@ -160,8 +181,15 @@ A higher refresh rate uses more power. Many phones can lower the rate automatica
 - **You scroll a lot and want it smooth:** 90Hz or 120Hz is worth having.
 - **Compare the whole screen,** not just Hz: see [AMOLED vs LCD](/blog/amoled-vs-lcd-phone-screen-explained) and our list of [important specifications to compare](/blog/important-specifications-compare-buying-phone).
 
-Browse phones in the shop on our [smartphones page](/mobile-phones).`,
+Browse phones in the shop on our [smartphones page](/mobile-phones).
+
+**Need help?** Himal Electronics, Sundarharaincha near Itahari: screen cracked, flickering or not responding? See our [screen replacement service](/mobile-repair/screen-replacement) or [repair prices](/repair-price). Call or WhatsApp us on the buttons below.
+`,
     faqs: [
+      { question: 'Is 90Hz refresh rate good for a phone?', answer: 'Yes. 90Hz is clearly smoother than 60Hz and is good enough for most people in daily use.' },
+      { question: '60Hz vs 90Hz: which should I choose?', answer: '90Hz is smoother for scrolling and costs only a little battery. 60Hz is fine on a tight budget.' },
+      { question: '90Hz vs 120Hz: which is better?', answer: '120Hz is smoother, but the step from 90Hz is small and uses more battery. Choose by how much you game and scroll.' },
+      { question: 'What does 90Hz mean on a phone?', answer: 'The screen redraws the picture 90 times every second, which makes scrolling look smoother than a 60Hz screen.' },
       { question: 'What is refresh rate?', answer: 'How many times per second the screen updates. Higher numbers look smoother.' },
       { question: 'Is 90Hz good enough?', answer: 'For many people yes. 90Hz is clearly smoother than 60Hz, and the step to 120Hz is smaller.' },
       { question: 'Does a higher refresh rate drain the battery faster?', answer: 'It uses more power. Many phones lower the rate when the screen is still, and let you choose the rate in settings.' }
@@ -275,16 +303,25 @@ A battery wears with age, charge cycles and heat. Fast charging produces more he
     h1: 'Phone processor explained: does the chip really matter?',
     slug: 'phone-processor-chipset-explained-nepal',
     primaryQuery: 'which processor is best for phone',
-    secondaryQueries: ['snapdragon vs mediatek', 'what is a chipset in a phone', 'phone processor for gaming'],
+    secondaryQueries: ['snapdragon vs mediatek', 'what is a chipset in a phone', 'phone processor for gaming', 'chipset', 'what is chipset in mobile', 'difference between chipset and processor'],
     targetAudience: 'Phone buyers comparing chipsets and wondering how much they matter.',
     problemSolved: 'Explains what the processor does, what it affects and how to compare phones without trusting a single number.',
     outline: ['Short answer', 'What it does', 'What to compare', 'Mistakes to avoid'],
     readTime: '5 min read',
-    seoTitle: 'Phone Processor Explained: Does the Chip Matter?',
-    seoDescription: 'What a phone processor (chipset) does, what it affects such as speed, gaming and heat, and how to compare phones sensibly.',
+    updatedDate: '2026-12-23',
+    seoTitle: 'What Is a Chipset in a Mobile? Chipset vs Processor',
+    seoDescription: 'What is a chipset in a mobile phone, and what is the difference between a chipset and a processor? Does the chip really matter when you buy a phone?',
     image: '/images/pc-board-teardown.webp',
     excerpt: 'The processor affects speed, gaming and heat, but it is only one part of a good phone.',
     content: `**Short answer:** the processor, or chipset, is the phone's brain. It affects how fast apps open, how well games run and how warm the phone gets. For everyday use, most current mid-range chips are fast enough, so battery, screen, storage and camera often matter more.
+
+## What is a chipset in a mobile?
+
+A chipset (also called SoC) is the main chip of the phone. It holds the processor, graphics processor, modem and camera and AI parts together.
+
+## Chipset vs processor: what is the difference?
+
+The processor (CPU) is one part inside the chipset. The chipset is the whole package; the processor is the part that runs apps.
 
 ## What it does
 
@@ -304,7 +341,10 @@ The chipset contains the main processor, the graphics processor and parts for th
 2. **Judging by core count.** More cores do not always mean faster.
 3. **Ignoring the rest of the phone.** See [important specifications to compare](/blog/important-specifications-compare-buying-phone).
 
-Browse phones on our [smartphones page](/mobile-phones).`,
+Browse phones on our [smartphones page](/mobile-phones).
+
+**Need help?** Himal Electronics, Sundarharaincha near Itahari: see [phones for sale](/mobile-phones), or message us on WhatsApp for help choosing. Call or WhatsApp us on the buttons below.
+`,
     faqs: [
       { question: 'What is a chipset?', answer: 'The main chip in a phone. It holds the processor, graphics, camera and modem parts and decides much of the speed and efficiency.' },
       { question: 'Is a faster processor always better?', answer: 'Not always. For everyday use most current chips are fast enough, and battery, screen and camera may matter more.' }

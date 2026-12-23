@@ -23,16 +23,19 @@ export const laptopAccessoryPosts: BlogPost[] = [
     h1: 'How to choose a replacement laptop charger or adapter',
     slug: 'how-to-choose-laptop-charger-adapter-nepal',
     primaryQuery: 'laptop charger price in nepal',
-    secondaryQueries: ['laptop adapter', 'type c laptop charger', 'laptop charger itahari'],
+    secondaryQueries: ['laptop adapter', 'type c laptop charger', 'laptop charger itahari', 'voltage of laptop charger', 'laptop charger voltage', 'what voltage is a laptop charger'],
     targetAudience: 'Laptop owners in Nepal whose charger is lost or broken.',
     problemSolved: 'Shows which figures on the old adapter must match before buying a new one.',
     outline: ['Read the label', 'Voltage, wattage and connector', 'USB-C charging', 'Warning signs'],
     readTime: '4 min read',
-    seoTitle: 'Laptop Charger Guide: Voltage, Watts and Pin Size',
-    seoDescription: 'How to pick the right laptop charger: match voltage, wattage and connector, know when USB-C works and when to stop using a damaged adapter.',
+    updatedDate: '2026-12-23',
+    seoTitle: 'Laptop Charger Voltage: 19V, 20V, Watts and Pin Size',
+    seoDescription: 'What is the voltage of a laptop charger? Most output 19 to 20 V. Learn how to read the label and match voltage, watts and connector before you buy.',
     image: '/images/accessories/laptop-charger-adapter.webp',
     excerpt: 'A plug that fits is not enough. Voltage, wattage and connector all have to suit your laptop.',
     content: `A charger that fits the socket can still be the wrong one. Check three things before you buy.
+
+**Quick answer:** most laptop chargers output between **19 V and 20 V**. USB-C laptop chargers can switch between several voltages, up to 20 V. Always match the voltage printed on your old charger.
 
 ## Read the label
 
@@ -64,6 +67,7 @@ If a good charger still does not charge the laptop, the port, battery or board m
 
 ${ask}`,
     faqs: [
+      { question: 'What is the voltage of a laptop charger?', answer: 'Most laptop chargers output 19 V to 20 V, with the exact figure printed on the label. Match it to your old charger.' },
       { question: 'Can I use a higher watt laptop charger?', answer: 'Yes, if the voltage and connector match. The laptop draws only the power it needs.' },
       { question: 'Can a phone charger charge a laptop?', answer: 'Usually not. Most are too weak, and only some laptops charge through USB-C.' }
     ]

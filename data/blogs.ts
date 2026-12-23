@@ -103,7 +103,7 @@ We test the phone on a USB power meter to see the actual voltage and current. A 
     slug: "phone-screen-damage-repair-guide",
     cluster: "mobile-repair",
     primaryQuery: "cracked phone screen repair Nepal",
-    secondaryQueries: ["cracked display", "display change price in Nepal", "screen replacement cost Itahari", "OLED vs LCD screen fix"],
+    secondaryQueries: ["cracked display", "display change price in Nepal", "screen replacement cost Itahari", "OLED vs LCD screen fix", "mobile display crack", "crack screen repair", "my screen broke", "screen cracked", "cracked display"],
     intent: "Commercial Investigation",
     targetAudience: "Phone owners who have dropped their device and need to know whether only the glass or the entire panel is damaged.",
     problemSolved: "Clarifies the difference between glass-only repair and full digitizer panel replacement, and explains what a display change costs in Nepal.",
@@ -120,15 +120,17 @@ We test the phone on a USB power meter to see the actual voltage and current. A 
     isPillar: true,
     readTime: "8 min read",
     publishedDate: "2026-03-12",
-    updatedDate: "2026-12-12",
-    seoTitle: "Mobile Display Crack Repair Cost in Nepal",
-    seoDescription: "Cracked mobile display? Screen replacement at our Morang workshop is about रू 1,800 to 14,500. See when new glass is enough and when the panel must change.",
+    updatedDate: "2026-12-23",
+    seoTitle: "Mobile Display Crack Repair Cost in Nepal (from रू 1,800)",
+    seoDescription: "Cracked display repair cost in Nepal: रू 1,800 to रू 14,500 depending on model. Glass vs panel damage explained, with free diagnosis near Itahari.",
     image: "/images/screen-replacement.jpg",
     excerpt: "A cracked screen is not always a full replacement. Here is how to tell whether it is the glass or the panel, what a display change costs in Nepal, and when repairing is worth it.",
     content: `
 A cracked mobile display costs about रू 1,800 to रू 14,500 to replace at our workshop, depending on the phone model and the panel you choose. Most common models take 45 to 90 minutes if the part is in stock.
 
 A cracked screen is the most common repair we do. What matters for the price is not how big the crack looks, but which layer broke.
+
+**Screen broke or cracked? Call or WhatsApp us with your phone model for the exact price.** You can also see our [screen replacement service](/mobile-repair/screen-replacement) and [repair prices](/repair-price).
 
 ### What the screen is made of
 
@@ -483,13 +485,13 @@ A cheap repair with no warranty often costs more long-term when the part fails a
   {
     id: "repair-topic-8",
     title: "Charging Port Damaged? 5 Signs You Need a Repair",
-    seoTitle: "Charging Port Damaged? 5 Signs You Need a Repair",
-    seoDescription: "Loose cable, slow charging or a port that only works at an angle? Here are five signs the charging port needs inspection, and what the repair involves.",
+    seoTitle: "How to Know If Your Charging Port Is Damaged: 5 Signs",
+    seoDescription: "How to know if your phone charging port is damaged: loose cable, slow charging, moisture alert or burning smell. Repair near Itahari with free diagnosis.",
     h1: "Is Your Phone Charging Port Damaged? 5 Clear Warning Signs",
     slug: "signs-phone-charging-port-damaged",
     cluster: "mobile-repair",
     primaryQuery: "signs phone charging port needs replacement",
-    secondaryQueries: ["loose type c port fix", "charging port burning smell", "moisture error won't go away"],
+    secondaryQueries: ["loose type c port fix", "charging port burning smell", "moisture error won't go away", "how to know if charging port is damaged"],
     intent: "Problem-Solving",
     targetAudience: "Users dealing with finicky charging cables or intermittent connection drops.",
     problemSolved: "Prevents electrical short-circuits by catching worn charging ports early.",
@@ -505,11 +507,13 @@ A cheap repair with no warranty often costs more long-term when the part fails a
     isPillar: false,
     readTime: "4 min read",
     publishedDate: "2026-02-25",
-    updatedDate: "2026-12-04",
+    updatedDate: "2026-12-23",
     image: "/images/oscilloscope-board-testing.jpg",
     excerpt: "Don't let a faulty charging port ruin your motherboard. Learn the 5 unmistakable signs that your charging flex needs bench inspection.",
     content: `
 A damaged charging port does not always stop charging completely. Catching it early can prevent a short circuit that kills the motherboard. Here are the warning signs.
+
+**How to know if the charging port is damaged:** the cable feels loose or only charges at an angle, charging is slow or keeps stopping, a moisture alert will not clear, or there is a burning smell. See our [charging port repair service](/mobile-repair/charging-port-repair) or message us on WhatsApp.
 
 ### The cable wobbles or falls out
 
@@ -653,13 +657,13 @@ Screen or battery repair on a phone under three years old: repair it. Motherboar
   {
     id: "phone-topic-1",
     title: "How Much RAM and Storage a Phone Actually Needs",
-    seoTitle: "How Much RAM and Storage Does a Phone Need?",
-    seoDescription: "6GB or 8GB RAM? Is 128GB enough? Plain advice on phone RAM, storage and virtual RAM for buyers in Nepal, before you pay for numbers you do not need.",
+    seoTitle: "Phone RAM and Storage: How Much Do You Need in Nepal?",
+    seoDescription: "How much RAM do I need on my phone? 6GB to 8GB RAM and 128GB storage suit most buyers in Nepal. Also what 4+4 GB RAM means in a mobile.",
     h1: "How much RAM and storage do you need?",
     slug: "smartphone-ram-storage-guide",
     cluster: "mobile-phones",
     primaryQuery: "how much RAM storage needed in smartphone",
-    secondaryQueries: ["6GB vs 8GB RAM smartphone Nepal", "is 128GB storage enough 2026", "virtual RAM explained"],
+    secondaryQueries: ["6GB vs 8GB RAM smartphone Nepal", "is 128GB storage enough 2026", "virtual RAM explained", "phone ram and storage", "how much ram do i need on my phone", "4+4 gb ram means in mobile"],
     intent: "Informational",
     targetAudience: "Prospective phone buyers confused by 4GB, 6GB, 8GB, 12GB specs and virtual RAM claims.",
     problemSolved: "Cuts through marketing hype and provides realistic recommendations based on app sizes in Nepal.",
@@ -675,7 +679,7 @@ Screen or battery repair on a phone under three years old: repair it. Motherboar
     isPillar: true,
     readTime: "6 min read",
     publishedDate: "2026-03-14",
-    updatedDate: "2026-12-12",
+    updatedDate: "2026-12-23",
     image: "/images/redmi-note-13.jpg",
     excerpt: "Phones are sold on memory numbers, but most of the confusion is between RAM and storage. Here is how much of each you actually need.",
     content: `
@@ -686,6 +690,14 @@ Phones are advertised with big numbers for memory, and most of the confusion is 
 RAM is the working space. It holds the apps you have open right now, so you can switch between Facebook, eSewa and WhatsApp without them reloading. Storage is where everything lives when the phone is off: the system, photos, videos, downloaded music and apps.
 
 When RAM runs out, the phone closes background apps to make room. That is why a cheap phone reloads every app when you switch back to it.
+
+### How much RAM do I need on my phone?
+
+For most people, **6GB to 8GB of RAM and 128GB of storage** is enough. 4GB is tight, and 12GB matters only for heavy gaming or video editing.
+
+### What does 4+4 GB RAM mean in a mobile?
+
+"4+4 GB RAM" means 4GB of real RAM plus 4GB of virtual RAM. The virtual part borrows space from the phone's storage, which is slower, so judge the phone by the real RAM (4GB) only.
 
 ### How much RAM is enough
 
@@ -710,7 +722,10 @@ The system itself takes 15 to 22GB before you install anything. A 50MP photo is 
 - 256GB is worth it if you record video or keep films offline.
 
 The type of storage matters too. UFS 3.1 is noticeably faster than UFS 2.2, and eMMC is the slowest of the three. A phone with 8GB RAM and slow eMMC storage can still feel sluggish.
-    `,
+    
+
+**Need help?** Himal Electronics, Sundarharaincha near Itahari: phone slow or storage full? See our [software repair](/mobile-repair/software-repair) service or browse [phones](/mobile-phones). Call or WhatsApp us on the buttons below.
+`,
     faqs: [
       {
         question: "How much RAM and storage is good for a phone?",
@@ -989,7 +1004,7 @@ Make a call, connect to Wi-Fi, test the camera, charge the phone, and check the 
     slug: "smartphone-battery-capacity-mah-explained",
     cluster: "mobile-phones",
     primaryQuery: "average smartphone battery capacity",
-    secondaryQueries: ["capacity of phone battery", "how much mAh do I need", "5000mAh battery life", "phone battery capacity by tier"],
+    secondaryQueries: ["capacity of phone battery", "how much mAh do I need", "5000mAh battery life", "phone battery capacity by tier", "phone battery capacity", "average smartphone battery capacity", "phone mah", "what is mah in battery", "is 3500 mah battery good"],
     intent: "Informational",
     targetAudience: "Buyers comparing 4,500mAh, 5,000mAh and 6,000mAh phones in Nepal, and owners wondering whether their battery is still healthy.",
     problemSolved: "Gives average battery capacities by phone tier, explains why mAh is not the whole story, and shows how to estimate real screen-on time.",
@@ -1006,13 +1021,17 @@ Make a call, connect to Wi-Fi, test the camera, charge the phone, and check the 
     isPillar: true,
     readTime: "8 min read",
     publishedDate: "2026-02-18",
-    updatedDate: "2026-12-04",
-    seoTitle: "Average Phone Battery Capacity in Nepal (mAh)",
-    seoDescription: "Average phone battery capacity in mAh by tier, from 4,000 to 6,500mAh, with a table of real screen-on time. Learn how many mAh you need before you buy.",
+    updatedDate: "2026-12-23",
+    seoTitle: "Phone Battery Capacity (mAh): Average and How Much You Need",
+    seoDescription: "Average phone battery capacity is about 5,000 mAh. What mAh means, is 3500 mAh good, and how much capacity you need, by phone type. Buyer guide for Nepal.",
     image: "/images/power-bank-compact.webp",
     excerpt: "Most new phones ship with around 5,000mAh, yet a 4,500mAh flagship can outlast a 5,500mAh budget model. Here is what the number means and how much capacity you actually need.",
     content: `
 The average smartphone sold in 2026 has a battery between 4,800mAh and 5,200mAh. Budget and mid-range phones often go higher, at 5,000mAh to 6,000mAh, while thin flagships stay around 4,000mAh to 5,000mAh. A bigger number helps, but the processor, screen and software decide how long those milliamp-hours actually last. New to the term? Start with [what mAh means and whether a higher mAh battery is better](/blog/what-is-mah-phone-battery-higher-mah-better).
+
+### Phone battery capacity: the quick answer
+
+The average phone battery capacity is about **5,000 mAh**. mAh (milliampere-hour) is the size of the battery, not the hours it lasts. A **3,500 mAh battery is fine for light use on a small phone** but usually lasts less than a day with social media and video; 4,500 to 5,000 mAh suits most people, and 6,000 mAh or more suits heavy use. To turn mAh into hours, read [how many hours a 5000, 6000 or 6500 mAh battery lasts](/blog/how-many-hours-5000-6000-6500-mah-battery-last). If your battery drains too fast, see [battery replacement](/mobile-repair/battery-replacement).
 
 ### What is the average smartphone battery capacity in 2026?
 
@@ -1103,8 +1122,13 @@ A swollen battery is a safety issue. Stop charging it and have it inspected. Our
 For most people, yes. A healthy 5,000mAh phone with a mid-range chip and a 6.5-inch screen usually lasts a full day of mixed use. If it does not, the cause is often an old battery, a weak signal or a background app rather than the capacity itself.
 
 If you routinely finish the day below 20%, carry a small power bank instead of buying a heavier phone. A 10,000mAh pack adds two charges and weighs far less than upgrading to a 7,000mAh handset.
-    `,
+    
+
+**Need help?** Himal Electronics, Sundarharaincha near Itahari: weak battery? Ask about [battery replacement](/mobile-repair/battery-replacement) or see [phones for sale](/mobile-phones). Call or WhatsApp us on the buttons below.
+`,
     faqs: [
+      { question: "Is a 3500 mAh battery good?", answer: "It is acceptable for light use on a small phone, but most people find it lasts under a day with social media and video. 4,500 to 5,000 mAh is more comfortable." },
+      { question: "What is the average phone battery capacity?", answer: "About 5,000 mAh for new phones, with budget phones often at 5,000 to 6,000 mAh and compact flagships at 4,000 to 4,500 mAh." },
       {
         question: "What does battery mAh mean?",
         answer: "mAh is milliampere-hour, a measure of how much charge the battery stores. More mAh means more stored energy, but real hours of use depend on how much current the phone draws. See our guide to how many hours 5000, 6000 and 6500 mAh batteries last."
@@ -3086,7 +3110,7 @@ To start an enquiry, use the [electronics repair service in Itahari](/electronic
     slug: "imei-check-nepal-verify-phone",
     cluster: "mobile-phones",
     primaryQuery: "check mdms registration status",
-    secondaryQueries: ["MDMS check Nepal", "verify phone IMEI Nepal", "NTA MDMS portal", "IMEI registration status Nepal"],
+    secondaryQueries: ["MDMS check Nepal", "verify phone IMEI Nepal", "NTA MDMS portal", "IMEI registration status Nepal", "how to check imei number", "mdms nepal imei check", "what is the code to check imei number", "check phone mdms registration status"],
     intent: "Problem-Solving",
     targetAudience: "Anyone buying or selling a used smartphone in Nepal, or checking whether their own phone is registered.",
     problemSolved: "Step-by-step instructions to check MDMS registration status on the official NTA portal, read the result, and avoid a phone that will lose network access.",
@@ -3103,12 +3127,14 @@ To start an enquiry, use the [electronics repair service in Itahari](/electronic
     isPillar: true,
     readTime: "6 min read",
     publishedDate: "2026-11-25",
-    updatedDate: "2026-12-04",
-    seoTitle: "MDMS Registration Check Nepal: Verify IMEI Status",
-    seoDescription: "Check MDMS status in Nepal in about two minutes. Dial *#06#, enter the IMEI on the NTA portal, and read the result before buying.",
+    updatedDate: "2026-12-23",
+    seoTitle: "How to Check IMEI and MDMS Status in Nepal (*#06#)",
+    seoDescription: "Dial *#06# to see the IMEI, then check MDMS registration status on the NTA portal before buying a phone in Nepal. Step by step, takes two minutes.",
     image: "/images/phone-screen-replacing.webp",
     excerpt: "An MDMS check takes about two minutes and can save you from buying a phone that will lose signal. Here is how to check the IMEI, read the result and verify the rest of the handset.",
     content: `
+**How to check the IMEI number:** dial **\*#06#** on the phone. The screen shows the 15-digit IMEI (two numbers on a dual-SIM phone). Then enter it on the official NTA MDMS portal to see the registration status.
+
 An MDMS registration check tells you whether a phone is approved to use Nepali networks. It takes about two minutes, it is free, and it is the most useful check before buying a used handset in Nepal. A phone that passes can still have a worn battery or a cracked screen, but at least it will not lose signal a week after you pay.
 
 ### What is MDMS?
@@ -3173,7 +3199,10 @@ Our [used phone buying checklist](/blog/new-vs-used-phone-buyers-checklist-nepal
 ### Why does MDMS matter for sellers too?
 
 If you are selling a phone, a registered IMEI makes the handset easier to sell and protects you from a dispute later. Keep the original bill, note the IMEI in the listing, and offer to let the buyer run the check on the device. A seller who refuses an IMEI check is telling you something useful.
-    `,
+    
+
+**Need help?** Himal Electronics, Sundarharaincha near Itahari: we can check the IMEI and warranty of a phone with you before you buy. See [phones for sale](/mobile-phones) or message us on WhatsApp. Call or WhatsApp us on the buttons below.
+`,
     faqs: [
       {
         question: "How do I check MDMS registration status in Nepal?",
@@ -3456,7 +3485,7 @@ Send the heater type, brand and symptom before visiting a workshop. In Itahari a
     slug: "electric-water-heater-safety-nepal",
     cluster: "winter-heating",
     primaryQuery: "electric water heater safety Nepal",
-    secondaryQueries: ["geyser safety tips winter", "water heater earthing Nepal", "geyser leakage danger Itahari"],
+    secondaryQueries: ["geyser safety tips winter", "water heater earthing Nepal", "geyser leakage danger Itahari", "is electric geyser safe", "is electric geyser safe to use", "geyser repair near me"],
     intent: "Informational",
     targetAudience: "Families using electric geysers and water heaters during Nepal's winter.",
     problemSolved: "Gives practical safety checks without encouraging unsafe do-it-yourself electrical work.",
@@ -3471,12 +3500,17 @@ Send the heater type, brand and symptom before visiting a workshop. In Itahari a
     ],
     isPillar: false,
     readTime: "5 min read",
+    updatedDate: "2026-12-23",
     publishedDate: "2026-12-09",
-    seoTitle: "Electric Water Heater Safety Nepal | Winter",
-    seoDescription: "Electric water heater safety for Nepal's winter: earthing, plugs, leaks and limescale checks. Practical advice from a repair workshop near Itahari.",
+    seoTitle: "Is an Electric Geyser Safe to Use? Safety Tips for Nepal",
+    seoDescription: "Is an electric geyser safe to use? Yes with proper earthing, a good plug and no leaks. Winter safety checks and geyser repair near Itahari.",
     image: "/images/geyser-repair-himal.webp",
     excerpt: "A few winter safety habits make electric water heaters safer for the whole family.",
-    content: `## Use a proper socket and earthing
+    content: `## Is an electric geyser safe to use?
+
+Yes, an electric geyser is safe when it is properly earthed, plugged into a correct socket and free of leaks. Problems come from missing earthing, damaged cords and water leaking near the wiring.
+
+## Use a proper socket and earthing
 
 An electric geyser should be plugged into a correctly earthed socket with the right rating. Avoid extension boards and loose adapters. If you feel a tingling sensation when touching the tap or the shell, stop using it and have the earthing checked.
 
@@ -3494,8 +3528,12 @@ In areas with hard water, limescale shortens element life and raises running cos
 
 ## When to call a technician
 
-Call a repair shop if the breaker trips, the water is discoloured, the unit leaks, or heating suddenly changes. Himal Electronics in Sundarharaincha takes geyser repair enquiries from Itahari, Morang and Sunsari and explains the estimate after inspection.`,
+Call a repair shop if the breaker trips, the water is discoloured, the unit leaks, or heating suddenly changes. Himal Electronics in Sundarharaincha takes geyser repair enquiries from Itahari, Morang and Sunsari and explains the estimate after inspection.
+
+**Need help?** Himal Electronics, Sundarharaincha near Itahari: we repair electric geysers. See [geyser repair](/winter-heating-repair/geyser-repair). Call or WhatsApp us on the buttons below.
+`,
     faqs: [
+      { question: "Is an electric geyser safe to use?", answer: "Yes, if it is correctly earthed, uses a proper plug and socket and has no leaks. Stop using it if you feel tingling or see water near the wiring." },
       { question: "Can I use an extension cord with a geyser?", answer: "It is not recommended. Geysers draw high current and should use a properly rated, earthed socket." },
       { question: "What should I do if the tap water gives a small shock?", answer: "Stop using the heater and get the earthing and circuit checked immediately. Do not touch the unit while it is powered." }
     ]

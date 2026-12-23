@@ -171,18 +171,21 @@ Himal Electronics supplies motor drivers, stepper motor drivers, motors and othe
     slug: 'arduino-sda-scl-pins-uno-nano-mega-esp32',
     cluster: 'projects',
     primaryQuery: 'where to connect sda and scl in arduino',
-    secondaryQueries: ['arduino sda scl pins', 'arduino uno i2c pins', 'esp32 i2c pins', 'arduino nano sda scl', 'arduino mega sda scl', 'i2c pull up resistor arduino'],
+    secondaryQueries: ['arduino sda scl pins', 'arduino uno i2c pins', 'esp32 i2c pins', 'arduino nano sda scl', 'arduino mega sda scl', 'i2c pull up resistor arduino', 'arduino nano sda scl', 'sda and scl pins', 'arduino uno sda and scl pins', 'scl pin arduino', 'lcd sda scl pin', 'where to connect sda and scl in arduino'],
     targetAudience: 'Beginners wiring an I2C display, sensor or clock module to an Arduino or ESP board.',
     problemSolved: 'Gives the SDA and SCL pin for each common board, the I2C address of common modules and the checks to run when a device is not found.',
     parentClusterUrl: '/robotics-parts',
     relatedClusterSlugs: [],
     outline: ['Pin table', 'Wiring an I2C module', 'Voltage warning', 'Common I2C addresses', 'Device not found', 'Parts'],
     readTime: '5 min read',
-    seoTitle: 'Where to Connect SDA and SCL in Arduino: Uno, Nano, ESP32',
-    seoDescription: 'SDA and SCL pins for Arduino Uno, Nano, Mega and ESP32, how to wire an I2C module and what to check when the device is not found.',
+    updatedDate: '2026-12-23',
+    seoTitle: 'Arduino Nano SDA and SCL Pins (A4, A5), Uno, Mega, ESP32',
+    seoDescription: 'Where to connect SDA and SCL in Arduino: Nano and Uno use A4 and A5, Mega 20 and 21, ESP32 GPIO 21 and 22. Pin table and LCD wiring tips.',
     image: '/images/oscilloscope-motherboard-testing.webp',
     excerpt: 'SDA and SCL are fixed pins on each board. Here is the pin for Uno, Nano, Mega, ESP8266 and ESP32, and what to do when nothing responds.',
-    content: `I2C uses just two signal wires, **SDA** for data and **SCL** for the clock, so many modules share the same two pins. The catch is that each board has its own fixed SDA and SCL pins. You cannot move them to other pins on most Arduino boards.
+    content: `**Quick answer:** on the **Arduino Nano** and **Uno**, **SDA is pin A4** and **SCL is pin A5**. On the Arduino Mega they are pins 20 and 21. On the ESP32 they are GPIO 21 (SDA) and GPIO 22 (SCL). For an I2C LCD, connect the SDA and SCL pins of the LCD backpack to these same pins.
+
+I2C uses just two signal wires, **SDA** for data and **SCL** for the clock, so many modules share the same two pins. The catch is that each board has its own fixed SDA and SCL pins. You cannot move them to other pins on most Arduino boards.
 
 ## SDA and SCL pins by board
 
@@ -196,6 +199,14 @@ Himal Electronics supplies motor drivers, stepper motor drivers, motors and othe
 | NodeMCU ESP8266 | D2 (GPIO 4) | D1 (GPIO 5) |
 
 On the Uno R3, there are also two extra header pins marked SDA and SCL near the AREF pin. They are the same signals as A4 and A5. On the ESP32 the I2C pins can be changed in code, but GPIO 21 and 22 are the default and the easiest to follow in tutorials.
+
+## Arduino Nano SDA and SCL pins
+
+The Nano has no separate SDA and SCL labels on its header. Use **A4 for SDA** and **A5 for SCL**. These two analog pins cannot be used as analog inputs while an I2C device is connected to them.
+
+## LCD SDA SCL pin connection
+
+An I2C LCD has four pins: GND, VCC, SDA and SCL. Join SDA to A4 and SCL to A5 on a Nano or Uno. Full steps are in our [Arduino I2C LCD wiring guide](/blog/arduino-i2c-lcd-wiring-guide-nepal).
 
 ## Wiring an I2C module
 
@@ -238,8 +249,13 @@ Two devices on one bus cannot share the same address, so a clock and a motion se
 
 ## Parts for your build
 
-Himal Electronics supplies Arduino-type boards, ESP boards, I2C displays, sensors, jumper wires and other electronic components on request. Message what you need and we confirm availability and price. See the [robotics parts page](/robotics-parts), or ask about [Arduino and robotics project help](/blog/arduino-robotics-school-project-help-nepal).`,
+Himal Electronics supplies Arduino-type boards, ESP boards, I2C displays, sensors, jumper wires and other electronic components on request. Message what you need and we confirm availability and price. See the [robotics parts page](/robotics-parts), or ask about [Arduino and robotics project help](/blog/arduino-robotics-school-project-help-nepal).
+
+**Need help?** Himal Electronics, Sundarharaincha near Itahari: Arduino boards, I2C displays, sensors and jumper wires are available on request. See the [robotics parts page](/robotics-parts) or message us on WhatsApp. Call or WhatsApp us on the buttons below.
+`,
     faqs: [
+      { question: 'Which pins are SDA and SCL on the Arduino Nano?', answer: 'SDA is A4 and SCL is A5, the same as the Arduino Uno.' },
+      { question: 'Where do I connect SDA and SCL in Arduino?', answer: 'Connect the module SDA to the board SDA pin and SCL to SCL: A4 and A5 on Uno and Nano, pins 20 and 21 on Mega, GPIO 21 and 22 on ESP32.' },
       { question: 'Where do I connect SDA and SCL on an Arduino Uno?', answer: 'SDA goes to A4 and SCL goes to A5. The Uno R3 also has two header pins marked SDA and SCL next to the AREF pin, which are the same signals.' },
       { question: 'What are the I2C pins on an ESP32?', answer: 'By default SDA is GPIO 21 and SCL is GPIO 22. The ESP32 lets you assign other pins in code.' },
       { question: 'Can I connect many I2C devices to the same two pins?', answer: 'Yes, as long as each device has a different address. Use an I2C scanner sketch to list the addresses on the bus.' },
@@ -381,15 +397,16 @@ Compare the repair price with the value of the phone. For most phones in regular
     slug: 'what-is-mah-phone-battery-higher-mah-better',
     cluster: 'mobile-phones',
     primaryQuery: 'battery mah',
-    secondaryQueries: ['mah battery', 'phone mah', 'mobile battery mah', 'higher mah battery in phone', 'phone battery capacity', 'how many mah is good for a phone', 'what does mah mean'],
+    secondaryQueries: ['mah battery', 'phone mah', 'mobile battery mah', 'higher mah battery in phone', 'phone battery capacity', 'how many mah is good for a phone', 'what does mah mean', 'is higher mah better', 'can i replace my phone battery with a higher mah', 'mah battery', 'what is mah in battery', 'phone mah'],
     targetAudience: 'Phone buyers in Nepal who see a mAh number on a phone listing and want to know what it means and how much they need.',
     problemSolved: 'Gives a plain definition of mAh, a quick answer on how many mAh is good, and when a higher number does not help.',
     parentClusterUrl: '/mobile-phones',
     relatedClusterSlugs: ['power-banks'],
     outline: ['mAh in one line', 'How many mAh is good', 'Is higher mAh better', 'When a bigger number does not help', 'Check your battery'],
     readTime: '4 min read',
-    seoTitle: 'What Is mAh in a Phone Battery? Is Higher mAh Better?',
-    seoDescription: 'What phone battery mAh means, how many mAh is good for your use and why a higher mAh battery is not always better. Quick answers for buyers in Nepal.',
+    updatedDate: '2026-12-23',
+    seoTitle: 'Is Higher mAh Better? Can You Swap Your Phone Battery?',
+    seoDescription: 'What phone battery mAh means, is higher mAh better, and can you replace your phone battery with a higher mAh one. Safe advice for buyers in Nepal.',
     image: '/images/power-bank-compact.webp',
     excerpt: 'mAh tells you the size of the battery, not the hours it lasts. Here is a quick answer on what it means and how many mAh you need.',
     content: `**mAh** stands for milliampere-hour. It is the size of a phone battery: how much charge it can hold. A 5,000 mAh battery holds more than a 4,000 mAh one, the way a bigger tank holds more fuel.
@@ -419,6 +436,10 @@ Usually yes, if the rest of the phone is similar. More capacity means more hours
 - **Charging takes longer** at the same charging speed. Check the watts too, as explained in our [fast charging guide](/blog/fast-charging-watts-heat-battery-health-explained).
 - **Old batteries lose capacity.** After a year or two of daily charging, a 6,000 mAh battery may hold noticeably less.
 
+## Can I replace my phone battery with a higher mAh battery?
+
+Usually it is best to fit a battery made for your exact model. A battery with a higher mAh number that is not made for the phone may not fit, may not match the phone's charging circuit and can run hot or swell. Some very cheap batteries also print a higher mAh number than they really hold. A correct replacement restores the original capacity. Ask us on WhatsApp with your model before you buy a battery.
+
 ## When a bigger number does not help
 
 If your phone drains fast even though the label says a large battery, the cause is often an aged battery, an app running in the background or a damaged charger or port. Our [battery drain guide](/blog/phone-battery-drains-quickly-causes-fixes) lists the checks. A swollen battery is a safety problem, so read the [warning signs](/blog/swollen-phone-battery-warning-signs-nepal) and stop using the phone if the back is lifting.
@@ -429,8 +450,13 @@ Divide the capacity by the average drain of your use. The method, with worked ex
 
 ## If your battery is worn out
 
-A new battery restores most of the original capacity. Himal Electronics replaces phone batteries at our workshop in Sundarharaincha near Itahari. See the [battery replacement service](/mobile-repair/battery-replacement), or read [what decides the replacement price](/blog/phone-battery-replacement-cost-nepal).`,
+A new battery restores most of the original capacity. Himal Electronics replaces phone batteries at our workshop in Sundarharaincha near Itahari. See the [battery replacement service](/mobile-repair/battery-replacement), or read [what decides the replacement price](/blog/phone-battery-replacement-cost-nepal).
+
+**Need help?** Himal Electronics, Sundarharaincha near Itahari: weak battery? See our [battery replacement service](/mobile-repair/battery-replacement). Call or WhatsApp us on the buttons below.
+`,
     faqs: [
+      { question: 'Can I replace my phone battery with a higher mAh battery?', answer: 'It is safest to use a battery made for your exact model. A different battery may not fit or match the charging circuit, and some cheap ones claim more mAh than they hold. Ask us on WhatsApp with your phone model.' },
+      { question: 'Is higher mAh better?', answer: 'Usually yes, if the rest of the phone is similar, because it stores more charge. An efficient chip and screen, battery age and charging speed also matter.' },
       { question: 'What does mAh mean in a phone battery?', answer: 'mAh is milliampere-hour, a measure of how much charge the battery holds. It is the size of the battery, not the hours it lasts.' },
       { question: 'How many mAh is good for a phone?', answer: 'Around 5,000 mAh suits most users. Light users can manage with about 4,000 mAh, and heavy users should look at 6,000 mAh or more.' },
       { question: 'Is a higher mAh battery always better?', answer: 'Not always. A bigger battery helps, but an efficient chip and screen, battery age and charging speed all affect real battery life.' },

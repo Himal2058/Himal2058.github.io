@@ -21,18 +21,35 @@ export const searchQueryPosts: BlogPost[] = [
     slug: 'how-many-hours-5000-6000-6500-mah-battery-last',
     cluster: 'mobile-phones',
     primaryQuery: '6500 mah battery mobile how many hours',
-    secondaryQueries: ['how long does a 5000mah battery last', 'what is mah in phone battery', 'what does battery mah mean', 'how big is a phone battery', 'mah battery life'],
+    secondaryQueries: ['how long does a 5000mah battery last', 'what is mah in phone battery', 'what does battery mah mean', 'how big is a phone battery', 'mah battery life', '6500 mah battery life in hours', '6500mah battery life hours', '6000 mah battery mobile how many hours', 'how long can a 6000mah battery last', 'is 5000 mah battery good or 6000mah', '5000 mah vs 6000 mah battery', 'phone battery mah'],
     targetAudience: 'Phone buyers and owners in Nepal who want to know what a battery capacity number means in hours of real use.',
     problemSolved: 'Turns mAh into hours with a simple method you can repeat, and explains why two phones with the same battery last different times.',
     parentClusterUrl: '/mobile-phones',
     relatedClusterSlugs: ['power-banks'],
     outline: ['What mAh means', 'The simple hours formula', 'Worked examples', 'Why real life differs', 'When a big battery is not enough'],
     readTime: '6 min read',
-    seoTitle: '5000, 6000, 6500 mAh Battery: How Many Hours?',
-    seoDescription: 'What mAh means and how to turn 5000, 6000 or 6500 mAh into real hours of use, with worked examples and the reasons your phone may last less.',
+    updatedDate: '2026-12-23',
+    seoTitle: '6500 mAh Battery Life in Hours: 5000, 6000, 6500 mAh',
+    seoDescription: 'How many hours does a 6500 mAh phone battery last? Quick answer for 5000, 6000 and 6500 mAh with light and heavy use, plus 5000 vs 6000 mAh compared.',
     image: '/images/phone-board-magnifier-inspection.webp',
     excerpt: 'A bigger mAh number helps, but it is not hours. Here is a simple way to estimate how long your battery really lasts.',
     content: `People search for "6500 mAh battery how many hours" because a phone box shows a big number and no time. The number is capacity, not duration.
+
+## 6500 mAh battery life in hours: the quick answer
+
+A 6500 mAh phone battery lasts about **10 hours of light use** and about **4 hours of heavy use** (screen on, gaming or video calls). A 6000 mAh battery lasts about 10 hours at light use and 4 hours at heavy use, and a 5000 mAh battery about 8 to 10 hours at light use and 3 hours at heavy use. These are estimates from the formula below, not promises for a model.
+
+| Battery | Light use (about 500 to 600 mA) | Heavy use (about 1,500 mA) |
+| --- | --- | --- |
+| 5000 mAh | about 8 to 10 hours | about 3 hours |
+| 6000 mAh | about 10 hours | about 4 hours |
+| 6500 mAh | about 10 to 11 hours | about 4 hours |
+
+**Hinglish quick answer:** 5000 mAh battery kitne ghante chalti hai? Halke use mein lagbhag 8 se 10 ghante, bhaari use mein lagbhag 3 ghante. 6500 mAh ki battery halke use mein lagbhag 10 ghante aur gaming ya video mein lagbhag 4 ghante chalti hai.
+
+## 5000 mAh vs 6000 mAh battery: which is better?
+
+Is a 5000 mAh battery good or is 6000 mAh better? A 6000 mAh battery holds about 20 percent more charge, which is roughly one to two extra hours of light use. Choose 6000 mAh if you game, use hotspot or are away from a charger all day. For calls, messaging and some video, 5000 mAh is enough. A phone with a worn battery gives less than the table above.
 
 ## What mAh means
 
@@ -68,8 +85,15 @@ So a 6500 mAh phone can last longer than a 5000 mAh one, but the gain is about a
 
 If a phone with a large battery still drains fast, check for a battery that has aged, an app that never sleeps, or a damaged charging port that charges slowly. Our guide on [why a phone battery drains quickly](/blog/phone-battery-drains-quickly-causes-fixes) covers the checks. If the battery looks swollen or the back is lifting, stop using the phone and read the [swollen battery warning signs](/blog/swollen-phone-battery-warning-signs-nepal).
 
-If the battery really is worn out, a replacement restores most of the original life. See our [battery replacement service](/mobile-repair/battery-replacement), or check the [repair price page](/repair-price) for the current range before you visit us in Sundarharaincha, near Itahari.`,
+If the battery really is worn out, a replacement restores most of the original life. See our [battery replacement service](/mobile-repair/battery-replacement), or check the [repair price page](/repair-price) for the current range before you visit us in Sundarharaincha, near Itahari.
+
+**Need help?** Himal Electronics, Sundarharaincha near Itahari: battery weak or draining fast? See our [battery replacement service](/mobile-repair/battery-replacement) or ask on WhatsApp for a quote. Call or WhatsApp us on the buttons below.
+`,
     faqs: [
+      { question: '6500 mAh battery life in hours: how long will it last?', answer: 'About 10 hours of light use or about 4 hours of heavy use, using capacity divided by the average current. A worn battery lasts less.' },
+      { question: 'How many hours does a 6000 mAh battery last on a mobile?', answer: 'Roughly 10 hours at light use and about 4 hours under heavy use such as gaming or video calls.' },
+      { question: 'Is 5000 mAh battery good or 6000 mAh?', answer: '5000 mAh is enough for most daily use. 6000 mAh gives about 20 percent more charge and suits gaming, hotspot and long days away from a charger.' },
+      { question: '5000 mAh battery kitne ghante chalti hai?', answer: 'Halke use mein lagbhag 8 se 10 ghante aur bhaari use mein lagbhag 3 ghante. 6500 mAh ki battery lagbhag 10 ghante halke use mein chalti hai.' },
       { question: 'What does battery mAh mean?', answer: 'mAh is milliampere-hour, a measure of how much charge a battery holds. A bigger number means more stored energy, but how long it lasts depends on how much the phone draws.' },
       { question: 'How many hours will a 6500 mAh battery last?', answer: 'Divide 6500 by the average current the phone uses. At a light 600 mA that is about 10 hours; under heavy use at 1,500 mA it is about 4 hours. Real results vary by phone and by battery age.' },
       { question: 'Is a 6000 mAh phone always better than a 5000 mAh phone?', answer: 'It stores about 20 percent more energy, which usually helps. A power-hungry screen or processor can use up that advantage, so compare real reviews too.' },
@@ -84,20 +108,23 @@ If the battery really is worn out, a replacement restores most of the original l
     slug: 'phone-battery-replacement-cost-nepal',
     cluster: 'mobile-repair',
     primaryQuery: 'how much does it cost to repair a phone battery',
-    secondaryQueries: ['phone battery replacement price Nepal', 'battery change price Itahari', 'mobile battery replacement cost'],
+    secondaryQueries: ['phone battery replacement price Nepal', 'battery change price Itahari', 'mobile battery replacement cost', 'battery replacement cost', 'how much does changing battery cost', 'how much does it cost to change a phone battery'],
     targetAudience: 'Phone owners in Itahari, Biratnagar, Dharan and eastern Nepal whose battery no longer lasts a day.',
     problemSolved: 'Explains what sets the price of a battery replacement, how long it takes, and how to avoid paying for a battery you do not need.',
     parentClusterUrl: '/mobile-repair/battery-replacement',
     relatedClusterSlugs: ['battery-replacement'],
     outline: ['The short answer', 'What decides the price', 'Signs you need a new battery', 'How long it takes', 'Before you pay'],
     readTime: '5 min read',
-    seoTitle: 'Phone Battery Replacement Cost in Nepal',
-    seoDescription: 'What a phone battery replacement costs in Nepal, what changes the price, how long it takes, and how to tell a worn battery from another fault.',
+    updatedDate: '2026-12-23',
+    seoTitle: 'Phone Battery Replacement Cost in Nepal: रू 1,200–4,500',
+    seoDescription: 'How much does changing a phone battery cost in Nepal? Battery replacement cost रू 1,200 to रू 4,500, what changes the price and how long it takes.',
     image: '/images/shop/iphone-14-battery-replacement-opened.webp',
     excerpt: 'Battery replacement is one of the cheaper repairs, but the price depends on your phone. This is what drives it.',
     content: `A tired battery is the most common reason people bring a phone to us. The price depends on the phone, so we publish a range and confirm the exact figure after we see the model.
 
-## The short answer
+**Call or WhatsApp us with your phone model for the exact battery price.**
+
+## How much does changing a phone battery cost?
 
 Our published range for battery replacement is **रू 1,200 to रू 4,500**, and the work usually takes 30 to 60 minutes when the battery is in stock. The [repair price page](/repair-price) shows the current ranges for every service. Send the model on WhatsApp and we will give you a closer figure before you travel.
 
@@ -139,22 +166,39 @@ We repair phones at Sundarharaincha-4, close to Itahari, and customers also come
     slug: 'phone-screen-repair-cost-nepal',
     cluster: 'mobile-repair',
     primaryQuery: 'mobile display repair cost in nepal',
-    secondaryQueries: ['display change price in nepal', 'cracked phone screen repair', 'broken mobile screen', 'phone display damage', 'display crack phone', 'mobile phone screen repair cost'],
+    secondaryQueries: ['display change price in nepal', 'cracked phone screen repair', 'broken mobile screen', 'phone display damage', 'display crack phone', 'mobile phone screen repair cost', 'how much does phone screen repair cost', 'how much does it cost to fix a phone screen', 'how much for screen replacement', 'amoled display repair cost', 'how much does it cost to change display of phone', 'nothing phone 2 display price', 'display change price in nepal', 'cracked phone screen repair cost', 'my screen broke', 'screen cracked'],
     targetAudience: 'Phone owners in eastern Nepal with a cracked, black or lined screen who want to know the cost before visiting.',
     problemSolved: 'Explains why screen repair prices vary so widely, how to tell glass damage from display damage, and when repair is worth it.',
     parentClusterUrl: '/mobile-repair/screen-replacement',
     relatedClusterSlugs: ['screen-replacement'],
     outline: ['The short answer', 'Glass crack or display damage', 'LCD, OLED and original screens', 'Is it worth repairing', 'How to get a fair price'],
     readTime: '6 min read',
-    seoTitle: 'Mobile Display Repair Cost in Nepal: Display Change Price',
-    seoDescription: 'Mobile display repair cost and display change price in Nepal: why a cracked screen costs more on OLED than LCD, and how to tell glass from display damage.',
+    updatedDate: '2026-12-23',
+    seoTitle: 'Phone Screen Repair Cost in Nepal: रू 1,800–14,500',
+    seoDescription: 'How much does phone screen repair cost in Nepal? Display change price from रू 1,800 to रू 14,500, AMOLED vs LCD, cracked screen repair near Itahari.',
     image: '/images/phone-screen-suction-cup-replacement.webp',
     excerpt: 'Screen repair prices range from affordable to expensive. This explains why, and how to avoid overpaying.',
     content: `A cracked screen can cost a little or a lot. The reason is that "screen" means different parts on different phones.
 
-## The short answer
+**Screen broke or cracked? Call or WhatsApp us with your phone model for the exact price before you visit.**
+
+## How much does it cost to fix a phone screen?
 
 Our published range for screen replacement is **रू 1,800 to रू 14,500**, and most jobs take 45 to 90 minutes. The low end is a basic LCD for a common budget phone. The high end is an AMOLED panel for a newer flagship. See the [repair price page](/repair-price) and send your model on WhatsApp for a closer figure.
+
+| Repair | Published range |
+| --- | --- |
+| Screen replacement (display change) | रू 1,800 to रू 14,500 |
+| Typical time | 45 to 90 minutes |
+| Exact price | Depends on model and screen grade; ask on WhatsApp |
+
+## AMOLED display repair cost
+
+AMOLED panels are at the higher end of the range because the display is a more expensive part than a basic LCD. How much more depends on the model and on whether you choose an original, good aftermarket or basic screen.
+
+## Nothing Phone (2) display price and other new models
+
+For a newer phone such as the Nothing Phone (2), we do not publish a fixed display price because it depends on the part available. Send the model and a photo of the damage on WhatsApp and we reply with the exact price for the screen grade you choose before you travel to Itahari.
 
 ## Glass crack or display damage
 
@@ -186,6 +230,11 @@ We will tell you if a repair is not worth it. Our guide to [what affects repair 
 
 We repair phones at Sundarharaincha-4 near Itahari. Customers also come from Biratnagar, Dharan and Inaruwa. Open the [screen replacement page](/mobile-repair/screen-replacement) for the full process.`,
     faqs: [
+      { question: 'How much does phone screen repair cost?', answer: 'Our published range is रू 1,800 to रू 14,500 depending on the model and screen type. Send the model on WhatsApp for the exact price.' },
+      { question: 'How much does it cost to change the display of a phone?', answer: 'The same range applies. A basic LCD is at the low end and an AMOLED panel for a newer model is at the high end.' },
+      { question: 'How much is AMOLED display repair?', answer: 'AMOLED displays cost more than LCD. The exact price depends on the model, so ask on WhatsApp with the model name.' },
+      { question: 'What is the Nothing Phone (2) display price in Nepal?', answer: 'We confirm the price after you send the model and a photo of the damage on WhatsApp, because it depends on the part available.' },
+      { question: 'My screen broke, what should I do?', answer: 'Switch the phone off, keep it dry and bring it to us or send the model and a photo on WhatsApp. Diagnosis is free.' },
       { question: 'How much does it cost to replace a cracked phone screen in Nepal?', answer: 'Our published range is रू 1,800 to रू 14,500, depending on the model and screen type. We confirm after seeing the phone.' },
       { question: 'Can I just replace the glass and keep the display?', answer: 'On most modern phones the glass and display are bonded together, so the whole panel is replaced.' },
       { question: 'How long does a screen replacement take?', answer: 'Usually 45 to 90 minutes if the screen for your model is in stock.' },

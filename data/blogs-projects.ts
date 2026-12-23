@@ -96,18 +96,19 @@ If you are building for a school or college project and want help choosing parts
     h1: 'Arduino I2C LCD wiring guide: SDA, SCL and the address',
     slug: 'arduino-i2c-lcd-wiring-guide-nepal',
     primaryQuery: 'arduino i2c lcd wiring',
-    secondaryQueries: ['16x2 lcd i2c arduino', 'lcd i2c address 0x27', 'lcd blank arduino fix'],
+    secondaryQueries: ['16x2 lcd i2c arduino', 'lcd i2c address 0x27', 'lcd blank arduino fix', 'lcd sda scl pin', 'sda scl pin arduino lcd'],
     targetAudience: 'Students and makers connecting a 16x2 I2C LCD to an Arduino.',
     problemSolved: 'Shows the four-wire connection and fixes the usual blank-screen problems.',
     parentClusterUrl: '/robotics-projects/arduino-projects',
     relatedClusterSlugs: [],
     outline: ['The four wires', 'Library and address', 'Blank screen fixes'],
     readTime: '4 min read',
-    seoTitle: 'Arduino I2C LCD Wiring Guide: SDA, SCL, Address',
-    seoDescription: 'How to wire a 16x2 I2C LCD to an Arduino, find its address and fix a blank or garbled display.',
+    updatedDate: '2026-12-23',
+    seoTitle: 'LCD SDA SCL Pin: Arduino I2C LCD Wiring and Address',
+    seoDescription: 'LCD SDA SCL pin for Arduino: connect SDA to A4 and SCL to A5 on Uno and Nano. 16x2 I2C LCD wiring, 0x27 address and fixes for a blank screen.',
     image: '/images/oscilloscope-motherboard-testing.webp',
     excerpt: 'An I2C LCD needs only four wires. If the screen stays blank, the address or the contrast is usually the cause.',
-    content: `A 16x2 character LCD with an I2C backpack needs only four wires, which leaves your other pins free.
+    content: `A 16x2 character LCD with an I2C backpack needs only four wires, which leaves your other pins free. **The LCD SDA pin goes to A4 and the SCL pin goes to A5** on an Arduino Uno or Nano.
 
 ## The four wires
 
@@ -136,7 +137,10 @@ After creating the display, call the initialise function and turn on the backlig
 4. **Check power.** The LCD needs a stable 5V. A weak USB port can cause a dim or garbled display.
 5. **Check the library.** Some libraries have slightly different function names. Use the examples that come with the library you installed.
 
-For more help with Arduino builds, see our [Arduino project help](/robotics-projects/arduino-projects). Need an LCD or I2C module? See [robotics parts](/robotics-parts).`,
+For more help with Arduino builds, see our [Arduino project help](/robotics-projects/arduino-projects). Need an LCD or I2C module? See [robotics parts](/robotics-parts).
+
+**Need help?** Himal Electronics, Sundarharaincha near Itahari: Arduino boards, I2C LCDs and sensors are available on request. See the [robotics parts page](/robotics-parts). Call or WhatsApp us on the buttons below.
+`,
     faqs: [
       { question: 'Which Arduino pins do SDA and SCL use?', answer: 'On an Uno or Nano, SDA is A4 and SCL is A5. On a Mega, they are pins 20 and 21.' },
       { question: 'What is the I2C address of my LCD?', answer: 'Often 0x27 or 0x3F. Run an I2C scanner sketch to find the exact address.' },
