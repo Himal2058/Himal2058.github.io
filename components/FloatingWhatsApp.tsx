@@ -2,13 +2,21 @@
 
 import React, { useRef, useState } from 'react';
 import Link from 'next/link';
-import { ArrowUpRight, ImagePlus, MessageCircle, Phone, Send, X } from 'lucide-react';
+import dynamic from 'next/dynamic';
+import { ArrowUpRight, ImagePlus, MessageCircle, Phone, Send, Sparkles, X } from 'lucide-react';
 import { usePathname } from 'next/navigation';
 import { getWhatsAppLink, siteConfig } from '@/data/siteConfig';
+import { trackEvent } from '@/lib/track';
+
+// The chat panel is only downloaded when a visitor taps Ask, so it adds no
+// weight to page load. The button stays hidden until the chat is switched on.
+const ChatPanel = dynamic(() => import('@/components/ChatPanel'), { ssr: false });
+const chatEnabled = process.env.NEXT_PUBLIC_CHAT_ENABLED === 'true';
 
 export function FloatingWhatsApp() {
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
+  const [chatOpen, setChatOpen] = useState(false);
   const [message, setMessage] = useState('');
   const [photo, setPhoto] = useState<File | null>(null);
   const [notice, setNotice] = useState('');
@@ -42,6 +50,7 @@ export function FloatingWhatsApp() {
 
   return (
     <div className="fixed bottom-[max(1.25rem,env(safe-area-inset-bottom))] left-4 right-4 z-50 sm:left-auto sm:right-6">
+      {chatEnabled && chatOpen && <ChatPanel ne={pathname.startsWith('/ne')} onClose={() => setChatOpen(false)} />}
       {open && (
         <section aria-label="Customer help" className="support-glass mb-3 w-[min(22rem,calc(100vw-2rem))] overflow-hidden rounded-2xl border border-line bg-white shadow-[0_24px_80px_-24px_rgba(16,24,40,0.45)]">
           <div className="flex items-start justify-between gap-3 bg-brand-950 p-4 text-white">
@@ -83,7 +92,13 @@ export function FloatingWhatsApp() {
         </section>
       )}
       <div className="ml-auto flex flex-wrap items-center justify-end gap-2">
-        <button type="button" onClick={() => { setOpen(value => !value); setNotice(''); }} aria-expanded={open} aria-label={open ? 'Close form' : 'Send photo'} className="flex min-h-12 items-center gap-2 rounded-full border border-line bg-white px-3 text-sm font-semibold text-ink shadow-[var(--shadow-pop)] transition hover:-translate-y-0.5 hover:bg-canvas focus-visible:outline-offset-4">
+        {chatEnabled && (
+          <button type="button" onClick={() => { setChatOpen(value => !value); setOpen(false); if (!chatOpen) trackEvent('chat_open'); }} aria-expanded={chatOpen} aria-label={pathname.startsWith('/ne') ? 'हिमललाई सोध्नुहोस्' : 'Ask a question'} className="flex min-h-12 items-center gap-2 rounded-full border border-line bg-white px-3 text-sm font-semibold text-ink shadow-[var(--shadow-pop)] transition hover:-translate-y-0.5 hover:bg-canvas focus-visible:outline-offset-4">
+            {chatOpen ? <X className="size-5" aria-hidden="true" /> : <Sparkles className="size-5 text-brand-700" aria-hidden="true" />}
+            <span className="hidden min-[400px]:inline">{pathname.startsWith('/ne') ? 'सोध्नुहोस्' : 'Ask'}</span>
+          </button>
+        )}
+        <button type="button" onClick={() => { setOpen(value => !value); setNotice(''); setChatOpen(false); }} aria-expanded={open} aria-label={open ? 'Close form' : 'Send photo'} className="flex min-h-12 items-center gap-2 rounded-full border border-line bg-white px-3 text-sm font-semibold text-ink shadow-[var(--shadow-pop)] transition hover:-translate-y-0.5 hover:bg-canvas focus-visible:outline-offset-4">
           {open ? <X className="size-5" aria-hidden="true" /> : <ImagePlus className="size-5 text-brand-700" aria-hidden="true" />}
           <span>{open ? 'Close form' : 'Send photo'}</span>
         </button>

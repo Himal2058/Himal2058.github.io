@@ -1,0 +1,133 @@
+import { buildChatSystemPrompt } from '@/lib/chat-facts';
+
+export const runtime = 'nodejs';
+export const dynamic = 'force-dynamic';
+
+/**
+ * Public chat endpoint. Every limit below exists to cap cost and abuse:
+ *  - same-site requests only
+ *  - short messages, short history, short replies
+ *  - a per-visitor limit and a daily ceiling for the whole site
+ * The counters live in server memory, so on Vercel each warm instance keeps its
+ * own count. They stop casual abuse; the hard money cap is the monthly spend
+ * limit set in the Anthropic console.
+ */
+const MODEL = process.env.CHAT_MODEL || 'claude-haiku-5-5';
+const MAX_HISTORY = 10;
+const MAX_USER_CHARS = 400;
+const MAX_OUTPUT_TOKENS = 700; // thinking counts toward this, so keep headroom
+const PER_VISITOR_LIMIT = 12; // questions
+const PER_VISITOR_WINDOW_MS = 10 * 60 * 1000;
+const DAILY_LIMIT = Number(process.env.CHAT_DAILY_LIMIT) || 300;
+
+const visitors = new Map<string, number[]>();
+let dayKey = '';
+let dayCount = 0;
+
+function allowed(ip: string): boolean {
+  const now = Date.now();
+  const today = new Date(now).toISOString().slice(0, 10);
+  if (today !== dayKey) {
+    dayKey = today;
+    dayCount = 0;
+  }
+  if (dayCount >= DAILY_LIMIT) return false;
+
+  const recent = (visitors.get(ip) ?? []).filter((t) => now - t < PER_VISITOR_WINDOW_MS);
+  if (recent.length >= PER_VISITOR_LIMIT) {
+    visitors.set(ip, recent);
+    return false;
+  }
+  recent.push(now);
+  visitors.set(ip, recent);
+  dayCount += 1;
+
+  if (visitors.size > 5000) {
+    for (const [key, times] of visitors) {
+      if (times.every((t) => now - t >= PER_VISITOR_WINDOW_MS)) visitors.delete(key);
+    }
+  }
+  return true;
+}
+
+function sameSite(request: Request): boolean {
+  const origin = request.headers.get('origin');
+  if (!origin) return false;
+  try {
+    const host = new URL(origin).hostname;
+    const own = new URL(request.url).hostname;
+    return host === own || host === 'localhost' || host === '127.0.0.1';
+  } catch {
+    return false;
+  }
+}
+
+type ChatMessage = { role: 'user' | 'assistant'; content: string };
+
+function parseMessages(body: unknown): ChatMessage[] | null {
+  const raw = (body as { messages?: unknown } | null)?.messages;
+  if (!Array.isArray(raw) || raw.length === 0 || raw.length > MAX_HISTORY) return null;
+  const messages: ChatMessage[] = [];
+  for (const item of raw) {
+    const role = (item as ChatMessage)?.role;
+    const content = (item as ChatMessage)?.content;
+    if ((role !== 'user' && role !== 'assistant') || typeof content !== 'string') return null;
+    const text = content.trim().slice(0, role === 'user' ? MAX_USER_CHARS : 1200);
+    if (!text) return null;
+    messages.push({ role, content: text });
+  }
+  if (messages[0].role !== 'user' || messages[messages.length - 1].role !== 'user') return null;
+  for (let i = 1; i < messages.length; i += 1) {
+    if (messages[i].role === messages[i - 1].role) return null;
+  }
+  return messages;
+}
+
+const FALLBACK = 'Sorry, I cannot answer right now. Please call or WhatsApp the shop on +977 9807391472.';
+
+export async function POST(request: Request) {
+  const key = process.env.ANTHROPIC_API_KEY;
+  if (!key) return Response.json({ error: 'not-configured', reply: FALLBACK }, { status: 503 });
+  if (!sameSite(request)) return Response.json({ error: 'forbidden' }, { status: 403 });
+
+  const body = await request.json().catch(() => null);
+  const messages = parseMessages(body);
+  if (!messages) return Response.json({ error: 'bad-request', reply: FALLBACK }, { status: 400 });
+
+  const ip = (request.headers.get('x-forwarded-for') || 'unknown').split(',')[0].trim();
+  if (!allowed(ip)) {
+    return Response.json(
+      { error: 'limit', reply: 'You have asked a lot of questions. Please call or WhatsApp the shop on +977 9807391472 and we will help.' },
+      { status: 429 },
+    );
+  }
+
+  try {
+    const upstream = await fetch(`${process.env.ANTHROPIC_BASE_URL || 'https://api.anthropic.com'}/v1/messages`, {
+      method: 'POST',
+      headers: { 'content-type': 'application/json', 'x-api-key': key, 'anthropic-version': '2023-06-01' },
+      body: JSON.stringify({
+        model: MODEL,
+        max_tokens: MAX_OUTPUT_TOKENS,
+        system: [{ type: 'text', text: buildChatSystemPrompt(), cache_control: { type: 'ephemeral' } }],
+        messages,
+      }),
+      signal: AbortSignal.timeout(20000),
+    });
+    if (!upstream.ok) {
+      console.error('[chat] upstream status', upstream.status);
+      return Response.json({ error: 'upstream', reply: FALLBACK }, { status: 502 });
+    }
+    const data = (await upstream.json()) as { content?: { type: string; text?: string }[]; stop_reason?: string };
+    const reply = (data.content ?? [])
+      .filter((block) => block.type === 'text' && block.text)
+      .map((block) => block.text)
+      .join('\n')
+      .trim();
+    if (!reply || data.stop_reason === 'refusal') return Response.json({ reply: FALLBACK });
+    return Response.json({ reply: reply.slice(0, 1500) });
+  } catch (error) {
+    console.error('[chat] request failed', error instanceof Error ? error.name : 'unknown');
+    return Response.json({ error: 'upstream', reply: FALLBACK }, { status: 502 });
+  }
+}
