@@ -1,3 +1,4 @@
+import Image from 'next/image';
 import Link from 'next/link';
 import { ArrowRight, MessageSquare, Phone } from 'lucide-react';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
@@ -33,6 +34,44 @@ const featured = [
     text: 'Arduino-type boards, ESP8266 and ESP32 Wi-Fi boards, I2C displays, Bluetooth and relay modules, with USB cables.',
     guide: { href: '/blog/arduino-sda-scl-pins-uno-nano-mega-esp32', label: 'SDA and SCL pins by board' },
   },
+];
+
+// Parts with a photo. Shown price = Nepal shop price seen on 2026-12-26 plus 20%.
+// A null price means no reliable Nepal price was found: the page says "ask for price".
+const parts = [
+  {
+    name: 'Arduino Mega 2560 compatible board',
+    image: '/images/robotics/arduino-mega-2560-board.webp',
+    width: 447, height: 447,
+    price: 3060,
+    note: 'ATmega2560, 54 digital pins, for bigger robots, 3D printers and many-sensor projects.',
+  },
+  {
+    name: '4-channel relay module (5V)',
+    image: '/images/robotics/4-channel-relay-module.webp',
+    width: 246, height: 201,
+    price: null,
+    note: 'Switches four lights or appliances from an Arduino or ESP board.',
+  },
+  {
+    name: 'HC-SR04 ultrasonic distance sensor',
+    image: '/images/robotics/hc-sr04-ultrasonic-sensor.webp',
+    width: 200, height: 170,
+    price: null,
+    note: 'Measures distance for obstacle-avoiding robots and level meters.',
+  },
+  {
+    name: 'SG90 micro servo motor',
+    image: '/images/robotics/sg90-micro-servo.webp',
+    width: 179, height: 180,
+    price: 359,
+    note: '9g servo with horns and screws, for robot arms, gates and pan-tilt mounts.',
+  },
+];
+
+const wiring = [
+  { src: '/images/robotics/arduino-uno-ultrasonic-wiring.webp', w: 554, h: 554, alt: 'HC-SR04 ultrasonic sensor wired to an Arduino Uno', href: '/blog/motor-driver-basics-arduino-nepal' },
+  { src: '/images/robotics/arduino-uno-sg90-servo-wiring.webp', w: 547, h: 365, alt: 'SG90 servo wiring diagram with an Arduino Uno', href: '/robotics-projects' },
 ];
 
 const categories = [
@@ -95,6 +134,29 @@ export default function RoboticsPartsPage() {
               <p className="mt-2 text-sm leading-6 text-muted">{f.text}</p>
               <p className="mt-3 text-sm"><Link href={f.guide.href} className="text-brand-700 underline">{f.guide.label}</Link></p>
             </article>
+          ))}
+        </div>
+      </section>
+
+      <section className="container-page pt-10">
+        <h2 className="display-2">Popular parts with prices</h2>
+        <p className="mt-2 max-w-2xl text-sm leading-6 text-muted">Prices are in NPR and can change with the supplier. Message us to confirm stock before you visit.</p>
+        <div className="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          {parts.map(p => (
+            <article key={p.name} className="card p-5">
+              <Image src={p.image} alt={p.name} width={p.width} height={p.height} className="h-40 w-full object-contain" />
+              <h3 className="mt-3 text-base font-semibold text-ink">{p.name}</h3>
+              <p className="mt-2 text-sm leading-6 text-muted">{p.note}</p>
+              <p className="mt-3 text-sm font-semibold text-ink">{p.price ? `NPR ${p.price.toLocaleString('en-US')}` : 'Ask for price'}</p>
+            </article>
+          ))}
+        </div>
+        <div className="mt-6 grid gap-4 sm:grid-cols-2">
+          {wiring.map(w => (
+            <figure key={w.src} className="card p-4">
+              <Image src={w.src} alt={w.alt} width={w.w} height={w.h} className="h-56 w-full object-contain" />
+              <figcaption className="mt-2 text-sm text-muted">{w.alt}. <Link href={w.href} className="text-brand-700 underline">See the guides</Link></figcaption>
+            </figure>
           ))}
         </div>
       </section>
