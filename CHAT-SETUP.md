@@ -14,7 +14,7 @@ When the free credit or rate limit runs out, visitors see "please call or WhatsA
 
 ## Option A2: free, Google Gemini (no billing account stated)
 
-Create a key at aistudio.google.com (Get API key) and set `GEMINI_API_KEY`. Default model `gemini-3.6-flash` (change with `GEMINI_MODEL`). If set, it is used before the gateway. Google's free-tier terms say prompts may be used to improve its products and read by reviewers, so the chat tells visitors not to share personal details and `/privacy-policy` has a chat section. Free tier may not serve visitors in the EEA, UK or Switzerland; the code skips Gemini for those countries and shows the call/WhatsApp message. Nepal is a listed region.
+Create a key at aistudio.google.com (Get API key) and set `GEMINI_API_KEY`. Default model `gemini-3.5-flash-lite` (busy-time backup `gemini-3.1-flash-lite`, `GEMINI_BACKUP_MODEL`) (change with `GEMINI_MODEL`). If set, it is used before the gateway. Google's free-tier terms say prompts may be used to improve its products and read by reviewers, so the chat tells visitors not to share personal details and `/privacy-policy` has a chat section. Free tier may not serve visitors in the EEA, UK or Switzerland; the code skips Gemini for those countries and shows the call/WhatsApp message. Nepal is a listed region.
 
 ## Option B: paid, direct from Anthropic (best answers, under US$1 a month)
 

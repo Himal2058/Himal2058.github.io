@@ -90,13 +90,14 @@ const GATEWAY_URL = process.env.AI_GATEWAY_BASE_URL || 'https://ai-gateway.verce
 const GATEWAY_MODEL = process.env.CHAT_MODEL || 'nvidia/nemotron-3.5-lightning-free';
 const GATEWAY_MAX_TOKENS = 1500; // some free models think first, and thinking counts
 
-const GEMINI_MODEL = process.env.GEMINI_MODEL || 'gemini-3.6-flash';
+const GEMINI_MODEL = process.env.GEMINI_MODEL || 'gemini-3.5-flash-lite';
+const GEMINI_BACKUP_MODEL = process.env.GEMINI_BACKUP_MODEL || 'gemini-3.1-flash-lite';
 const GEMINI_BLOCKED_COUNTRIES = new Set([
   'AT', 'BE', 'BG', 'HR', 'CY', 'CZ', 'DK', 'EE', 'FI', 'FR', 'DE', 'GR', 'HU', 'IE', 'IT', 'LV', 'LT', 'LU', 'MT', 'NL',
   'PL', 'PT', 'RO', 'SK', 'SI', 'ES', 'SE', 'IS', 'LI', 'NO', 'GB', 'CH',
 ]);
 
-type Provider = { url: string; init: RequestInit; read: (data: unknown) => { text: string; refused: boolean } };
+type Provider = { url: string; altUrl?: string; init: RequestInit; read: (data: unknown) => { text: string; refused: boolean } };
 
 /**
  * Picks where the question goes. A paid Anthropic key wins if present; otherwise
@@ -134,6 +135,7 @@ function pickProvider(request: Request, messages: ChatMessage[]): Provider | nul
     if (GEMINI_BLOCKED_COUNTRIES.has(country)) return null;
     return {
       url: `${process.env.GEMINI_BASE_URL || 'https://generativelanguage.googleapis.com'}/v1beta/models/${GEMINI_MODEL}:generateContent`,
+      altUrl: `${process.env.GEMINI_BASE_URL || 'https://generativelanguage.googleapis.com'}/v1beta/models/${GEMINI_BACKUP_MODEL}:generateContent`,
       init: {
         method: 'POST',
         headers: { 'content-type': 'application/json', 'x-goog-api-key': geminiKey },
@@ -190,7 +192,14 @@ export async function POST(request: Request) {
   }
 
   try {
-    const upstream = await fetch(provider.url, { ...provider.init, signal: AbortSignal.timeout(25000) });
+    // Busy free-tier models answer 503 now and then; retry, using the backup model if there is one.
+    const urls = [provider.url, provider.altUrl ?? provider.url, provider.altUrl ?? provider.url];
+    let upstream = await fetch(urls[0], { ...provider.init, signal: AbortSignal.timeout(12000) });
+    for (let attempt = 1; attempt < urls.length && [429, 500, 503].includes(upstream.status); attempt += 1) {
+      console.error('[chat] upstream busy', upstream.status, 'retry', attempt);
+      await new Promise((resolve) => setTimeout(resolve, 600));
+      upstream = await fetch(urls[attempt], { ...provider.init, signal: AbortSignal.timeout(12000) });
+    }
     if (!upstream.ok) {
       // Includes a used-up free credit or a rate limit: the visitor is sent to the shop.
       console.error('[chat] upstream status', upstream.status);
