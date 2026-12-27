@@ -85,14 +85,70 @@ function parseMessages(body: unknown): ChatMessage[] | null {
 
 const FALLBACK = 'Sorry, I cannot answer right now. Please call or WhatsApp the shop on +977 9807391472.';
 
+const GATEWAY_URL = process.env.AI_GATEWAY_BASE_URL || 'https://ai-gateway.vercel.sh';
+// Free-tier gateway model. Replace with any model id from the gateway list via CHAT_MODEL.
+const GATEWAY_MODEL = process.env.CHAT_MODEL || 'nvidia/nemotron-3.5-lightning-free';
+const GATEWAY_MAX_TOKENS = 1500; // some free models think first, and thinking counts
+
+type Provider = { url: string; init: RequestInit; read: (data: unknown) => { text: string; refused: boolean } };
+
+/**
+ * Picks where the question goes. A paid Anthropic key wins if present; otherwise
+ * Vercel AI Gateway (free monthly credit), signed in with the deployment's own
+ * token or an AI_GATEWAY_API_KEY. Returns null when neither is set up.
+ */
+function pickProvider(request: Request, messages: ChatMessage[]): Provider | null {
+  const system = buildChatSystemPrompt();
+  const anthropicKey = process.env.ANTHROPIC_API_KEY;
+  if (anthropicKey) {
+    return {
+      url: `${process.env.ANTHROPIC_BASE_URL || 'https://api.anthropic.com'}/v1/messages`,
+      init: {
+        method: 'POST',
+        headers: { 'content-type': 'application/json', 'x-api-key': anthropicKey, 'anthropic-version': '2023-06-01' },
+        body: JSON.stringify({
+          model: MODEL,
+          max_tokens: MAX_OUTPUT_TOKENS,
+          system: [{ type: 'text', text: system, cache_control: { type: 'ephemeral' } }],
+          messages,
+        }),
+      },
+      read: (raw) => {
+        const data = raw as { content?: { type: string; text?: string }[]; stop_reason?: string };
+        const text = (data.content ?? []).filter((b) => b.type === 'text' && b.text).map((b) => b.text).join('\n').trim();
+        return { text, refused: data.stop_reason === 'refusal' };
+      },
+    };
+  }
+  const gatewayToken = process.env.AI_GATEWAY_API_KEY || request.headers.get('x-vercel-oidc-token');
+  if (!gatewayToken) return null;
+  return {
+    url: `${GATEWAY_URL}/v1/chat/completions`,
+    init: {
+      method: 'POST',
+      headers: { 'content-type': 'application/json', authorization: `Bearer ${gatewayToken}` },
+      body: JSON.stringify({
+        model: GATEWAY_MODEL,
+        max_tokens: GATEWAY_MAX_TOKENS,
+        messages: [{ role: 'system', content: system }, ...messages],
+      }),
+    },
+    read: (raw) => {
+      const data = raw as { choices?: { message?: { content?: string | null } }[] };
+      return { text: (data.choices?.[0]?.message?.content ?? '').trim(), refused: false };
+    },
+  };
+}
+
 export async function POST(request: Request) {
-  const key = process.env.ANTHROPIC_API_KEY;
-  if (!key) return Response.json({ error: 'not-configured', reply: FALLBACK }, { status: 503 });
   if (!sameSite(request)) return Response.json({ error: 'forbidden' }, { status: 403 });
 
   const body = await request.json().catch(() => null);
   const messages = parseMessages(body);
   if (!messages) return Response.json({ error: 'bad-request', reply: FALLBACK }, { status: 400 });
+
+  const provider = pickProvider(request, messages);
+  if (!provider) return Response.json({ error: 'not-configured', reply: FALLBACK }, { status: 503 });
 
   const ip = (request.headers.get('x-forwarded-for') || 'unknown').split(',')[0].trim();
   if (!allowed(ip)) {
@@ -103,29 +159,15 @@ export async function POST(request: Request) {
   }
 
   try {
-    const upstream = await fetch(`${process.env.ANTHROPIC_BASE_URL || 'https://api.anthropic.com'}/v1/messages`, {
-      method: 'POST',
-      headers: { 'content-type': 'application/json', 'x-api-key': key, 'anthropic-version': '2023-06-01' },
-      body: JSON.stringify({
-        model: MODEL,
-        max_tokens: MAX_OUTPUT_TOKENS,
-        system: [{ type: 'text', text: buildChatSystemPrompt(), cache_control: { type: 'ephemeral' } }],
-        messages,
-      }),
-      signal: AbortSignal.timeout(20000),
-    });
+    const upstream = await fetch(provider.url, { ...provider.init, signal: AbortSignal.timeout(25000) });
     if (!upstream.ok) {
+      // Includes a used-up free credit or a rate limit: the visitor is sent to the shop.
       console.error('[chat] upstream status', upstream.status);
       return Response.json({ error: 'upstream', reply: FALLBACK }, { status: 502 });
     }
-    const data = (await upstream.json()) as { content?: { type: string; text?: string }[]; stop_reason?: string };
-    const reply = (data.content ?? [])
-      .filter((block) => block.type === 'text' && block.text)
-      .map((block) => block.text)
-      .join('\n')
-      .trim();
-    if (!reply || data.stop_reason === 'refusal') return Response.json({ reply: FALLBACK });
-    return Response.json({ reply: reply.slice(0, 1500) });
+    const { text, refused } = provider.read(await upstream.json());
+    if (!text || refused) return Response.json({ reply: FALLBACK });
+    return Response.json({ reply: text.slice(0, 1500) });
   } catch (error) {
     console.error('[chat] request failed', error instanceof Error ? error.name : 'unknown');
     return Response.json({ error: 'upstream', reply: FALLBACK }, { status: 502 });

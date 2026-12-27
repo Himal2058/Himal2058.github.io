@@ -1,30 +1,27 @@
 # AI chat assistant: setup
 
-The chat is built but **switched off**. Nothing changes on the live site until both values below exist in Vercel.
+The chat is built but **switched off**. Nothing shows on the live site until `NEXT_PUBLIC_CHAT_ENABLED=true` is set in Vercel and the site is redeployed.
 
-## Turn it on (about 10 minutes, owner only)
+## Option A: free, through Vercel AI Gateway (no Anthropic account)
 
-1. Create an account at https://platform.claude.com, add a card, and add a small credit (for example US$5).
-2. In the console, under Limits, set a **monthly spend limit** (US$5 is plenty). This is the hard cap on cost.
-3. Create an API key (Settings, API keys).
-4. In Vercel, open the project, Settings, Environment Variables, and add:
-   - `ANTHROPIC_API_KEY` = the key from step 3 (Production)
-   - `NEXT_PUBLIC_CHAT_ENABLED` = `true` (Production)
-5. Redeploy. An "Ask" button appears in the bottom bar.
+Vercel gives every team a monthly free credit (US$5 at the time of writing) for "free tier" models, with lower rate limits. Once anyone buys credits the free credit stops.
 
-Never paste the key in chat or commit it. To switch the chat off, remove `NEXT_PUBLIC_CHAT_ENABLED` and redeploy.
+1. In Vercel, open the project, Settings, Environment Variables, and add `NEXT_PUBLIC_CHAT_ENABLED` = `true`.
+2. Redeploy. The chat first tries the deployment's own sign-in (no key needed). If it answers "not available" in the chat, create a key instead: Vercel dashboard, AI Gateway, API Keys, Create, then add it as `AI_GATEWAY_API_KEY` and redeploy.
+3. The default model is `nvidia/nemotron-3.5-lightning-free`. Its Nepali quality is untested. Pick another model from https://vercel.com/ai-gateway/models?freeTier=true and set `CHAT_MODEL` to its id.
 
-## Optional settings
+When the free credit or rate limit runs out, visitors see "please call or WhatsApp the shop".
 
-- `CHAT_DAILY_LIMIT` (default 300): questions per day the site will answer, per server instance.
-- `CHAT_MODEL` (default `claude-haiku-5-5`).
+## Option B: paid, direct from Anthropic (best answers, under US$1 a month)
+
+Add `ANTHROPIC_API_KEY` (from platform.claude.com, with a monthly spend limit set there). If present it is used instead of the gateway. Model defaults to `claude-haiku-5-5`.
+
+Never paste keys in chat or commit them.
+
+## Other settings
+
+- `CHAT_DAILY_LIMIT` (default 300): questions per day per server instance.
 
 ## What it knows
 
-`lib/chat-facts.ts` builds everything the assistant may say. Shop details come from `data/siteConfig.ts` and repair ranges from `data/repairs.ts`, so editing those pages updates the assistant too. It is told never to quote product prices or stock, never to promise a repair, deadline or refund, and to send anything else to Call or WhatsApp.
-
-Before switching on, confirm the repair price ranges in `data/repairs.ts` are still current.
-
-## Cost
-
-Haiku 5.5 costs US$0.10 per million input tokens and US$0.50 per million output tokens. One question is roughly 2,500 input and 150 output tokens, so about US$0.0004 (a few paisa). 1,000 questions a month is under US$0.50.
+`lib/chat-facts.ts` builds everything the assistant may say, from `data/siteConfig.ts` and `data/repairs.ts`. It never quotes product prices or stock and never promises a repair, deadline or refund. Confirm the repair ranges are current before switching on.
