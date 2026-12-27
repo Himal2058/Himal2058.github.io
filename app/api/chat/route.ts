@@ -1,5 +1,6 @@
 import { buildChatSystemPrompt } from '@/lib/chat-facts';
 import { sharedLimit } from '@/lib/chat-limit';
+import { sanitizeReplyLinks } from '@/lib/chat-knowledge';
 
 export const runtime = 'nodejs';
 export const dynamic = 'force-dynamic';
@@ -89,7 +90,7 @@ const FALLBACK = 'Sorry, I cannot answer right now. Please call or WhatsApp the 
 const GATEWAY_URL = process.env.AI_GATEWAY_BASE_URL || 'https://ai-gateway.vercel.sh';
 // Free-tier gateway model. Replace with any model id from the gateway list via CHAT_MODEL.
 const GATEWAY_MODEL = process.env.CHAT_MODEL || 'nvidia/nemotron-3.5-lightning-free';
-const GATEWAY_MAX_TOKENS = 1500; // some free models think first, and thinking counts
+const GATEWAY_MAX_TOKENS = 1800; // some free models think first, and thinking counts
 
 const GEMINI_MODEL = process.env.GEMINI_MODEL || 'gemini-3.5-flash-lite';
 const GEMINI_BACKUP_MODEL = process.env.GEMINI_BACKUP_MODEL || 'gemini-3.1-flash-lite';
@@ -211,7 +212,7 @@ export async function POST(request: Request) {
     }
     const { text, refused } = provider.read(await upstream.json());
     if (!text || refused) return Response.json({ reply: FALLBACK });
-    return Response.json({ reply: text.replace(/,{2,}/g, ',').slice(0, 1500) });
+    return Response.json({ reply: sanitizeReplyLinks(text.replace(/,{2,}/g, ',')).slice(0, 1500) });
   } catch (error) {
     console.error('[chat] request failed', error instanceof Error ? error.name : 'unknown');
     return Response.json({ error: 'upstream', reply: FALLBACK }, { status: 502 });

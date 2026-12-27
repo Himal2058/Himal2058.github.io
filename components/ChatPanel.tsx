@@ -1,6 +1,7 @@
 'use client';
 
 import React, { useEffect, useRef, useState } from 'react';
+import Link from 'next/link';
 import { MessageCircle, Phone, Send, X } from 'lucide-react';
 import { getWhatsAppLink, siteConfig } from '@/data/siteConfig';
 import { trackEvent } from '@/lib/track';
@@ -38,6 +39,17 @@ const COPY = {
   },
 } as const;
 
+/** Turns page paths like /repair-price in a reply into links (the server only lets real pages through). */
+function withLinks(text: string, onNavigate: () => void): React.ReactNode[] {
+  return text.split(/((?:^|(?<=[\s(]))\/[a-z0-9][a-z0-9\-/]*)/gi).map((part, i) =>
+    /^\/[a-z0-9]/i.test(part) ? (
+      <Link key={i} href={part} onClick={onNavigate} className="font-semibold text-brand-800 underline underline-offset-2">{part}</Link>
+    ) : (
+      part
+    ),
+  );
+}
+
 export default function ChatPanel({ ne, onClose }: { ne: boolean; onClose: () => void }) {
   const t = COPY[ne ? 'ne' : 'en'];
   const [messages, setMessages] = useState<Msg[]>([]);
@@ -53,7 +65,8 @@ export default function ChatPanel({ ne, onClose }: { ne: boolean; onClose: () =>
     endRef.current?.scrollIntoView({ block: 'end' });
   }, [messages, busy]);
 
-  const lastQuestion = [...messages].reverse().find((m) => m.role === 'user')?.content ?? '';
+  // The WhatsApp button carries a short summary of what the customer asked, so they do not retype it.
+  const lastQuestion = messages.filter((m) => m.role === 'user').slice(-3).map((m) => m.content).join(' / ');
 
   async function ask(text: string) {
     const question = text.trim();
@@ -102,7 +115,7 @@ export default function ChatPanel({ ne, onClose }: { ne: boolean; onClose: () =>
           </div>
         )}
         {messages.map((m, i) => (
-          <p key={i} className={m.role === 'user' ? 'ml-auto max-w-[88%] whitespace-pre-line rounded-2xl rounded-br-sm bg-brand-700 px-3 py-2 text-sm leading-6 text-white' : 'max-w-[88%] whitespace-pre-line rounded-2xl rounded-bl-sm bg-brand-50 px-3 py-2 text-sm leading-6 text-ink'}>{m.content}</p>
+          <p key={i} className={m.role === 'user' ? 'ml-auto max-w-[88%] whitespace-pre-line rounded-2xl rounded-br-sm bg-brand-700 px-3 py-2 text-sm leading-6 text-white' : 'max-w-[88%] whitespace-pre-line rounded-2xl rounded-bl-sm bg-brand-50 px-3 py-2 text-sm leading-6 text-ink'}>{m.role === 'user' ? m.content : withLinks(m.content, onClose)}</p>
         ))}
         {busy && <p className="max-w-[88%] rounded-2xl rounded-bl-sm bg-brand-50 px-3 py-2 text-sm text-muted">{t.thinking}</p>}
         <div ref={endRef} />
