@@ -6,6 +6,7 @@ import { useSearchParams } from 'next/navigation';
 import { ArrowLeft, CheckCircle2, MapPin, MessageSquare, Phone } from 'lucide-react';
 import { products } from '@/data/products';
 import { getWhatsAppLink, siteConfig } from '@/data/siteConfig';
+import { trackEvent } from '@/lib/track';
 
 function CheckoutForm() {
   const params = useSearchParams();
@@ -26,14 +27,18 @@ Order method: ${method === 'delivery' ? 'Delivery' : 'Store pickup'}
 Address: ${method === 'delivery' ? address || 'Please confirm' : 'Pickup at Sundarharaincha shop'}
 Please confirm availability, delivery charge, final total, and expected time.`, [product, name, phone, address, method]);
 
-  async function submit(event: React.FormEvent) {
+  function submit(event: React.FormEvent) {
     event.preventDefault();
     // The server looks the product up by slug and applies the catalogue price;
     // no price or total is sent from the browser.
-    await fetch('/api/orders', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({
+    // WhatsApp opens straight away from the tap; the save runs alongside it so a
+    // slow or failed save never delays or blocks the hand-off.
+    fetch('/api/orders', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({
       customer_name: name, phone, delivery_address: method === 'delivery' ? address : 'Store pickup at Himal Product & Services',
       payment_method: 'cod', item: { slug: product.slug, quantity: 1 }
-    }) }).catch(() => undefined);
+    }) })
+      .then(response => { if (!response.ok) trackEvent('order_save_failed', { status: response.status }); })
+      .catch(() => trackEvent('order_save_failed', { status: 0 }));
     setSent(true);
     window.open(getWhatsAppLink(message), '_blank', 'noopener,noreferrer');
   }

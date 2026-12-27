@@ -1,17 +1,22 @@
-import { createEditKey, databaseRequest, getReviewDatabase, hashEditKey, isValidReview, PUBLIC_COLUMNS } from '@/lib/customer-reviews';
+import { createEditKey, databaseRequest, getReviewDatabase, hashEditKey, isValidReview, PUBLIC_COLUMNS, safeRoute } from '@/lib/customer-reviews';
 
 export const runtime = 'nodejs';
 export const dynamic = 'force-dynamic';
 const reviewPostAttempts = new Map<string, number[]>();
 
-export async function GET() {
+async function handleGET() {
   if (!getReviewDatabase()) return Response.json({ configured: false, reviews: [] }, { status: 503, headers: { 'Cache-Control': 'no-store' } });
   const response = await databaseRequest(`?select=${PUBLIC_COLUMNS}&is_published=eq.true&order=created_at.desc&limit=100`);
-  if (!response?.ok) return databaseError(response);
-  return Response.json({ configured: true, reviews: await response.json() }, { headers: { 'Cache-Control': 'no-store' } });
+  if (!response?.ok) {
+    console.error('[forms-api] /api/reviews GET degraded: status', response?.status ?? 'no-response');
+    return Response.json({ configured: false, degraded: true, reviews: [] }, { headers: { 'Cache-Control': 'no-store' } });
+  }
+  const reviews = await response.json().catch(() => null);
+  if (!Array.isArray(reviews)) return Response.json({ configured: false, degraded: true, reviews: [] }, { headers: { 'Cache-Control': 'no-store' } });
+  return Response.json({ configured: true, reviews }, { headers: { 'Cache-Control': 'no-store' } });
 }
 
-export async function PATCH(request: Request) {
+async function handlePATCH(request: Request) {
   const adminKey = process.env.SHOP_ADMIN_KEY;
   if (!adminKey || request.headers.get('x-shop-admin-key') !== adminKey) {
     return Response.json({ error: 'Shop approval access denied.' }, { status: 401 });
@@ -26,7 +31,7 @@ export async function PATCH(request: Request) {
   return Response.json({ ok: true });
 }
 
-export async function POST(request: Request) {
+async function handlePOST(request: Request) {
   if (!getReviewDatabase()) return Response.json({ error: 'Online review storage has not been configured yet.' }, { status: 503 });
   let body: unknown;
   try {
@@ -79,5 +84,9 @@ function withinPostLimit(request: Request) {
 function databaseError(response: Response | null) {
   if (!response) return Response.json({ error: 'Online review storage is not configured.' }, { status: 503 });
   console.error('Customer review database request failed:', response.status, response.statusText);
-  return Response.json({ error: 'We could not reach the review database. Please try again later.' }, { status: 502 });
+  return Response.json({ error: 'We could not reach the review database. Please try again later.' }, { status: 503 });
 }
+
+export const GET = safeRoute('/api/reviews GET', handleGET);
+export const PATCH = safeRoute('/api/reviews PATCH', handlePATCH);
+export const POST = safeRoute('/api/reviews POST', handlePOST);

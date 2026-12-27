@@ -1,10 +1,10 @@
 import { products } from '@/data/products';
-import { databaseRequest, getReviewDatabase } from '@/lib/customer-reviews';
+import { databaseRequest, getReviewDatabase, safeRoute } from '@/lib/customer-reviews';
 
 export const runtime = 'nodejs';
 export const dynamic = 'force-dynamic';
 
-export async function POST(request: Request) {
+async function handlePOST(request: Request) {
   if (!getReviewDatabase()) return Response.json({ error: 'Online order storage is not configured.' }, { status: 503 });
   const body = await request.json().catch(() => null) as Record<string, unknown> | null;
   const customerName = String(body?.customer_name || '').trim();
@@ -29,7 +29,12 @@ export async function POST(request: Request) {
     items: [{ slug: product.slug, name: product.name, quantity, price: product.price }],
     subtotal, total: subtotal, notes: String(body?.notes || '').slice(0, 500)
   }) }, 'orders');
-  if (!response?.ok) return Response.json({ error: 'Could not save your order.' }, { status: 502 });
+  if (!response?.ok) {
+    console.error('[forms-api] /api/orders save failed: status', response?.status ?? 'no-response');
+    return Response.json({ error: 'We could not save your order. Please use WhatsApp or call the shop.' }, { status: 503 });
+  }
   const [order] = await response.json().catch(() => []);
   return Response.json({ ok: true, orderNumber: order?.order_number || '' }, { status: 201 });
 }
+
+export const POST = safeRoute('/api/orders POST', handlePOST);

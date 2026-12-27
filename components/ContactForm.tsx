@@ -3,6 +3,7 @@
 import React, { useState } from 'react';
 import { MessageSquare, Send } from 'lucide-react';
 import { getWhatsAppLink } from '@/data/siteConfig';
+import { trackEvent } from '@/lib/track';
 
 const fieldClass =
   'h-10 w-full rounded border border-line bg-canvas px-3 text-sm text-ink placeholder:text-muted focus:border-line-strong focus:bg-white focus:outline-none';
@@ -35,7 +36,9 @@ Message: ${formData.message}${photoName ? `\nPhoto to attach: ${photoName}` : ''
     void fetch('/api/enquiries', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({
       name: formData.name, phone: formData.phone, subject: formData.inquiryType,
       message: `${formData.deviceModel ? `Device: ${formData.deviceModel}\n` : ''}${formData.location ? `Location: ${formData.location}\n` : ''}${formData.message}`
-    }) }).catch(() => undefined);
+    }) })
+      .then(response => { if (!response.ok) trackEvent('enquiry_save_failed', { status: response.status }); })
+      .catch(() => trackEvent('enquiry_save_failed', { status: 0 }));
     window.open(getWhatsAppLink(whatsappText), '_blank', 'noopener,noreferrer');
     setSent(true);
   };

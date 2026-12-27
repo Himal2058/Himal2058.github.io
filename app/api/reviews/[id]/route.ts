@@ -1,10 +1,10 @@
-import { databaseRequest, getReviewDatabase, hashEditKey, isValidReview, PUBLIC_COLUMNS, safeKeyMatch } from '@/lib/customer-reviews';
+import { databaseRequest, getReviewDatabase, hashEditKey, isValidReview, PUBLIC_COLUMNS, safeKeyMatch, safeRoute } from '@/lib/customer-reviews';
 
 export const runtime = 'nodejs';
 export const dynamic = 'force-dynamic';
 type RouteContext = { params: Promise<{ id: string }> };
 
-export async function GET(request: Request, context: RouteContext) {
+async function handleGET(request: Request, context: RouteContext) {
   const { id } = await context.params;
   const key = request.headers.get('x-review-edit-key') || '';
   if (!getReviewDatabase()) return unavailable();
@@ -18,7 +18,7 @@ export async function GET(request: Request, context: RouteContext) {
   return Response.json({ review }, { headers: { 'Cache-Control': 'no-store' } });
 }
 
-export async function PATCH(request: Request, context: RouteContext) {
+async function handlePATCH(request: Request, context: RouteContext) {
   const { id } = await context.params;
   const key = request.headers.get('x-review-edit-key') || '';
   if (!getReviewDatabase()) return unavailable();
@@ -44,7 +44,7 @@ export async function PATCH(request: Request, context: RouteContext) {
   return Response.json({ review: savedReview }, { headers: { 'Cache-Control': 'no-store' } });
 }
 
-export async function DELETE(request: Request, context: RouteContext) {
+async function handleDELETE(request: Request, context: RouteContext) {
   const { id } = await context.params;
   const key = request.headers.get('x-review-edit-key') || '';
   if (!getReviewDatabase()) return unavailable();
@@ -67,5 +67,9 @@ function unavailable() { return Response.json({ error: 'Online review storage is
 function databaseError(response: Response | null) {
   if (!response) return unavailable();
   console.error('Customer review database request failed:', response.status, response.statusText);
-  return Response.json({ error: 'We could not reach the review database. Please try again later.' }, { status: 502 });
+  return Response.json({ error: 'We could not reach the review database. Please try again later.' }, { status: 503 });
 }
+
+export const GET = safeRoute('/api/reviews/[id] GET', handleGET);
+export const PATCH = safeRoute('/api/reviews/[id] PATCH', handlePATCH);
+export const DELETE = safeRoute('/api/reviews/[id] DELETE', handleDELETE);
