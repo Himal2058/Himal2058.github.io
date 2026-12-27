@@ -11,7 +11,7 @@ import { trackEvent } from '@/lib/track';
 // The chat panel is only downloaded when a visitor taps Ask, so it adds no
 // weight to page load. The button stays hidden until the chat is switched on.
 const ChatPanel = dynamic(() => import('@/components/ChatPanel'), { ssr: false });
-const chatEnabled = process.env.NEXT_PUBLIC_CHAT_ENABLED === 'true';
+const chatEnabled = process.env.NEXT_PUBLIC_CHAT_ON === 'true';
 
 export function FloatingWhatsApp() {
   const pathname = usePathname();

@@ -1,6 +1,12 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  // The chat button shows on Vercel preview builds automatically, and on
+  // production only when NEXT_PUBLIC_CHAT_ENABLED=true is set.
+  env: {
+    NEXT_PUBLIC_CHAT_ON:
+      process.env.NEXT_PUBLIC_CHAT_ENABLED === "true" || process.env.VERCEL_ENV === "preview" ? "true" : "",
+  },
   // Pin file tracing to this repo so a stray lockfile in a parent folder
   // (e.g. the Windows home directory) is not mistaken for the workspace root.
   outputFileTracingRoot: process.cwd(),

@@ -1,6 +1,6 @@
 # AI chat assistant: setup
 
-The chat is built but **switched off**. Nothing shows on the live site until `NEXT_PUBLIC_CHAT_ENABLED=true` is set in Vercel and the site is redeployed.
+The chat is built but **switched off**. Preview builds show the chat automatically. The live site shows it only after `NEXT_PUBLIC_CHAT_ENABLED=true` is set in Vercel (Production) and the site is redeployed.
 
 ## Option A: free, through Vercel AI Gateway (no Anthropic account)
 
