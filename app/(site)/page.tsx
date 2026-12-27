@@ -675,7 +675,7 @@ export default async function Home() {
                 <div className="grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-3">
                   {[
                     { image: '/himal-workshop-repair-bench.webp', alt: 'Electronics repair bench with diagnostic tools at Himal Product and Services' },
-                    { image: '/himal-electronics-store-tour-poster.webp', alt: 'Himal Electronics storefront in Sundarharaincha with the shop sign and display windows' },
+                    { image: '/images/himal-electronics-store-tour-poster.webp', alt: 'Himal Electronics storefront in Sundarharaincha with the shop sign and display windows' },
                     { image: '/images/himal-repair-bench-tools-poster.webp', alt: 'Phone and precision tools on a repair bench' },
                     { image: '/images/xbox-controller-repair.webp', alt: 'Xbox controller opened for button and stick repair' },
                     { image: '/images/power-bank-cell-testing.webp', alt: 'Power bank cells being tested with a multimeter' },
