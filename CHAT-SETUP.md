@@ -12,6 +12,10 @@ Vercel gives every team a monthly free credit (US$5 at the time of writing) for 
 
 When the free credit or rate limit runs out, visitors see "please call or WhatsApp the shop".
 
+## Option A2: free, Google Gemini (no billing account stated)
+
+Create a key at aistudio.google.com (Get API key) and set `GEMINI_API_KEY`. Default model `gemini-3.6-flash` (change with `GEMINI_MODEL`). If set, it is used before the gateway. Google's free-tier terms say prompts may be used to improve its products and read by reviewers, so the chat tells visitors not to share personal details and `/privacy-policy` has a chat section. Free tier may not serve visitors in the EEA, UK or Switzerland; the code skips Gemini for those countries and shows the call/WhatsApp message. Nepal is a listed region.
+
 ## Option B: paid, direct from Anthropic (best answers, under US$1 a month)
 
 Add `ANTHROPIC_API_KEY` (from platform.claude.com, with a monthly spend limit set there). If present it is used instead of the gateway. Model defaults to `claude-haiku-5-5`.

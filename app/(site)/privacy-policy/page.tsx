@@ -51,6 +51,14 @@ export default function PrivacyPolicyPage() {
           sell contact details from repair requests or orders to advertisers.
         </p>
 
+        <h2>Chat assistant</h2>
+        <p>
+          If you use the Ask chat on this site, the questions you type are sent to an AI provider (such as Google
+          or Anthropic) so it can write an answer, and the provider may keep them and, on free plans, have them
+          reviewed by people. The shop does not store the chat. Please do not type passwords, ID numbers or other
+          personal details into it; call or WhatsApp the shop instead.
+        </p>
+
         <h2>Microsoft Clarity</h2>
         <p>
           This site uses Microsoft Clarity to understand how visitors use the pages. Clarity may record

@@ -90,6 +90,12 @@ const GATEWAY_URL = process.env.AI_GATEWAY_BASE_URL || 'https://ai-gateway.verce
 const GATEWAY_MODEL = process.env.CHAT_MODEL || 'nvidia/nemotron-3.5-lightning-free';
 const GATEWAY_MAX_TOKENS = 1500; // some free models think first, and thinking counts
 
+const GEMINI_MODEL = process.env.GEMINI_MODEL || 'gemini-3.6-flash';
+const GEMINI_BLOCKED_COUNTRIES = new Set([
+  'AT', 'BE', 'BG', 'HR', 'CY', 'CZ', 'DK', 'EE', 'FI', 'FR', 'DE', 'GR', 'HU', 'IE', 'IT', 'LV', 'LT', 'LU', 'MT', 'NL',
+  'PL', 'PT', 'RO', 'SK', 'SI', 'ES', 'SE', 'IS', 'LI', 'NO', 'GB', 'CH',
+]);
+
 type Provider = { url: string; init: RequestInit; read: (data: unknown) => { text: string; refused: boolean } };
 
 /**
@@ -117,6 +123,31 @@ function pickProvider(request: Request, messages: ChatMessage[]): Provider | nul
         const data = raw as { content?: { type: string; text?: string }[]; stop_reason?: string };
         const text = (data.content ?? []).filter((b) => b.type === 'text' && b.text).map((b) => b.text).join('\n').trim();
         return { text, refused: data.stop_reason === 'refusal' };
+      },
+    };
+  }
+  const geminiKey = process.env.GEMINI_API_KEY;
+  if (geminiKey) {
+    // Google's free tier may not serve end users in the EEA, UK or Switzerland.
+    // Vercel tells us the visitor's country; locally the header is absent.
+    const country = (request.headers.get('x-vercel-ip-country') || '').toUpperCase();
+    if (GEMINI_BLOCKED_COUNTRIES.has(country)) return null;
+    return {
+      url: `${process.env.GEMINI_BASE_URL || 'https://generativelanguage.googleapis.com'}/v1beta/models/${GEMINI_MODEL}:generateContent`,
+      init: {
+        method: 'POST',
+        headers: { 'content-type': 'application/json', 'x-goog-api-key': geminiKey },
+        body: JSON.stringify({
+          systemInstruction: { parts: [{ text: system }] },
+          contents: messages.map((m) => ({ role: m.role === 'assistant' ? 'model' : 'user', parts: [{ text: m.content }] })),
+          generationConfig: { maxOutputTokens: GATEWAY_MAX_TOKENS },
+        }),
+      },
+      read: (raw) => {
+        const data = raw as { candidates?: { content?: { parts?: { text?: string; thought?: boolean }[] }; finishReason?: string }[] };
+        const cand = data.candidates?.[0];
+        const text = (cand?.content?.parts ?? []).filter((p) => p.text && !p.thought).map((p) => p.text).join('\n').trim();
+        return { text, refused: cand?.finishReason === 'SAFETY' };
       },
     };
   }
