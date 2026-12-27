@@ -212,7 +212,7 @@ export async function POST(request: Request) {
     }
     const { text, refused } = provider.read(await upstream.json());
     if (!text || refused) return Response.json({ reply: FALLBACK });
-    return Response.json({ reply: sanitizeReplyLinks(text.replace(/,{2,}/g, ',')).slice(0, 1500) });
+    return Response.json({ reply: sanitizeReplyLinks(text.replace(/[`*]/g, '').replace(/,{2,}/g, ',')).slice(0, 1500) });
   } catch (error) {
     console.error('[chat] request failed', error instanceof Error ? error.name : 'unknown');
     return Response.json({ error: 'upstream', reply: FALLBACK }, { status: 502 });
