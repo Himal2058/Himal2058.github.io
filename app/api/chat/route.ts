@@ -1,4 +1,5 @@
 import { buildChatSystemPrompt } from '@/lib/chat-facts';
+import { sharedLimit } from '@/lib/chat-limit';
 
 export const runtime = 'nodejs';
 export const dynamic = 'force-dynamic';
@@ -184,7 +185,10 @@ export async function POST(request: Request) {
   if (!provider) return Response.json({ error: 'not-configured', reply: FALLBACK }, { status: 503 });
 
   const ip = (request.headers.get('x-forwarded-for') || 'unknown').split(',')[0].trim();
-  if (!allowed(ip)) {
+  // Shared counter first (same numbers on every server); in-memory counter if it is unavailable.
+  const shared = await sharedLimit(ip, { perVisitor: PER_VISITOR_LIMIT, windowSeconds: PER_VISITOR_WINDOW_MS / 1000, perDay: DAILY_LIMIT }).catch(() => null);
+  const blocked = shared === null ? !allowed(ip) : shared !== 'ok';
+  if (blocked) {
     return Response.json(
       { error: 'limit', reply: 'You have asked a lot of questions. Please call or WhatsApp the shop on +977 9807391472 and we will help.' },
       { status: 429 },
@@ -207,7 +211,7 @@ export async function POST(request: Request) {
     }
     const { text, refused } = provider.read(await upstream.json());
     if (!text || refused) return Response.json({ reply: FALLBACK });
-    return Response.json({ reply: text.slice(0, 1500) });
+    return Response.json({ reply: text.replace(/,{2,}/g, ',').slice(0, 1500) });
   } catch (error) {
     console.error('[chat] request failed', error instanceof Error ? error.name : 'unknown');
     return Response.json({ error: 'upstream', reply: FALLBACK }, { status: 502 });

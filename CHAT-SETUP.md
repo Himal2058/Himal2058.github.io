@@ -29,3 +29,7 @@ Never paste keys in chat or commit them.
 ## What it knows
 
 `lib/chat-facts.ts` builds everything the assistant may say, from `data/siteConfig.ts` and `data/repairs.ts`. It never quotes product prices or stock and never promises a repair, deadline or refund. Confirm the repair ranges are current before switching on.
+
+## Shared question limit (optional, recommended)
+
+By default each Vercel server counts questions separately, so the per-visitor and daily limits are only approximate. To share the counter across servers, run `supabase/chat-limit.sql` once in the Supabase SQL Editor (the same project the reviews use). No new variables are needed: it uses `SUPABASE_URL` and `SUPABASE_SECRET_KEY`. Limits: 12 questions per visitor per 10 minutes and `CHAT_DAILY_LIMIT` (default 300) per day for the whole site. If the counter cannot be reached, the chat quietly falls back to the per-server count and keeps working.
