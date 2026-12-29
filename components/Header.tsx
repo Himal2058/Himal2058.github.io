@@ -56,11 +56,12 @@ export function Header() {
   const mobilePanelRef = useRef<HTMLDivElement>(null);
   const mobileCloseRef = useRef<HTMLButtonElement>(null);
 
-  const filteredProducts = matches.filter(item => item.type === 'product').slice(0, 4);
-  const filteredRepairs = matches.filter(item => item.type === 'repair').slice(0, 4);
-  const filteredBlogs = matches.filter(item => item.type === 'blog').slice(0, 4);
-  const filteredPages = matches.filter(item => item.type === 'page').slice(0, 3);
-  const hasSearchResults = matches.length > 0;
+  const visibleMatches = searchQuery.trim().length >= 2 ? matches : [];
+  const filteredProducts = visibleMatches.filter(item => item.type === 'product').slice(0, 4);
+  const filteredRepairs = visibleMatches.filter(item => item.type === 'repair').slice(0, 4);
+  const filteredBlogs = visibleMatches.filter(item => item.type === 'blog').slice(0, 4);
+  const filteredPages = visibleMatches.filter(item => item.type === 'page').slice(0, 3);
+  const hasSearchResults = visibleMatches.length > 0;
   const repairItems = repairMenu;
 
   useEffect(() => {
@@ -74,10 +75,7 @@ export function Header() {
 
   useEffect(() => {
     const query = searchQuery.trim();
-    if (query.length < 2) {
-      setMatches([]);
-      return;
-    }
+    if (query.length < 2) return;
     const controller = new AbortController();
     const timer = window.setTimeout(() => {
       fetch(`/api/search?q=${encodeURIComponent(query)}`, { signal: controller.signal })
