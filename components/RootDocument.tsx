@@ -10,15 +10,11 @@ import { FloatingWhatsApp } from '@/components/FloatingWhatsApp';
 import { AnalyticsLoader } from '@/components/AnalyticsLoader';
 import { JsonLd, getOrganizationSchema } from '@/components/JsonLd';
 import { siteConfig, siteAsset } from '@/data/siteConfig';
-import { buildSearchIndex } from '@/data/search-builder';
 import { canonicalUrl, shareImage } from '@/lib/seo';
 
 // Fonts are bundled with the site so a build never depends on Google Fonts.
 const jakarta = localFont({ src: '../app/(site)/fonts/plus-jakarta-sans-latin.woff2', weight: '200 800', variable: '--font-jakarta', display: 'swap' });
 const inter = localFont({ src: '../app/(site)/fonts/inter-latin.woff2', weight: '100 900', variable: '--font-inter', display: 'swap' });
-
-// Shared tiny index so header search and on-page search stay in sync.
-const searchIndex = buildSearchIndex();
 
 export const siteMetadata: Metadata = {
   metadataBase: new URL(siteConfig.siteUrl),
@@ -120,7 +116,7 @@ export function RootDocument({
           Skip to main content
         </a>
         <JsonLd data={getOrganizationSchema()} />
-        <Header searchIndex={searchIndex} />
+        <Header />
         <main id="main-content" className="flex-grow">
           {children}
         </main>

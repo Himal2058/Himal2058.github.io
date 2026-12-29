@@ -34,8 +34,6 @@ import { canonicalMetadata, canonicalUrl } from '@/lib/seo';
 import { ScrollAutoplayVideo } from '@/components/ScrollAutoplayVideo';
 import { HeroVideo } from '@/components/HeroVideo';
 
-export const revalidate = 86400;
-
 export const metadata = {
   title: 'Himal Electronics | Phone Repair & Gadget Shop Near Itahari',
   description:

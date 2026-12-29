@@ -26,7 +26,6 @@ import {
 } from 'lucide-react';
 import { siteConfig, getWhatsAppLink, siteAsset } from '@/data/siteConfig';
 import type { SearchItem } from '@/data/search-index';
-import { searchItems } from '@/data/search-index';
 import { TranslateToNepaliButton } from '@/components/LanguageTools';
 
 const primaryNav = [
@@ -40,12 +39,14 @@ const primaryNav = [
   { href: '/customer-service', label: 'Help Center', icon: LifeBuoy, hideOnLg: true }
 ];
 
-export function Header({ searchIndex }: { searchIndex: SearchItem[] }) {
+export function Header() {
   const [mobileOpen, setMobileOpen] = useState(false);
   const [repairsOpen, setRepairsOpen] = useState(false);
   const [moreOpen, setMoreOpen] = useState(false);
   const [searchQuery, setSearchQuery] = useState('');
   const [searchOpen, setSearchOpen] = useState(false);
+  const [matches, setMatches] = useState<SearchItem[]>([]);
+  const [repairMenu, setRepairMenu] = useState<SearchItem[]>([]);
 
   const repairsRef = useRef<HTMLDivElement>(null);
   const repairsButtonRef = useRef<HTMLButtonElement>(null);
@@ -55,13 +56,40 @@ export function Header({ searchIndex }: { searchIndex: SearchItem[] }) {
   const mobilePanelRef = useRef<HTMLDivElement>(null);
   const mobileCloseRef = useRef<HTMLButtonElement>(null);
 
-  const matches = searchItems(searchIndex, searchQuery).slice(0, 24);
   const filteredProducts = matches.filter(item => item.type === 'product').slice(0, 4);
   const filteredRepairs = matches.filter(item => item.type === 'repair').slice(0, 4);
   const filteredBlogs = matches.filter(item => item.type === 'blog').slice(0, 4);
   const filteredPages = matches.filter(item => item.type === 'page').slice(0, 3);
   const hasSearchResults = matches.length > 0;
-  const repairItems = searchIndex.filter(item => item.type === 'repair');
+  const repairItems = repairMenu;
+
+  useEffect(() => {
+    const controller = new AbortController();
+    fetch('/api/search?type=repair', { signal: controller.signal })
+      .then(response => response.json())
+      .then(data => setRepairMenu(Array.isArray(data.results) ? data.results : []))
+      .catch(() => undefined);
+    return () => controller.abort();
+  }, []);
+
+  useEffect(() => {
+    const query = searchQuery.trim();
+    if (query.length < 2) {
+      setMatches([]);
+      return;
+    }
+    const controller = new AbortController();
+    const timer = window.setTimeout(() => {
+      fetch(`/api/search?q=${encodeURIComponent(query)}`, { signal: controller.signal })
+        .then(response => response.json())
+        .then(data => setMatches(Array.isArray(data.results) ? data.results : []))
+        .catch(() => undefined);
+    }, 120);
+    return () => {
+      window.clearTimeout(timer);
+      controller.abort();
+    };
+  }, [searchQuery]);
 
   /* Close the repairs menu and search on outside click or Escape. */
   useEffect(() => {
